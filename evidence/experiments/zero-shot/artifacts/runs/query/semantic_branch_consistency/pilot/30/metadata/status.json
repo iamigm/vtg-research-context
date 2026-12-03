@@ -1,0 +1,23 @@
+{
+  "state": "complete",
+  "stage": "complete",
+  "scope": "pilot",
+  "model": "Qwen3-VL-4B-Instruct",
+  "completed": 30,
+  "total": 30,
+  "failed_queries": 0,
+  "counts": {
+    "charades-timelens": 10,
+    "activitynet-timelens": 10,
+    "qvhighlights-timelens": 10
+  },
+  "eta_seconds": 0,
+  "eta_scope": "observed query throughput includes past waits; future GPU wait unknown; excludes report validation",
+  "timestamp": "2026-12-03T12:32:22.047310+09:00",
+  "elapsed_seconds": 302.66687225550413,
+  "percentage": 100.0,
+  "sample_key": "qvhighlights-timelens_00147",
+  "dataset": "qvhighlights-timelens",
+  "input_tokens": 15198,
+  "estimated_kv_gib": 2.095916748046875
+}

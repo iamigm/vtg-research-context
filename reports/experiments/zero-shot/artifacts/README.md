@@ -255,3 +255,12 @@ Viewer는 상세 계측 분기 → direct conditional rollout의 구간 비교 �
 ## Probability budget · interval overlap appendix
 
 `_lib/probability_budget_overlap.py`는 canonical pilot900 search의 각 budget checkpoint까지 완성된 유효 leaves에서 exact clipped interval을 중복 제거하고, 같은 query 안의 unordered interval pair IoU를 계산한다. `runs/rollout/probability_budget/pilot/900/analyses/interval_overlap.json`은 query별 지표·분모를 한 번 보존하며 pilot300은 고정 prefix를 참조한다. 출처 hash·검증은 같은 범위의 `validation/interval_overlap.json`, 그림은 각 범위의 `media/interval_overlap_*.svg`다. 결과 MD는 `APPENDIX_OVERLAP.md`이며 main report와 appendix 메뉴에서 연결한다. 재생성은 기존 shared plotting dependency를 재사용하는 zero-shot Python으로 실행하며 모델 추론을 하지 않는다.
+
+
+## Semantic branch consistency · pilot30
+
+`runs/query/semantic_branch_consistency/pilot/30/`에 query30의 원자료를 보존한다. `metadata/selection.json`은 fixed pilot300의 dataset별 첫10 query를 원래 순서로 참조하며 source hash를 고정한다. 기존 baseline의 frame IDs·PTS·spatial resolution 및 selected-frame cache를 재사용하고 모델 응답은 Qwen3-VL-4B-Instruct로 새로 생성한다. full 실행은 포함하지 않는다.
+
+`responses/`에는 최초 grounding, 3개 조건별 생성 query와 fresh-context grounding 응답, token IDs·input hash·비용을 저장한다. GT는 생성이나 medoid 선택에 쓰지 않고 보고서 평가에만 사용한다. `metadata/`는 설정·출처·상태, `logs/`는 실행과 오류, `validation/`은 수치·viewer 검증, `metrics/`는 원자료에서 재생성한 scalar를 저장한다. `code/`의 snapshot과 dependency hash로 재현하며 영상·frame 배열은 복제하지 않는다. 재사용 registry는 `semantic_branch_consistency.pilot30.responses`다.
+
+보고서는 `_lib/semantic_branch_report.py`, viewer 검증은 `_lib/semantic_branch_check.py`로 재생성한다. branch 간 IoU는 구간 일치도이며 정답률이 아니다. original GT에서의 개선과 semantic ambiguity 해소를 구별하고, 독립 semantic audit이 없으면 해석의 타당성을 확정하지 않는다.

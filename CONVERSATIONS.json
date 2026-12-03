@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-17T15:00:00.003398+09:00",
+  "observed_at": "2026-12-03T12:44:11.565259+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -577,6 +577,57 @@
       "source_modified_at": "2026-11-11T21:57:32.082052+09:00",
       "messages": 3,
       "last_user_message": "2026-11-11T12:48:16.406Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a239e4-2eb0-7541-8725-fb40c335414e",
+      "title": "오늘 새로운 아이디어 하나 검증해보고 싶어.\n\n질문 자체가 모호할 때 쿼리를 다시 한 번 모델에 입력해서 스스로 reasonning 등 다시 한 번 쓰게 한 이후에 grounding을 하면 성능이 오르는 연구가 있었다.\n\n⇒ 너무 당연히 이미 있을 것 같지만 grounding 한 번 시키고 나서 이를 바탕으로 query의 의미를 여러 가지로 분기시키고 나서 각각을 새로운 context에서 다시 템플릿 바탕으로 새로 grounding 했을 때의 consistency?\n\n일단 이 아이디어 선행 연구가 있으면 실험까지 이어가지 말고 차별점이 있으면 실험 빠르게 하나 돌려봐. pilot 샘플에 대해서만.",
+      "group": "baseline-numeric",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a239e4-2eb0-7541-8725-fb40c335414e.md",
+      "sha256": "61053c496ccc9ed94b7befb2980670042777e0f1e24a91f35bfc68aaaaa42c5a",
+      "bytes": 7427,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/03/rollout-2026-12-03T12-13-05-01a239e4-2eb0-7541-8725-fb40c335414e.jsonl",
+      "source_modified_at": "2026-12-03T12:25:44.390781+09:00",
+      "messages": 3,
+      "last_user_message": "2026-12-03T03:13:05.300Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a239e4-a7bb-7372-a104-c107e5aef542",
+      "title": "오늘 새로운 아이디어 하나 검증해보고 싶어.\n\n질문 자체가 모호할 때 쿼리를 다시 한 번 모델에 입력해서 스스로 reasonning 등 다시 한 번 쓰게 한 이후에 grounding을 하면 성능이 오르는 연구가 있었다.\n\n⇒ 너무 당연히 이미 있을 것 같지만 grounding 한 번 시키고 나서 이를 바탕으로 query의 의미를 여러 가지로 분기시키고 나서 각각을 새로운 context에서 다시 템플릿 바탕으로 새로 grounding 했을 때의 consistency?\n\n일단 이 아이디어 선행 연구가 있으면 실험까지 이어가지 말고 차별점이 있으면 실험 빠르게 하나 돌려봐. pilot 샘플에 대해서만.",
+      "group": "baseline-numeric",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a239e4-a7bb-7372-a104-c107e5aef542.md",
+      "sha256": "ab07d4d1301facdd1f4d2aaa44bb35ee0642aa1032b49208f74bb4827bbae66d",
+      "bytes": 2965,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/03/rollout-2026-12-03T12-13-36-01a239e4-a7bb-7372-a104-c107e5aef542.jsonl",
+      "source_modified_at": "2026-12-03T12:28:22.220022+09:00",
+      "messages": 3,
+      "last_user_message": "2026-12-03T03:13:36.229Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a239e5-3145-70a2-9558-62b27bb559ef",
+      "title": "오늘 새로운 아이디어 하나 검증해보고 싶어.\n\n질문 자체가 모호할 때 쿼리를 다시 한 번 모델에 입력해서 스스로 reasonning 등 다시 한 번 쓰게 한 이후에 grounding을 하면 성능이 오르는 연구가 있었다.\n\n⇒ 너무 당연히 이미 있을 것 같지만 grounding 한 번 시키고 나서 이를 바탕으로 query의 의미를 여러 가지로 분기시키고 나서 각각을 새로운 context에서 다시 템플릿 바탕으로 새로 grounding 했을 때의 consistency?\n\n일단 이 아이디어 선행 연구가 있으면 실험까지 이어가지 말고 차별점이 있으면 실험 빠르게 하나 돌려봐. pilot 샘플에 대해서만.",
+      "group": "baseline-numeric",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a239e5-3145-70a2-9558-62b27bb559ef.md",
+      "sha256": "6a7c17c3a9c9580fc0412448c92300dbdf212db1c71e177947b98861d5599419",
+      "bytes": 5972,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/03/rollout-2026-12-03T12-14-11-01a239e5-3145-70a2-9558-62b27bb559ef.jsonl",
+      "source_modified_at": "2026-12-03T12:28:06.213099+09:00",
+      "messages": 3,
+      "last_user_message": "2026-12-03T03:14:11.564Z",
       "turn_running": false,
       "retained_snapshot": false
     }

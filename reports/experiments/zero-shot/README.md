@@ -90,3 +90,10 @@ HTML은 통합 서버8780에서 제공한다. 입력 전처리와 Python 환경�
 ## Deterministic rollout → reconsideration · pilot600
 
 저장된 deterministic trajectory를 이용하는 하위 분석으로, 고정600 query에서 agent, verifier, model-based test-time scaling을 비교한다. [계열 통합 뷰](results/rollout/deterministic/viewer.html?view=pilot/600/reconsideration/viewer.html)의 Reconsideration 분석에서 deterministic 사례 유형·분기 경로와 검토·선택·final answer를 함께 탐색한다. [실험 설계](results/rollout/deterministic/pilot/600/reconsideration/SPEC.md).
+
+
+## Semantic branch consistency · pilot30
+
+[계열 대표 뷰](results/query/semantic_branch_consistency/viewer.html)에서 최초 predicted grounding을 조건으로 한 의미 분기와 독립 context 재-grounding을 확인한다. 고정 pilot300에서 dataset별 앞10개 query를 원래 순서대로 참조하며, Qwen3-VL-4B-Instruct의 fresh baseline·conditioned branching·conditioned paraphrase·unconditioned branching을 비교한다. 원래 pilot300 및 다른 모델의 예측을 변경하지 않는다.
+
+실행 진입점은 `_lib/semantic_branch_runtime.py`다. 상태와 로그는 `artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/status.json`과 `logs/run.log`에서 확인한다. 완료 후 MD 보고서·수치 검증·공통 index·viewer 검증을 자동 수행한다. 결과가 나오기 전에는 실행 준비/진행 상태이며 성능 개선 여부는 미확정이다.

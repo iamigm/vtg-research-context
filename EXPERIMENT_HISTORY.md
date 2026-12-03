@@ -3751,3 +3751,40 @@
 - reports/experiments/zero-shot/results/uncertainty/token_analysis/full/9404/REPORT.md
 - reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/300/REPORT.md
 - reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/overview/REPORT.md
+
+## 2026-12-03T12:44:11.565259+09:00
+
+원본 파일 직접 관찰: 19개 실행, 889개 코드·의존성 파일. 이전 commit: 66b37943e263bb8894ab37969166110ebe95a257.
+
+추가 27 / 변경 3 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/semantic_branch_check.py
+- code/experiments/zero-shot/_lib/semantic_branch_core.py
+- code/experiments/zero-shot/_lib/semantic_branch_report.py
+- code/experiments/zero-shot/_lib/semantic_branch_runtime.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/adaptive_temporal_sampling.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/fps_spatial_control.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/probability_budget_core.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/probability_budget_inputs.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/result_layout.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_check.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_core.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_report.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_runtime.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/shared_selected_frames.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/timelens_evaluation_utils.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/before_query_normalization/semantic_branch_core.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/before_query_normalization/semantic_branch_runtime.py
+- evidence/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/selection.json
+- evidence/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metrics/summary.json
+- reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.md
+- reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/REPORT.md
+- reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.md
+- conversations/01a239e4-2eb0-7541-8725-fb40c335414e.md
+- conversations/01a239e4-a7bb-7372-a104-c107e5aef542.md
+- conversations/01a239e5-3145-70a2-9558-62b27bb559ef.md
+- reports/experiments/zero-shot/README.md
+- reports/experiments/zero-shot/artifacts/README.md
+- code/experiments/_lib/family_catalog.py

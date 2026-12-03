@@ -1,0 +1,465 @@
+{
+  "source_cohort": "/home/irteam/experiments/zero-shot/artifacts/common/cohorts/nested_pilot_v1/pilot_300/samples.json",
+  "source_sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf",
+  "rule": "first 10 queries per dataset from fixed pilot300, preserving original global order; no outcome filtering",
+  "samples": [
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/KOVTR.mp4",
+      "duration": 35.29765484064943,
+      "query": "A man is taking some medicine",
+      "span": [
+        [
+          29,
+          34
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00027"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XMYXI.mp4",
+      "duration": 40.266666666666666,
+      "query": "A person took out a broom",
+      "span": [
+        [
+          28,
+          29
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00103"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XE19C.mp4",
+      "duration": 30.35976996121439,
+      "query": "A woman puts a cup on the bathroom counter",
+      "span": [
+        [
+          4,
+          6
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00109"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/B82GJ.mp4",
+      "duration": 24.533333333333335,
+      "query": "the person takes a paper towel from the table",
+      "span": [
+        [
+          19,
+          20
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00123"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/6ZWSU.mp4",
+      "duration": 30.60405378286173,
+      "query": "person puts the books down",
+      "span": [
+        [
+          3,
+          5
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00131"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/GHC5X.mp4",
+      "duration": 27.026999999999997,
+      "query": "A person picks up a glass of water from the stairs",
+      "span": [
+        [
+          23,
+          25
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00178"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TEV5K.mp4",
+      "duration": 30.754130541469,
+      "query": "A person holding a broom",
+      "span": [
+        [
+          7,
+          30
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00188"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/N0ZPI.mp4",
+      "duration": 30.096733333333333,
+      "query": "person take a drink from the cup",
+      "span": [
+        [
+          16,
+          19
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00285"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/8SDK5.mp4",
+      "duration": 21.7,
+      "query": "A person sat on the chair",
+      "span": [
+        [
+          16,
+          21
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00293"
+    },
+    {
+      "source": "Charades-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TJZ0P.mp4",
+      "duration": 17.733333333333334,
+      "query": "the person is seated in a chair",
+      "span": [
+        [
+          0,
+          17
+        ]
+      ],
+      "dataset": "charades-timelens",
+      "sample_key": "charades-timelens_00323"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Fky1ioAUt38.mp4",
+      "duration": 54.0,
+      "query": "A person mops the floor while a dog chase the mop",
+      "span": [
+        [
+          0,
+          53
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00054"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_lCX7y_KAihU.mp4",
+      "duration": 58.68,
+      "query": "Kevin reaches into an envelope and pulls something out",
+      "span": [
+        [
+          9,
+          10
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00205"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_n2wq_9TeNYM.mp4",
+      "duration": 41.08,
+      "query": "They are having a bicycle race",
+      "span": [
+        [
+          1,
+          41
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00218"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_0PmrImNqA2w.mp4",
+      "duration": 54.220000000000006,
+      "query": "The woman continues painting and smiling to the camera",
+      "span": [
+        [
+          43,
+          46
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00245"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_kWtY5wkkAMY.mp4",
+      "duration": 56.68996666666667,
+      "query": "The screen goes black and we see the website address",
+      "span": [
+        [
+          53,
+          56
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00261"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_x8cuLOUppmU.mp4",
+      "duration": 45.1451,
+      "query": "She swings a ball on a chain around her several times",
+      "span": [
+        [
+          10,
+          34
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00263"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_MkKUQ4MMHd8.mp4",
+      "duration": 37.44,
+      "query": "People are riding camels in the desert",
+      "span": [
+        [
+          0,
+          37
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00356"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Lf3oTCD4d08.mp4",
+      "duration": 39.28033333333334,
+      "query": "The black-haired woman is grinning",
+      "span": [
+        [
+          7,
+          12
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00376"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Qci4EFEIZuo.mp4",
+      "duration": 57.03333333333333,
+      "query": "The person holding the rattle starts shaking it",
+      "span": [
+        [
+          39,
+          47
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00386"
+    },
+    {
+      "source": "ActivityNet-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_gUR1wXosHMo.mp4",
+      "duration": 50.3,
+      "query": "The boy pointed at the bottle with his finger",
+      "span": [
+        [
+          46,
+          47
+        ]
+      ],
+      "dataset": "activitynet-timelens",
+      "sample_key": "activitynet-timelens_00459"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/RoripwjYFp8_210.0_360.0.mp4",
+      "duration": 150.0,
+      "query": "A woman wearing glasses eating something at a street market",
+      "span": [
+        [
+          35,
+          60
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00014"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/IdpHJK90VDw_360.0_510.0.mp4",
+      "duration": 150.0,
+      "query": "Man in black holds a bouquet next to a purple wall",
+      "span": [
+        [
+          0,
+          36
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00052"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/IdpHJK90VDw_510.0_660.0.mp4",
+      "duration": 150.0,
+      "query": "The man took the bottle from the woman’s hand and screwed the cap on",
+      "span": [
+        [
+          6,
+          11
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00055"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/wUgPzvcKK5c_60.0_210.0.mp4",
+      "duration": 150.0,
+      "query": "A man films himself while standing in front of a beach",
+      "span": [
+        [
+          103,
+          143
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00062"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/8yHwJ3f7Fi4_510.0_660.0.mp4",
+      "duration": 150.0,
+      "query": "a young woman dances in defferent outfits",
+      "span": [
+        [
+          15,
+          107
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00066"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/PS5rtWdxn3A_60.0_210.0.mp4",
+      "duration": 150.0,
+      "query": "A group of people pose for group photos",
+      "span": [
+        [
+          34,
+          40
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00089"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/izeyQalOwGg_210.0_360.0.mp4",
+      "duration": 128.0,
+      "query": "Liverpool player is interviewed next to a logo wall",
+      "span": [
+        [
+          92,
+          115
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00094"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/6Mzo1y19iTU_360.0_510.0.mp4",
+      "duration": 150.0,
+      "query": "A woman in a pink swimsuit is taking a selfie in the swimming pool",
+      "span": [
+        [
+          124,
+          144
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00115"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/h6QKDqomIPk_210.0_360.0.mp4",
+      "duration": 150.0,
+      "query": "A toddler is sitting in his car seat",
+      "span": [
+        [
+          110,
+          119
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00143"
+    },
+    {
+      "source": "QVHighlights-TimeLens",
+      "data_type": "grounding",
+      "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Gwdizqh16JY_360.0_510.0.mp4",
+      "duration": 150.0,
+      "query": "A teacher giving a lecture to a group of children",
+      "span": [
+        [
+          131,
+          133
+        ]
+      ],
+      "dataset": "qvhighlights-timelens",
+      "sample_key": "qvhighlights-timelens_00147"
+    }
+  ],
+  "query_count": 30,
+  "unique_videos": 30,
+  "datasets": {
+    "charades-timelens": 10,
+    "activitynet-timelens": 10,
+    "qvhighlights-timelens": 10
+  },
+  "selection_hash": "bee28a80f1867c670866e76086a61dbc198aeed59e56fef6d0ff1c58bef9c112"
+}

@@ -1,0 +1,49 @@
+{
+  "family": "query/semantic_branch_consistency",
+  "scope": "pilot",
+  "queries": 30,
+  "model": "/home/irteam/backbones/models/Qwen3-VL-4B-Instruct",
+  "model_size": "4B",
+  "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "selection": "first 10 queries per dataset from fixed pilot300, preserving original global order; no outcome filtering",
+  "seed": 42,
+  "arms": [
+    "conditioned_branches",
+    "conditioned_paraphrases",
+    "unconditioned_branches"
+  ],
+  "branches_max": 3,
+  "ground_max_new_tokens": 64,
+  "generator_max_new_tokens": 768,
+  "generation": {
+    "do_sample": false,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "repetition_penalty": 1.0,
+    "use_cache": true
+  },
+  "frame_sampling_fps": 2,
+  "input_order": "video_query",
+  "target_pixels": 100352,
+  "area_tolerance": 0.1,
+  "input_policy": "reuse fixed-spatial deterministic cache: identical selected frame IDs, measured PTS, H/W and normalized video tensor across calls; no dynamic total-token budget",
+  "resize": "cached torchvision bicubic antialias uint8 from source; no resize on reuse",
+  "fresh_context": "one user message with full video and explicit text per call; no assistant history or KV reuse",
+  "grounding_template": "official TimeLens GROUNDER_PROMPT; only query changes",
+  "generator": "full video and original query; conditioned arms receive fresh 4B baseline text; no GT",
+  "branches": "up to three plausible distinct meanings; exactly one if clear; no forced ambiguity",
+  "paraphrases": "up to three meaning-preserving rewrites; same maximum count and token budget",
+  "invalid": "strict single event-sentence parse with EOS and finite 0<=start<end<=actual duration; no clipping/retry; malformed, truncated or rejected generated queries stay recorded and do not ground",
+  "selection_rule": "temporal-IoU medoid among valid baseline plus valid branch predictions; maximum mean IoU to other candidates; ties baseline then generated branch order; no GT",
+  "gpu_policy": {
+    "initial_free_gib": 24,
+    "runtime_headroom_gib": 5,
+    "additional_prefill_estimate_gib": 8,
+    "memory_cap_gib": 24,
+    "batch_size": 1,
+    "torch_threads": 2
+  },
+  "failure_policy": "checkpoint failed query and stop on execution failure/OOM; wait before loading/prefill if insufficient headroom; no silent retry or reduced input",
+  "inference_call_upper_bound": 390
+}
