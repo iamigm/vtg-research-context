@@ -8,25 +8,25 @@
 
 [final_report.md](../reports/experiments/attention/results/input_order/timelens_instruct/full/9404/final_report.md) · [FINAL_REPORT.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/300/FINAL_REPORT.md) · [REPORT.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/300/REPORT.md) · [SCHEMA.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/300/SCHEMA.md) · [REPORT.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/overview/REPORT.md)
 
-현재 관련 코드 81개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 83개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### attention/token_attention
 
 [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/REPORT.md) · [FINDINGS.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/dynamics/FINDINGS.md) · [FINDINGS.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/FINDINGS.md) · [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/distribution_analysis/REPORT.md) · [APPENDIX.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/APPENDIX.md) · [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/REPORT.md) · [FINDINGS.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/query/FINDINGS.md) · [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/overview/REPORT.md)
 
-현재 관련 코드 79개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 81개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### zero-shot/artifacts/maintenance/grouping_20261104/source_backup/zero-shot/input_order
 
 [REPORT.md](../reports/experiments/zero-shot/artifacts/maintenance/grouping_20261104/source_backup/zero-shot/results/input_order/REPORT.md) · [REPORT.md](../reports/experiments/zero-shot/artifacts/maintenance/grouping_20261104/source_backup/zero-shot/results/input_order/consistency_v1/REPORT.md)
 
-현재 관련 코드 86개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 88개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### zero-shot/query
 
 [APPENDIX.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/REPORT.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.md)
 
-현재 관련 코드 84개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 86개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -56,6 +56,8 @@
 - [zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/timelens_evaluation_utils.py](../code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/timelens_evaluation_utils.py)
 - [zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/before_query_normalization/semantic_branch_core.py](../code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/before_query_normalization/semantic_branch_core.py)
 - [zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/before_query_normalization/semantic_branch_runtime.py](../code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/before_query_normalization/semantic_branch_runtime.py)
+- [zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.css](../code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.css)
+- [zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.js](../code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.js)
 - [attention/run.py](../code/experiments/attention/run.py)
 - [attention/_lib/comparison.py](../code/experiments/attention/_lib/comparison.py)
 - [attention/_lib/distribution.py](../code/experiments/attention/_lib/distribution.py)

@@ -97,3 +97,6 @@ HTML은 통합 서버8780에서 제공한다. 입력 전처리와 Python 환경�
 [계열 대표 뷰](results/query/semantic_branch_consistency/viewer.html)에서 최초 predicted grounding을 조건으로 한 의미 분기와 독립 context 재-grounding을 확인한다. 고정 pilot300에서 dataset별 앞10개 query를 원래 순서대로 참조하며, Qwen3-VL-4B-Instruct의 fresh baseline·conditioned branching·conditioned paraphrase·unconditioned branching을 비교한다. 원래 pilot300 및 다른 모델의 예측을 변경하지 않는다.
 
 실행 진입점은 `_lib/semantic_branch_runtime.py`다. 상태와 로그는 `artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/status.json`과 `logs/run.log`에서 확인한다. 완료 후 MD 보고서·수치 검증·공통 index·viewer 검증을 자동 수행한다. 결과가 나오기 전에는 실행 준비/진행 상태이며 성능 개선 여부는 미확정이다.
+
+
+Semantic branch consistency의 query별 결과는 `results/query/semantic_branch_consistency/pilot/30/detail.html`에 있으며, 계열 대표 뷰에서 같은 pilot30의 `결과`/`보고서` 탭으로 전환한다. query·dataset·사례 필터, 영상과 GT/baseline/branch 구간 재생, 조건별 생성 query·선택 결과·원문 응답을 제공한다. `artifacts/runs/query/semantic_branch_consistency/pilot/30/web/`의 자산과 source 참조를 사용하며 기존 media·응답을 복제하지 않는다. 화면 재생성·index·브라우저 검증은 `.venv/bin/python _lib/semantic_branch_publish.py`로 실행한다. 수치 보고서 생성기는 기존 `semantic_branch_report.py`를 유지하며 화면 검증은 `semantic_branch_detail_check.py`에서 수행한다.

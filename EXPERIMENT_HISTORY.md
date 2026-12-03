@@ -3788,3 +3788,17 @@
 - reports/experiments/zero-shot/README.md
 - reports/experiments/zero-shot/artifacts/README.md
 - code/experiments/_lib/family_catalog.py
+
+## 2026-12-03T15:00:00.004361+09:00
+
+원본 파일 직접 관찰: 19개 실행, 894개 코드·의존성 파일. 이전 commit: c043d2c7a71c4151f6394b61bb166a312e6fa5c3.
+
+추가 5 / 변경 2 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/semantic_branch_detail_check.py
+- code/experiments/zero-shot/_lib/semantic_branch_publish.py
+- code/experiments/zero-shot/_lib/semantic_branch_view.py
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.css
+- code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.js
+- reports/experiments/zero-shot/README.md
+- reports/experiments/zero-shot/artifacts/README.md

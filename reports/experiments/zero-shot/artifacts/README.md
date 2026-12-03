@@ -264,3 +264,6 @@ Viewer는 상세 계측 분기 → direct conditional rollout의 구간 비교 �
 `responses/`에는 최초 grounding, 3개 조건별 생성 query와 fresh-context grounding 응답, token IDs·input hash·비용을 저장한다. GT는 생성이나 medoid 선택에 쓰지 않고 보고서 평가에만 사용한다. `metadata/`는 설정·출처·상태, `logs/`는 실행과 오류, `validation/`은 수치·viewer 검증, `metrics/`는 원자료에서 재생성한 scalar를 저장한다. `code/`의 snapshot과 dependency hash로 재현하며 영상·frame 배열은 복제하지 않는다. 재사용 registry는 `semantic_branch_consistency.pilot30.responses`다.
 
 보고서는 `_lib/semantic_branch_report.py`, viewer 검증은 `_lib/semantic_branch_check.py`로 재생성한다. branch 간 IoU는 구간 일치도이며 정답률이 아니다. original GT에서의 개선과 semantic ambiguity 해소를 구별하고, 독립 semantic audit이 없으면 해석의 타당성을 확정하지 않는다.
+
+
+Semantic branch consistency의 query별 결과는 `results/query/semantic_branch_consistency/pilot/30/detail.html`에 있으며, 계열 대표 뷰에서 같은 pilot30의 `결과`/`보고서` 탭으로 전환한다. query·dataset·사례 필터, 영상과 GT/baseline/branch 구간 재생, 조건별 생성 query·선택 결과·원문 응답을 제공한다. `artifacts/runs/query/semantic_branch_consistency/pilot/30/web/`의 자산과 source 참조를 사용하며 기존 media·응답을 복제하지 않는다. 화면 재생성·index·브라우저 검증은 `.venv/bin/python _lib/semantic_branch_publish.py`로 실행한다. 수치 보고서 생성기는 기존 `semantic_branch_report.py`를 유지하며 화면 검증은 `semantic_branch_detail_check.py`에서 수행한다.
