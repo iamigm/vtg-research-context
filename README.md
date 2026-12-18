@@ -26,17 +26,11 @@
 
 ## 주요 코드 구조
 
-[`code/experiments/zero-shot/_lib/`](code/experiments/zero-shot/_lib/)의 핵심 파일 여섯 개를 기능별로 정리했다.
+[추론 경로 전개와 평가에 사용한 코드](code/experiments/zero-shot/artifacts/runs/rollout/) 중 900개 질의 실험의 주요 파일만 표시했다. 최초 예측 단계에서는 첫 300개 질의의 결과를 재사용하고 나머지 600개를 추가로 처리했다.
 
-- **기준 성능 평가**
-  - [`aggregate_all_zeroshot.py`](code/experiments/zero-shot/_lib/aggregate_all_zeroshot.py)　저장된 예측의 mIoU와 Recall@1 집계
-- **입력 조건 분석**
-  - [`fps_spatial_control.py`](code/experiments/zero-shot/_lib/fps_spatial_control.py)　공간 해상도를 고정하고 프레임 수 변경
-  - [`spatial_sweep900.py`](code/experiments/zero-shot/_lib/spatial_sweep900.py)　균등 배치와 정답 구간·경계 집중 배치 비교
-- **후보 탐색과 최종 예측**
-  - [`probability_budget_search.py`](code/experiments/zero-shot/_lib/probability_budget_search.py)　탐색 전략과 예산에 따라 후보 구간 생성
-  - [`probability_completion_models.py`](code/experiments/zero-shot/_lib/probability_completion_models.py)　후보 영상과 질의의 일치도 계산
-  - [`probability_completion_runtime.py`](code/experiments/zero-shot/_lib/probability_completion_runtime.py)　후보 구간과 검증 점수를 반영해 최종 구간 예측
+![rollout 디렉터리의 최초 예측, 후보 탐색, 구간 검증 및 평가 코드 구조](docs/rollout-pipeline.svg)
+
+[최초 예측](code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/code/deterministic_rollout900.py) · [추론 경로 전개](code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_search.py) · [후보 검증](code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_models.py) · [최종 예측](code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_runtime.py) · [평가 지표 집계](code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_report.py)
 
 ## 실행 환경과 검증 방법
 

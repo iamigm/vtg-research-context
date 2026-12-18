@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="895" height="471" viewBox="0 0 895 471" role="img" aria-labelledby="title desc">
+  <title id="title">추론 경로 전개 및 평가 파이프라인</title>
+  <desc id="desc">rollout 디렉터리 아래 최초 예측, 후보 구간 탐색, 검증 및 평가에 사용한 주요 파이썬 파일을 나타낸다.</desc>
+  <rect width="895" height="471" rx="10" fill="#162136"/>
+  <g stroke="#92A8C9" stroke-width="1.55" fill="none" stroke-linecap="round">
+    <path d="M33 40 V135 M33 54 H52 M33 135 H52"/>
+    <path d="M66 66 V104 M66 79 H85 M66 104 H85"/>
+    <path d="M66 147 V342 M66 161 H85 M66 342 H85"/>
+    <path d="M99 173 V311 M99 186 H118 M99 211 H118 M99 236 H118 M99 261 H118 M99 286 H118 M99 311 H118"/>
+    <path d="M99 354 V442 M99 367 H118 M99 392 H118 M99 417 H118 M99 442 H118"/>
+  </g>
+  <g transform="translate(0 34)">
+    <text x="27" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="bold" fill="#FFD28D">rollout/</text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="bold" fill="#86E7CD">추론 경로 전개 및 평가</text>
+  </g>
+  <g transform="translate(0 60)">
+    <text x="60" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="bold" fill="#FFD28D">deterministic/pilot/900/code/</text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="bold" fill="#86E7CD">최초 예측</text>
+  </g>
+  <g transform="translate(0 85)">
+    <text x="93" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">deterministic_rollout300<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">첫 300개 질의 추론</text>
+  </g>
+  <g transform="translate(0 110)">
+    <text x="93" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">deterministic_rollout900<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">600개 추가 후 900개 결과 통합</text>
+  </g>
+  <g transform="translate(0 141)">
+    <text x="60" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="bold" fill="#FFD28D">probability_budget/pilot/900/</text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="bold" fill="#86E7CD">탐색 전략 3종 × 예산 3단계</text>
+  </g>
+  <g transform="translate(0 167)">
+    <text x="93" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="bold" fill="#FFD28D">code/</text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="bold" fill="#86E7CD">후보 구간 탐색</text>
+  </g>
+  <g transform="translate(0 192)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_budget_core<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">탐색 전략과 예산 설정</text>
+  </g>
+  <g transform="translate(0 217)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_budget_inputs<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">영상 입력 복원 및 분기 위치 결정</text>
+  </g>
+  <g transform="translate(0 242)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_budget_backend<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">다음 토큰의 확률 계산</text>
+  </g>
+  <g transform="translate(0 267)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_budget_search<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">추론 경로 확장 및 후보 구간 생성</text>
+  </g>
+  <g transform="translate(0 292)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_budget_runtime<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">질의별 탐색 실행과 결과 저장</text>
+  </g>
+  <g transform="translate(0 317)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_budget_report<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">사후 최적 경로의 성능 평가</text>
+  </g>
+  <g transform="translate(0 348)">
+    <text x="93" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="bold" fill="#FFD28D">end_to_end/code/</text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="bold" fill="#86E7CD">후보 검증 및 최종 평가</text>
+  </g>
+  <g transform="translate(0 373)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_completion_core<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">탐색 조건별 후보 구간 구성</text>
+  </g>
+  <g transform="translate(0 398)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_completion_models<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">후보 영상과 질의의 일치도 계산</text>
+  </g>
+  <g transform="translate(0 423)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_completion_runtime<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">검증 점수를 반영해 최종 구간 예측</text>
+  </g>
+  <g transform="translate(0 448)">
+    <text x="126" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="18" fill="#E4EBFA">probability_completion_report<tspan fill="#C3AAFF">.py</tspan></text>
+    <text x="528" y="0" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#7D95B2">#</text>
+    <text x="551" y="0" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="normal" fill="#B6CBD9">mIoU와 Recall@1 집계</text>
+  </g>
+</svg>
