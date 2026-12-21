@@ -1,0 +1,117 @@
+<!doctype html><html data-experiment-detail lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'self' file: 'unsafe-inline'; img-src 'self' file:; media-src 'self' file: blob:; connect-src 'self'"><title>input order 비교 · TimeLens-Bench</title><style>:root{color-scheme:light;--ink:#192b37;--muted:#60717c;--line:#d9e2e6;--vq:#176ac4;--qv:#bc5c15;--gt:#168074}*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:var(--ink);font:14px/1.55 NotoKR,system-ui,sans-serif}header{padding:24px 30px;background:#fff;border-bottom:1px solid var(--line)}h1{font-size:25px;margin:0 0 4px}h2{font-size:19px;margin:0 0 12px}p{margin:7px 0}.sub,.note{color:var(--muted)}a{color:var(--vq)}.toolbar{display:flex;gap:12px;flex-wrap:wrap;padding:16px 30px;background:#fff}label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}input,select,button{font:inherit;border:1px solid #c4d1d8;border-radius:7px;padding:9px;background:white;color:var(--ink)}button{cursor:pointer}button:hover{background:#eaf1f6}button:disabled{opacity:.45;cursor:default}input[type=search]{width:260px}.stats{display:flex;flex-wrap:wrap;gap:10px;padding:0 30px 16px;background:#fff}.stat{background:#f1f5f7;border-radius:8px;padding:8px 16px}.stat strong{font-size:20px;margin-right:7px}.layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:18px;padding:20px 30px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px}.list{max-height:760px;overflow:auto;margin-top:12px}.case{width:100%;text-align:left;display:block;margin:5px 0;overflow-wrap:anywhere}.case.active{border-color:var(--vq);background:#edf5ff}.case small{display:block;color:var(--muted)}.listnav{display:flex;align-items:center;justify-content:space-between;gap:6px}.query{font-size:18px;line-height:1.5;margin:10px 0 16px}.columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pred{border:1px solid var(--line);border-top:4px solid var(--vq);border-radius:8px;padding:14px}.pred.qv{border-top-color:var(--qv)}.badge{display:inline-block;border-radius:5px;background:#edf2f5;padding:3px 8px;margin:2px}.answer{white-space:pre-wrap;overflow-wrap:anywhere;min-height:55px}.video{margin:16px 0}video{width:100%;max-height:390px;background:#10202b;border-radius:9px}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.trackrow{display:grid;grid-template-columns:125px 1fr 145px;gap:10px;align-items:center;margin:12px 0}.track{height:24px;background:#e9eef1;border-radius:4px;position:relative;overflow:hidden}.bar{position:absolute;height:100%;background:var(--gt);min-width:2px}.vqbar{background:var(--vq)}.qvbar{background:var(--qv)}.track button{padding:0;border:0;border-radius:3px}.track span{font-size:11px;color:white}.times{font-variant-numeric:tabular-nums;text-align:right}.warn{color:#a44115}.summary{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}.empty{padding:40px;text-align:center;color:var(--muted)}#error{color:#a44115;padding:10px}details{margin-top:16px}details img{max-width:100%}:focus-visible{outline:3px solid #75baff;outline-offset:2px}@media(max-width:900px){.layout{grid-template-columns:1fr;padding:12px}.list{max-height:220px}.columns{grid-template-columns:1fr}.toolbar,header,.stats{padding-left:16px;padding-right:16px}.trackrow{grid-template-columns:105px 1fr}.times{grid-column:2;font-size:12px}.query{font-size:16px}}
+</style><link data-experiment-theme rel="stylesheet" href="./theme.css">
+<style>
+[hidden],#error:empty{display:none!important}
+#overview table{white-space:nowrap;font-variant-numeric:tabular-nums}
+#overview :is(td,th):first-child{text-align:left}
+html[data-experiment-detail] .track .bar{border:0;border-radius:3px;background:var(--gt)}
+html[data-experiment-detail] .track .vqbar{background:var(--vq)}
+html[data-experiment-detail] .track .qvbar{background:var(--qv)}
+.track .bar:hover{filter:brightness(.88)}
+.track{overflow:hidden}.static{display:block}
+.panel,.pred,.columns>*{min-width:0}
+.panel,.toolbar,label,.sub{overflow-wrap:anywhere}
+label{max-width:100%}
+nav,.shortcuts,.sampleNav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.shortcuts{margin:12px 0 0}.shortcuts button{font-weight:600}
+.sampleNav{margin-left:auto;flex-shrink:0;gap:5px}.sampleNav button{padding:5px 10px}
+.notice{margin:15px 0;padding:12px 15px;border-radius:9px;background:#f1f5f7;color:#466172}
+.note,.notice{font-size:13px;word-break:keep-all}.note{margin:6px 0}
+h1,summary{word-break:keep-all}
+#detail{scroll-margin-top:12px}summary{cursor:pointer;color:var(--ui-accent)}
+pre{max-height:300px;overflow:auto;white-space:pre-wrap;padding:10px;background:#f4f7f6;font-size:12px}
+.video video{display:block}.video strong{display:block;margin-bottom:8px;color:#245545}
+.listnav{flex-wrap:wrap}.listnav .sub{font-size:13px}
+@media(max-width:580px){.panel{padding:13px}.toolbar label{flex-grow:1}.toolbar input{width:100%}.stat{padding:8px}.stat strong{font-size:17px}.trackrow{grid-template-columns:68px minmax(0,1fr);gap:3px}.times{font-size:13px}.layout{gap:10px}.shortcuts{gap:6px}.shortcuts button{font-size:13px}.list{max-height:180px}}
+</style></head><body>
+<nav data-experiment-home aria-label="실험 페이지"><a href="./index.html">구간과 히트맵</a><b aria-current="page">입력 순서 비교</b><a href="./attention.html">Attention 분석</a></nav>
+<header><h1>입력 순서에 따라 예측은 얼마나 달라질까?</h1>
+<div class="sub">TimeLens-Bench · Qwen3-VL-8B-Instruct · 동일한 영상–쿼리 9,404쌍</div>
+<p><a href="../reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md">분석 보고서</a> · <a href="../supplement/server-tables/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/paired_samples.csv.gz" download>전체 비교 CSV · gzip</a></p>
+<div class="shortcuts"><strong>대표 사례</strong><button id="sample1">01899 · 질문 먼저 개선</button><button id="sample2">02956 · 질문 먼저 악화</button></div>
+<p class="note">전체 9,404건을 검색하고 비교할 수 있습니다. 재생 영상과 상세 답변은 두 대표 사례에만 포함했습니다. 질의 한 건에서 연락처를 가렸습니다.</p>
+</header>
+<div class="toolbar"><label>데이터셋<select id="dataset"><option value="">전체</option><option value="charades-timelens">Charades</option><option value="activitynet-timelens">ActivityNet</option><option value="qvhighlights-timelens">QVHighlights</option></select></label><label>쿼리 · 샘플 ID · 영상 검색<input id="search" type="search" placeholder="문장이나 ID 입력"></label><label>비교 조건<select id="filter"><option value="all">전체 샘플</option><option value="flip">성공 여부가 바뀜</option><option value="vq">v→q만 성공</option><option value="qv">q→v만 성공</option><option value="both">둘 다 성공</option><option value="fail">둘 다 실패</option><option value="zero">두 예측이 겹치지 않음</option><option value="same">정수 구간 완전 일치</option><option value="invalid">파싱 실패 / 정수 구간 길이 0 이하</option></select></label><label>정답 IoU 성공 기준<select id="threshold"><option>.3</option><option selected>.5</option><option>.7</option></select></label><label>정렬<select id="sort"><option value="degrade">q→v 악화 큰 순</option><option value="improve">q→v 개선 큰 순</option><option value="overlap">정수 구간 상호 IoU 낮은 순</option><option value="shift">영상 길이 대비 이동 큰 순</option><option value="id" selected>샘플 ID 순 · 성능과 무관</option></select></label><label>구간 표시<select id="precision"><option value="rounded">평가용 정수 초</option><option value="raw">원문 소수점 시간</option></select></label></div>
+<section style="padding:14px 30px;background:white"><h2>전체 성능 · 모든 샘플 포함</h2><div id="overview" style="overflow-x:auto"></div><p class="note">v→q = video → query · q→v = query → video. Δ = q→v − v→q. mIoU는 정답과의 평균 IoU이며, 아래의 상호 IoU는 두 예측 사이의 유사도입니다. 전체 성능에는 파싱 실패와 길이 0 구간도 포함됩니다.</p></section><div class="stats" id="stats"></div><p id="selectionNote" style="padding:0 30px" role="status"></p><div id="error" role="alert"></div><main class="layout"><aside class="panel"><div class="listnav"><button id="prevpage" aria-label="이전 목록 페이지">←</button><span id="pageinfo"></span><button id="nextpage" aria-label="다음 목록 페이지">→</button></div><div class="list" id="list"></div></aside><article class="panel" id="detail"><div class="empty">비교 결과를 불러오는 중…</div></article></main>
+<script src="records.js"></script><script src="media.js"></script>
+<script>
+'use strict';const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let all=[],filtered=[],selected=null,page=0;const size=40,fmt=(x,n=3)=>x==null?'—':Number(x).toFixed(n),pct=(n,d)=>d?(100*n/d).toFixed(1)+'%':'—';
+function success(r){let t=+$('threshold').value;return [r.iou_video_query>=t,r.iou_query_video>=t]}
+function overview(){const groups=[['전체',all],...['charades-timelens','activitynet-timelens','qvhighlights-timelens'].map(d=>[d.replace('-timelens',''),all.filter(r=>r.dataset===d)])];$('overview').innerHTML='<table style="border-collapse:collapse;width:100%;text-align:right"><thead><tr>'+['데이터셋','N','v→q mIoU','q→v mIoU','Δ mIoU','v→q R@0.5','q→v R@0.5'].map(x=>'<th style="padding:8px;border-bottom:1px solid #ddd">'+x+'</th>').join('')+'</tr></thead><tbody>'+groups.map(([name,rs])=>{const av=k=>100*rs.reduce((sum,r)=>sum+r[k],0)/rs.length;return '<tr>'+[name,rs.length.toLocaleString(),fmt(av('iou_video_query'),2)+'%',fmt(av('iou_query_video'),2)+'%',fmt(av('iou_delta'),2)+'%p',pct(rs.filter(r=>r.iou_video_query>=.5).length,rs.length),pct(rs.filter(r=>r.iou_query_video>=.5).length,rs.length)].map(x=>'<td style="padding:8px;border-bottom:1px solid #eee">'+x+'</td>').join('')+'</tr>'}).join('')+'</tbody></table>'}
+function apply(preferred){const ds=$('dataset').value,q=$('search').value.toLowerCase(),f=$('filter').value;filtered=all.filter(r=>{if(ds&&r.dataset!==ds)return false;if(q&&!`${r.query} ${r.sample_key} ${r.video}`.toLowerCase().includes(q))return false;let[a,b]=success(r);return {all:true,flip:a!==b,vq:a&&!b,qv:b&&!a,both:a&&b,fail:!a&&!b,zero:r.pair_iou===0,same:r.rounded_equal,invalid:r.parse_failed_vq||r.parse_failed_qv||r.nonpositive_vq||r.nonpositive_qv}[f]});const sort=$('sort').value;filtered.sort((a,b)=>sort==='degrade'?a.iou_delta-b.iou_delta:sort==='improve'?b.iou_delta-a.iou_delta:sort==='overlap'?(a.pair_iou??2)-(b.pair_iou??2):sort==='shift'?(b.normalized_max_endpoint_diff??-1)-(a.normalized_max_endpoint_diff??-1):a.sample_key.localeCompare(b.sample_key));page=0;let valid=filtered.filter(r=>r.pair_iou!=null);$('stats').innerHTML=`<div class="stat"><strong>${filtered.length.toLocaleString()}</strong>선택된 샘플</div><div class="stat"><strong>${pct(filtered.filter(r=>r.rounded_equal).length,filtered.length)}</strong>정수 구간 일치</div><div class="stat"><strong>${fmt(valid.length?valid.reduce((s,r)=>s+r.pair_iou,0)/valid.length:null)}</strong>정수 구간 상호 IoU · 유효 ${valid.length.toLocaleString()}쌍</div><div class="stat"><strong>${pct(filtered.filter(r=>{let[a,b]=success(r);return a!==b}).length,filtered.length)}</strong>성공 여부 변경</div>`;const mean=k=>filtered.length?100*filtered.reduce((s,r)=>s+r[k],0)/filtered.length:null;$('stats').innerHTML+=`<div class="stat"><strong>${fmt(mean('iou_video_query'),2)}% / ${fmt(mean('iou_query_video'),2)}%</strong>선택된 표본 mIoU · v→q / q→v</div>`;$('selectionNote').textContent=`현재 ${filtered.length.toLocaleString()} / 9,404쌍 · ${$('sort').selectedOptions[0].textContent}. `+(sort==='degrade'?'q→v가 가장 크게 악화된 사례부터 표시합니다. 이 목록 앞부분은 전체 성능을 대표하지 않습니다.':sort==='improve'?'q→v가 가장 크게 개선된 사례부터 표시합니다. 이 목록 앞부분은 전체 성능을 대표하지 않습니다.':'선택된 표본 지표는 필터에 따라 달라집니다.');if(!filtered.length){pausePrevious();selected=null;$('detail').innerHTML='<div class="empty">조건에 맞는 샘플이 없습니다. 검색어나 필터를 바꿔보세요.</div>';renderList();return}const match=typeof preferred==='string'?filtered.find(r=>r.sample_key===preferred):null;page=match?Math.floor(filtered.indexOf(match)/size):0;select(match||filtered[0]);}
+function renderList(){$('pageinfo').textContent=`${filtered.length?page+1:0} / ${Math.ceil(filtered.length/size)} 페이지`;$('prevpage').disabled=page===0;$('nextpage').disabled=(page+1)*size>=filtered.length;$('list').replaceChildren();for(let r of filtered.slice(page*size,(page+1)*size)){let b=document.createElement('button');b.className='case'+(r===selected?' active':'');b.innerHTML=`<strong>${esc(r.sample_key)}</strong><small>상호 IoU ${fmt(r.pair_iou)} · ΔGT IoU (q→v − v→q) ${r.iou_delta>=0?'+':''}${fmt(r.iou_delta)}</small><span>${esc(r.query.slice(0,105))}</span>`;b.onclick=()=>{select(r);if(innerWidth<901)$('detail').scrollIntoView()};$('list').append(b)}}
+function spans(r){return $('precision').value==='raw'?[r.gt,r.raw_video_query,r.raw_query_video]:[r.gt,r.parse_failed_vq?null:r.video_query,r.parse_failed_qv?null:r.query_video]}
+function spanText(s){return s?`${s[0]} – ${s[1]} s`:'파싱 실패'}
+
+const samples=['charades-timelens_01899','charades-timelens_02956'];
+function pausePrevious(){const old=$('video');if(old){if(old.src.startsWith('blob:'))URL.revokeObjectURL(old.src);old.pause();old.removeAttribute('src');old.load()}}
+function select(r){
+ pausePrevious();selected=r;renderList();
+ const answers=window.VTG_RESPONSES?.[r.sample_key];
+ const media=answers&&window.VTG_MEDIA?.[r.sample_key];
+ const playable=typeof media==='string'&&/^(?:media|replay)\/[A-Za-z0-9._-]+\.mp4$/i.test(media);
+ const playingLabel=window.VTG_LOCAL_VIDEO?'원본 장면 재생':'실측 Attention 재생 영상 · 원본 장면 미포함';
+ const videoView=playable?`<div class="video"><strong>${playingLabel}</strong><video id="video" controls preload="metadata" playsinline></video>
+ <div id="videoStatus" class="note" role="status"></div></div>
+ <div class="actions"><button id="playgt">GT 구간 재생</button><button id="playvq">v→q 구간 재생</button><button id="playqv">q→v 구간 재생</button><button id="playall">전체 재생</button></div>`
+ :`<div class="notice">${answers?'재생 영상이 연결되어 있지 않습니다.':'이 사례의 영상과 상세 답변은 오프라인 사본에 포함하지 않았습니다. 아래에서 정답과 두 예측 구간을 비교할 수 있습니다.'}</div>`;
+ function answer(order){
+  const data=answers?.[order];
+  return data?`<p class="answer">${esc(data.answer)}</p><details><summary>상세 답변 JSON</summary><pre>${esc(JSON.stringify(data,null,2))}</pre></details>`:'';
+ }
+ try{history.replaceState(null,'','#'+encodeURIComponent(r.sample_key))}catch{}
+
+let[a,b]=success(r),ss=spans(r),labels=['정답 GT','v→q','q→v'];let precision=$('precision').value, mutual=precision==='raw'?r.raw_pair_iou:r.pair_iou;let idx=filtered.indexOf(r);$('detail').innerHTML=`<div class="listnav"><span class="sub">${esc(r.sample_key)} · ${esc(r.video)}</span><div class="sampleNav"><button id="prevcase" ${idx<=0?'disabled':''}>이전</button> <button id="nextcase" ${idx>=filtered.length-1?'disabled':''}>다음</button></div></div><p class="query">${esc(r.query)}</p><div class="summary"><span class="badge">${precision==='raw'?'원문':'정수 구간'} 상호 IoU ${fmt(mutual)}</span><span class="badge">ΔGT IoU (q→v − v→q) ${r.iou_delta>=0?'+':''}${fmt(r.iou_delta)}</span><span class="badge">${r.rounded_equal?'정수 구간 일치':'정수 구간 불일치'}</span><span class="badge">영상 길이 ${fmt(r.duration,1)}s</span></div>${videoView}<div id="tracks">${ss.map((s,i)=>{let valid=s&&s[1]>s[0],left=s?Math.max(0,Math.min(100,100*s[0]/r.duration)):0,right=s?Math.max(0,Math.min(100,100*s[1]/r.duration)):0;return `<div class="trackrow"><strong>${labels[i]}</strong><div class="track">${valid?`<${playable?"button":"span"} class="bar ${i===1?'vqbar':i===2?'qvbar':''}" style="left:${left}%;width:${Math.max(0,right-left)}%" ${playable?`data-span="${i}" aria-label="${labels[i]} 구간 재생"`:'aria-hidden="true"'}></${playable?'button':'span'}>`:''}</div><div class="times ${!valid?'warn':''}">${spanText(s)}${s&&!valid?' · 길이 0 이하':''}</div></div>`}).join('')}</div><p class="note">${playable?'막대를 누르면 해당 구간을 재생합니다. ':''}막대는 영상 범위로 잘라 표시하며, 숫자는 예측 원값입니다. 소수점 표시를 바꿔도 정답 IoU와 성공 판정은 기존 정수 초 평가 기준입니다.</p><div class="columns"><section class="pred"><strong>v→q</strong><p>정답 IoU <b>${fmt(r.iou_video_query)}</b> · ${a?'성공':'실패'}</p>${answer('video_query')}</section><section class="pred qv"><strong>q→v</strong><p>정답 IoU <b>${fmt(r.iou_query_video)}</b> · ${b?'성공':'실패'}</p>${answer('query_video')}</section></div>`;
+
+ if(samples.includes(r.sample_key)){
+  const figure=document.createElement('details');
+  figure.innerHTML=`<summary>두 입력 순서의 원본 Attention 비교 그림</summary><p class="note">레이어 8–21에서 답변 토큰이 각 영상 시점에 준 Attention입니다. 위는 원래 값, 아래는 영상 구간의 합을 1로 맞춘 분포입니다. 초록색 영역이 정답입니다.</p><img src="./figures/${r.sample_key.slice(-5)}.png" alt="${esc(r.sample_key)}의 영상 우선 및 질문 우선 Attention 비교">`;
+  $('detail').append(figure);
+ }
+ $('prevcase').onclick=()=>move(-1);$('nextcase').onclick=()=>move(1);
+ const active=$('list').querySelector('.active');
+ if(active){const list=$('list'),d=active.getBoundingClientRect().top-list.getBoundingClientRect().top;if(d<0||d+active.offsetHeight>list.clientHeight)list.scrollTop+=d;}
+ if(!playable)return;
+ let stopAt=null;
+ const v=$('video'),status=$('videoStatus');
+ v.onloadedmetadata=()=>{status.textContent=`재생 길이 ${v.duration.toFixed(1)}초`};
+ v.onerror=()=>{status.textContent='재생 파일과 브라우저의 동영상 지원 여부를 확인하세요.'};
+ v.ontimeupdate=()=>{if(stopAt!=null&&v.currentTime>=stopAt){v.pause();stopAt=null}};
+ v.onpause=()=>{stopAt=null};
+
+ status.textContent='재생 영상 준비 중…';
+ window.vtgClip(media).then(url=>{
+  if(!v.isConnected){if(url.startsWith('blob:'))URL.revokeObjectURL(url);return}
+  v.src=url;
+ });
+ function play(s){
+  if(!v.readyState||!s||s[1]<=s[0])return;
+  const end=Math.min(s[1],Number.isFinite(v.duration)?v.duration:r.duration);
+  if(s[0]>=end){status.textContent='영상 범위를 벗어난 구간입니다.';return}
+  stopAt=end;v.currentTime=Math.max(0,s[0]);
+  v.play().catch(e=>{if(e.name!=='AbortError')status.textContent='영상의 재생 버튼을 눌러 주세요.'});
+ }
+ ['playgt','playvq','playqv'].forEach((id,i)=>{$(id).disabled=!ss[i]||ss[i][1]<=ss[i][0];$(id).onclick=()=>play(ss[i])});
+ document.querySelectorAll('[data-span]').forEach(x=>x.onclick=()=>play(ss[+x.dataset.span]));
+ $('playall').onclick=()=>play([0,Number.isFinite(v.duration)?v.duration:r.duration]);
+}
+
+function move(step){let i=filtered.indexOf(selected)+step;if(i<0||i>=filtered.length)return;page=Math.floor(i/size);select(filtered[i])}
+['dataset','filter','threshold','sort'].forEach(id=>$(id).onchange=apply);$('search').oninput=apply;$('precision').onchange=()=>{if(selected)select(selected)};$('prevpage').onclick=()=>{page--;renderList()};$('nextpage').onclick=()=>{page++;renderList()};
+
+function shortcut(key){
+ $('dataset').value='';$('filter').value='all';$('search').value='';$('sort').value='id';
+ apply(key);$('detail').scrollIntoView();
+}
+samples.forEach((key,i)=>$('sample'+(i+1)).onclick=()=>shortcut(key));
+all=window.VTG_RECORDS;
+if(Array.isArray(all)&&all.length===9404){
+ overview();
+ const key=location.hash.slice(1);
+ apply(key||samples[0]);
+}else{
+ $('error').textContent='전체 표본이 담긴 records.js 파일을 같은 폴더에 두고 다시 열어 주세요.';
+ $('detail').textContent='표본 데이터 미연결';
+}
+
+</script></body></html>

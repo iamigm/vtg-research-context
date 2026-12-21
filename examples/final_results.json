@@ -1,0 +1,159 @@
+{
+  "completed_at": "2026-10-16T09:25:16+0900",
+  "model": "Qwen3-VL-8B-Instruct",
+  "samples": 9404,
+  "runs": 18808,
+  "attention_definition": "Consumed answer rows excluding EOS; L8–21; head/token mean; live Q/K FP32 reconstruction.",
+  "video_mass_definition": "Attention on video keys divided by all causal-key attention.",
+  "gt_mass_definition": "GT attention divided by video attention; timestamp-bin overlap weighting.",
+  "raw_gt_mass_definition": "GT attention divided by all causal-key attention.",
+  "early_peak_definition": "Largest temporal attention bin lies in the first 10% of video duration.",
+  "tables": [
+    {
+      "dataset": "charades-timelens",
+      "order": "video_query",
+      "samples": 3363,
+      "video_mass": 0.07646873400241223,
+      "gt_mass": 0.21105934120432418,
+      "raw_gt_mass": 0.015912269172809523,
+      "early_peak": 0.9913767469521261,
+      "peak_in_gt": 0.1632471008028546,
+      "entropy": 0.921633112263803,
+      "answer_tokens": 16.260481712756466
+    },
+    {
+      "dataset": "charades-timelens",
+      "order": "query_video",
+      "samples": 3363,
+      "video_mass": 0.13348914671519582,
+      "gt_mass": 0.1970989306528522,
+      "raw_gt_mass": 0.02595100004506794,
+      "early_peak": 0.871245911388641,
+      "peak_in_gt": 0.17424918227772823,
+      "entropy": 0.9690638127795881,
+      "answer_tokens": 16.2090395480226
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "order": "video_query",
+      "samples": 4500,
+      "video_mass": 0.07040897696489548,
+      "gt_mass": 0.21511801734311228,
+      "raw_gt_mass": 0.014784096307715764,
+      "early_peak": 0.9786666666666667,
+      "peak_in_gt": 0.16777777777777778,
+      "entropy": 0.8807381067063509,
+      "answer_tokens": 17.014666666666667
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "order": "query_video",
+      "samples": 4500,
+      "video_mass": 0.1320893456253907,
+      "gt_mass": 0.18436241462578842,
+      "raw_gt_mass": 0.023972759814269606,
+      "early_peak": 0.8857777777777778,
+      "peak_in_gt": 0.16622222222222222,
+      "entropy": 0.9484245850160955,
+      "answer_tokens": 16.462888888888887
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "order": "video_query",
+      "samples": 1541,
+      "video_mass": 0.0714559015315361,
+      "gt_mass": 0.27134113651373704,
+      "raw_gt_mass": 0.018975191333542092,
+      "early_peak": 0.9902660609993511,
+      "peak_in_gt": 0.20311486048020766,
+      "entropy": 0.8815797677748287,
+      "answer_tokens": 17.241401687216094
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "order": "query_video",
+      "samples": 1541,
+      "video_mass": 0.13081839786730695,
+      "gt_mass": 0.225310407550929,
+      "raw_gt_mass": 0.02897254343112961,
+      "early_peak": 0.9597663854639844,
+      "peak_in_gt": 0.20051914341336793,
+      "entropy": 0.9555720871414095,
+      "answer_tokens": 16.123945489941597
+    }
+  ],
+  "paired": {
+    "charades-timelens": {
+      "samples": 3363,
+      "gt_mass_gain_query_first": -0.013960410551471958,
+      "attention_tv": 0.14291207677622292,
+      "attention_js_bits": 0.027594373378807296
+    },
+    "activitynet-timelens": {
+      "samples": 4500,
+      "gt_mass_gain_query_first": -0.030755602717323874,
+      "attention_tv": 0.23652176648550025,
+      "attention_js_bits": 0.07551137995945822
+    },
+    "qvhighlights-timelens": {
+      "samples": 1541,
+      "gt_mass_gain_query_first": -0.04603072896280802,
+      "attention_tv": 0.25641111781313264,
+      "attention_js_bits": 0.08730643765842608
+    }
+  },
+  "overall": {
+    "video_query": {
+      "query_weighted": {
+        "samples": 9404,
+        "video_mass": 0.07274758539475107,
+        "gt_mass": 0.22287966119542918,
+        "raw_gt_mass": 0.015874326292840038,
+        "early_peak": 0.9851127179923437,
+        "peak_in_gt": 0.17194810718843045,
+        "entropy": 0.8955006442857039,
+        "answer_tokens": 16.782113994045087
+      },
+      "dataset_macro": {
+        "video_mass": 0.07277787083294794,
+        "gt_mass": 0.23250616502039115,
+        "raw_gt_mass": 0.016557185604689127,
+        "early_peak": 0.9867698248727147,
+        "peak_in_gt": 0.17804657968694668,
+        "entropy": 0.8946503289149943
+      }
+    },
+    "query_video": {
+      "query_weighted": {
+        "samples": 9404,
+        "video_mass": 0.13238166810197594,
+        "gt_mass": 0.19562717010182598,
+        "raw_gt_mass": 0.025499502524792366,
+        "early_peak": 0.8927052318162484,
+        "peak_in_gt": 0.1747128881327095,
+        "entropy": 0.956976693027977,
+        "answer_tokens": 16.31656741811995
+      },
+      "dataset_macro": {
+        "video_mass": 0.1321322967359645,
+        "gt_mass": 0.2022572509431899,
+        "raw_gt_mass": 0.02629876776348905,
+        "early_peak": 0.9055966915434678,
+        "peak_in_gt": 0.18033018263777278,
+        "entropy": 0.9576868283123643
+      }
+    }
+  },
+  "validation": {
+    "passed": true,
+    "validated_runs": 18808,
+    "validated_pairs": 9404,
+    "checks": [
+      "all saved validation markers",
+      "exact input block swap and non-text input equality markers",
+      "canonical prediction SHA256 and sample identity",
+      "finite attention measurements"
+    ],
+    "npz_arrays_reloaded_in_this_aggregation": false
+  }
+}

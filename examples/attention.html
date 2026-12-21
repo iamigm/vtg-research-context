@@ -1,0 +1,56 @@
+<!doctype html><html lang="ko" data-experiment-detail><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' file:">
+<title>TimeLens · 입력 순서별 Attention</title>
+<link rel="stylesheet" href="theme.css">
+<style>
+body{margin:0 auto!important;max-width:1120px;padding:0 16px 60px!important;word-break:keep-all;font:15px/1.7 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+nav,.tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap}nav{padding:22px 0;border-bottom:1px solid #cbdad8}
+section{background:white;padding:clamp(14px,3vw,32px);border:1px solid #dce5df;border-radius:14px;margin:24px 0}
+img{display:block;width:100%;height:auto}small{color:#566963}input,select,button{padding:8px;border-radius:6px;background:#fff;border:1px solid #aec8bd;max-width:100%}
+button:enabled{cursor:pointer}button:disabled{opacity:.5}a{color:#176450;text-underline-offset:3px}
+table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:right;padding:7px 10px;border-bottom:1px solid #e1ebe6}td:first-child,th:first-child{text-align:left}
+.images{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0}figcaption{padding:10px 0}.scroll{overflow-x:auto;margin:16px 0}h1{margin-bottom:6px}
+@media(max-width:750px){.images{grid-template-columns:1fr}body{font-size:14px}td,th{padding:6px}}
+</style></head><body>
+<nav><a href="index.html">영상과 히트맵</a><a href="consistency.html">입력 순서 비교</a><a href="#pairs">표본별 수치</a></nav>
+<header><h1>입력 순서에 따라 정답 구간에 얼마나 주목했나</h1>
+<small>TimeLens-Bench · Qwen3-VL-8B-Instruct · 9,404쌍 · 실행 18,808건</small></header>
+<section><h2>영상 내 정답 구간 비중</h2>
+<p>세 데이터셋 모두 질문을 먼저 넣었을 때 영상 전체에 할당된 Attention은 늘었지만, 그중 정답 시간 구간이 차지한 비율은 줄었습니다. 두 입력에서 생성된 답변이 달라 성능 변화의 원인을 이 수치로 단정할 수 없습니다.</p>
+<div class="scroll"><table><tr><th>데이터셋</th><th>입력 순서</th><th>n</th><th>영상 내 정답 구간 비중</th></tr><tr><td>charades-timelens</td><td>영상 → 질문</td><td>3363</td><td title="0.21105934120432418">21.11%</td></tr><tr><td>charades-timelens</td><td>질문 → 영상</td><td>3363</td><td title="0.1970989306528522">19.71%</td></tr><tr><td>activitynet-timelens</td><td>영상 → 질문</td><td>4500</td><td title="0.21511801734311228">21.51%</td></tr><tr><td>activitynet-timelens</td><td>질문 → 영상</td><td>4500</td><td title="0.18436241462578842">18.44%</td></tr><tr><td>qvhighlights-timelens</td><td>영상 → 질문</td><td>1541</td><td title="0.27134113651373704">27.13%</td></tr><tr><td>qvhighlights-timelens</td><td>질문 → 영상</td><td>1541</td><td title="0.225310407550929">22.53%</td></tr></table></div>
+<p>답변 토큰을 입력한 행에서 EOS를 제외하고 레이어 8–21, 헤드와 토큰을 평균했습니다. 시간 구간과 정답이 겹치는 비율로 가중한 값입니다.</p>
+<a href="figures/final_comparison.svg"><img src="figures/final_comparison.png" alt="영상에 할당된 비중, 정답에 할당된 비중, 영상 내 정답 비중과 초반 피크의 빈도 비교"></a>
+<div class="tools"><a href="../evidence/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/dataset_metrics.csv">집계 CSV</a><a href="../supplement/server-tables/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/sample_metrics.csv.gz" download>실행별 CSV.gz</a><a href="../evidence/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/paired_metrics.csv">표본별 CSV</a><a href="final_results.json">전체 집계 JSON</a><a href="final_aggregation_validation.json">원본 검증 기록</a><a href="../evidence/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metadata/status.json">수집 당시 상태</a></div>
+</section>
+<section><h2>두 사례의 시간별 분포</h2><p>원본 비교 그래프입니다. 위쪽은 영상 토큰이 받은 Attention, 아래쪽은 영상 안에서 합이 1이 되도록 정규화한 분포입니다. 녹색 띠가 정답 구간입니다.</p>
+<div class="images">
+<figure><a href="figures/01899.png"><img src="figures/01899.png" alt="개선 사례 01899의 시간별 Attention"></a><figcaption><a href="index.html#charades-timelens_01899">01899 · 개선 사례 재생</a></figcaption></figure>
+<figure><a href="figures/02956.png"><img src="figures/02956.png" alt="악화 사례 02956의 시간별 Attention"></a><figcaption><a href="index.html#charades-timelens_02956">02956 · 악화 사례 재생</a></figcaption></figure>
+</div></section>
+<section id="pairs"><h2>표본별 비교</h2>
+<p>정답 비중 변화는 질문을 먼저 넣은 값에서 영상을 먼저 넣은 값을 뺀 결과입니다. TV는 총변동 거리, JS는 두 분포 사이의 Jensen–Shannon 발산입니다. 표본 ID로 입력 순서별 예측을 확인할 수 있습니다.</p>
+<div class="tools"><input type="search" id="search" placeholder="표본 ID 검색" aria-label="표본 ID 검색">
+<select id="group" aria-label="데이터셋"><option value="">모든 데이터셋</option><option value="charades-">Charades</option><option value="activitynet-">ActivityNet</option><option value="qvhighlights-">QVHighlights</option></select>
+<label><input type="checkbox" id="only"> 영상 예시만</label><output id="count"></output></div>
+<div class="scroll"><table><thead><tr><th>표본 ID</th><th>정답 비중 변화 (%p)</th><th>TV</th><th>JS (bit)</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="tools"><button id="prev">이전</button><span id="page"></span><button id="next">다음</button></div></section>
+<script src="paired.js"></script><script>
+const el=id=>document.getElementById(id),size=20;
+let page=0;
+function render(){
+ const q=el('search').value.toLowerCase().trim();
+ const arr=window.VTG_PAIRS.filter(([key])=>key.startsWith(el('group').value)&&key.includes(q)&&(!el('only').checked||/^charades-timelens_(01899|02956)$/.test(key)));
+ const pages=Math.ceil(arr.length/size);
+ el('rows').replaceChildren();
+ for(const [key,change,tv,js] of arr.slice(page*size,(page+1)*size)){
+  const tr=el('rows').insertRow(),a=document.createElement('a');a.href='consistency.html#'+encodeURIComponent(key);a.textContent=key;tr.insertCell().append(a);
+  for(const v of [(change*100).toFixed(3),tv.toFixed(5),js.toFixed(5)])tr.insertCell().textContent=v;
+ }
+ el('count').textContent=arr.length.toLocaleString('ko-KR')+'건';
+ el('page').textContent=pages?(page+1)+' / '+pages:'일치하는 표본이 없습니다.';
+ el('prev').disabled=page===0;el('next').disabled=page+1>=pages;
+}
+for(const k of ['search','group','only'])el(k).oninput=()=>{page=0;render()};
+el('prev').onclick=()=>{page--;render()};el('next').onclick=()=>{page++;render()};render();
+</script></body></html>

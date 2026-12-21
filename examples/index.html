@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'self' file:; style-src 'unsafe-inline'; media-src 'self' file: blob:; connect-src 'self'">
 <title>VTG · 입력 순서와 시간 구간 예측</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#172d40;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
@@ -9,39 +9,199 @@ main{max-width:1000px;margin:auto;padding:40px 24px}h1,h2,h3,p{margin:0}h1{font-
 section{background:white;border:1px solid #dfe6eb;border-radius:15px;padding:26px;margin-top:23px}hr{height:1px;border:0;background:#e2e9ed;margin:20px 0}.toolbar,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.toolbar{margin:20px 0}button,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;border:1px solid #cedae2;border-radius:8px;background:white;padding:8px 13px}button:hover,select:hover{border-color:#08716b}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #7ebbdc}button[aria-pressed=true],#choose{color:white;background:#163952;border-color:#163952}.options{display:flex;flex-wrap:wrap;gap:6px}#delta{font-weight:700;font-size:14px}#sample{margin-bottom:4px;font:12px/1.6 ui-monospace,monospace;color:#506777}
 #chart{margin:24px 0 12px}.lane{display:grid;grid-template-columns:110px 1fr 112px 80px;gap:10px;align-items:center;margin:14px 0;font-size:14px}.track{height:24px;position:relative;border-radius:5px;background:repeating-linear-gradient(to right,#d8e1e7 0 1px,transparent 1px 25%),#f0f4f6}.bar{display:block;height:100%;position:absolute;border-radius:4px;min-width:1px}.lane b,.lane>span:last-child{text-align:right}.axis{display:flex;justify-content:space-between;font-size:12px;color:#506777}.lane.header{color:#52697c;font-size:12px}.data{font-family:ui-monospace,monospace;font-size:13px;word-break:break-all}#video{display:block;max-width:100%;max-height:390px;margin:14px auto;background:#0b2234;border-radius:8px}#video[hidden],[hidden]{display:none!important}#jump{margin-top:10px}#msg{margin:6px 0 0}#fileTitle{font-size:13px}table{width:100%;border-collapse:separate;border-spacing:4px;text-align:center;margin:15px 0 6px}th,td{padding:10px 5px;border-radius:5px}th{font-size:13px;color:#30485e}th:first-child{text-align:left}td{font-weight:700;font-size:17px}td small{display:block;font-weight:400;font-size:12px;color:inherit}td[title]{cursor:help}details{margin:18px 0 0;font-size:13px;padding:8px}summary{font-weight:700;cursor:pointer}a{color:#146b76}li{margin:6px 0;word-break:break-all}ol{padding-left:24px}
 @media(max-width:680px){main{padding:22px 12px}section{padding:17px 13px}body{font-size:14px}h2{font-size:19px}h3{font-size:17px}button,select{padding:8px;font-size:13px}.lane{grid-template-columns:1fr 90px 74px;gap:5px;font-size:13px}.track,.axis{grid-row:2;grid-column:1/-1}.track{height:16px}.lane.header{margin-bottom:4px}.header+.lane{margin-top:5px}table{table-layout:fixed;border-spacing:2px}th,td{padding:7px 2px;word-break:normal}th{font-size:11px}td{font-size:13px}td small{font-size:10px;word-break:normal}th:first-child{width:27%}.toolbar{margin:14px 0}.options{gap:4px}}
+main{max-width:1100px}
+#viewer.bundled{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:28px;align-items:start}
+#viewer.bundled #video{width:100%;max-height:300px;aspect-ratio:4/3;object-fit:contain}
+#viewer.bundled #jump button{flex:1 1 auto;padding:7px 6px;font-size:13px}
+#choose,#resetMedia{padding:6px 10px;font-size:13px}
+#player,.maps{min-width:0}
+.maps h3{font-size:17px}
+.mapHead,.inspect,.legend{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.inspect{margin:10px 0 4px;font-size:13px;font-weight:650}
+.inspect output{color:#075852;font:600 13px/1.5 ui-monospace,monospace}
+.inspect b::before{content:"";display:inline-block;width:9px;height:9px;background:#7456bd;border-radius:2px;margin-right:6px}
+#secondMap b::before{background:#008577}
+.plot{position:relative;height:126px;cursor:crosshair;touch-action:pan-y;background:#ecf5f5}
+.cells{display:grid;height:100%;grid-template-rows:repeat(14,1fr)}
+.cells div{display:grid;gap:0;border-bottom:1px solid #ffffff55}
+.cells span{border-right:1px solid #ffffff45}
+#viewer .plot .pick{box-shadow:inset 0 0 0 1.5px #162b40,0 0 0 1px white;z-index:1}
+.plot::after,.track::after{content:"";pointer-events:none;position:absolute;left:var(--head,0%);top:0;bottom:0;border-left:2px solid #de4f14;box-shadow:0 0 0 1px #fff9;z-index:2;transform:translateX(-1px)}
+.track::after{display:var(--marker,none)}
+.plot::before{content:"";position:absolute;height:3px;bottom:100%;left:var(--gt-start);width:var(--gt-width);background:#1a4258}
+.frame{display:grid;grid-template-columns:26px minmax(0,1fr);font:11px/1.15 ui-monospace,monospace;color:#486276;align-items:stretch}
+.frame aside{display:flex;flex-direction:column;justify-content:space-between;line-height:1}
+.ticks{margin:5px 0 0 26px}
+.legend{font-size:12px;color:#435d72;margin:10px 0 0}
+.scale{height:9px;flex:1;min-width:50px;background:linear-gradient(to right,#eef6f5,#63beb4,#073954);border-radius:2px}
+#layer{font-size:13px;padding:4px 7px}
+.scrub{display:grid;grid-template-columns:auto 1fr auto;gap:9px;align-items:center;margin:8px 0}
+.scrub button{font-size:16px;padding:3px 11px}
+.scrub input{width:100%;margin:0;accent-color:#08716b;cursor:pointer}
+.scrub button:disabled{color:#a3b3bc;cursor:default}
+#clock{font:600 14px/1.6 ui-monospace,monospace;color:#163952}
+#bin{font-size:12px}
+#timing{background:#f2f6f8;padding:10px 12px;border-radius:8px;margin-top:14px}
+#timing .note{font-size:12px}
+#guide{padding:0;margin:14px 0 0}
+#viewer.bundled #msg{font-size:12px}
+#viewer.bundled #fileTitle{color:#536e80;font-size:12px}
+#viewer.bundled .row{gap:7px}
+@media(max-width:850px){#viewer.bundled{grid-template-columns:1fr;gap:18px}#viewer.bundled #video{max-height:36vh;aspect-ratio:16/9}#viewer.bundled #jump button{font-size:12px}#viewer.bundled #video{margin:10px auto}.plot{height:126px}#timing{padding:8px 10px}#layer{font-size:12px}}
+@media(max-width:380px){.maps h3{font-size:15px}.inspect{font-size:12px}.inspect output{font-size:12px}.mapHead{gap:2px}.legend{gap:5px}}
 </style></head><body><main>
 <header><div class="eyebrow">VTG &nbsp; / &nbsp; QWEN3-VL-8B-INSTRUCT</div><h1>입력 순서와 시간 구간 예측</h1>
-<p>저장된 실험 결과로 만든 별도 오프라인 예제입니다. 원본 영상과 원시 행렬, 모델 가중치는 포함하지 않았습니다.</p></header>
+<p>Charades 두 사례에서 재생 시각과 Attention을 함께 살펴보세요. 나머지 네 사례는 구간 비교와 내 영상 재생을 지원합니다.</p><p><a href="consistency.html">입력 순서 비교 · 9,404건</a>　<a href="attention.html">Attention 전체 결과</a></p></header>
 <section><h2>같은 질의, 두 가지 입력 순서</h2>
 <p>TimeLens-Bench 9,404쌍 중 순서에 따라 정답과의 겹침이 크게 달라진 여섯 사례입니다. 전체 성능은 <a href="../reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md">원본 보고서</a>를 참고하세요.</p>
 <div class="toolbar"><div class="options" id="datasets"><button>Charades</button><button>ActivityNet</button><button>QVHighlights</button></div><div class="options" id="changes"><button>질문 먼저 · 개선</button><button>질문 먼저 · 악화</button></div></div>
 <hr><div aria-live="polite"><div class="row"><span id="sample"></span><span id="delta"></span></div><h3 id="query" lang="en"></h3></div>
 <div id="chart"></div><p id="caution" class="note"></p><p class="note">IoU는 정답과 예측의 교집합 길이를 합집합 길이로 나눈 값입니다. 평가는 정수 초로 반올림한 구간을 사용했습니다.</p><hr>
-<div class="row"><div><div id="fileTitle">이 사례에 연결할 파일</div><strong class="data" id="fileName"></strong></div><button id="choose">내 영상 선택</button></div>
+<div id="viewer">
+<div id="player">
+<div class="row"><div><div id="fileTitle"></div><strong class="data" id="fileName"></strong></div>
+<div class="options"><button id="resetMedia" hidden>예제 복원</button><button id="choose">내 영상 선택</button></div></div>
 <input type="file" id="file" accept="video/mp4,.mp4" hidden>
 <p id="msg" class="note" role="status"></p>
 <video controls id="video" playsinline hidden preload="metadata"></video>
-<div class="options" id="jump" hidden><button>정답 구간 재생</button><button>영상 먼저 재생</button><button>질문 먼저 재생</button></div></section>
+<div class="options" id="jump" hidden><button>정답 구간 재생</button><button>영상 먼저 재생</button><button>질문 먼저 재생</button></div>
+<div id="timing" hidden>
+<div class="row"><output id="clock"></output><span id="bin"></span></div>
+<div class="scrub"><button id="prev" aria-label="이전 시점">‹</button><input type="range" id="time" min="0" step="1" value="0" aria-label="영상 표본 시점"><button id="next" aria-label="다음 시점">›</button></div>
+<p class="note">히트맵의 셀을 누르면 해당 레이어와 시점을 선택합니다. 화살표로 한 시점씩 이동할 수 있습니다.</p>
+</div></div>
+<div class="maps" id="maps" hidden>
+<div class="mapHead"><h3>시간별 Attention</h3><label class="note">레이어 <select id="layer"></select></label></div>
+<div id="firstMap"></div><div id="secondMap"></div>
+<div class="axis ticks" id="ticks"></div>
+<div class="legend"><span>0%</span><span class="scale"></span><span id="maximum"></span></div>
+<p class="note">두 그림의 색상 기준은 같습니다. 위쪽 남색 선은 정답 구간, 주황색 선은 현재 시각입니다. 테두리는 선택한 셀을 표시합니다.</p>
+<details id="guide"><summary>값과 색상 읽는 법</summary>
+<p>답변 토큰을 입력했을 때 각 레이어가 영상의 어느 시점에 주의를 기울였는지 보여 줍니다. 행은 레이어 8–21, 열은 영상 표본 시점입니다. 인접 시점의 중간을 열 경계로 삼았습니다.</p>
+<p>각 행은 헤드와 답변 토큰에 걸쳐 평균을 낸 뒤 영상 시점의 합이 100%가 되도록 정규화했습니다. 표시값은 선택한 셀의 비율입니다. 두 그림에서 가장 큰 셀을 최댓값으로 잡고 제곱근에 비례해 색을 진하게 표시했습니다.</p>
+<p>레이어별로 정규화한 이 그림과 달리 <a href="../reports/experiments/attention/results/input_order/timelens_instruct/full/9404/final_report.md">원본 Attention 보고서</a>의 주 지표는 여러 레이어를 먼저 평균한 뒤 정규화합니다. <a href="../code/experiments/attention/_lib/timelens_order.py">계산 코드</a> · <a href="attention.js">예제 수치</a> · <a href="attention.html#pairs">표본별 검증값</a></p>
+</details></div></div></section>
 <section><span class="eyebrow">MTLA &nbsp; / &nbsp; PILOT 300</span><h2>은닉 상태 유사도와 Attention의 순위상관</h2>
 <p>위 입력 순서 실험과는 별도로 각 데이터셋에서 100건을 분석했습니다. 시간 구간별로 질의와 영상의 은닉 상태 코사인 유사도 순위가 Attention 순위와 얼마나 일치하는지 보여 줍니다.</p>
 <div id="scopes" class="options" style="margin-top:16px"><button>영상 전체</button><button>초반 10% 제외</button></div>
 <table><caption id="caption" class="note"></caption><thead><tr><th scope="col">데이터셋</th><th scope="col">레이어 8–21</th><th scope="col">모든 레이어</th><th scope="col">마지막 레이어</th></tr></thead><tbody id="grid"></tbody></table>
 <p class="note">셀은 표본별 Spearman ρ의 평균과 부트스트랩 95% 신뢰구간입니다. 1에 가까울수록 순위가 비슷하며, 성능이나 인과관계를 직접 측정한 값은 아닙니다. 레이어 번호는 0부터 시작합니다.</p>
 <p class="note">원본의 τ = 0.1 항목을 읽었습니다. ρ는 온도를 적용하기 전 코사인 점수의 순위로 계산하므로 온도에 따라 달라지지 않습니다. 초반 10% 제외 시 대표 시각이 영상 길이의 10% 미만인 구간을 뺐습니다.</p></section>
-<details><summary>자료 출처와 선택 기준</summary><p>원본 커밋 <code>e659d87cc5ec9551660605037ab2a0c2960b8b32</code> 기준입니다. 사례별 원문 행은 표에 표시한 표본 ID로 찾을 수 있습니다. 개선·악화 사례는 변화폭 상위 표에서, QVHighlights 악화 사례는 정규화한 이동량 상위 표에서 선정했습니다. 링크는 저장소 폴더 구조를 유지했을 때 열립니다.</p><ol><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_improvement.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_improvement.csv</a></li><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_degradation.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_degradation.csv</a></li><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_normalized_shift.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_normalized_shift.csv</a></li><li><a href="../evidence/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/summary.json">evidence/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/summary.json</a></li><li><a href="../reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md">reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md</a></li><li><a href="../code/experiments/attention/_lib/hidden_analysis.py">code/experiments/attention/_lib/hidden_analysis.py</a></li></ol></details>
+<details><summary>자료 출처와 선택 기준</summary><p>구간 비교와 MTLA 집계는 원본 커밋 <code>e659d87cc5ec9551660605037ab2a0c2960b8b32</code> 기준입니다. 사례별 원문 행은 표에 표시한 표본 ID로 찾을 수 있습니다. 개선·악화 사례는 변화폭 상위 표에서, QVHighlights 악화 사례는 정규화한 이동량 상위 표에서 선정했습니다. 링크는 저장소 폴더 구조를 유지했을 때 열립니다.</p><ol><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_improvement.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_improvement.csv</a></li><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_degradation.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_degradation.csv</a></li><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_normalized_shift.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_normalized_shift.csv</a></li><li><a href="../evidence/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/summary.json">evidence/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/summary.json</a></li><li><a href="../reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md">reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md</a></li><li><a href="../code/experiments/attention/_lib/hidden_analysis.py">code/experiments/attention/_lib/hidden_analysis.py</a></li></ol></details>
 </main>
+<script src="media.js"></script><script src="attention.js"></script>
 <script>
 "use strict";
 const cases=[{"video":"29V7T.mp4","query":"A woman turned on the light","sample_key":"charades-timelens_01899","duration":32.96666666666667,"source":0,"delta":1.0,"spans":[[5,8],[12,15],[5,8]],"iou":[0.0,1.0]},{"video":"4RT06.mp4","query":"A person closes the refrigerator","sample_key":"charades-timelens_02956","duration":31.10547516037595,"source":1,"delta":-1.0,"spans":[[9,11],[9,11],[5,9]],"iou":[1.0,0.0]},{"video":"v_jExOw6W1I3E.mp4","query":"the camera stops at a man with a tall beer glass","sample_key":"activitynet-timelens_00023","duration":36.033,"source":0,"delta":1.0,"spans":[[5,24],[0,3],[5,24]],"iou":[0.0,1.0]},{"video":"v_rCSFBiXxbVs.mp4","query":"A man in black is sitting on a gray building","sample_key":"activitynet-timelens_00442","duration":56.067,"source":1,"delta":-1.0,"spans":[[11,16],[11,16],[25,43]],"iou":[1.0,0.0]},{"video":"5oucQKLn88A_60.0_210.0.mp4","query":"Chef makes dinner in a restaurant","sample_key":"qvhighlights-timelens_01013","duration":150.0,"source":0,"delta":0.9354838709677419,"spans":[[93,123],[133,149],[94,124]],"iou":[0.0,0.9354838709677419]},{"video":"uPPb8CxB6-o_60.0_210.0.mp4","query":"A man wearing a backward hat is visiting various landscapes and tasting different foods","sample_key":"qvhighlights-timelens_01090","duration":150.0,"source":2,"delta":-0.6483551673944686,"spans":[[0,150],[0,229],[1,2]],"iou":[0.6550218340611353,0.006666666666666667]}];
 const matrices=[[[[0.5782903291360918,0.5321362563261033,0.6207762739561726,100],[0.4781586150847507,0.43845722294957196,0.5172907716243798,100],[0.2561350500678992,0.20567934883453234,0.31414791104713186,100]],[[0.42944233609486504,0.38806612423208897,0.4694531197339734,100],[0.38740944676648853,0.3437309654020673,0.42825380842681005,100],[0.33929136099934487,0.2942292714287928,0.38311313915974565,100]],[[0.5578360127086505,0.5248794344975545,0.5896103904813565,100],[0.5038956331138423,0.4707701488713816,0.5367357963975032,100],[0.19750350066307998,0.16436468199173668,0.22934729373952553,100]],[[0.521856225979869,0.49829434631674896,0.5464954419419618,300],[0.4564878983216939,0.4331786547602436,0.4791288924727278,300],[0.26430997057677474,0.2389603610887634,0.29120905609347636,300]]],[[[0.501141608271547,0.44500015260913284,0.5547798330195512,100],[0.3896899993055464,0.3380704879526503,0.4385226321298791,100],[0.09812600539725286,0.03209205827840321,0.17126979125251582,100]],[[0.3862517150509687,0.33428621597501545,0.43314511916676274,100],[0.32040951326949857,0.265745931737995,0.3689135815384004,100],[0.2451604615013596,0.1982253455142974,0.29060929982568817,100]],[[0.5381613112905579,0.5035729763907846,0.5730007785689224,100],[0.46891566647727423,0.4310756547872709,0.5065044703183881,100],[0.10420566973091568,0.06555474185262154,0.14319988143360704,100]],[[0.4751848782043578,0.4474325932925771,0.5033603814437974,300],[0.3930050596841064,0.3644785435275779,0.4202923812270762,300],[0.14916404554317603,0.11816613714556778,0.18221367781811923,300]]]];
 const id=k=>document.getElementById(k),video=id('video'),file=id('file');
 let ds=0,order=0,scope=0,current,media='',stopAt=null;
+let attention=null,edges=[],column=-1,layerIndex=0,axisLimit=0,raf=0;
+const mapIds=['firstMap','secondMap'],keys=['video_query','query_video'];
+const percent=v=>(100*v).toFixed(3)+'%';
+function color(v){
+ const t=Math.sqrt(v)*2;
+ const a=t<=1?[238,246,245]:[99,190,180],b=t<=1?[99,190,180]:[7,57,84];
+ return 'rgb('+a.map((c,i)=>Math.round(c+(b[i]-c)*(t<=1?t:t-1))).join(',')+')';
+}
+function syncPosition(seconds){
+ const pos=Math.max(0,Math.min(seconds,current.duration));
+ id('chart').style.setProperty('--head',100*pos/axisLimit+'%');
+ if(!attention)return;
+ id('maps').style.setProperty('--head',100*pos/current.duration+'%');
+ id('clock').textContent=pos.toFixed(2)+'초';
+ const ts=attention.timestamps;
+ let col=0;
+ while(col<ts.length-1&&pos>=edges[col+1])col++;
+ if(column===col&&+id('layer').value===layerIndex)return;
+ column=col;layerIndex=+id('layer').value;
+ id('time').value=col;
+ id('time').setAttribute('aria-valuetext',ts[col].toFixed(2)+'초');
+ id('prev').disabled=col===0;id('next').disabled=col===ts.length-1;
+ id('bin').textContent='표본 '+(col+1)+' / '+ts.length+' · '+ts[col].toFixed(2)+'초';
+ mapIds.forEach((name,k)=>{
+  const box=id(name),selected=box.querySelector('.pick');
+  if(selected)selected.classList.remove('pick');
+  box.querySelector('.cells').children[layerIndex].children[col].classList.add('pick');
+  box.querySelector('output').textContent='L'+(layerIndex+attention.first_layer)+' · '+percent(attention[keys[k]][layerIndex][col]);
+ });
+}
+function seekColumn(i){
+ if(!attention)return;
+ const ts=attention.timestamps,t=ts[Math.min(ts.length-1,Math.max(0,i))];
+ stopAt=null;
+ video.pause();
+ if(media&&video.readyState)video.currentTime=Math.min(t,video.duration);
+ syncPosition(t);
+}
+function renderMaps(){
+ attention=window.VTG_ATTENTION?.[current.sample_key]||null;
+ column=-1;layerIndex=0;
+ id('maps').hidden=id('timing').hidden=!attention;
+ id('viewer').classList.toggle('bundled',Boolean(attention));
+ id('chart').style.setProperty('--marker',attention?'block':'none');
+ if(!attention)return;
+ const ts=attention.timestamps,first=attention.first_layer,n=attention.video_query.length,d=current.duration;
+ edges=[0,...ts.slice(1).map((v,i)=>Math.min(d,(v+ts[i])/2)),d];
+ const widths=ts.map((_,i)=>100*(edges[i+1]-edges[i])/d+'%').join(' ');
+ const max=Math.max(...attention.video_query.flat(),...attention.query_video.flat());
+ id('maximum').textContent=percent(max)+' · 최댓값';
+ id('layer').innerHTML=Array.from({length:n},(_,j)=>'<option value="'+j+'">L'+(first+j)+'</option>').join('');
+ id('time').max=ts.length-1;
+ id('ticks').innerHTML=[0,.25,.5,.75,1].map(f=>'<span>'+(d*f).toFixed(f?1:0)+'초</span>').join('');
+ const [gtStart,gtEnd]=current.spans[0];
+ id('maps').style.setProperty('--gt-start',100*gtStart/d+'%');
+ id('maps').style.setProperty('--gt-width',100*(gtEnd-gtStart)/d+'%');
+ mapIds.forEach((name,k)=>{
+  const box=id(name);
+  box.innerHTML='<div class="inspect"><b>'+labels[k+1]+'</b><output></output></div><div class="frame"><aside><span>L'+first+'</span><span>L'+(first+n-1)+'</span></aside><div class="plot"><div class="cells"></div></div></div>';
+  const cells=box.querySelector('.cells');
+  attention[keys[k]].forEach((row,j)=>{
+   const line=document.createElement('div');
+   line.style.gridTemplateColumns=widths;
+   row.forEach((value,i)=>{
+    const cell=document.createElement('span');
+    cell.title='L'+(first+j)+' · '+ts[i].toFixed(2)+'초 · '+percent(value);
+    cell.style.backgroundColor=color(max?value/max:0);
+    cell.onclick=()=>{id('layer').value=j;seekColumn(i)};
+    line.appendChild(cell);
+   });
+   cells.appendChild(line);
+  });
+ });
+ syncPosition(0);
+}
+id('layer').onchange=()=>syncPosition(media&&video.readyState?video.currentTime:attention.timestamps[column]);
+id('time').oninput=()=>seekColumn(+id('time').value);
+id('prev').onclick=()=>seekColumn(column-1);
+id('next').onclick=()=>seekColumn(column+1);
+function connectMedia(url,bundled){
+ media=url;
+ id('resetMedia').hidden=bundled||ds!==0;
+ id('fileTitle').textContent=bundled?(window.VTG_LOCAL_VIDEO?'실험 영상 · 저해상도 · 무음':'실측 Attention 재생 영상 · 원본 장면 미포함'):'직접 선택한 영상';
+ video.src=media;
+ id('msg').textContent='영상 확인 중…';
+}
+let requestId=0;
+async function connectExample(){
+ clearMedia();
+ if(attention)syncPosition(0);
+ const request=requestId;
+ id('msg').textContent='재생 영상 준비 중…';
+ const url=await window.vtgClip(window.VTG_MEDIA[current.sample_key]);
+ if(request!==requestId){if(url.startsWith('blob:'))URL.revokeObjectURL(url);return}
+ connectMedia(url,true);
+}
+id('resetMedia').onclick=connectExample;
 const labels=['정답','영상 → 질문','질문 → 영상'];
 function toggle(k,n){Array.from(id(k).children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))}
 function bind(k,callback){Array.from(id(k).children).forEach((b,i)=>b.onclick=()=>callback(i))}
 function clearMedia(){
+ ++requestId;
  stopAt=null;video.pause();video.hidden=true;id('jump').hidden=true;
- if(media){video.removeAttribute('src');video.load();URL.revokeObjectURL(media);media=''}
+ cancelAnimationFrame(raf);
+ if(media){const old=media;media='';video.removeAttribute('src');video.load();if(old.startsWith('blob:'))URL.revokeObjectURL(old)}
+ id('resetMedia').hidden=true;
  file.value='';
 }
 function show(){
@@ -52,11 +212,14 @@ function show(){
  id('delta').textContent='IoU 변화 '+(c.delta>0?'+':'')+c.delta.toFixed(3);
  id('delta').style.color=c.delta>0?'#006b5c':'#aa421f';
  const limit=Math.max(c.duration,...c.spans.map(s=>s[1]));
- const over=limit>c.duration;
+ const over=limit>c.duration;axisLimit=limit;
  id('chart').innerHTML='<div class="lane header"><span>입력</span><div class="axis"><span>0초</span><span>'+ (limit/2).toFixed(1)+'초</span><span>'+limit.toFixed(1)+'초</span></div><b>구간 (초)</b><b>IoU</b></div>'+
  c.spans.map(([start,end],i)=>'<div class="lane"><span>'+labels[i]+'</span><div class="track" aria-hidden="true"><span class="bar" style="background:'+['#1a4258','#7456bd','#008577'][i]+';left:'+(100*start/limit)+'%;width:'+(100*(end-start)/limit)+'%"></span>'+(over?'<span style="height:100%;position:absolute;border-left:2px dashed #bd4318;left:'+(c.duration/limit*100)+'%"></span>':'')+'</div><b>'+start+' – '+end+'</b><span>'+(i?c.iou[i-1].toFixed(3):'—')+'</span></div>').join('');
  id('caution').textContent=over?'주황색 점선은 실제 영상 끝입니다. 예측 구간이 영상을 넘어가므로 시간축을 연장했습니다. 평가는 초과 부분을 포함하며 재생만 영상 끝에서 멈춥니다.':'';
- id('fileName').textContent=c.video;
+ id('fileName').textContent=(ds===0&&!window.VTG_LOCAL_VIDEO?'원본 파일명 · ':'')+c.video;
+ id('fileTitle').textContent='이 사례에 연결할 파일';
+ renderMaps();
+ if(ds===0){connectExample();return}
  id('msg').textContent='파일명이 일치하는 영상만 브라우저에서 재생합니다. 파일은 전송하지 않습니다.';
 }
 function heat(){
@@ -67,16 +230,25 @@ function heat(){
 bind('datasets',i=>{ds=i;show()});bind('changes',i=>{order=i;show()});bind('scopes',i=>{scope=i;heat()});
 id('choose').onclick=()=>file.click();
 file.onchange=()=>{
- const f=file.files[0];if(!f)return;clearMedia();
+ const f=file.files[0];if(!f)return;file.value='';
  if(f.name!==current.video){id('msg').textContent='파일명이 다릅니다. 위에 표시된 파일을 선택하세요.';return}
- media=URL.createObjectURL(f);video.src=media;id('msg').textContent='영상 확인 중…';
+ clearMedia();connectMedia(URL.createObjectURL(f),false);
 };
 video.onloadedmetadata=()=>{
  if(!media||media!==video.currentSrc)return;
  video.hidden=false;id('jump').hidden=false;
+ id('chart').style.setProperty('--marker','block');
+ if(attention&&column>0)video.currentTime=attention.timestamps[column];
+ syncPosition(video.currentTime);
  id('msg').textContent=Math.abs(video.duration-current.duration)>1?'저장된 영상 길이와 1초 이상 차이가 있습니다. 같은 영상인지 확인하세요.':'재생할 구간을 선택하세요.';
 };
-video.onerror=()=>{if(media){clearMedia();id('msg').textContent='동영상을 열 수 없습니다. 파일과 브라우저 코덱을 확인하세요.'}};
+video.onerror=()=>{
+ if(!media||video.currentSrc&&media!==video.currentSrc)return;
+ const custom=!id('resetMedia').hidden;
+ clearMedia();id('resetMedia').hidden=ds!==0||!custom;
+ id('fileTitle').textContent='이 사례에 연결할 파일';
+ id('msg').textContent='영상을 열지 못했습니다. 파일 위치와 브라우저 코덱을 확인하거나 같은 이름의 영상을 선택하세요.';
+};
 bind('jump',i=>{
  if(!media||!video.readyState)return;
  const [start,end]=current.spans[i];
@@ -84,7 +256,24 @@ bind('jump',i=>{
  stopAt=Math.min(video.duration,end);video.currentTime=start;
  video.play().catch(e=>{if(e.name!=='AbortError')id('msg').textContent='재생 버튼을 직접 눌러 주세요.'});
 });
-video.ontimeupdate=()=>{if(stopAt!==null&&video.currentTime>=stopAt){video.pause();stopAt=null}};
+function updateVideo(){
+ if(!media||!video.readyState||media!==video.currentSrc)return;
+ if(stopAt!==null&&video.currentTime>=stopAt){video.pause();stopAt=null}
+ syncPosition(video.currentTime);
+}
+function followVideo(){
+ updateVideo();
+ if(!video.paused&&!video.ended)raf=requestAnimationFrame(followVideo);
+}
+video.onplay=()=>{cancelAnimationFrame(raf);followVideo()};
+video.onpause=()=>{cancelAnimationFrame(raf);stopAt=null;updateVideo()};
+video.ontimeupdate=video.onseeking=video.onseeked=updateVideo;
 video.onended=()=>stopAt=null;
-show();heat();
+function selectLinkedCase(){
+ const selected=cases.findIndex(c=>c.sample_key===location.hash.slice(1));
+ if(selected>=0){ds=Math.floor(selected/2);order=selected%2}
+ show();
+}
+window.addEventListener('hashchange',selectLinkedCase);
+selectLinkedCase();heat();
 </script></body></html>

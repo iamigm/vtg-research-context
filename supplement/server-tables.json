@@ -1,166 +1,497 @@
 {
   "manifest_observed_at": "2026-12-03T15:00:00.004361+09:00",
-  "scope": "CSV files listed as skipped in the source manifest. Their bytes are not present in this snapshot.",
+  "verified_at": "2026-12-21T08:42:43+00:00",
+  "scope": "Lossless CSV supplement. Original manifest provided paths and sizes only. SHA-256 computed on supplied files. Rows exclude header and blank lines.",
+  "previous_manifest_sha256": "57ae1d6a989035e6784222431b7253f62f136a0fee30faa85bc14d63fac0d8c9",
+  "previous_manifest": {
+    "manifest_observed_at": "2026-12-03T15:00:00.004361+09:00",
+    "scope": "CSV files listed as skipped in the source manifest. Their bytes are not present in this snapshot.",
+    "files": [
+      {
+        "path": "experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv",
+        "bytes": 13152191,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/paired_samples.csv",
+        "bytes": 4053524,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/branch_parent_comparisons.csv",
+        "bytes": 1674004,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/per_query.csv",
+        "bytes": 1917756,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/per_query.csv",
+        "bytes": 1523578,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/branch_parent_comparisons.csv",
+        "bytes": 3395144,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/per_query.csv",
+        "bytes": 3852944,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/per_query.csv",
+        "bytes": 3065762,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/branch_parent_comparisons.csv",
+        "bytes": 5107857,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/per_query.csv",
+        "bytes": 5784107,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/oracle_diversity/metrics/branches.csv",
+        "bytes": 2663564,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/per_query.csv",
+        "bytes": 4604181,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/per_query.csv",
+        "bytes": 3131026,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/per_query.csv",
+        "bytes": 6318400,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/per_query.csv",
+        "bytes": 9499218,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/per_sample.csv",
+        "bytes": 1534743,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/compute_cost.csv",
+        "bytes": 4495923,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/axes.csv",
+        "bytes": 1188724,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/metrics/per_blue_step.csv",
+        "bytes": 18920016,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/first_error_distance/metrics/per_first_error.csv",
+        "bytes": 3362164,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_endpoint.csv",
+        "bytes": 4267075,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv",
+        "bytes": 49634053,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_query.csv",
+        "bytes": 5590308,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/metrics/per_step.csv",
+        "bytes": 1613724,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/metrics/step_metrics.csv",
+        "bytes": 1557377,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/numeric_uncertainty/metrics/per_step.csv",
+        "bytes": 1648862,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metrics/per_step.csv",
+        "bytes": 2530994,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/sample_metrics.csv",
+        "bytes": 3597344,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/dynamics/metrics/all_token_metrics.csv",
+        "bytes": 2724749,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/generation/head_analysis/metrics/rankings.csv",
+        "bytes": 2929149,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/layer_metrics.csv",
+        "bytes": 3206565,
+        "reason": "size_limit"
+      },
+      {
+        "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/metrics.csv",
+        "bytes": 3938197,
+        "reason": "size_limit"
+      }
+    ]
+  },
+  "file_count": 32,
+  "bytes": 182483223,
+  "gzip_bytes": 27029749,
   "files": [
     {
       "path": "experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv",
       "bytes": 13152191,
-      "reason": "size_limit"
+      "sha256": "d653e75f016244fc27ee150c0648d4bbae459714a8aa845da0761edfd2aff64e",
+      "rows": 39116,
+      "columns": 17,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv.gz",
+      "gzip_bytes": 498508,
+      "gzip_sha256": "06199189fbddb8063c3fbbd78a8075ec42fce99438af193fb35134baf9399570"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/paired_samples.csv",
       "bytes": 4053524,
-      "reason": "size_limit"
+      "sha256": "3f76b84cdd40a4005274ab95757bd6bd9eaab3cc780b145c5199fe5b965130e1",
+      "rows": 9404,
+      "columns": 35,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/paired_samples.csv.gz",
+      "gzip_bytes": 768498,
+      "gzip_sha256": "f3b25ba04a583508bc4472f145fde48d3302a85f64c9b2c91721f23996d2b9c7"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/branch_parent_comparisons.csv",
       "bytes": 1674004,
-      "reason": "size_limit"
+      "sha256": "4930c225c249cd1418cc544a864c0d12191b4b12b3997e6f1a6c5d716c1dafa9",
+      "rows": 8868,
+      "columns": 14,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/branch_parent_comparisons.csv.gz",
+      "gzip_bytes": 283245,
+      "gzip_sha256": "384a112bce29881cc4191d9607245ea59a7272a2bab7773065e09545481d1a76"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/per_query.csv",
       "bytes": 1917756,
-      "reason": "size_limit"
+      "sha256": "76475125945e4639910651ffb57809f745fd5a04e15da56d2b6209e949a9a924",
+      "rows": 7500,
+      "columns": 19,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/per_query.csv.gz",
+      "gzip_bytes": 85921,
+      "gzip_sha256": "4c3a0681dcee4606f84e9afae69c2a3e953c8e0e31ef7ac46e85e9dcdf6a1ab4"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/per_query.csv",
       "bytes": 1523578,
-      "reason": "size_limit"
+      "sha256": "006e8554de4a8b1381e07506326db6fdd3c20e23abe1a31c5ccfadf6ffcab880",
+      "rows": 5100,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/per_query.csv.gz",
+      "gzip_bytes": 167439,
+      "gzip_sha256": "918977a215413d70e493bbef764c2f03eb785bc32586f561ca92a7e4031d6bdd"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/branch_parent_comparisons.csv",
       "bytes": 3395144,
-      "reason": "size_limit"
+      "sha256": "3bf80aac470c0eb404b3afd4b59b71916dc089443bc6c2519ecccabaec31c594",
+      "rows": 17700,
+      "columns": 14,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/branch_parent_comparisons.csv.gz",
+      "gzip_bytes": 577831,
+      "gzip_sha256": "7bb8a6d4f1970627e9585ed5cce41b060d09e36640b9db34fdb432e0d0926a48"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/per_query.csv",
       "bytes": 3852944,
-      "reason": "size_limit"
+      "sha256": "3f8bf98f69341fe824f891b1c2fbb4f7f72f6f851f5a0d1771780fb3e458b0dc",
+      "rows": 15000,
+      "columns": 19,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/per_query.csv.gz",
+      "gzip_bytes": 173553,
+      "gzip_sha256": "3a4cbc24397381cb53ef8f070fa8bebfb58e46cfe39c5fc0781a66f4da80a98b"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/per_query.csv",
       "bytes": 3065762,
-      "reason": "size_limit"
+      "sha256": "a4d29a366093fb4951db7981b0fe6eda6d5f9de2ecf3f006831e456b25d42330",
+      "rows": 10200,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/per_query.csv.gz",
+      "gzip_bytes": 335678,
+      "gzip_sha256": "22d6b5604970b4b25ca4b1943a648ba04dff8d2e6966eb8934f36d61241bae41"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/branch_parent_comparisons.csv",
       "bytes": 5107857,
-      "reason": "size_limit"
+      "sha256": "0423a2c071af4917d18a5ac261345fdbf9fcca55d37f6781e89a5a1e444a03a2",
+      "rows": 26560,
+      "columns": 14,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/branch_parent_comparisons.csv.gz",
+      "gzip_bytes": 871263,
+      "gzip_sha256": "b40f24baf81e3004e70b31a169498b05666cf6c07b7b3d8d58cd43efb223a94c"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/per_query.csv",
       "bytes": 5784107,
-      "reason": "size_limit"
+      "sha256": "7571d9a8b3bb13667e3446f6c91f444f35d7f7713178f40bc1a8c9750b75e83b",
+      "rows": 22500,
+      "columns": 19,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/per_query.csv.gz",
+      "gzip_bytes": 261748,
+      "gzip_sha256": "fa7d974b02a93ab667614a68fd7f14c7f7b118cb7ca725e4be18adb9d07bc16d"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/oracle_diversity/metrics/branches.csv",
       "bytes": 2663564,
-      "reason": "size_limit"
+      "sha256": "fad156181bd906111cb32a93f577ce892808b7482f4a20f97bfb02536ebd733f",
+      "rows": 26560,
+      "columns": 10,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/oracle_diversity/metrics/branches.csv.gz",
+      "gzip_bytes": 345399,
+      "gzip_sha256": "a5149885674820d94f8997ec0eddb36afad6ffe984a8d4865a98f5118fad6f17"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/per_query.csv",
       "bytes": 4604181,
-      "reason": "size_limit"
+      "sha256": "2eaadd46cf243cf24c314edc027991a7283296b38ec4ad862e72d1957a11c610",
+      "rows": 15300,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/per_query.csv.gz",
+      "gzip_bytes": 504394,
+      "gzip_sha256": "2b8d467315b91898dd682518db184435513c28f9d17277ea6ee09c51d2d83a39"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/per_query.csv",
       "bytes": 3131026,
-      "reason": "size_limit"
+      "sha256": "0fc5241360143645759becfb11fdbf1f24592337aa3e68349db1064507c2ffb3",
+      "rows": 9900,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/per_query.csv.gz",
+      "gzip_bytes": 264603,
+      "gzip_sha256": "b799e6a5803a31e39670f61260ebe5e98b982ce38ed6eb896b88a5355369cd2d"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/per_query.csv",
       "bytes": 6318400,
-      "reason": "size_limit"
+      "sha256": "d5c3c12ff0748bf02e244295dd53717b1717a55de8162475976640533037375c",
+      "rows": 19800,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/per_query.csv.gz",
+      "gzip_bytes": 537516,
+      "gzip_sha256": "81105a2d3b7d427d14f9207bb4ae5ab0c7038884128360053099cd5cda9aa2e3"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/per_query.csv",
       "bytes": 9499218,
-      "reason": "size_limit"
+      "sha256": "a3ed25a6ba152aadb36ecf786e101f1c8bbf2033ad3552bb5c8b1b68c9103376",
+      "rows": 29700,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/per_query.csv.gz",
+      "gzip_bytes": 814911,
+      "gzip_sha256": "b46aabacb8a8df1cc4d952ccc315f7480d665c0cda8a7b6ae43b85caeabf07a9"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/per_sample.csv",
       "bytes": 1534743,
-      "reason": "size_limit"
+      "sha256": "70c8743edd37cb310995f3c0a78d2e0fa8e7c14ef8b778a9fde62d22f46fc515",
+      "rows": 6000,
+      "columns": 22,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/per_sample.csv.gz",
+      "gzip_bytes": 280561,
+      "gzip_sha256": "68d77ea1717ddf826f87959af4eb655ceaa6bb4a23d9cccc0b7248c6d15b7e31"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/compute_cost.csv",
       "bytes": 4495923,
-      "reason": "size_limit"
+      "sha256": "866d2c130048ae23c48d9072314f4fa5a7ce82d509529062447ba33a53467a69",
+      "rows": 46800,
+      "columns": 8,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/compute_cost.csv.gz",
+      "gzip_bytes": 658556,
+      "gzip_sha256": "4cd62c149e34b723a3d1db5e5aff7d16c550a304e9b835dd57d92b7b10c1bdfd"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/axes.csv",
       "bytes": 1188724,
-      "reason": "size_limit"
+      "sha256": "a5864fe051769e1923c772488e1692d5bff1649582475de078b57dd5a3125f62",
+      "rows": 12600,
+      "columns": 12,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/axes.csv.gz",
+      "gzip_bytes": 114751,
+      "gzip_sha256": "1d78ddf45d7f7a361e6a284853729e48304e0ebfa74c7901fd35e071b6aa7aad"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/metrics/per_blue_step.csv",
       "bytes": 18920016,
-      "reason": "size_limit"
+      "sha256": "a803791b17dd14e0c0d38eb68720804ed32af67c9fa6b3e8370c15305050810c",
+      "rows": 42033,
+      "columns": 38,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/metrics/per_blue_step.csv.gz",
+      "gzip_bytes": 5041485,
+      "gzip_sha256": "8fb0e87003e2867d0a5de3c9fdfbc1c29a0df2177abf20cd2530bf2041269cf5"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/first_error_distance/metrics/per_first_error.csv",
       "bytes": 3362164,
-      "reason": "size_limit"
+      "sha256": "14e8d03a64bec38b55d8db85a7c22aae8e41e3a0ab34404ed01c8b4b7ffd2faf",
+      "rows": 29124,
+      "columns": 13,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/first_error_distance/metrics/per_first_error.csv.gz",
+      "gzip_bytes": 594738,
+      "gzip_sha256": "208cb11a5c77f62e798ac8c1c61c5d0b4a82f9af60625901b7583bc53f690b63"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_endpoint.csv",
       "bytes": 4267075,
-      "reason": "size_limit"
+      "sha256": "741d3ad3b56d5469580e73950b8ada385c87a37a7e3e3b0bb367032a79811357",
+      "rows": 37182,
+      "columns": 15,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_endpoint.csv.gz",
+      "gzip_bytes": 435635,
+      "gzip_sha256": "c58c45ee5ab6aac4ad63f17f298d8592c9775a009da8499588ee6be0cba59316"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv",
       "bytes": 49634053,
-      "reason": "size_limit"
+      "sha256": "7fc36095fe805ef52f93e12ff22d76b85d00a8f14ba1e59543d6c7186827e701",
+      "rows": 182440,
+      "columns": 32,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv.gz",
+      "gzip_bytes": 5779712,
+      "gzip_sha256": "e6ea51d89c423910d43a4925cd1de6d4c2335665f3e5851c1fe48622378f2bfa"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_query.csv",
       "bytes": 5590308,
-      "reason": "size_limit"
+      "sha256": "e493a9c30856fa933f1499b74dd590e7388cc9753e6816cb6a9de601d413b0dc",
+      "rows": 18808,
+      "columns": 18,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_query.csv.gz",
+      "gzip_bytes": 1553377,
+      "gzip_sha256": "12a2d5189aa38962e3504da78484fada17afe259b39d47efd4f765027151add1"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/metrics/per_step.csv",
       "bytes": 1613724,
-      "reason": "size_limit"
+      "sha256": "825359d20c02ab3218dac09f8b2fcd1c3595b71fcce62eb890dfaa2bb109279f",
+      "rows": 5905,
+      "columns": 32,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/metrics/per_step.csv.gz",
+      "gzip_bytes": 194177,
+      "gzip_sha256": "96547d5ada92888ee04afdab44557abd6e4f86bb1967185d19a48b804dc16f11"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/metrics/step_metrics.csv",
       "bytes": 1557377,
-      "reason": "size_limit"
+      "sha256": "e3ae2b360418cfb8c85cac1b0372e3a7b5c625e18d3fa019f7c709b14c3e238a",
+      "rows": 10775,
+      "columns": 11,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/metrics/step_metrics.csv.gz",
+      "gzip_bytes": 369659,
+      "gzip_sha256": "5a90f63aabcdeb4aad61478f54a3f6bcffb0c9526b5c646ae212e609a0f0adda"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/numeric_uncertainty/metrics/per_step.csv",
       "bytes": 1648862,
-      "reason": "size_limit"
+      "sha256": "2516bd973818f07dd16a8f9aa588fc1150d1e8b1a6ebbf3e6b76baa23a85ea2e",
+      "rows": 10775,
+      "columns": 14,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/numeric_uncertainty/metrics/per_step.csv.gz",
+      "gzip_bytes": 325338,
+      "gzip_sha256": "80ab5fabeb6edd0bea21643f57a08f37d755c5a59f1b2d0851ffc98f0ec42a9b"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metrics/per_step.csv",
       "bytes": 2530994,
-      "reason": "size_limit"
+      "sha256": "4c957d5b07e592e6bd82ebe8b7b5cf983de12dc98cdf2521fb4394a769faeadf",
+      "rows": 10659,
+      "columns": 20,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metrics/per_step.csv.gz",
+      "gzip_bytes": 368301,
+      "gzip_sha256": "0ee9f0ac9665be1dc8bb125a86641968d32bfe4b00d38c5a849ccf78abd72746"
     },
     {
       "path": "experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/sample_metrics.csv",
       "bytes": 3597344,
-      "reason": "size_limit"
+      "sha256": "877ad4c7ab3fd7ccd1180f38f8fac3165cd2fdfd4222f9835b19851dc8d8c025",
+      "rows": 18808,
+      "columns": 13,
+      "archive": "supplement/server-tables/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/sample_metrics.csv.gz",
+      "gzip_bytes": 1027278,
+      "gzip_sha256": "431f782a53bec122ee4978c2adbdafb33c882176a60436a299af4134fc5c52af"
     },
     {
       "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/dynamics/metrics/all_token_metrics.csv",
       "bytes": 2724749,
-      "reason": "size_limit"
+      "sha256": "fb2ef20b08e414cfb583bbfceb97d87763acdab9d5d545da319f54ae5e8947c8",
+      "rows": 8278,
+      "columns": 25,
+      "archive": "supplement/server-tables/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/dynamics/metrics/all_token_metrics.csv.gz",
+      "gzip_bytes": 630974,
+      "gzip_sha256": "3885615499e3d5a7af2f2a7ecfbcab2a785e2e7dcab044a78b97b1b6c31dbfad"
     },
     {
       "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/generation/head_analysis/metrics/rankings.csv",
       "bytes": 2929149,
-      "reason": "size_limit"
+      "sha256": "e11f7871310234e18acbb0534d10e9f62d2d95a9788236c1c745d5fdc37d2484",
+      "rows": 9216,
+      "columns": 22,
+      "archive": "supplement/server-tables/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/generation/head_analysis/metrics/rankings.csv.gz",
+      "gzip_bytes": 1125661,
+      "gzip_sha256": "eeeb276e78dd8d5e14f9c87f512dadba7e87c8f87b9deb419513e73ef876dbf3"
     },
     {
       "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/layer_metrics.csv",
       "bytes": 3206565,
-      "reason": "size_limit"
+      "sha256": "12f6a4cfb0cbf8e7c622a6a4d5b6afd0955954c9f29aaec2689a617305689ce2",
+      "rows": 10800,
+      "columns": 18,
+      "archive": "supplement/server-tables/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/layer_metrics.csv.gz",
+      "gzip_bytes": 1162397,
+      "gzip_sha256": "ecc944028be8201cc863871d1ff0ea2a7db48a2f672a481e785ea97d07578cea"
     },
     {
       "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/metrics.csv",
       "bytes": 3938197,
-      "reason": "size_limit"
+      "sha256": "01f655103e36dfec9c3bd55964cf448a9038cb0d83ea96462c25df10fe3a4ba0",
+      "rows": 10800,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/metrics.csv.gz",
+      "gzip_bytes": 876642,
+      "gzip_sha256": "752885a51bad58b3ec7807837df7d43a84b907f81363062c4d661422825a354a"
     }
   ]
 }

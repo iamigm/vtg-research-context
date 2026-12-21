@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "validated_runs": 18808,
+  "validated_pairs": 9404,
+  "checks": [
+    "all saved validation markers",
+    "exact input block swap and non-text input equality markers",
+    "canonical prediction SHA256 and sample identity",
+    "finite attention measurements"
+  ],
+  "npz_arrays_reloaded_in_this_aggregation": false
+}
