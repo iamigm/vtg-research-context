@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:">
+<title>VTG · 입력 순서와 시간 구간 예측</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#172d40;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+main{max-width:1000px;margin:auto;padding:40px 24px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.05em}h2{font-size:22px;letter-spacing:-.04em}h3{font-size:20px;line-height:1.4;word-break:normal}p{color:#465e70;margin-top:5px}small,.note{color:#52697c;font-size:13px}.eyebrow{font-size:12px;font-weight:750;color:#08716b;letter-spacing:.1em}
+section{background:white;border:1px solid #dfe6eb;border-radius:15px;padding:26px;margin-top:23px}hr{height:1px;border:0;background:#e2e9ed;margin:20px 0}.toolbar,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.toolbar{margin:20px 0}button,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;border:1px solid #cedae2;border-radius:8px;background:white;padding:8px 13px}button:hover,select:hover{border-color:#08716b}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #7ebbdc}button[aria-pressed=true],#choose{color:white;background:#163952;border-color:#163952}.options{display:flex;flex-wrap:wrap;gap:6px}#delta{font-weight:700;font-size:14px}#sample{margin-bottom:4px;font:12px/1.6 ui-monospace,monospace;color:#506777}
+#chart{margin:24px 0 12px}.lane{display:grid;grid-template-columns:110px 1fr 112px 80px;gap:10px;align-items:center;margin:14px 0;font-size:14px}.track{height:24px;position:relative;border-radius:5px;background:repeating-linear-gradient(to right,#d8e1e7 0 1px,transparent 1px 25%),#f0f4f6}.bar{display:block;height:100%;position:absolute;border-radius:4px;min-width:1px}.lane b,.lane>span:last-child{text-align:right}.axis{display:flex;justify-content:space-between;font-size:12px;color:#506777}.lane.header{color:#52697c;font-size:12px}.data{font-family:ui-monospace,monospace;font-size:13px;word-break:break-all}#video{display:block;max-width:100%;max-height:390px;margin:14px auto;background:#0b2234;border-radius:8px}#video[hidden],[hidden]{display:none!important}#jump{margin-top:10px}#msg{margin:6px 0 0}#fileTitle{font-size:13px}table{width:100%;border-collapse:separate;border-spacing:4px;text-align:center;margin:15px 0 6px}th,td{padding:10px 5px;border-radius:5px}th{font-size:13px;color:#30485e}th:first-child{text-align:left}td{font-weight:700;font-size:17px}td small{display:block;font-weight:400;font-size:12px;color:inherit}td[title]{cursor:help}details{margin:18px 0 0;font-size:13px;padding:8px}summary{font-weight:700;cursor:pointer}a{color:#146b76}li{margin:6px 0;word-break:break-all}ol{padding-left:24px}
+@media(max-width:680px){main{padding:22px 12px}section{padding:17px 13px}body{font-size:14px}h2{font-size:19px}h3{font-size:17px}button,select{padding:8px;font-size:13px}.lane{grid-template-columns:1fr 90px 74px;gap:5px;font-size:13px}.track,.axis{grid-row:2;grid-column:1/-1}.track{height:16px}.lane.header{margin-bottom:4px}.header+.lane{margin-top:5px}table{table-layout:fixed;border-spacing:2px}th,td{padding:7px 2px;word-break:normal}th{font-size:11px}td{font-size:13px}td small{font-size:10px;word-break:normal}th:first-child{width:27%}.toolbar{margin:14px 0}.options{gap:4px}}
+</style></head><body><main>
+<header><div class="eyebrow">VTG &nbsp; / &nbsp; QWEN3-VL-8B-INSTRUCT</div><h1>입력 순서와 시간 구간 예측</h1>
+<p>저장된 실험 결과로 만든 별도 오프라인 예제입니다. 원본 영상과 원시 행렬, 모델 가중치는 포함하지 않았습니다.</p></header>
+<section><h2>같은 질의, 두 가지 입력 순서</h2>
+<p>TimeLens-Bench 9,404쌍 중 순서에 따라 정답과의 겹침이 크게 달라진 여섯 사례입니다. 전체 성능은 <a href="../reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md">원본 보고서</a>를 참고하세요.</p>
+<div class="toolbar"><div class="options" id="datasets"><button>Charades</button><button>ActivityNet</button><button>QVHighlights</button></div><div class="options" id="changes"><button>질문 먼저 · 개선</button><button>질문 먼저 · 악화</button></div></div>
+<hr><div aria-live="polite"><div class="row"><span id="sample"></span><span id="delta"></span></div><h3 id="query" lang="en"></h3></div>
+<div id="chart"></div><p id="caution" class="note"></p><p class="note">IoU는 정답과 예측의 교집합 길이를 합집합 길이로 나눈 값입니다. 평가는 정수 초로 반올림한 구간을 사용했습니다.</p><hr>
+<div class="row"><div><div id="fileTitle">이 사례에 연결할 파일</div><strong class="data" id="fileName"></strong></div><button id="choose">내 영상 선택</button></div>
+<input type="file" id="file" accept="video/mp4,.mp4" hidden>
+<p id="msg" class="note" role="status"></p>
+<video controls id="video" playsinline hidden preload="metadata"></video>
+<div class="options" id="jump" hidden><button>정답 구간 재생</button><button>영상 먼저 재생</button><button>질문 먼저 재생</button></div></section>
+<section><span class="eyebrow">MTLA &nbsp; / &nbsp; PILOT 300</span><h2>은닉 상태 유사도와 Attention의 순위상관</h2>
+<p>위 입력 순서 실험과는 별도로 각 데이터셋에서 100건을 분석했습니다. 시간 구간별로 질의와 영상의 은닉 상태 코사인 유사도 순위가 Attention 순위와 얼마나 일치하는지 보여 줍니다.</p>
+<div id="scopes" class="options" style="margin-top:16px"><button>영상 전체</button><button>초반 10% 제외</button></div>
+<table><caption id="caption" class="note"></caption><thead><tr><th scope="col">데이터셋</th><th scope="col">레이어 8–21</th><th scope="col">모든 레이어</th><th scope="col">마지막 레이어</th></tr></thead><tbody id="grid"></tbody></table>
+<p class="note">셀은 표본별 Spearman ρ의 평균과 부트스트랩 95% 신뢰구간입니다. 1에 가까울수록 순위가 비슷하며, 성능이나 인과관계를 직접 측정한 값은 아닙니다. 레이어 번호는 0부터 시작합니다.</p>
+<p class="note">원본의 τ = 0.1 항목을 읽었습니다. ρ는 온도를 적용하기 전 코사인 점수의 순위로 계산하므로 온도에 따라 달라지지 않습니다. 초반 10% 제외 시 대표 시각이 영상 길이의 10% 미만인 구간을 뺐습니다.</p></section>
+<details><summary>자료 출처와 선택 기준</summary><p>원본 커밋 <code>e659d87cc5ec9551660605037ab2a0c2960b8b32</code> 기준입니다. 사례별 원문 행은 표에 표시한 표본 ID로 찾을 수 있습니다. 개선·악화 사례는 변화폭 상위 표에서, QVHighlights 악화 사례는 정규화한 이동량 상위 표에서 선정했습니다. 링크는 저장소 폴더 구조를 유지했을 때 열립니다.</p><ol><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_improvement.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_improvement.csv</a></li><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_degradation.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_gt_degradation.csv</a></li><li><a href="../evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_normalized_shift.csv">evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/largest_normalized_shift.csv</a></li><li><a href="../evidence/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/summary.json">evidence/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/summary.json</a></li><li><a href="../reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md">reports/experiments/zero-shot/results/baseline/input_order/overview/consistency/REPORT.md</a></li><li><a href="../code/experiments/attention/_lib/hidden_analysis.py">code/experiments/attention/_lib/hidden_analysis.py</a></li></ol></details>
+</main>
+<script>
+"use strict";
+const cases=[{"video":"29V7T.mp4","query":"A woman turned on the light","sample_key":"charades-timelens_01899","duration":32.96666666666667,"source":0,"delta":1.0,"spans":[[5,8],[12,15],[5,8]],"iou":[0.0,1.0]},{"video":"4RT06.mp4","query":"A person closes the refrigerator","sample_key":"charades-timelens_02956","duration":31.10547516037595,"source":1,"delta":-1.0,"spans":[[9,11],[9,11],[5,9]],"iou":[1.0,0.0]},{"video":"v_jExOw6W1I3E.mp4","query":"the camera stops at a man with a tall beer glass","sample_key":"activitynet-timelens_00023","duration":36.033,"source":0,"delta":1.0,"spans":[[5,24],[0,3],[5,24]],"iou":[0.0,1.0]},{"video":"v_rCSFBiXxbVs.mp4","query":"A man in black is sitting on a gray building","sample_key":"activitynet-timelens_00442","duration":56.067,"source":1,"delta":-1.0,"spans":[[11,16],[11,16],[25,43]],"iou":[1.0,0.0]},{"video":"5oucQKLn88A_60.0_210.0.mp4","query":"Chef makes dinner in a restaurant","sample_key":"qvhighlights-timelens_01013","duration":150.0,"source":0,"delta":0.9354838709677419,"spans":[[93,123],[133,149],[94,124]],"iou":[0.0,0.9354838709677419]},{"video":"uPPb8CxB6-o_60.0_210.0.mp4","query":"A man wearing a backward hat is visiting various landscapes and tasting different foods","sample_key":"qvhighlights-timelens_01090","duration":150.0,"source":2,"delta":-0.6483551673944686,"spans":[[0,150],[0,229],[1,2]],"iou":[0.6550218340611353,0.006666666666666667]}];
+const matrices=[[[[0.5782903291360918,0.5321362563261033,0.6207762739561726,100],[0.4781586150847507,0.43845722294957196,0.5172907716243798,100],[0.2561350500678992,0.20567934883453234,0.31414791104713186,100]],[[0.42944233609486504,0.38806612423208897,0.4694531197339734,100],[0.38740944676648853,0.3437309654020673,0.42825380842681005,100],[0.33929136099934487,0.2942292714287928,0.38311313915974565,100]],[[0.5578360127086505,0.5248794344975545,0.5896103904813565,100],[0.5038956331138423,0.4707701488713816,0.5367357963975032,100],[0.19750350066307998,0.16436468199173668,0.22934729373952553,100]],[[0.521856225979869,0.49829434631674896,0.5464954419419618,300],[0.4564878983216939,0.4331786547602436,0.4791288924727278,300],[0.26430997057677474,0.2389603610887634,0.29120905609347636,300]]],[[[0.501141608271547,0.44500015260913284,0.5547798330195512,100],[0.3896899993055464,0.3380704879526503,0.4385226321298791,100],[0.09812600539725286,0.03209205827840321,0.17126979125251582,100]],[[0.3862517150509687,0.33428621597501545,0.43314511916676274,100],[0.32040951326949857,0.265745931737995,0.3689135815384004,100],[0.2451604615013596,0.1982253455142974,0.29060929982568817,100]],[[0.5381613112905579,0.5035729763907846,0.5730007785689224,100],[0.46891566647727423,0.4310756547872709,0.5065044703183881,100],[0.10420566973091568,0.06555474185262154,0.14319988143360704,100]],[[0.4751848782043578,0.4474325932925771,0.5033603814437974,300],[0.3930050596841064,0.3644785435275779,0.4202923812270762,300],[0.14916404554317603,0.11816613714556778,0.18221367781811923,300]]]];
+const id=k=>document.getElementById(k),video=id('video'),file=id('file');
+let ds=0,order=0,scope=0,current,media='',stopAt=null;
+const labels=['정답','영상 → 질문','질문 → 영상'];
+function toggle(k,n){Array.from(id(k).children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))}
+function bind(k,callback){Array.from(id(k).children).forEach((b,i)=>b.onclick=()=>callback(i))}
+function clearMedia(){
+ stopAt=null;video.pause();video.hidden=true;id('jump').hidden=true;
+ if(media){video.removeAttribute('src');video.load();URL.revokeObjectURL(media);media=''}
+ file.value='';
+}
+function show(){
+ clearMedia();current=cases[ds*2+order];const c=current;
+ toggle('datasets',ds);toggle('changes',order);
+ id('sample').textContent=c.sample_key+' · '+c.duration.toFixed(2)+'초';
+ id('query').textContent=c.query;
+ id('delta').textContent='IoU 변화 '+(c.delta>0?'+':'')+c.delta.toFixed(3);
+ id('delta').style.color=c.delta>0?'#006b5c':'#aa421f';
+ const limit=Math.max(c.duration,...c.spans.map(s=>s[1]));
+ const over=limit>c.duration;
+ id('chart').innerHTML='<div class="lane header"><span>입력</span><div class="axis"><span>0초</span><span>'+ (limit/2).toFixed(1)+'초</span><span>'+limit.toFixed(1)+'초</span></div><b>구간 (초)</b><b>IoU</b></div>'+
+ c.spans.map(([start,end],i)=>'<div class="lane"><span>'+labels[i]+'</span><div class="track" aria-hidden="true"><span class="bar" style="background:'+['#1a4258','#7456bd','#008577'][i]+';left:'+(100*start/limit)+'%;width:'+(100*(end-start)/limit)+'%"></span>'+(over?'<span style="height:100%;position:absolute;border-left:2px dashed #bd4318;left:'+(c.duration/limit*100)+'%"></span>':'')+'</div><b>'+start+' – '+end+'</b><span>'+(i?c.iou[i-1].toFixed(3):'—')+'</span></div>').join('');
+ id('caution').textContent=over?'주황색 점선은 실제 영상 끝입니다. 예측 구간이 영상을 넘어가므로 시간축을 연장했습니다. 평가는 초과 부분을 포함하며 재생만 영상 끝에서 멈춥니다.':'';
+ id('fileName').textContent=c.video;
+ id('msg').textContent='파일명이 일치하는 영상만 브라우저에서 재생합니다. 파일은 전송하지 않습니다.';
+}
+function heat(){
+ toggle('scopes',scope);
+ id('caption').textContent=(scope?'초반 10% 제외':'영상 전체')+' · 평균 ρ와 95% 신뢰구간';
+ id('grid').innerHTML=matrices[scope].map((r,i)=>'<tr><th scope="row">'+['Charades-STA','ActivityNet-Captions','QVHighlights','전체'][i]+'<br><small>n = '+r[0][3]+'</small></th>'+r.map(([v,a,b,n])=>'<td title="n = '+n+'" style="background:rgba(16,149,136,'+(0.05+Math.abs(v)*0.5)+')">'+v.toFixed(3)+'<small>'+a.toFixed(3)+' ~ '+b.toFixed(3)+'</small></td>').join('')+'</tr>').join('');
+}
+bind('datasets',i=>{ds=i;show()});bind('changes',i=>{order=i;show()});bind('scopes',i=>{scope=i;heat()});
+id('choose').onclick=()=>file.click();
+file.onchange=()=>{
+ const f=file.files[0];if(!f)return;clearMedia();
+ if(f.name!==current.video){id('msg').textContent='파일명이 다릅니다. 위에 표시된 파일을 선택하세요.';return}
+ media=URL.createObjectURL(f);video.src=media;id('msg').textContent='영상 확인 중…';
+};
+video.onloadedmetadata=()=>{
+ if(!media||media!==video.currentSrc)return;
+ video.hidden=false;id('jump').hidden=false;
+ id('msg').textContent=Math.abs(video.duration-current.duration)>1?'저장된 영상 길이와 1초 이상 차이가 있습니다. 같은 영상인지 확인하세요.':'재생할 구간을 선택하세요.';
+};
+video.onerror=()=>{if(media){clearMedia();id('msg').textContent='동영상을 열 수 없습니다. 파일과 브라우저 코덱을 확인하세요.'}};
+bind('jump',i=>{
+ if(!media||!video.readyState)return;
+ const [start,end]=current.spans[i];
+ if(start>=video.duration){id('msg').textContent='이 영상 길이 안에 선택한 구간이 없습니다.';return}
+ stopAt=Math.min(video.duration,end);video.currentTime=start;
+ video.play().catch(e=>{if(e.name!=='AbortError')id('msg').textContent='재생 버튼을 직접 눌러 주세요.'});
+});
+video.ontimeupdate=()=>{if(stopAt!==null&&video.currentTime>=stopAt){video.pause();stopAt=null}};
+video.onended=()=>stopAt=null;
+show();heat();
+</script></body></html>

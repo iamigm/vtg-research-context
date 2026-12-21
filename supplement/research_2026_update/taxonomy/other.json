@@ -1,0 +1,1059 @@
+[
+  {
+    "id": "D035",
+    "title": "Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval",
+    "training_paradigm": "Supervised task training\nFrozen CLIP + SlowFast. Query reconstruction 사전 정렬 후 MR·evidential head 학습.",
+    "methodological_taxonomy": "Discriminative grounding; evidential regression; cross-modal alignment; query reconstruction",
+    "training_basis": "Implementation details: CLIP/SlowFast를 frozen backbone으로 명시. QR 정렬 학습 후 QR head를 고정하고 MR·불확실성 모듈 학습.",
+    "method_basis": "Implementation details: CLIP/SlowFast를 frozen backbone으로 명시. QR 정렬 학습 후 QR head를 고정하고 MR·불확실성 모듈 학습.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2512.00953"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "D036",
+    "title": "GranAlign: Granularity-Aware Alignment Framework for Zero-shot Video Moment Retrieval",
+    "training_paradigm": "Training-free inference\n기존 VLM·LLM 활용, 추가 task training 없음.",
+    "methodological_taxonomy": "Retrieval-based grounding; query rewriting; query-aware captioning; multi-granularity matching",
+    "training_basis": "초록과 방법에서 training-free GranAlign을 명시. 서로 다른 의미 해상도의 질의와 캡션을 매칭.",
+    "method_basis": "초록과 방법에서 training-free GranAlign을 명시. 서로 다른 의미 해상도의 질의와 캡션을 매칭.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2601.00584"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "D037",
+    "title": "Object-Centric Framework for Video Moment Retrieval",
+    "training_paradigm": "Supervised task training\n사전학습 특징 기반 object-tracklet·grounding 모델. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Object-centric grounding; scene graph; relational tracklet transformer",
+    "training_basis": "방법에서 사전학습 visual/text encoder와 객체별 feature sequence를 구축하고 relational tracklet transformer로 구간 예측. 학습 대상 backbone의 전체 동결 여부는 확인하지 못함.",
+    "method_basis": "방법에서 사전학습 visual/text encoder와 객체별 feature sequence를 구축하고 relational tracklet transformer로 구간 예측. 학습 대상 backbone의 전체 동결 여부는 확인하지 못함.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2512.18448"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D038",
+    "title": "See, Rank, and Filter: Important Word-Aware Clip Filtering via Scene Understanding for Moment Retrieval and Highlight Detection",
+    "training_paradigm": "Supervised task training\nMR·HD 및 중요 단어/clip alignment. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Discriminative grounding; word-aware clip filtering; scene understanding; joint MR/HD",
+    "training_basis": "방법·implementation에서 사전학습 video/text/audio feature와 중요한 질의 단어 기반 alignment·clip filtering 학습을 확인.",
+    "method_basis": "방법·implementation에서 사전학습 video/text/audio feature와 중요한 질의 단어 기반 alignment·clip filtering 학습을 확인.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2511.22906"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D044",
+    "title": "ACE-ing Video Corpus Moment Retrieval: An Automated Dataset Construction and Unified Retrieval-Localization Framework",
+    "training_paradigm": "Supervised task training\n생성 annotation 기반 segment retrieval 학습. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Corpus moment retrieval; segment-level retrieval; intra-video negative mining; automated data construction",
+    "training_basis": "공식 초록: ACE 자동 annotation 및 SegRe segment-based multi-objective training과 intra-video negative mining. Zero-shot은 평가 설정.",
+    "method_basis": "공식 초록: ACE 자동 annotation 및 SegRe segment-based multi-objective training과 intra-video negative mining. Zero-shot은 평가 설정.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D045",
+    "title": "Beyond Self-Contained Queries: A Benchmark and STREAM Framework for Composed Video Moment Retrieval",
+    "training_paradigm": "Supervised task training (초록 기반)\nComposed-query Transformer 학습. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Composed-query grounding; semantic representation editing; routing; boundary modulation",
+    "training_basis": "공식 초록: C-ActivityNet의 image+instruction triplets와 end-to-end STREAM, TDRE 및 RAGM 모듈.",
+    "method_basis": "공식 초록: C-ActivityNet의 image+instruction triplets와 end-to-end STREAM, TDRE 및 RAGM 모듈.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D046",
+    "title": "Dynamic Masked Mixture-of-Experts with Sparse-Constrained Reinforcement Learning for Video Temporal Grounding",
+    "training_paradigm": "Supervised task training + RL policy learning\nRL 대상은 dummy-token sampling 정책. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Mixture-of-experts grounding; token masking policy; sparse gating; cross-modal attention",
+    "training_basis": "공식 초록: FPO가 L1-constrained reinforcement learning으로 dummy-token sampling policy를 학습. LLM reasoning-trace RL이라는 근거는 없음.",
+    "method_basis": "공식 초록: FPO가 L1-constrained reinforcement learning으로 dummy-token sampling policy를 학습. LLM reasoning-trace RL이라는 근거는 없음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D047",
+    "title": "ELASTIC-V: Reconstructing Spatiotemporal Fidelity via Saliency Compression and Elastic Encoding",
+    "training_paradigm": "Unknown / 미확인\nMLLM 확장 구조는 확인되나 pretraining·SFT·RL 및 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Video-LLM grounding; saliency-aware token compression; temporal positional encoding",
+    "training_basis": "공식 초록은 SPWA와 ETAPE 구조·벤치마크만 설명하며 학습 단계나 업데이트 범위를 명시하지 않음.",
+    "method_basis": "공식 초록은 SPWA와 ETAPE 구조·벤치마크만 설명하며 학습 단계나 업데이트 범위를 명시하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "학습 objective, 단계, 초기화와 freeze 범위 확인 필요."
+  },
+  {
+    "id": "D048",
+    "title": "HuRe-NLQ: Exploring Human-centric Representation for Natural Language Query",
+    "training_paradigm": "Supervised task training (초록 기반)\nGaze·hand-object cue 및 soft-positive anchor 학습. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Egocentric grounding; human-centric representation; gaze/hand-object cues; soft anchor alignment",
+    "training_basis": "공식 초록에서 attention/action 관련 cue 학습 및 soft-positive anchor annotation을 명시. 기존 VLP 방법의 설명을 제안법의 pretraining으로 전용하지 않음.",
+    "method_basis": "공식 초록에서 attention/action 관련 cue 학습 및 soft-positive anchor annotation을 명시. 기존 VLP 방법의 설명을 제안법의 pretraining으로 전용하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D049",
+    "title": "ID-VTG: Image-Disambiguated Video Temporal Grounding",
+    "training_paradigm": "Supervised task training (초록 기반)\nInstance-disambiguation token 학습. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Image-conditioned grounding; fast-slow proposal/refinement; instance disambiguation",
+    "training_basis": "공식 초록에서 VGD-Agg의 fast proposal/slow frame matching 및 두 learnable token을 설명.",
+    "method_basis": "공식 초록에서 VGD-Agg의 fast proposal/slow frame matching 및 두 learnable token을 설명.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D050",
+    "title": "Learning with Temporal Coordinate Priors for Video Moment Retrieval",
+    "training_paradigm": "Supervised task training (초록 기반)\nProposal-map 모델 학습. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Proposal-map grounding; bidirectional Mamba; temporal-coordinate axial modeling",
+    "training_basis": "공식 초록: event-level aggregation으로 2D proposal map 초기화 후 좌표축별 proposal 관계 모델링.",
+    "method_basis": "공식 초록: event-level aggregation으로 2D proposal map 초기화 후 좌표축별 proposal 관계 모델링.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D051",
+    "title": "MASRA: MLLM-Assisted Semantic-Relational Consistent Alignment for Video Temporal Grounding",
+    "training_paradigm": "Supervised task training\nMLLM-generated textual priors로 grounding 모델 학습. MLLM은 학습 시 보조로만 사용.",
+    "methodological_taxonomy": "Discriminative grounding; semantic/relational alignment; MLLM-assisted supervision",
+    "training_basis": "Sec.4.2에서 GPT-5로 보조 캡션을 생성하고 텍스트 특징을 사전 계산해 학습에 사용. 제안 MLLM을 직접 SFT하는 논문으로 분류하지 않음.",
+    "method_basis": "Sec.4.2에서 GPT-5로 보조 캡션을 생성하고 텍스트 특징을 사전 계산해 학습에 사용. 제안 MLLM을 직접 SFT하는 논문으로 분류하지 않음.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2605.03398",
+      "https://arxiv.org/abs/2605.03398"
+    ],
+    "unresolved": "Grounding encoder의 freeze 범위 미확인."
+  },
+  {
+    "id": "D052",
+    "title": "Retrieving Any Relevant Moments: Benchmark and Models for Generalized Moment Retrieval",
+    "training_paradigm": "Mixed: supervised task training + Video-LLM RL\nGMR adapter 지도학습. Qwen3-VL은 LoRA GRPO, vision encoder·aligner 고정.",
+    "methodological_taxonomy": "Generalized multi-moment retrieval; null-query rejection; discriminative adapter; reward design",
+    "training_basis": "Sec.4/5 및 Appendix B.3: discriminative GMR adapter와 Qwen3-VL-4B-Instruct의 GRPO를 별도 baseline으로 제시. LoRA는 LLM all-linear, vision encoder/aligner frozen.",
+    "method_basis": "Sec.4/5 및 Appendix B.3: discriminative GMR adapter와 Qwen3-VL-4B-Instruct의 GRPO를 별도 baseline으로 제시. LoRA는 LLM all-linear, vision encoder/aligner frozen.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2605.02623",
+      "https://arxiv.org/abs/2605.02623"
+    ],
+    "unresolved": "별도 reasoning trace 보상은 확인되지 않음. Instruct 모델의 응답·구간·rejection reward RL."
+  },
+  {
+    "id": "D053",
+    "title": "Subspace Entropic Contrastive Decoding for Faithful Video Temporal Grounding",
+    "training_paradigm": "Training-free inference\n기존 Video-LLM의 decoding만 변경.",
+    "methodological_taxonomy": "Generative grounding; numerical-token contrastive decoding; entropy-based layer aggregation",
+    "training_basis": "공식 초록은 SECD를 training-free plug-and-play로 명시. 숫자 token subspace 내 contrastive decoding 및 layer-wise entropy weighting.",
+    "method_basis": "공식 초록은 SECD를 training-free plug-and-play로 명시. 숫자 token subspace 내 contrastive decoding 및 layer-wise entropy weighting.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "D054",
+    "title": "SurgScope: A Multi-Type Surgical Benchmark with Prior Knowledge for Long Video Moment Retrieval",
+    "training_paradigm": "Benchmark + Video-LLM SFT\nSurgScope fine-tuning 평가 포함. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Surgical grounding benchmark; prior-knowledge prompting; redundancy-aware frame sampling",
+    "training_basis": "공식 초록에서 surgeon prior prompting, RDS와 SurgScope fine-tuning 실험을 명시. Benchmark-only 또는 완전 training-free로 분류하지 않음.",
+    "method_basis": "공식 초록에서 surgeon prior prompting, RDS와 SurgScope fine-tuning 실험을 명시. Benchmark-only 또는 완전 training-free로 분류하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D055",
+    "title": "MUSEG: Reinforcing Video Temporal Understanding via Timestamp-Aware Multi-Segment Grounding",
+    "training_paradigm": "Video-LLM reasoning-trace RL\nGRPO와 단계별 timestamp·segment rewards. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Generative multi-segment grounding; temporally grounded reasoning; phased reward design",
+    "training_basis": "Sec.3/4: GRPO, reasoning process와 final answer 모두에 supervision. Timestamp reward로 추론 과정의 시간 근거를 학습하며 고정 CoT를 모방하는 SFT와 구분.",
+    "method_basis": "Sec.3/4: GRPO, reasoning process와 final answer 모두에 supervision. Timestamp reward로 추론 과정의 시간 근거를 학습하며 고정 CoT를 모방하는 SFT와 구분.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.acl-long.1644.pdf"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D056",
+    "title": "ViLL-E: Video LLM Embeddings for Retrieval",
+    "training_paradigm": "Video-LLM continued pretraining → task SFT\nGenerative+contrastive 3단계. LLM LoRA, projector·embedding head 학습.",
+    "methodological_taxonomy": "Video-LLM embedding retrieval; joint generative/contrastive learning; adaptive embedding generation",
+    "training_basis": "Sec.3 및 Appendix C: PaliGemma 초기화, video-caption pretraining→detailed-caption continual training→multitask fine-tuning. LoRA는 LLM linear layers에 적용하며 projection/embedding head 학습. 전체 모델 from-scratch 아님.",
+    "method_basis": "Sec.3 및 Appendix C: PaliGemma 초기화, video-caption pretraining→detailed-caption continual training→multitask fine-tuning. LoRA는 LLM linear layers에 적용하며 projection/embedding head 학습. 전체 모델 from-scratch 아님.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.acl-long.2003.pdf"
+    ],
+    "unresolved": "Vision encoder의 각 단계별 freeze 범위는 미확인."
+  },
+  {
+    "id": "D057",
+    "title": "Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia",
+    "training_paradigm": "Benchmark / evaluation (N/A)\n제안 학습 모델보다 문화 이해·grounding 진단이 기여.",
+    "methodological_taxonomy": "Cultural grounding benchmark; multi-stage evaluation; modality/failure analysis",
+    "training_basis": "공식 초록은 concept naming, moment recognition, timestamp grounding을 분리 평가. 고유 학습법을 제안하지 않음.",
+    "method_basis": "공식 초록은 concept naming, moment recognition, timestamp grounding을 분리 평가. 고유 학습법을 제안하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.1913/",
+      "https://aclanthology.org/2026.emnlp-main.1913.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "D058",
+    "title": "Natural-Language Temporal Grounding in Hour-Long Videos is a Search Problem: A Benchmark and Empirical Decomposition",
+    "training_paradigm": "Benchmark / evaluation + training-free pipeline\nRetrieve-then-ground baseline 비교.",
+    "methodological_taxonomy": "Hour-long grounding benchmark; search/recognition decomposition; retrieve-then-ground",
+    "training_basis": "공식 초록 및 기존 공식 논문 비교 내용: ExtremeWhenBench, frame retrieval, retrieve-then-ground hybrid가 핵심. 새 foundation model 학습 주장 없음.",
+    "method_basis": "공식 초록 및 기존 공식 논문 비교 내용: ExtremeWhenBench, frame retrieval, retrieve-then-ground hybrid가 핵심. 새 foundation model 학습 주장 없음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.2112/",
+      "https://aclanthology.org/2026.emnlp-main.2112.pdf"
+    ],
+    "unresolved": "평가에 사용한 각 backbone의 원래 사전학습은 이 논문의 제안 학습법에 포함하지 않음."
+  },
+  {
+    "id": "D059",
+    "title": "Task-Oriented Moment Localization for Long Video Understanding with Near-Second Coverage",
+    "training_paradigm": "Video-LLM reasoning-trace SFT\nToMo-Pile rationale+interval supervision. RL 단계 근거 없음, 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Task-oriented grounding; rationale supervision; streaming KV cache; coarse-to-fine localization",
+    "training_basis": "Sec.3.2는 80K rationale 포함 ToMo-Pile과 100K grounding data 모두를 SFT에 사용한다고 명시. DualKV Prefill 및 progressive localization.",
+    "method_basis": "Sec.3.2는 80K rationale 포함 ToMo-Pile과 100K grounding data 모두를 SFT에 사용한다고 명시. DualKV Prefill 및 progressive localization.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.2144.pdf"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D060",
+    "title": "A Multi-Granularity Game-Theoretic Approach to Weakly Supervised Temporal Article Grounding",
+    "training_paradigm": "Weakly supervised task training\nVideo–article pair supervision, 구간 정답 없이 학습. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Hierarchical alignment; game-theoretic feature cooperation; Shapley interactions",
+    "training_basis": "공식 초록에서 video-text pairwise annotation만 학습에 사용하는 WSAG 명시. 단어·문장·문단 및 clip의 협력관계 학습.",
+    "method_basis": "공식 초록에서 video-text pairwise annotation만 학습에 사용하는 WSAG 명시. 단어·문장·문단 및 clip의 협력관계 학습.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://doi.org/10.1145/3805712.3809835"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D061",
+    "title": "From Interference to Stability: Adversarial Reliability Correction for Video Moment Retrieval with Relevance Feedback",
+    "training_paradigm": "Supervised task training (초록 기반)\nAdversarial reliability·relevance prediction. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Discriminative grounding; negative-query rejection; adversarial reliability calibration",
+    "training_basis": "공식 초록의 ARROW, gradient-induced semantic adversary와 adversarial reliability predictor. Adversarial optimization을 RL로 분류하지 않음.",
+    "method_basis": "공식 초록의 ARROW, gradient-induced semantic adversary와 adversarial reliability predictor. Adversarial optimization을 RL로 분류하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://doi.org/10.1145/3805712.3809564"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D062",
+    "title": "Generation-Augmented Video Corpus Moment Retrieval",
+    "training_paradigm": "Supervised task training\nQuery reconstruction 보조목표 및 boundary/category supervision. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Corpus moment retrieval; bidirectional Mamba; auxiliary generation; boundary-aware localization",
+    "training_basis": "공식 초록: training-only decoder가 query reconstruction을 semantic regularizer로 사용. 생성 decoder가 있다는 이유만으로 Video-LLM SFT로 분류하지 않음.",
+    "method_basis": "공식 초록: training-only decoder가 query reconstruction을 semantic regularizer로 사용. 생성 decoder가 있다는 이유만으로 Video-LLM SFT로 분류하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://doi.org/10.1145/3805712.3809742"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D063",
+    "title": "MomentMix Augmentation with Length-Aware DETR for Temporally Robust Moment Retrieval",
+    "training_paradigm": "Supervised task training\nFeature 기반 DETR와 길이 조건 matching. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "DETR span prediction; foreground/background augmentation; duration-aware matching",
+    "training_basis": "공식 초록 및 방법: MomentMix foreground/background feature augmentation, length-aware decoder와 bipartite matching.",
+    "method_basis": "공식 초록 및 방법: MomentMix foreground/background feature augmentation, length-aware decoder와 bipartite matching.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Park_MomentMix_Augmentation_with_Length-Aware_DETR_for_Temporally_Robust_Moment_Retrieval_WACV_2026_paper.pdf"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "D064",
+    "title": "Saliency-Guided DETR for Moment Retrieval and Highlight Detection",
+    "training_paradigm": "Task pretraining → supervised fine-tuning\nInternVideo2 특징 기반 SG-DETR 사전학습 후 task 적응. 전체 Video-LLM from-scratch 아님.",
+    "methodological_taxonomy": "Hybrid DETR/anchor detection; saliency-guided cross-attention; synthetic pretraining data",
+    "training_basis": "Sec.3.1/4.2/4.4: InternVideo2 feature extraction, InterVid-MR 사전학습, QVHighlights 등 task fine-tuning. Pretraining은 grounding network에 관한 것.",
+    "method_basis": "Sec.3.1/4.2/4.4: InternVideo2 feature extraction, InterVid-MR 사전학습, QVHighlights 등 task fine-tuning. Pretraining은 grounding network에 관한 것.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Gordeev_Saliency-Guided_DETR_for_Moment_Retrieval_and_Highlight_Detection_WACV_2026_paper.pdf"
+    ],
+    "unresolved": "Feature encoder의 업데이트 여부를 명시적으로 확인하지 못함."
+  },
+  {
+    "id": "D065",
+    "title": "Test-Time Adaptation for Video Highlight Detection Using Meta-Auxiliary Learning and Cross-Modality Hallucinations",
+    "training_paradigm": "Supervised + meta-learning → test-time adaptation\nTest video에서 cross-modal auxiliary loss로 모델 업데이트.",
+    "methodological_taxonomy": "Highlight detection; meta-auxiliary learning; cross-modal reconstruction; test-time adaptation",
+    "training_basis": "방법: primary HD와 cross-modal hallucination을 joint 학습하고 meta-auxiliary training 후 test video에 auxiliary adaptation. 추론만 바꾸는 training-free와 구분.",
+    "method_basis": "방법: primary HD와 cross-modal hallucination을 joint 학습하고 meta-auxiliary training 후 test video에 auxiliary adaptation. 추론만 바꾸는 training-free와 구분.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Islam_Test-Time_Adaptation_for_Video_Highlight_Detection_Using_Meta-Auxiliary_Learning_and_WACV_2026_paper.pdf"
+    ],
+    "unresolved": "특징 추출기와 적응 모듈의 세부 freeze 범위 미확인."
+  },
+  {
+    "id": "D066",
+    "title": "TimeRefine: Temporal Grounding with Time Refining Video LLM",
+    "training_paradigm": "Video-LLM SFT (LoRA)\nVTimeLLM alignment checkpoint 후 stage 2/3 학습. Refinement-token CE + segment L1.",
+    "methodological_taxonomy": "Generative grounding; iterative timestamp-offset refinement; auxiliary regression head",
+    "training_basis": "Sec.3.4: VTimeLLM stage-1 checkpoint에서 초기화하고 stage2/3 data로 LoRA(rank64) 학습. VTG-LLM 적용 변형도 포함.",
+    "method_basis": "Sec.3.4: VTimeLLM stage-1 checkpoint에서 초기화하고 stage2/3 data로 LoRA(rank64) 학습. VTG-LLM 적용 변형도 포함.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Wang_TimeRefine_Temporal_Grounding_with_Time_Refining_Video_LLM_WACV_2026_paper.pdf"
+    ],
+    "unresolved": "모든 variant에 동일한 freeze 범위를 일반화하지 않음."
+  },
+  {
+    "id": "D067",
+    "title": "Audio-Visual Feature Fusion for Calibrating Relevance Scores of Video Moment Retrieval",
+    "training_paradigm": "Unknown / 미확인\n점수 보정 모델의 supervision·업데이트 범위 확인 필요.",
+    "methodological_taxonomy": "Moment reranking/calibration; audio-visual fusion (제목·기존 초록 요약 기반)",
+    "training_basis": "공식 프로그램·기존 조사 요약에서 LARS 점수 보정 확인. 학습 규칙을 판별할 원문 근거 부족.",
+    "method_basis": "공식 프로그램·기존 조사 요약에서 LARS 점수 보정 확인. 학습 규칙을 판별할 원문 근거 부족.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=17415",
+      "https://doi.org/10.1109/ICASSP55912.2026.11464564"
+    ],
+    "unresolved": "학습 objective, freeze 범위 미확인."
+  },
+  {
+    "id": "D068",
+    "title": "Balancing Accuracy and Diversity: Evolving Anchor Matching for Video Temporal Grounding",
+    "training_paradigm": "Unknown / 미확인\nAnchor matching의 학습 설정 확인 필요.",
+    "methodological_taxonomy": "Anchor-based grounding; diversity-aware matching (제목·기존 초록 요약 기반)",
+    "training_basis": "공식 프로그램·기존 조사 요약은 evolving anchor matching을 설명하나 구체적 학습 규칙 근거 부족.",
+    "method_basis": "공식 프로그램·기존 조사 요약은 evolving anchor matching을 설명하나 구체적 학습 규칙 근거 부족.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=16795",
+      "https://doi.org/10.1109/ICASSP55912.2026.11461820"
+    ],
+    "unresolved": "학습 objective, freeze 범위 미확인."
+  },
+  {
+    "id": "D069",
+    "title": "Bidirectional Semantic Enhancement Network for Video Moment Retrieval",
+    "training_paradigm": "Unknown / 미확인\n공식 제목만으로 supervision·업데이트 범위 판정 불가.",
+    "methodological_taxonomy": "Cross-modal semantic enhancement (제목 기반·잠정)",
+    "training_basis": "공식 ICASSP 프로그램 제목 확인. 공개 원문의 학습·방법 상세를 확보하지 못함.",
+    "method_basis": "공식 ICASSP 프로그램 제목 확인. 공개 원문의 학습·방법 상세를 확보하지 못함.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=5970"
+    ],
+    "unresolved": "학습·방법 본문 확인 필요."
+  },
+  {
+    "id": "D070",
+    "title": "D2-DETR: Dual-Sourced Augmentation with Duration-Aware Differential Decoder for Video Temporal Grounding",
+    "training_paradigm": "Unknown / 미확인\n공식 제목만으로 supervision·업데이트 범위 판정 불가.",
+    "methodological_taxonomy": "DETR span prediction; dual-source augmentation; duration-aware decoder (제목 기반·잠정)",
+    "training_basis": "공식 ICASSP 프로그램 제목에서 기술한 구조 범위만 분류.",
+    "method_basis": "공식 ICASSP 프로그램 제목에서 기술한 구조 범위만 분류.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=12753"
+    ],
+    "unresolved": "학습·방법 본문 확인 필요."
+  },
+  {
+    "id": "D071",
+    "title": "HLF: A Hierarchical Localization Framework for Joint Moment Retrieval and Highlight Detection",
+    "training_paradigm": "Unknown / 미확인\n공식 제목만으로 supervision·업데이트 범위 판정 불가.",
+    "methodological_taxonomy": "Hierarchical localization; joint MR/HD (제목 기반·잠정)",
+    "training_basis": "공식 ICASSP 프로그램 제목만 확인 가능한 항목.",
+    "method_basis": "공식 ICASSP 프로그램 제목만 확인 가능한 항목.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=11925"
+    ],
+    "unresolved": "학습·방법 본문 확인 필요."
+  },
+  {
+    "id": "D072",
+    "title": "Sounding Highlights: Dual-Pathway Audio Encoders for Audio-Visual Video Highlight Detection",
+    "training_paradigm": "Supervised task training\nPretrained visual/audio semantic features + 학습 가능한 audio-dynamics encoder.",
+    "methodological_taxonomy": "Audio-visual highlight detection; dual-pathway audio encoding; spectro-temporal dynamics",
+    "training_basis": "Sec.3.1.3: pretrained visual features/PANN semantic embeddings와 log-Mel 입력 dynamics encoder를 결합하여 highlight 모델 학습.",
+    "method_basis": "Sec.3.1.3: pretrained visual features/PANN semantic embeddings와 log-Mel 입력 dynamics encoder를 결합하여 highlight 모델 학습.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2602.03891",
+      "https://arxiv.org/abs/2602.03891"
+    ],
+    "unresolved": "사전학습 audio semantic encoder의 동결 여부 미확인."
+  },
+  {
+    "id": "D073",
+    "title": "Surgical Video Temporal Grounding",
+    "training_paradigm": "Video-LLM LoRA SFT → memory-head training → joint SFT\nVision encoder·projector 고정.",
+    "methodological_taxonomy": "Surgical grounding; hierarchical multi-segment generation; procedural read/write memory",
+    "training_basis": "Sec.2/3: 먼저 LoRA grounding, 전체 VLM 고정 후 5개 memory head, 마지막 LoRA+memory head 공동 학습. Vision encoder와 projector frozen 명시.",
+    "method_basis": "Sec.2/3: 먼저 LoRA grounding, 전체 VLM 고정 후 5개 memory head, 마지막 LoRA+memory head 공동 학습. Vision encoder와 projector frozen 명시.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://papers.miccai.org/miccai-2026/paper/4572_paper.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R060",
+    "title": "CueBench: Advancing Unified Understanding of Context-Aware Video Anomalies in Real-World",
+    "training_paradigm": "Benchmark + Video-LLM SFT → RL\nCUE-R1: 1 epoch SFT 후 1 epoch RFT. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Context-aware anomaly benchmark; unified generative grounding; task-aligned rewards",
+    "training_basis": "초록·implementation 및 Appendix Algorithm2에서 CUE-R1의 SFT 후 task-aligned verifiable reward RL을 확인. Benchmark-only 아님.",
+    "method_basis": "초록·implementation 및 Appendix Algorithm2에서 CUE-R1의 SFT 후 task-aligned verifiable reward RL을 확인. Benchmark-only 아님.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2511.00613"
+    ],
+    "unresolved": "학회 이전 arXiv 원문 기준. Freeze/LoRA 범위 미확인."
+  },
+  {
+    "id": "R061",
+    "title": "EAGLE: Episodic Appearance- and Geometry-aware Memory for Unified 2D-3D Visual Query Localization in Egocentric Vision",
+    "training_paradigm": "Supervised + meta-learning adaptation\nEgoTracks에서 ViT 적응 후 고정, segmentation/tracking branch 단계별 학습.",
+    "methodological_taxonomy": "Visual-query localization; episodic appearance/geometry memory; segmentation/tracking; 2D-to-3D lifting",
+    "training_basis": "Implementation: pretrained ViT를 EgoTracks에서 fine-tune 후 freeze. Tracking branch 고정 후 segmentation branch를 업데이트하는 단계를 명시.",
+    "method_basis": "Implementation: pretrained ViT를 EgoTracks에서 fine-tune 후 freeze. Tracking branch 고정 후 segmentation branch를 업데이트하는 단계를 명시.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2511.08007"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R062",
+    "title": "Explicit Temporal-Semantic Modeling for Dense Video Captioning via Context-Aware Cross-Modal Interaction",
+    "training_paradigm": "Supervised task training\nPretrained CLIP 특징 기반 localization+captioning. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Dense captioning; retrieval-augmented text features; event clustering; cross-modal attention",
+    "training_basis": "방법/실험: CLIP frame feature, event-context clustering, sentence-bank retrieval과 caption/localization 예측 학습.",
+    "method_basis": "방법/실험: CLIP frame feature, event-context clustering, sentence-bank retrieval과 caption/localization 예측 학습.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2511.10134"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "R063",
+    "title": "NeuS-QA: Grounding Long-Form Video Understanding in Temporal Logic and Neuro-Symbolic Reasoning",
+    "training_paradigm": "Training-free inference\nTemporal-logic reasoning 및 model checking, 모델 fine-tuning 없음.",
+    "methodological_taxonomy": "Neuro-symbolic reasoning; temporal logic; video automaton; logic-verified segment retrieval",
+    "training_basis": "저자 arXiv 초록과 방법에서 training-free plug-and-play pipeline, VLM modification/fine-tuning 없음 명시.",
+    "method_basis": "저자 arXiv 초록과 방법에서 training-free plug-and-play pipeline, VLM modification/fine-tuning 없음 명시.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2509.18041"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R064",
+    "title": "Seeing Is Believing: Grounding Long-Video Understanding in Spatio-Temporal Visual Evidence",
+    "training_paradigm": "Distillation + RL policy learning\nTeacher의 token ranking을 student에 증류, token-budget 정책은 policy gradient.",
+    "methodological_taxonomy": "Token selection/compression; teacher-student ranking; adaptive budget; visual-evidence benchmark",
+    "training_basis": "AAAI 공식 PDF 검색 발췌의 Methodology/Training with Policy Gradient: student ranking imitation과 Spearman correlation/budget penalty reward. 전체 LLM reasoning-trace RL로 분류하지 않음.",
+    "method_basis": "AAAI 공식 PDF 검색 발췌의 Methodology/Training with Policy Gradient: student ranking imitation과 Spearman correlation/budget penalty reward. 전체 LLM reasoning-trace RL로 분류하지 않음.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://ojs.aaai.org/index.php/AAAI/article/download/38031/41993"
+    ],
+    "unresolved": "공식 PDF의 검색 발췌를 확인했으나 전체 파일 접근 제한. 세부 freeze 범위 미확인."
+  },
+  {
+    "id": "R065",
+    "title": "SpaceVLLM: Endowing Multimodal Large Language Model with Spatio-Temporal Video Grounding Capability",
+    "training_paradigm": "Video-LLM SFT\nMultitask instruction tuning + temporal CE/spatial box loss. Freeze·LoRA 범위 미확인.",
+    "methodological_taxonomy": "Spatio-temporal grounding; interleaved queries; spatial decoder; multitask Video-LLM",
+    "training_basis": "저자 arXiv Sec.3.1.4/3.2.2: pretrained LLaVA-Video 기반 multitask instruction tuning, timestamp CE와 box L1/GIoU.",
+    "method_basis": "저자 arXiv Sec.3.1.4/3.2.2: pretrained LLaVA-Video 기반 multitask instruction tuning, timestamp CE와 box L1/GIoU.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2503.13983"
+    ],
+    "unresolved": "확장 arXiv의 Uni-STG 버전 기준. 학회판의 데이터·stage 세부차이는 일반화하지 않음."
+  },
+  {
+    "id": "R066",
+    "title": "StreamKV: Streaming Video Question-Answering with Segment-based KV Cache Retrieval and Compression",
+    "training_paradigm": "Training-free inference\nVideo-LLM 가중치 학습 없이 KV cache 처리.",
+    "methodological_taxonomy": "Streaming inference; semantic segmentation; KV-cache retrieval/compression",
+    "training_basis": "저자 초록·방법에서 training-free StreamKV 명시. semantic segment, summary vector 및 layer-adaptive compression.",
+    "method_basis": "저자 초록·방법에서 training-free StreamKV 명시. semantic segment, summary vector 및 layer-adaptive compression.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2511.07278"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R067",
+    "title": "TubeRMC: Tube-conditioned Reconstruction with Mutual Constraints for Weakly-supervised Spatio-Temporal Video Grounding",
+    "training_paradigm": "Weakly supervised task training\nGrounding annotation 대신 tube-conditioned reconstruction. Backbone 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Spatio-temporal grounding; candidate tubes; reconstruction; mutual constraints",
+    "training_basis": "방법: pretrained MDETR로 후보 생성 후 temporal/spatial/spatio-temporal reconstruction과 mutual constraints로 weakly supervised 학습.",
+    "method_basis": "방법: pretrained MDETR로 후보 생성 후 temporal/spatial/spatio-temporal reconstruction과 mutual constraints로 weakly supervised 학습.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2511.10241"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "R068",
+    "title": "VAGU & GtS: LLM-Based Benchmark and Framework for Joint Video Anomaly Grounding and Understanding",
+    "training_paradigm": "Benchmark + training-free inference\nGlance then Scrutinize, 추가 task 학습 없음.",
+    "methodological_taxonomy": "Anomaly grounding; coarse-to-fine visual search; semantic understanding; joint evaluation",
+    "training_basis": "공식 초록/저자 원문: VAGU benchmark와 GtS를 training-free framework로 명시.",
+    "method_basis": "공식 초록/저자 원문: VAGU benchmark와 GtS를 training-free framework로 명시.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2507.21507"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R077",
+    "title": "Bridging Time and Space: Decoupled Spatio-Temporal Alignment for Video Grounding",
+    "training_paradigm": "Video-LLM supervised multitask training\nTemporal MLLM와 spatial decoder 정렬. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Spatio-temporal grounding; decoupled temporal/spatial heads; semantic bridging; frame sampling",
+    "training_basis": "공식 초록: Bridge-STG는 unified multitask training과 explicit temporal alignment를 사용. Distills라는 표현만으로 별도 teacher-student training을 단정하지 않음.",
+    "method_basis": "공식 초록: Bridge-STG는 unified multitask training과 explicit temporal alignment를 사용. Distills라는 표현만으로 별도 teacher-student training을 단정하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "R078",
+    "title": "Detector-Empowered Video Large Language Model for Efficient Spatio-Temporal Grounding",
+    "training_paradigm": "Unknown / 미확인\nVideo-LLM·detector 결합과 consistency regularization은 확인. 학습 단계 미확인.",
+    "methodological_taxonomy": "Detector-assisted Video-LLM grounding; reference-semantic token; temporal consistency",
+    "training_basis": "공식 초록은 DEViL의 detector-compatible token 및 temporal regularization을 명시하지만 구체 SFT/adapter/freeze 구성을 명시하지 않음.",
+    "method_basis": "공식 초록은 DEViL의 detector-compatible token 및 temporal regularization을 명시하지만 구체 SFT/adapter/freeze 구성을 명시하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "학습 objective·stage·freeze 범위 원문 확인 필요."
+  },
+  {
+    "id": "R079",
+    "title": "Open-Ended Video Game Glitch Detection with Agentic Reasoning and Temporal Grounding",
+    "training_paradigm": "Unknown / 미확인\nAgentic pipeline은 확인, 추가 학습 유무는 초록에 명시되지 않음.",
+    "methodological_taxonomy": "Agentic grounding; contextual memory; debate/reflection; event-level temporal aggregation",
+    "training_basis": "공식 초록의 GliDe memory, debate reflector, event grounding을 분류. Agent라는 이유만으로 training-free로 단정하지 않음.",
+    "method_basis": "공식 초록의 GliDe memory, debate reflector, event grounding을 분류. Agent라는 이유만으로 training-free로 단정하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "추가 학습 유무 확인 필요."
+  },
+  {
+    "id": "R080",
+    "title": "R4DSG: Relative 4D Scene Graph Memory for Object-Centric Question Answering in Long Egocentric Video",
+    "training_paradigm": "Unknown / 미확인\n기존 vision 모듈을 이용한 memory pipeline. 추가 학습 유무 미확인.",
+    "methodological_taxonomy": "Object-centric memory; relative 4D scene graph; identity tracking; retrieval-augmented QA",
+    "training_basis": "공식 초록은 promptable segmentation/propagation/3D lifting 기반 memory 구축을 설명. 학습 설정은 별도 명시하지 않음.",
+    "method_basis": "공식 초록은 promptable segmentation/propagation/3D lifting 기반 memory 구축을 설명. 학습 설정은 별도 명시하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "학습 objective·stage 확인 필요."
+  },
+  {
+    "id": "R081",
+    "title": "SPOD: Recovering Suppressed Temporal Evidence in Video-LLMs via Single-Pass Orthogonal Decomposition",
+    "training_paradigm": "Training-free inference\n한 번의 forward pass에서 hidden state 조작.",
+    "methodological_taxonomy": "Inference-time representation editing; orthogonal decomposition; temporal evidence recovery",
+    "training_basis": "공식 초록이 SPOD를 training-free single-pass framework로 명시. FDA/TDS subspaces로 hidden-state components 재가중.",
+    "method_basis": "공식 초록이 SPOD를 training-free single-pass framework로 명시. FDA/TDS subspaces로 hidden-state components 재가중.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R082",
+    "title": "ZoomV: Temporal Zoom-in for Efficient Long Video Understanding",
+    "training_paradigm": "Unknown / 미확인\nQuery-aware temporal zoom-in. 추가 학습 유무 미확인.",
+    "methodological_taxonomy": "Coarse-to-fine search; self-reflection; event selection; temporal compression",
+    "training_basis": "공식 초록의 3-stage inference는 확인. 학습 안 한다는 명시는 없어 training-free로 확정하지 않음.",
+    "method_basis": "공식 초록의 3-stage inference는 확인. 학습 안 한다는 명시는 없어 training-free로 확정하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "학습 유무와 backbone 업데이트 범위 확인 필요."
+  },
+  {
+    "id": "R083",
+    "title": "LongVideoAgent: Multi-Agent Reasoning with Long Videos",
+    "training_paradigm": "Agentic reasoning-trace RL\nMaster LLM을 GRPO로 학습, grounding·vision agent 고정.",
+    "methodological_taxonomy": "Multi-agent reasoning; tool-use planning; temporal grounding; observation retrieval",
+    "training_basis": "Sec.3.2 및 Algorithm1: master의 thinking/action rollout을 GRPO로 최적화, 다른 두 agent frozen.",
+    "method_basis": "Sec.3.2 및 Algorithm1: master의 thinking/action rollout을 GRPO로 최적화, 다른 두 agent frozen.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.acl-long.1876.pdf"
+    ],
+    "unresolved": "Master LLM의 full-parameter/LoRA 여부 미확인."
+  },
+  {
+    "id": "R084",
+    "title": "VALU: A Benchmark for Video Anomaly Temporal Localization and Understanding at Multiple Semantic Levels",
+    "training_paradigm": "Benchmark / evaluation (N/A)\nAnomaly grounding·localization 진단.",
+    "methodological_taxonomy": "Anomaly benchmark; semantic-level temporal annotation; grounded evaluation",
+    "training_basis": "공식 초록에서 VALU dataset과 3개 평가 task가 기여. 고유 학습 모델 없음.",
+    "method_basis": "공식 초록에서 VALU dataset과 3개 평가 task가 기여. 고유 학습 모델 없음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.acl-long.56/",
+      "https://aclanthology.org/2026.acl-long.56.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R085",
+    "title": "Intrinsic Temporal Adaptation of CLIP for Partially Relevant Video Retrieval",
+    "training_paradigm": "Weakly supervised PEFT\nCLIP backbone 고정, attention QKV LoRA + temporal position/head 학습.",
+    "methodological_taxonomy": "Partially relevant retrieval; backbone-internal temporal adaptation; affinity-weighted gradient",
+    "training_basis": "Sec.3 parameter-efficient adaptation: CLIP weights/norm frozen, QKV LoRA와 temporal positional embedding·retrieval head만 학습. Video-level pair 기반 weak supervision.",
+    "method_basis": "Sec.3 parameter-efficient adaptation: CLIP weights/norm frozen, QKV LoRA와 temporal positional embedding·retrieval head만 학습. Video-level pair 기반 weak supervision.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.1511.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R086",
+    "title": "Long-to-Short Video Evidence Reasoning for Grounded Question Answering",
+    "training_paradigm": "Video-LLM RL\nEvidence-duration curriculum과 grounded-QA rewards. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Grounded video QA; long-to-short curriculum; evidence reward; timestamp rendering",
+    "training_basis": "방법 및 implementation: Time-R1-7B/Qwen3-VL-4B에 long-to-short RL, IoP 기반 evidence reward와 adaptive timestamps 적용.",
+    "method_basis": "방법 및 implementation: Time-R1-7B/Qwen3-VL-4B에 long-to-short RL, IoP 기반 evidence reward와 adaptive timestamps 적용.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.253.pdf"
+    ],
+    "unresolved": "Reasoning trace 전용 reward 여부와 freeze 범위는 미확인."
+  },
+  {
+    "id": "R087",
+    "title": "TempCore: Are Video QA Benchmarks Temporally Grounded?",
+    "training_paradigm": "Benchmark / evaluation (N/A)\nFrame selection sensitivity 진단.",
+    "methodological_taxonomy": "Temporal-sensitivity benchmark; frame selection counterfactual; language-bias analysis",
+    "training_basis": "공식 초록: FSS와 LIS로 temporally sensitive subset을 구성·평가. 고유 학습법 없음.",
+    "method_basis": "공식 초록: FSS와 LIS로 temporally sensitive subset을 구성·평가. 고유 학습법 없음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.125/",
+      "https://aclanthology.org/2026.emnlp-main.125.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R088",
+    "title": "TRACE: Temporal Retrieval with Anchored and Convergent Evidence for Long-Horizon Video Understanding",
+    "training_paradigm": "Benchmark + training-free inference\nEvidence bundle이 수렴할 때까지 반복 검색.",
+    "methodological_taxonomy": "Agentic visual search; evidence accumulation; convergence stopping; coverage audit",
+    "training_basis": "공식 초록은 TRACE를 training-free agent로 명시하며 VES-Bench evidence coverage를 평가.",
+    "method_basis": "공식 초록은 TRACE를 training-free agent로 명시하며 VES-Bench evidence coverage를 평가.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.emnlp-main.2626/",
+      "https://aclanthology.org/2026.emnlp-main.2626.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R089",
+    "title": "Agentic Spatio-Temporal Grounding via Collaborative Reasoning",
+    "training_paradigm": "Training-free / zero-shot agentic inference\n기존 MLLM spatial·temporal agents 협업.",
+    "methodological_taxonomy": "Spatio-temporal grounding; collaborative agents; propose/verify loop; visual memory",
+    "training_basis": "저자 원문: SRA/TRA가 open-world zero-shot setting에서 tube extraction/verification/localization을 수행. Dataset-level train-and-fit 방법과 구분.",
+    "method_basis": "저자 원문: SRA/TRA가 open-world zero-shot setting에서 tube extraction/verification/localization을 수행. Dataset-level train-and-fit 방법과 구분.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2602.13313",
+      "https://arxiv.org/abs/2602.13313"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R090",
+    "title": "Think with Grounding: Curriculum Reinforced Reasoning with Video Grounding for Long Video Understanding",
+    "training_paradigm": "Video-LLM reasoning/action RL\nTwG-GRPO 2단계 curriculum. Annotated CoT SFT 없이 grounding 행동 학습.",
+    "methodological_taxonomy": "Think-with-grounding; interleaved text/video reasoning; active temporal zoom; curriculum RL",
+    "training_basis": "Sec.3.4 및 초록: short GQA→diverse QA의 두 RL 단계. Grounding action을 interleaved reasoning 중 생성하고 reward로 학습.",
+    "method_basis": "Sec.3.4 및 초록: short GQA→diverse QA의 두 RL 단계. Grounding action을 interleaved reasoning 중 생성하고 reward로 학습.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2602.18702",
+      "https://arxiv.org/abs/2602.18702"
+    ],
+    "unresolved": "Full-parameter/LoRA·vision encoder freeze 범위 미확인."
+  },
+  {
+    "id": "R091",
+    "title": "LFS: Learnable Frame Selector for Event-Aware and Temporally Diverse Video Captioning",
+    "training_paradigm": "Supervised selector training\nLong-CLIP·Video-LLM 고정, caption loss로 frame scorer만 학습.",
+    "methodological_taxonomy": "Learned frame selection; temporal scoring; stratified top-k; caption-guided optimization",
+    "training_basis": "Sec.3.1–3.4: frozen Long-CLIP frame embeddings와 frozen video captioner, caption-guided differentiable TSNet 학습. RL selector가 아님.",
+    "method_basis": "Sec.3.1–3.4: frozen Long-CLIP frame embeddings와 frozen video captioner, caption-guided differentiable TSNet 학습. RL selector가 아님.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://ijcai.org/proceedings/2026/0107.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R092",
+    "title": "Beyond the Highlights: Video Retrieval with Salient and Surrounding Contexts",
+    "training_paradigm": "Benchmark + supervised task fine-tuning\nUMT-L을 salient·surrounding captions로 적응. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Context-aware video retrieval; scene segmentation; caption augmentation; multi-context matching",
+    "training_basis": "본문 Table8 주변에서 UMT-L fine-tuning을 명시. 데이터 구축·평가뿐 아니라 supervised retrieval baseline 포함.",
+    "method_basis": "본문 Table8 주변에서 UMT-L fine-tuning을 명시. 데이터 구축·평가뿐 아니라 supervised retrieval baseline 포함.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Bang_Beyond_the_Highlights_Video_Retrieval_with_Salient_and_Surrounding_Contexts_WACV_2026_paper.pdf"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "R093",
+    "title": "Harnessing Object Grounding for Time-Sensitive Video Understanding",
+    "training_paradigm": "Video-LLM SFT (LoRA)\nObject encoder 고정, GO-Tokenizer + LLM LoRA 학습.",
+    "methodological_taxonomy": "Object-aware tokenization; region pooling; temporal/spatial object embeddings",
+    "training_basis": "Sec.3: visual encoder Φv frozen, object tokenizer parameter 학습 및 LLM LoRA. LITA/TimeChat pretrained checkpoint를 ActivityNet에 적응.",
+    "method_basis": "Sec.3: visual encoder Φv frozen, object tokenizer parameter 학습 및 LLM LoRA. LITA/TimeChat pretrained checkpoint를 ActivityNet에 적응.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Wu_Harnessing_Object_Grounding_for_Time-Sensitive_Video_Understanding_WACV_2026_paper.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R094",
+    "title": "MaxInfo: A Training-Free Key-Frame Selection Method Using Maximum Volume for Enhanced Video Understanding",
+    "training_paradigm": "Training-free inference\n사전학습 embedding으로 frame subset 선택.",
+    "methodological_taxonomy": "Diversity-based frame selection; maximum-volume optimization; chunked sampling",
+    "training_basis": "공식 초록·방법: MaxInfo Fast/Slow/Chunk 버전은 추가 학습 없이 geometric volume을 최대화.",
+    "method_basis": "공식 초록·방법: MaxInfo Fast/Slow/Chunk 버전은 추가 학습 없이 geometric volume을 최대화.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Li_MaxInfo_A_Training-Free_Key-Frame_Selection_Method_Using_Maximum_Volume_for_WACV_2026_paper.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R095",
+    "title": "TA-Prompting: Enhancing Video Large Language Models for Dense Video Captioning via Temporal Anchors",
+    "training_paradigm": "Video-LLM SFT (LoRA)\nVisual encoder·projector·LLM base 고정. Event localizer·time embedding·LoRA 학습.",
+    "methodological_taxonomy": "Dense captioning; temporal anchor regression; temporal prompting; coherent event sampling",
+    "training_basis": "Algorithm1/implementation: 먼저 anchor supervision, 이후 caption CE+denoising으로 event localizer/time embeddings/LoRA 학습. ViT-L/14와 pretrained linear layer frozen.",
+    "method_basis": "Algorithm1/implementation: 먼저 anchor supervision, 이후 caption CE+denoising으로 event localizer/time embeddings/LoRA 학습. ViT-L/14와 pretrained linear layer frozen.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/WACV2026/papers/Cheng_TA-Prompting_Enhancing_Video_Large_Language_Models_for_Dense_Video_Captioning_WACV_2026_paper.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "R096",
+    "title": "Caption and Audio-Guided Video Representation Learning with Gated Attention for Partially Relevant Video Retrieval",
+    "training_paradigm": "Unknown / 미확인\n공식 제목만으로 supervision·업데이트 범위 판정 불가.",
+    "methodological_taxonomy": "Multimodal retrieval; caption/audio guidance; gated attention (제목 기반·잠정)",
+    "training_basis": "공식 ICASSP 프로그램 제목 범위만 분류.",
+    "method_basis": "공식 ICASSP 프로그램 제목 범위만 분류.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=4634"
+    ],
+    "unresolved": "학습·방법 원문 확인 필요."
+  },
+  {
+    "id": "R097",
+    "title": "DaMO: A Data-Efficient Multimodal Orchestrator for Temporal Reasoning with Video LLMs",
+    "training_paradigm": "Multimodal alignment pretraining → Video-LLM LoRA SFT\n4단계: alignment, bridging, temporal perception, dialogue.",
+    "methodological_taxonomy": "Audio-visual Video-LLM; hierarchical temporal fusion; Q-Former; progressive training",
+    "training_basis": "Sec.3.4/3.5: pretrained EVA-CLIP/Whisper/LLM 활용. 1단계 alignment, 2단계 LLM 완전 고정, 3단계부터 LoRA와 fusion pipeline 학습. 전체 from-scratch 모델 아님.",
+    "method_basis": "Sec.3.4/3.5: pretrained EVA-CLIP/Whisper/LLM 활용. 1단계 alignment, 2단계 LLM 완전 고정, 3단계부터 LoRA와 fusion pipeline 학습. 전체 from-scratch 모델 아님.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2506.11558"
+    ],
+    "unresolved": "모든 modality encoder의 단계별 freeze 범위는 미확인."
+  },
+  {
+    "id": "R098",
+    "title": "Text Semantics-Guided Dual-Teacher Knowledge Distillation for Partially Relevant Video Retrieval",
+    "training_paradigm": "Knowledge distillation (제목 기반·잠정)\nDual teacher는 명시. 추가 supervision·업데이트 범위 미확인.",
+    "methodological_taxonomy": "Partially relevant retrieval; text-guided dual-teacher distillation (제목 기반·잠정)",
+    "training_basis": "공식 ICASSP 제목이 dual-teacher knowledge distillation을 명시. Loss와 teacher/student 구조 원문은 미확인.",
+    "method_basis": "공식 ICASSP 제목이 dual-teacher knowledge distillation을 명시. Loss와 teacher/student 구조 원문은 미확인.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=15513"
+    ],
+    "unresolved": "학습·방법 상세 확인 필요."
+  },
+  {
+    "id": "R099",
+    "title": "Why Temporal Modeling Modules Fall Short in Temporally Sensitive Video-Text Retrieval Tasks",
+    "training_paradigm": "Evaluation / analysis (제목 기반·잠정)\n새 학습법 포함 여부 미확인.",
+    "methodological_taxonomy": "Temporal modeling analysis; time-sensitive retrieval (제목 기반·잠정)",
+    "training_basis": "공식 ICASSP 제목은 temporal modeling module의 한계 분석. 학습/평가 상세 미확인.",
+    "method_basis": "공식 ICASSP 제목은 temporal modeling module의 한계 분석. 학습/평가 상세 미확인.",
+    "evidence_level": "metadata",
+    "source_urls": [
+      "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=3672"
+    ],
+    "unresolved": "고유 학습 모델 제안 여부 원문 확인 필요."
+  },
+  {
+    "id": "S006",
+    "title": "Audio for Sports Highlight Detection: A Comparative Empirical Study",
+    "training_paradigm": "Supervised task training\nAudio·visual feature extractors 고정, highlight prediction head만 학습.",
+    "methodological_taxonomy": "Audio-based highlight detection; empirical modality comparison; lightweight temporal prediction",
+    "training_basis": "본문 training section: pretrained clip-level features, feature extractors frozen, only highlight prediction 학습. Binary cross-entropy supervision.",
+    "method_basis": "본문 training section: pretrained clip-level features, feature extractors frozen, only highlight prediction 학습. Binary cross-entropy supervision.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://arxiv.org/pdf/2609.17923",
+      "https://arxiv.org/abs/2609.17923"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S007",
+    "title": "QHCM-Mamba: Query-Conditioned Hierarchical Causal Memory for Online Video Moment Retrieval",
+    "training_paradigm": "Supervised task training + boundary distillation\nStreaming encoder·grounding 모델 학습. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Online grounding; hierarchical causal Mamba; query-conditioned memory; evidential prediction",
+    "training_basis": "공식 초록: causal encoder, QCM, evidential classification 및 soft-boundary distillation.",
+    "method_basis": "공식 초록: causal encoder, QCM, evidential classification 및 soft-boundary distillation.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://2026.acmmm.org/site/technical-programme.html"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "S008",
+    "title": "ArrowGEV: Grounding Events in Video via Learning the Arrow of Time",
+    "training_paradigm": "Video-LLM RL (GRPO)\nTemporal directionality reward·difficulty-aware sampling. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Generative grounding; arrow-of-time consistency; reversed-video reward; difficulty-aware RL",
+    "training_basis": "Sec.3.2/3.5 및 Appendix B: pretrained Qwen2.5-VL을 GRPO로 post-train, temporal reversal 민감도에 따른 reward.",
+    "method_basis": "Sec.3.2/3.5 및 Appendix B: pretrained Qwen2.5-VL을 GRPO로 post-train, temporal reversal 민감도에 따른 reward.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-acl.1730.pdf"
+    ],
+    "unresolved": "별도 reasoning-trace supervision의 존재는 단정하지 않음. Freeze 범위 미확인."
+  },
+  {
+    "id": "S009",
+    "title": "EchoMLLM: Incentivizing Echocardiographic Video Understanding with Keyframe Grounding and Report Generation",
+    "training_paradigm": "Video-LLM SFT → CoT-SFT → reasoning-trace RL\nCycle-aware GRPO. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Medical keyframe grounding; report generation; cyclic ambiguity reward; structured reasoning",
+    "training_basis": "Sec.3/4.1: SFT, CoT-SFT, GRPO 단계가 각각 명시됨. <think> reasoning과 answer 형식 및 cycle-aware reward.",
+    "method_basis": "Sec.3/4.1: SFT, CoT-SFT, GRPO 단계가 각각 명시됨. <think> reasoning과 answer 형식 및 cycle-aware reward.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-acl.1001.pdf"
+    ],
+    "unresolved": "Backbone 동결·업데이트 범위는 미확인."
+  },
+  {
+    "id": "S010",
+    "title": "EMCompress: Video-LLMs with Endomorphic Multimodal Compression",
+    "training_paradigm": "Training-free agentic compression + projector SFT experiment\nDownstream LLM backbone 고정, multimodal projector만 적응.",
+    "methodological_taxonomy": "Agentic frame/query compression; iterative validation; multimodal input rewriting",
+    "training_basis": "Appendix D: GPT-4o multi-agent와 off-the-shelf captioner. 학습 실험에서는 LLM backbone frozen, multimodal projectors만 튜닝.",
+    "method_basis": "Appendix D: GPT-4o multi-agent와 off-the-shelf captioner. 학습 실험에서는 LLM backbone frozen, multimodal projectors만 튜닝.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-acl.8.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S011",
+    "title": "TemporalVLM: Video LLMs for Temporal Reasoning in Long Videos",
+    "training_paradigm": "Video-LLM SFT (LoRA)\nImage encoder·LLM base 고정. Q-Former/fusion/BiLSTM/projection 및 LoRA 학습.",
+    "methodological_taxonomy": "Temporal Video-LLM; local-global aggregation; timestamped clips; BiLSTM fusion",
+    "training_basis": "Implementation: pretrained image/video Q-Former, randomly initialized BiLSTM/projection, image encoder와 LLM base frozen·LoRA fine-tuning. 일부 모듈 random init을 전체 from-scratch로 분류하지 않음.",
+    "method_basis": "Implementation: pretrained image/video Q-Former, randomly initialized BiLSTM/projection, image encoder와 LLM base frozen·LoRA fine-tuning. 일부 모듈 random init을 전체 from-scratch로 분류하지 않음.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-acl.70.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S012",
+    "title": "Anom3W: A Unified Benchmark for Video Anomaly Grounding and Understanding",
+    "training_paradigm": "Benchmark / evaluation (N/A)\nTemporal·spatial·semantic anomaly 평가.",
+    "methodological_taxonomy": "Anomaly benchmark; spatio-temporal evidence; semantic understanding",
+    "training_basis": "공식 초록의 Anom3W data construction 및 evaluation 기여. 고유 학습법 제안 없음.",
+    "method_basis": "공식 초록의 Anom3W data construction 및 evaluation 기여. 고유 학습법 제안 없음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.1973/",
+      "https://aclanthology.org/2026.findings-emnlp.1973.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S013",
+    "title": "Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors",
+    "training_paradigm": "Training-free inference\nAttention extraction과 budget 최적화. 별도 selector 학습 없음.",
+    "methodological_taxonomy": "Attention-based frame selection; query-conditioned scoring; dynamic programming budget",
+    "training_basis": "공식 초록에서 training-free frame selector, validation-selected layer attention과 discrete budget allocation을 명시.",
+    "method_basis": "공식 초록에서 training-free frame selector, validation-selected layer attention과 discrete budget allocation을 명시.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.1893/",
+      "https://aclanthology.org/2026.findings-emnlp.1893.pdf"
+    ],
+    "unresolved": "Extraction layer를 validation에서 선택하는 것을 모델 fine-tuning으로 분류하지 않음."
+  },
+  {
+    "id": "S014",
+    "title": "Investigating Query-Insensitive Behavior in Spatio-Temporal Video Grounding",
+    "training_paradigm": "Evaluation / analysis (N/A)\n기존 STVG 모델의 query 무감각성 분석.",
+    "methodological_taxonomy": "Negative-query evaluation; query ablation; dataset-bias analysis",
+    "training_basis": "공식 초록: irrelevant/missing query에서 기존 모델을 평가하고 dataset regularity를 분석.",
+    "method_basis": "공식 초록: irrelevant/missing query에서 기존 모델을 평가하고 dataset regularity를 분석.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.2423/",
+      "https://aclanthology.org/2026.findings-emnlp.2423.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S015",
+    "title": "Learning Compositional Spatio-Temporal Video Grounding with Synthetic Curriculum",
+    "training_paradigm": "Video-LLM SFT → curriculum RL (GRPO)\nSynthetic compositional queries로 학습. 업데이트 범위 미확인.",
+    "methodological_taxonomy": "Compositional STVG; scene-graph data synthesis; difficulty curriculum; spatial/temporal reward",
+    "training_basis": "Sec.6.1/6.2: Qwen3-VL-8B에서 SFT 초기화 후 GRPO, difficulty bucket별 easy-to-hard progression. Box/time/format 보상.",
+    "method_basis": "Sec.6.1/6.2: Qwen3-VL-8B에서 SFT 초기화 후 GRPO, difficulty bucket별 easy-to-hard progression. Box/time/format 보상.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.18.pdf"
+    ],
+    "unresolved": "Reasoning trace 전용 보상 여부·freeze 범위 미확인."
+  },
+  {
+    "id": "S016",
+    "title": "SynAV: Integrated Grounding and Captioning for Fine-grained Omni Video Understanding via Balanced Audio-Visual Synergy",
+    "training_paradigm": "Video-LLM multitask SFT\nModality encoders·text embedding 고정, LLM·fusion·projector 공동 학습.",
+    "methodological_taxonomy": "Omnimodal grounding/captioning; hierarchical audio-visual fusion; interleaved timestamp tokens",
+    "training_basis": "Implementation 및 C.6: single-stage joint autoregressive training. SynAV/adapter layers unfrozen, modality encoders와 text embedding frozen.",
+    "method_basis": "Implementation 및 C.6: single-stage joint autoregressive training. SynAV/adapter layers unfrozen, modality encoders와 text embedding frozen.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.581.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S017",
+    "title": "The Target Is a Predicate: Predicate-State Grounding for Semantic-Level Video Reasoning Segmentation",
+    "training_paradigm": "Video-LLM SFT (LoRA) + mask-decoder training\nVision encoder 고정. LoRA·task tokens·projection heads·SAM2 mask decoder 학습.",
+    "methodological_taxonomy": "Predicate-state grounding; active/vacant prediction; video segmentation; state–frame alignment",
+    "training_basis": "Appendix implementation: rank8 LoRA, task token embeddings, state/frame heads, prompt head, SAM2 mask decoder trainable. Vision encoder frozen.",
+    "method_basis": "Appendix implementation: rank8 LoRA, task token embeddings, state/frame heads, prompt head, SAM2 mask decoder trainable. Vision encoder frozen.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.938.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S018",
+    "title": "UniSurgBench: Benchmarking Surgical Video Understanding with Step-wise Reasoning and Workflow Aligned Evaluation",
+    "training_paradigm": "Benchmark / evaluation (N/A)\nReasoning-step annotation은 평가용, 제안 RL 학습법 없음.",
+    "methodological_taxonomy": "Surgical reasoning benchmark; temporal-evidence evaluation; workflow-aligned scoring",
+    "training_basis": "공식 초록: 23개 기존 MLLM 평가와 SurgExpEval을 제안. Reasoning trace annotation만으로 reasoning-trace RL로 분류하지 않음.",
+    "method_basis": "공식 초록: 23개 기존 MLLM 평가와 SurgExpEval을 제안. Reasoning trace annotation만으로 reasoning-trace RL로 분류하지 않음.",
+    "evidence_level": "abstract",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-emnlp.1650/",
+      "https://aclanthology.org/2026.findings-emnlp.1650.pdf"
+    ],
+    "unresolved": ""
+  },
+  {
+    "id": "S019",
+    "title": "See More, Store Less: Memory-Efficient Resolution for Video Moment Retrieval",
+    "training_paradigm": "Video-LLM SFT (LoRA) + training-free preprocessing\nFlan-T5 XL LoRA, captioning/compression은 별도 처리.",
+    "methodological_taxonomy": "Query-guided captioning; adaptive frame compression; importance modulation; generative MR",
+    "training_basis": "Sec.4.1/Appendix: Flan-T5 XL을 LoRA로 fine-tune(0.6266%). Captioning 및 일부 모듈 training-free와 전체모델 학습을 구분.",
+    "method_basis": "Sec.4.1/Appendix: Flan-T5 XL을 LoRA로 fine-tune(0.6266%). Captioning 및 일부 모듈 training-free와 전체모델 학습을 구분.",
+    "evidence_level": "full-text",
+    "source_urls": [
+      "https://aclanthology.org/2026.findings-eacl.87.pdf"
+    ],
+    "unresolved": "Vision encoder 업데이트 범위 미확인."
+  }
+]

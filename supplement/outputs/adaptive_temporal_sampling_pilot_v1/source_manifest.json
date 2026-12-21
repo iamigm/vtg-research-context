@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "repository": "iamigm/vtg-research-context",
+  "ref": "main",
+  "commit": "a0824288d3fab917db04d016eeb32d32e170f3c1",
+  "read_date_kst": "2026-10-30",
+  "current_observed_at": "2026-10-29T21:00:00+09:00",
+  "experiments_observed_at": "2026-10-29T09:00:00+09:00",
+  "server_execution_performed": false,
+  "sources": [
+    {
+      "path": "CURRENT.md",
+      "blob_sha": "39aab50f44ed2df95c0e679cfec3061142f9cc83",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/CURRENT.md",
+      "bytes": 10350,
+      "sha256": "e423a44e5a2d228a6ab543fe692fda94765ac538184983b8201d74d47cd2d9f1",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": null
+    },
+    {
+      "path": "STATUS.json",
+      "blob_sha": "657692007fe66673f9d00654a36dd389df2bb41c",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/STATUS.json",
+      "bytes": 665,
+      "sha256": "010e11cd02d0e8611bbcfedbb50619d3c52cbaf09544bf8cc4ae4050034da8ff",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": null
+    },
+    {
+      "path": "EXPERIMENTS.md",
+      "blob_sha": "17492ba5037885a652d9d6edb417f17e03de3075",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/EXPERIMENTS.md",
+      "bytes": 14251,
+      "sha256": "a244a5b56911264934fd192aa37a84865f73f3ae49bceb545737c4983f861f88",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": null
+    },
+    {
+      "path": "EXPERIMENTS.json",
+      "blob_sha": "546edd8d25bcfc28298b7136b129b9acc25508ad",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/EXPERIMENTS.json",
+      "bytes": 29615,
+      "sha256": "14539eab5b12e275286268650cb14fb565122abe551d4927a36e55333eb5c91d",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": null
+    },
+    {
+      "path": "BASELINE.md",
+      "blob_sha": "e923f2fd448c4f763c0fa535d98cc700a5086ed0",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/BASELINE.md",
+      "bytes": 11974,
+      "sha256": "56d09e94db8e28a124d8271d385b61deac849b2dbba7c35e338021ef8acd711d",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": null
+    },
+    {
+      "path": "experiments/zero-shot/README.md",
+      "blob_sha": "601989e5633a300e75b766193bcd613e130f318a",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/README.md",
+      "bytes": 3045,
+      "sha256": "2e2d91fd1a56777a8d25f0bcf4dc12cbd0cf01296e42f483d0479bb06fe6b648",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/README.md",
+      "blob_sha": "c575ea431bae8162d97973954039c7ce825b6fe1",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/artifacts/README.md",
+      "bytes": 5823,
+      "sha256": "079a3da1295a138d589968ece31f396ced949a628f64f08aafe7ffdaf204ddd0",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/thinking_vs_instruct_8fps_v1/REPORT.md",
+      "blob_sha": "27a3a56825ba9b012ff934c1358bcc438c0339a5",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/thinking_vs_instruct_8fps_v1/REPORT.md",
+      "bytes": 8533,
+      "sha256": "abaf8c5c4892275f424c81a8a7fd572d59aa8d9ba1e5352f48f14b5d8ff4f7da",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/thinking_vs_instruct_8fps_v1/summary.json",
+      "blob_sha": "a3a7f448b790b201de3b67f4cff2d1065103f9f3",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/thinking_vs_instruct_8fps_v1/summary.json",
+      "bytes": 4244,
+      "sha256": "53687a75f6589b496c9e2327556b05af10f0c8abb75b0aca2c9375eaaa51a9e8",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/thinking_vs_instruct_v1/REPORT.md",
+      "blob_sha": "172a27bddb22a2a3c6cd18279db8d6e46153e1d6",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/thinking_vs_instruct_v1/REPORT.md",
+      "bytes": 3667,
+      "sha256": "ed59a4d44365838b80a55ac17c4749a0e7692d8f891b30b6b32d00456d42287e",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/all_zeroshot_v1/REPORT.md",
+      "blob_sha": "4c563c65f2cce7241634a037923e900e64ccdbcb",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/all_zeroshot_v1/REPORT.md",
+      "bytes": 12451,
+      "sha256": "da96638eb3b4282d83916dd79b448e0f0464a6ee1be276d19c3eace1b5fa7092",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/timelens_top30/REPORT.md",
+      "blob_sha": "48467923fdb31e49758d354a92a4ca879e16bd77",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/timelens_top30/REPORT.md",
+      "bytes": 4749,
+      "sha256": "6609deaef0c8f37e82d8826bfab38ed7ecc5b34207a521cceab97866e54280fe",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/timelens_span_head/REPORT.md",
+      "blob_sha": "c79a6abafba74504bba685afbedf9f0625b93a78",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/timelens_span_head/REPORT.md",
+      "bytes": 11086,
+      "sha256": "2b76e86640f80ff87e0e13259a3ba2569f428a1663bfb12da21efccefa352dc5",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/input_order/consistency_v1/REPORT.md",
+      "blob_sha": "9674b7f03436686fb971e5b0e8d2d62e5e76d28c",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/input_order/consistency_v1/REPORT.md",
+      "bytes": 7683,
+      "sha256": "24781b3201804917ebbeb5685db64e89930e8310cc4be018d03e55c35e57869a",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/timelens_top30/mmco_diagnosis/REPORT.md",
+      "blob_sha": "09410169723c755fea6b4d79693f7d51d46ef586",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/timelens_top30/mmco_diagnosis/REPORT.md",
+      "bytes": 4515,
+      "sha256": "e7b7dfb1f2e419ac89d0efbb5ba3fbea94efa9d66ced3450a22633baed85fddd",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/timelens_top30_full/performance/PIPELINE_REVIEW.md",
+      "blob_sha": "dc31b8c9a40661c0f138795a7dd5eca4161ac4bb",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/timelens_top30_full/performance/PIPELINE_REVIEW.md",
+      "bytes": 8038,
+      "sha256": "8c72ecdf732f2eb4efd416b40ab96ae3730cc0079a7548275a83c7a2a3d72b00",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/zero-shot/results/timelens_rollout/REPORT.md",
+      "blob_sha": "18dfa8e96bbd4b23b6fe12754a6feba2fee04db9",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/zero-shot/results/timelens_rollout/REPORT.md",
+      "bytes": 5950,
+      "sha256": "10732a394362b26401dba1f71696d3646e600123b5813d8f06c1e05219a91d79",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/attention/README.md",
+      "blob_sha": "687ae6547f6c1a81f91be40b847abd35a5968349",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/attention/README.md",
+      "bytes": 2419,
+      "sha256": "5f1379dcec8e96bd30006c3e317085a3354d672289cc8b84d691caf380b36646",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    },
+    {
+      "path": "experiments/attention/results/thinking_pilot_orders_v1/SCHEMA.md",
+      "blob_sha": "39c02302df2fde74dc25b30c37bb22fc7f547ad9",
+      "url": "https://github.com/iamigm/vtg-research-context/blob/a0824288d3fab917db04d016eeb32d32e170f3c1/experiments/attention/results/thinking_pilot_orders_v1/SCHEMA.md",
+      "bytes": 4582,
+      "sha256": "b1c033ca695505161506077cce5d752610ee025471f561228164bbdfe28b3511",
+      "git_blob_verified": true,
+      "export_manifest_sha256_match": true
+    }
+  ]
+}

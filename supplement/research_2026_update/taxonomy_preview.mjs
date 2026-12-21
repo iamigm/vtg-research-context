@@ -1,0 +1,10 @@
+import { fileURLToPath as vtgWorkspaceURL } from 'node:url';
+import fs from 'node:fs/promises';
+import { FileBlob, SpreadsheetFile } from '@oai/artifact-tool';
+const root = vtgWorkspaceURL(new URL('../', import.meta.url));
+const wb = await SpreadsheetFile.importXlsx(await FileBlob.load(`${root}/outputs/catalogue/VTG_MR_HD_2026.xlsx`));
+const sheet = wb.worksheets.getItem('인접 참고');
+sheet.freezePanes.unfreeze();
+const image = await wb.render({sheetName:'인접 참고',range:'C1:E5',scale:1.3,format:'png'});
+await fs.writeFile(`${root}/research_2026_update/taxonomy/qa/인접 참고.png`,new Uint8Array(await image.arrayBuffer()));
+console.log('Preview rendered; workbook file unchanged.');

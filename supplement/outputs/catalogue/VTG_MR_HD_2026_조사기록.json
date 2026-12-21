@@ -1,0 +1,660 @@
+{
+  "ml_coverage.json": {
+    "checked_at": "2026-10-29",
+    "scope": [
+      "NeurIPS 2026",
+      "ICML 2026",
+      "ICLR 2026"
+    ],
+    "official_indexes": [
+      {
+        "venue": "NeurIPS",
+        "url": "https://neurips.cc/Downloads/2026",
+        "all_events_reported": 9280,
+        "unique_poster_links_parsed": 9146,
+        "source_file": "neurips_downloads.html",
+        "selected_direct": 5,
+        "selected_adjacent": 14
+      },
+      {
+        "venue": "ICML",
+        "url": "https://icml.cc/Downloads/2026",
+        "all_events_reported": 6689,
+        "unique_poster_links_parsed": 6628,
+        "source_file": "icml_downloads.html",
+        "selected_direct": 6,
+        "selected_adjacent": 8
+      },
+      {
+        "venue": "ICLR",
+        "url": "https://iclr.cc/Downloads/2026",
+        "all_events_reported": 5513,
+        "unique_poster_links_parsed": 5467,
+        "source_file": "iclr_downloads.html",
+        "selected_direct": 5,
+        "selected_adjacent": 8
+      }
+    ],
+    "workflow": [
+      "공식 전체 Downloads HTML을 내려받아 모든 /virtual/2026/poster/ 제목과 링크를 파싱.",
+      "video, moment, highlight, ground, temporal, summarization, frame selection, event, movie, film, clip, timestamp, when 등의 확장 키워드를 적용.",
+      "명백한 생성/복원/의료/로봇 등 비관련 주제는 제목에서 제외하되, 관련성이 의심되는 후보는 확장 검색으로 추가.",
+      "총 767개 공식 개별 포스터 페이지를 내려받아 초록을 확인; 다운로드 실패 0건. 원본 HTML은 ml_pages/, 추출 JSON은 ml_abstracts.json.",
+      "temporal grounding, temporal video grounding, moment retrieval, highlight detection, temporal localization, video moment, moment localization과 의미상 유사 과제의 초록을 대조.",
+      "직접 과제/데이터/평가가 핵심인 16편, 시간 근거·데이터·평가·후보 선택의 전이 지점이 있는 선별 인접 30편을 분리.",
+      "기존 research_2026/papers.json의 18편을 후보로만 사용하고 현재 공식 개별 페이지로 재확인. 직접 3편, 인접 25편 추가."
+    ],
+    "search_queries": [
+      "site.neurips.cc/virtual/2026 temporal grounding",
+      "site.icml.cc/virtual/2026 temporal grounding",
+      "site.iclr.cc/virtual/2026 temporal grounding",
+      "site.proceedings.mlr.press/v306 temporal video grounding",
+      "site.proceedings.iclr.cc/paper_files/paper/2026 temporal grounding",
+      "site.neurips.cc/virtual/2026/poster video grounding",
+      "site.neurips.cc/virtual/2026/poster moment retrieval",
+      "Measure Twice, Cut Once 2026 video",
+      "CACR: Reinforcing Temporal Answer Grounding 2026",
+      "VideoMind: A Chain-of-LoRA Agent 2026",
+      "Does Inference-Time Reasoning Really Improve Video Understanding?"
+    ],
+    "new_direct_papers": [
+      {
+        "venue": "ICLR",
+        "title": "VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning",
+        "url": "https://iclr.cc/virtual/2026/poster/10011501",
+        "note": "2025 첫 preprint, 2026 ICLR 채택/발표. 학회 연도로 포함."
+      },
+      {
+        "venue": "ICLR",
+        "title": "Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs",
+        "url": "https://iclr.cc/virtual/2026/poster/10008438",
+        "note": "MeCo. temporal localization이라는 동의어를 사용."
+      },
+      {
+        "venue": "ICML",
+        "title": "CACR: Reinforcing Temporal Answer Grounding in Instructional Video via Candidate-Aware Causal Reasoning",
+        "url": "https://icml.cc/virtual/2026/poster/65882",
+        "note": "TAGV: 자연어 질문에 답하는 시간 구간을 검색하는 직접 과제."
+      }
+    ],
+    "limitations": [
+      "전체 제목 목록을 검색했지만 전체 21,241개 포스터 초록을 모두 읽은 것은 아님. 확장 키워드 기반 767개 초록의 현재 공개 자료 조사이며 절대적 무누락을 보장하지 않음.",
+      "인접 논문은 영상 연구 전체를 전수 포함하지 않고 구간 검색·중요도 선택에 구체적 전이 지점이 있는 논문을 선별.",
+      "NeurIPS 개별 포스터는 현재 채택과 12월 발표 예정 일정을 확인하나 Main과 Evaluations & Datasets 세부 트랙을 구분할 수 있는 명시 자료가 없어 미확정으로 둠. OpenReview API가 403을 반환.",
+      "웹 검색 도구는 일부 NeurIPS/ICML 개별 페이지를 cache miss로 반환했지만 공개 HTTPS 원문 다운로드는 모두 성공. 저장된 HTML로 제목·초록·저자를 대조.",
+      "datasets 필드는 공식 초록에 등장한 이름만 기입. 비어 있어도 평가 데이터가 없다는 의미는 아님.",
+      "NeurIPS Downloads의 number of events는 워크숍·강연도 포함하며 전체 메인트랙 논문 수로 인용하지 않음. unique poster links 역시 세부 트랙 미분리 수치."
+    ],
+    "unconfirmed_or_excluded": [
+      {
+        "title": "AnyGroundBench: A Specialized-Domain Benchmark for Video Grounding in Vision-Language Models",
+        "reason": "dev.neurips.cc 비정식/개발 인덱스에서만 발견, 현재 canonical neurips.cc 목록에 없음. 저자 홈페이지는 arXiv 2026으로 표시. NeurIPS 채택으로 단정하지 않음.",
+        "sources": [
+          "https://dev.neurips.cc/Downloads/2026",
+          "https://ryohachiuma.github.io/"
+        ]
+      },
+      {
+        "title": "ReGround: Grounding All Moments in Long Videos via Retrieval, Reranking and Refinement",
+        "reason": "dev.neurips.cc 인덱스에서만 발견하고 canonical 목록에서 확인되지 않음. 채택 확정 본표에서 제외.",
+        "sources": [
+          "https://dev.neurips.cc/Downloads/2026"
+        ]
+      },
+      {
+        "title": "Segment Any Events with Language",
+        "reason": "event camera의 open-vocabulary instance segmentation이며 일반 영상 시간 구간 검색 과제가 아님.",
+        "sources": [
+          "https://iclr.cc/virtual/2026/poster/10006403"
+        ]
+      },
+      {
+        "title": "Position: Video LLMs Must Not Ignore the Pixel Dynamics in Plain Sight",
+        "reason": "유익한 관점 논문이나 본 결과의 방법/benchmark 핵심 목록에서는 제외. Position track로 별도 참고 가능.",
+        "sources": [
+          "https://icml.cc/virtual/2026/poster/67127"
+        ]
+      }
+    ]
+  },
+  "other_coverage.json": {
+    "checked_at": "2026-10-29",
+    "scope": "2026 행사·논문집 기준. MICCAI 행사연도와 Springer 인용연도의 차이는 항목별 명시. 학술대회 Main/Findings/Datasets/Demo/Workshop를 분리.",
+    "sources": [
+      {
+        "venue": "AAAI",
+        "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive",
+        "method": "공식 OJS 개별 제목·초록·날짜·DOI 검증에 더해, Crossref ISSN2374-3468의 2026 발행 등록목록 5페이지를 수집해 DOI 중복제거 4916개 제목을 scan. temporal ground/localiz, moment, highlight, NLQ, video retrieval/sampling 동의어를 검색.",
+        "coverage": "Crossref total4920건 중 DOI중복제거4916개 등록 제목 점검; 직접 MR/VTG/HD는 기존4편 재확인. 인접9편 선별.",
+        "limitations": "공식 OJS 전체 원문·초록 일괄 수집은 연결 종료, 공식 전체 poster HTML/PDF403, OAI connection refused. Crossref offset paging의 중복/변동으로 total과4건 차이가 있어 완전누락없음을 단언하지 않음. 개별 인접 논문은 공식 OJS에서 확인.",
+        "additional_url": "https://api.crossref.org/journals/2374-3468/works?filter=from-pub-date:2026-01-01,until-pub-date:2026-10-29&rows=1000"
+      },
+      {
+        "venue": "WACV",
+        "url": "https://openaccess.thecvf.com/WACV2026?day=all",
+        "method": "공식 Main 전체 831편 제목을 파싱, temporal/ground/moment/highlight/video/frame-select/dense-caption 후보 선별 후 8편 개별 페이지 메타데이터·초록 검증.",
+        "coverage": "Main 전체 제목; 선별 논문 개별 초록. 직접4, 인접4.",
+        "limitations": "Workshops 전체를 전수 검토하지 않음. TrafficRAG 워크숍 후보 발견했으나 핵심 목록에는 미수록."
+      },
+      {
+        "venue": "ACM MM",
+        "url": "https://2026.acmmm.org/site/technical-programme.html",
+        "data_url": "https://2026.acmmm.org/site/program-data.json",
+        "method": "공식 technical-programme.js가 사용하는 공개 program-data.json을 내려받아 중복 제거한 2143개 paper_id의 제목·초록을 검색. track 필드(Main Track/Datasets/Demo and Video/MMSports)별 집계.",
+        "coverage": "2026-10-28 갱신 전체 공개 프로그램 제목·초록. 직접 Main10+Datasets1, 인접 Main6. 별도 Demo1, MMSports workshop1.",
+        "limitations": "행사는 2026-11-10~14 예정. 프로그램 채택 확인과 ACM DOI/논문집 출판 완료는 다름. 일부 새 논문은 공개 원문 링크가 프로그램 외에 확인되지 않음."
+      },
+      {
+        "venue": "SIGIR",
+        "url": "https://sigir2026.org/program.html",
+        "method": "공식 프로그램 669개 제목 및 해당 초록 전부에서 후보 검색. Full/Short/TOIS badge로 논문 유형 구분.",
+        "coverage": "프로그램 전체 제목·초록. 직접 Full2+Short1. 인접 Full2. TOIS 발표 논문1은 TOIS로 분리.",
+        "limitations": "DRONE은 TOIS 2026 논문의 SIGIR 발표이며 SIGIR 신규 출판으로 중복 세면 안 됨. DOI 직접 열람이 불가한 항목은 공식 프로그램 초록에 근거."
+      },
+      {
+        "venue": "IJCAI",
+        "url": "https://ijcai.org/proceedings/2026/",
+        "method": "공식 972편 전체 제목에서 temporal/ground/moment/highlight/video 계열 검색. 인접 LFS 개별 원문 페이지 검토.",
+        "coverage": "전체 제목. 직접 과제 후보0, 인접 선별1.",
+        "limitations": "0편은 지정 검색·선별 결과이며 모든 원문에 VTG 실험이 전혀 없다는 의미는 아님. DataCube demo는 범용 video corpus 검색으로 인접 목록에서 제외."
+      },
+      {
+        "venue": "ACL",
+        "urls": [
+          "https://aclanthology.org/volumes/2026.acl-long/",
+          "https://aclanthology.org/volumes/2026.acl-short/",
+          "https://aclanthology.org/volumes/2026.findings-acl/"
+        ],
+        "method": "공식 Long2222, Short74, Findings2163편의 전체 제목·초록을 다운로드해 직접 과제 표현과 관련 기술을 검색. 선택 항목은 개별 페이지에서 저자·발행일·DOI 대조.",
+        "coverage": "Main 및 Findings 전체 제목·초록. 직접 Main2+Findings2, 인접 Main2+Findings2 선별.",
+        "limitations": "인접 VideoQA 전체를 무제한 수록하지 않고 시간 근거·프레임 선택·압축의 이전 가치가 분명한 것만 선별. Industry/Demo/Workshop 전체는 미검토."
+      },
+      {
+        "venue": "EACL",
+        "urls": [
+          "https://aclanthology.org/volumes/2026.eacl-long/",
+          "https://aclanthology.org/volumes/2026.findings-eacl/"
+        ],
+        "method": "공식 Long394, Findings354편 전체 제목·초록 검색.",
+        "coverage": "직접 SMORE (Findings) 1편 확인.",
+        "limitations": "Industry/Demo/Workshop 전체는 미검토. eacl-main URL은 404, eacl-long 공식 URL 사용."
+      },
+      {
+        "venue": "EMNLP",
+        "urls": [
+          "https://aclanthology.org/volumes/2026.emnlp-main/",
+          "https://aclanthology.org/volumes/2026.findings-emnlp/"
+        ],
+        "method": "공식 Main2704, Findings2478편 전체 제목·초록 검색 및 선별 논문 개별 메타데이터 확인.",
+        "coverage": "직접 Main3+Findings1, 인접 Main4+Findings6 선별.",
+        "limitations": "문화 맥락 benchmark처럼 제목에 요청 세 키워드가 없어도 시작·끝 시간 예측을 실제 과제로 다루면 direct에 포함. Industry/Demo/Workshop 전체는 미검토."
+      },
+      {
+        "venue": "MICCAI",
+        "url": "https://papers.miccai.org/miccai-2026/categories/",
+        "method": "공식 categories의 전체 제목을 temporal grounding/moment retrieval/highlight detection으로 검색. SurgVTG Society 원문과 Springer 출판 metadata 대조.",
+        "coverage": "직접 SurgVTG 1편.",
+        "limitations": "'Selective Confidence Fusion for Specular Highlight Detection in Medical Images'는 의료영상 반사광 검출이므로 video highlight task와 무관해 제외. SurgVTG는 행사2026/First Online2026, Springer 인용연도2027."
+      },
+      {
+        "venue": "ICASSP",
+        "url": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+        "method": "공식 4589개 채택 제목 전체에서 VTG/MR/HD/PRVR 및 동의어 검색. 관련 10편 개별 공식 paper 프로그램의 저자·발표 확인.",
+        "coverage": "직접6, 인접4. EAM/LARS는 IEEE 공식 초록, Sounding Highlights는 저자 arXiv 초록까지 검토.",
+        "limitations": "나머지7편은 공식 제목·저자·채택 확인까지이며 초록·원문 상세 미확인. 설명을 제목 수준으로 제한하고 상세 기법·데이터·수치는 쓰지 않음. EchoRAG는 audio-only grounding으로 영상 과제 목록에서 제외."
+      }
+    ],
+    "search_queries": [
+      "site:ojs.aaai.org/index.php/AAAI 2026 moment retrieval / temporal grounding / highlight detection",
+      "site:ojs.aaai.org/index.php/AAAI 2026 video localization / dense video captioning / spatio-temporal video grounding",
+      "site:aclanthology.org/2026 video temporal grounding / video moment / highlight detection / moment localization",
+      "site:aclanthology.org/2026 video temporal localization / grounded timestamps / time-sensitive",
+      "site:openaccess.thecvf.com/content/WACV2026 grounding / moment retrieval / highlight",
+      "site:2026.acmmm.org/site/technical-programme.html Video Temporal Grounding / moment retrieval",
+      "site:ijcai.org/proceedings/2026 video grounding / moment retrieval",
+      "ICASSP 2026 moment retrieval / temporal grounding / highlight detection",
+      "Surgical Video Temporal Grounding 2026",
+      "Crossref ISSN2374-3468 works filter2026 rows1000 offset0/1000/2000/3000/4000; temporal grounding/moment retrieval/highlight detection targeted query.title"
+    ],
+    "semantic_scan_patterns": [
+      "moment retrieval",
+      "video temporal grounding",
+      "temporal grounding",
+      "highlight detection",
+      "video grounding",
+      "temporal localization",
+      "moment localization",
+      "NLQ",
+      "video + frame selection",
+      "video + evidence",
+      "dense captioning",
+      "partially relevant video retrieval"
+    ],
+    "exclusions": [
+      {
+        "title": "Denoise-then-Retrieve: Text-Conditioned Video Denoising for Video Moment Retrieval",
+        "reason": "IJCAI2025; 2026 query 결과에 잡혔지만 공식 year2025라 제외.",
+        "url": "https://ijcai.org/proceedings/2025/180"
+      },
+      {
+        "title": "Grounded-VideoLLM: Sharpening Fine-grained Temporal Grounding in Video Large Language Models",
+        "reason": "EMNLP Findings2025, 올해 논문집 집계 제외.",
+        "url": "https://aclanthology.org/2025.findings-emnlp.50/"
+      },
+      {
+        "title": "TEMPO: Realistic Multi-Domain Benchmark for Temporal Reasoning-Intensive Retrieval",
+        "reason": "시간 관련 문서 검색이며 영상 시간 구간 검색과 다른 과제.",
+        "url": "https://aclanthology.org/2026.emnlp-main.291/"
+      },
+      {
+        "title": "From Raw Feeds to Curated Clips: A Modular AI Framework for Sports Highlight Production",
+        "reason": "publisher online2026이지만 proceedings는 ECAI2025. 올해 행사 목록에서는 제외.",
+        "url": "https://journals.sagepub.com/doi/10.3233/FAIA251467"
+      },
+      {
+        "title": "Lighthouse: A User-Friendly Library for Reproducible Video Moment Retrieval and Highlight Detection",
+        "reason": "라이브러리 README ICASSP2026 표기와 별개로 본 논문은 EMNLP2024 Demo; 2026 신규 논문으로 집계하지 않음.",
+        "url": "https://github.com/line/lighthouse"
+      }
+    ],
+    "general_limitations": [
+      "확정된 논문 metadata와 초록 중심 조사이며 모든 원문·보충자료를 정독한 것은 아님.",
+      "Adjacent는 연구 관련성에 따른 선별 목록으로 전수 집합을 정의하지 않음.",
+      "2026년 종료 전 시점이므로 추가 공개와 연말 journal publication이 남아 있을 수 있음.",
+      "ECAI, NAACL2026 개별 전수목록은 확인하지 않았으며 0편으로 보고하지 않음.",
+      "코드 URL 존재가 전체 구현·데이터·체크포인트 공개를 의미하지 않음."
+    ]
+  },
+  "journals_coverage.json": {
+    "checked_at": "2026-10-29",
+    "records": 79,
+    "relation_counts": {
+      "adjacent": 21,
+      "direct": 58
+    },
+    "venue_counts": {
+      "ACM TOMM": 5,
+      "IEEE/CAA JAS": 1,
+      "IJCV": 2,
+      "Knowledge-Based Systems": 3,
+      "Pattern Recognition": 6,
+      "TCSS": 1,
+      "TCSVT": 14,
+      "TIP": 4,
+      "TMI": 1,
+      "TMM": 18,
+      "TOIS": 2,
+      "TPAMI": 6,
+      "ACM TIST": 1,
+      "Big Data Research": 1,
+      "Computer Vision and Image Understanding": 2,
+      "Expert Systems with Applications": 2,
+      "Image and Vision Computing": 1,
+      "Information Fusion": 2,
+      "International Journal of Machine Learning and Cybernetics": 1,
+      "Multimedia Systems": 2,
+      "Neural Networks": 1,
+      "Neurocomputing": 2,
+      "The Visual Computer": 1
+    },
+    "content_review_counts": {
+      "abstract": 45,
+      "title_metadata": 33,
+      "abstract_author_or_secondary_crosscheck": 1
+    },
+    "method": "6개 동의어 query.title 검색×상위200건 screening을 시행한 후, 8개 핵심저널 TPAMI/IJCV/TIP/TMM/TCSVT/TOIS/TOMM/TASLP의 2026 전체 등록 제목6450건 census로 보완. 나머지 확장 저널은 query 기반·개별 DOI 검증.",
+    "crossref_queries": [
+      "video temporal grounding",
+      "video moment retrieval",
+      "temporal sentence grounding",
+      "video highlight detection",
+      "natural language video localization",
+      "video summarization"
+    ],
+    "crossref_filter": "from-pub-date:2026-01-01,until-pub-date:2026-10-29,type:journal-article; rows=200",
+    "primary_sources": [
+      "https://api.crossref.org/works",
+      "https://link.springer.com/article/10.1007/s11263-026-02777-4",
+      "https://link.springer.com/article/10.1007/s11263-026-02831-1",
+      "https://doi.org/10.1145/3786606",
+      "https://www.sciencedirect.com/",
+      "https://arxiv.org/"
+    ],
+    "limitations": [
+      "8개 핵심저널은 2026년 Crossref 등록 전체 제목(고유 DOI=total)을 screening했지만, 모든 확장저널의 전체 TOC census까지 수행한 것은 아님.",
+      "제목에 알려진 동의어가 없는 논문, 아직 Crossref에 등록되지 않은 Early Access, 발행 metadata가2027만표시하는2026온라인논문은 추가 누락 가능. 전체 본문 검색 census는 아님.",
+      "IEEE 본문은 bot-check 및 접근 제한으로 대체로 미확인. content_review=title_metadata는 초록/본문 미검토이며 방법 세부·성능을 요약하지 않음.",
+      "adjacent 영상 요약/QA/STVG는 참고 가치에 따라 선별하였고 그 과제 전체의 전수 목록이 아님.",
+      "TASLP 및 TIP/TPAMI 등의 간접 audio-only 시간 grounding까지 포함한 전수는 수행하지 않음. 이 조사 범위는 영상 과제 중심.",
+      "Crossref created는 DOI 등록일이며 first-online 날짜로 취급하지 않음.",
+      "2025-12-16 Early Access로 보이는 TPAMI CPL은 Crossref2026/issue미정이 충돌하여 journals_pending.json에 보류."
+    ],
+    "year_boundary": {
+      "online_2026_issue_2027": [
+        "LOGA: A multimodal benchmark and audio-visual fusion baseline for long-form mobile game highlight localization",
+        "A scalable late-fusion framework for weakly supervised video temporal grounding"
+      ],
+      "issue_2027_online_date_unverified": [
+        "Temporal grounding of Video Large Language Model via holistic event perception and matching"
+      ],
+      "pending": [
+        "Weakly and Single-Frame Supervised Temporal Sentence Grounding With Gaussian-Based Contrastive Proposal Learning"
+      ]
+    },
+    "confirmed_2026_with_2027_online_supplement": 74,
+    "date_pending_in_main_file": [
+      "Evidential learning for Uncertainty-Aware Video Temporal Grounding and Rejection",
+      "Moment alignment transformer for video-to-video moment retrieval",
+      "Beyond aggregate metrics: Scale-balanced temporal grounding via semantic diffusion encoding and structure-aware decoding",
+      "Self-paced contrastive learning with multiple negative proposals for weakly supervised temporal sentence grounding",
+      "Temporal grounding of Video Large Language Model via holistic event perception and matching"
+    ],
+    "date_verification_attempts": {
+      "sciencedirect": "공개 페이지 403 Forbidden",
+      "elsevier_meta_api": "401 Unauthorized",
+      "crossref": "published-online 없음; created는 등록일로만 취급"
+    },
+    "title_census": {
+      "method": "Crossref journals/{ISSN}/works: 2026-01-01~2026-12-31 journal-article 전체 제목·DOI·발행 metadata 내려받기. 페이지당1000건, 필요한 마지막 페이지 포함. TCSVT는 offset중복 발생 후 created asc로 재다운로드해 고유DOI=total 일치 확인.",
+      "snapshot_date": "2026-10-29",
+      "journals": [
+        {
+          "venue": "TIP",
+          "issn": "1057-7149",
+          "total_results": 804,
+          "downloaded": 804,
+          "pages": [
+            804
+          ],
+          "errors": [],
+          "sort": null,
+          "unique_dois": 804,
+          "complete": true
+        },
+        {
+          "venue": "TASLP",
+          "issn": "2329-9290",
+          "total_results": 0,
+          "downloaded": 0,
+          "pages": [
+            0
+          ],
+          "errors": [
+            "HTTP Error 429: Too Many Requests"
+          ],
+          "sort": null,
+          "unique_dois": 0,
+          "complete": true
+        },
+        {
+          "venue": "IJCV",
+          "issn": "0920-5691",
+          "total_results": 472,
+          "downloaded": 472,
+          "pages": [
+            472
+          ],
+          "errors": [],
+          "sort": null,
+          "unique_dois": 472,
+          "complete": true
+        },
+        {
+          "venue": "TPAMI",
+          "issn": "0162-8828",
+          "total_results": 1188,
+          "downloaded": 1188,
+          "pages": [
+            1000,
+            188
+          ],
+          "errors": [
+            "HTTP Error 429: Too Many Requests"
+          ],
+          "sort": null,
+          "unique_dois": 1188,
+          "complete": true
+        },
+        {
+          "venue": "TOMM",
+          "issn": "1551-6857",
+          "total_results": 370,
+          "downloaded": 370,
+          "pages": [
+            370
+          ],
+          "errors": [],
+          "sort": null,
+          "unique_dois": 370,
+          "complete": true
+        },
+        {
+          "venue": "TASLP(new title)",
+          "issn": "2998-4173",
+          "total_results": 373,
+          "downloaded": 373,
+          "pages": [
+            373
+          ],
+          "errors": [],
+          "sort": null,
+          "unique_dois": 373,
+          "complete": true
+        },
+        {
+          "venue": "TOIS",
+          "issn": "1046-8188",
+          "total_results": 169,
+          "downloaded": 169,
+          "pages": [
+            169
+          ],
+          "errors": [],
+          "sort": null,
+          "unique_dois": 169,
+          "complete": true
+        },
+        {
+          "venue": "TCSVT",
+          "issn": "1051-8215",
+          "total_results": 1573,
+          "downloaded": 1573,
+          "pages": [
+            1000,
+            573
+          ],
+          "errors": [],
+          "sort": "created asc; offset0,1000",
+          "unique_dois": 1573,
+          "complete": true
+        },
+        {
+          "venue": "TMM",
+          "issn": "1520-9210",
+          "total_results": 1501,
+          "downloaded": 1501,
+          "pages": [
+            1000,
+            501
+          ],
+          "errors": [],
+          "sort": null,
+          "unique_dois": 1501,
+          "complete": true
+        }
+      ],
+      "total_unique_records": 6450,
+      "screen_terms": [
+        "temporal grounding",
+        "temporal sentence grounding",
+        "temporal language grounding",
+        "natural language video localization",
+        "video temporal localization",
+        "moment retrieval",
+        "moment localization",
+        "highlight detection",
+        "highlight localization",
+        "video summarization"
+      ],
+      "new_direct_titles": [
+        "DiffLabel: Robust Pseudo Label Generation for Semi-Supervised Temporal Language Grounding"
+      ],
+      "new_adjacent_titles": [
+        "Collaborated With Hallucination: Enhancing Egocentric Grounded Question Answering via Error Demonstrations",
+        "Uncovering Hidden Connections: Iterative Search and Reasoning for Video-grounded Dialog",
+        "Decoupled Seg Tokens Make Stronger Reasoning Video Segmenter and Grounder",
+        "MGCA-Net: Multi-Grained Category-Aware Network for Open-Vocabulary Temporal Action Localization",
+        "Bidirectional Temporal-Sensitive Adaptation for Generalized Zero-Shot Temporal Action Localization"
+      ],
+      "additional_broad_candidates": 129,
+      "taslp_rename": "옛 IEEE/ACM TASLP ISSN2329-9290은2026결과0. 현 IEEE TASLP ISSN2998-4173으로 재조회해373/373확인.",
+      "max_metadata_created_date": "2026-10-28"
+    },
+    "core_journal_census": {
+      "checked_at": "2026-10-29",
+      "total_unique_dois": 6450,
+      "complete_journals": 8,
+      "journals": [
+        {
+          "venue": "TIP",
+          "issn": "1057-7149",
+          "total_records": 804,
+          "unique_dois": 804,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/1057-7149/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            804
+          ],
+          "transient_errors_resolved": []
+        },
+        {
+          "venue": "IJCV",
+          "issn": "0920-5691",
+          "total_records": 472,
+          "unique_dois": 472,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/0920-5691/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            472
+          ],
+          "transient_errors_resolved": []
+        },
+        {
+          "venue": "TPAMI",
+          "issn": "0162-8828",
+          "total_records": 1188,
+          "unique_dois": 1188,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/0162-8828/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            1000,
+            188
+          ],
+          "transient_errors_resolved": [
+            "HTTP Error 429: Too Many Requests"
+          ]
+        },
+        {
+          "venue": "TOMM",
+          "issn": "1551-6857",
+          "total_records": 370,
+          "unique_dois": 370,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/1551-6857/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            370
+          ],
+          "transient_errors_resolved": []
+        },
+        {
+          "venue": "TASLP(new title)",
+          "issn": "2998-4173",
+          "total_records": 373,
+          "unique_dois": 373,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/2998-4173/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            373
+          ],
+          "transient_errors_resolved": []
+        },
+        {
+          "venue": "TOIS",
+          "issn": "1046-8188",
+          "total_records": 169,
+          "unique_dois": 169,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/1046-8188/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            169
+          ],
+          "transient_errors_resolved": []
+        },
+        {
+          "venue": "TCSVT",
+          "issn": "1051-8215",
+          "total_records": 1573,
+          "unique_dois": 1573,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/1051-8215/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            1000,
+            573
+          ],
+          "transient_errors_resolved": []
+        },
+        {
+          "venue": "TMM",
+          "issn": "1520-9210",
+          "total_records": 1501,
+          "unique_dois": 1501,
+          "status": "complete",
+          "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+          "url": "https://api.crossref.org/journals/1520-9210/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+          "pagination": [
+            1000,
+            501
+          ],
+          "transient_errors_resolved": []
+        }
+      ],
+      "notes": [
+        "TCSVT는 created asc의고정정렬로2페이지재다운로드하여1573고유DOI와total일치를확인.",
+        "TASLP는현ISSN2998-4173사용. 옛IEEE/ACMISSN2329-9290의2026결과0을논문없음으로일반화하지않음.",
+        "Crossref.created는등록일이며온라인출판일로취급하지않음."
+      ]
+    }
+  },
+  "vision_coverage": [
+    {
+      "venue": "CVPR",
+      "scope": "본회의 4,042편 제목 및 공식 공개 초록 전체",
+      "method": "CVF 본회의 목록 전체 제목 대조. Downloads 포스터 5,022건 중 공개 초록 4,068건 전체 문자열 검색. 관련 후보 143편 개별 원문 페이지 확인.",
+      "source": "https://openaccess.thecvf.com/CVPR2026?day=all\nhttps://cvpr.thecvf.com/Downloads/2026",
+      "limitations": "포스터 인덱스에는 Findings가 포함되어 본회의 논문 수와 다름. 빈 초록은 과제 동의어가 제목에도 없으면 누락 가능. 워크숍은 선별 추가."
+    },
+    {
+      "venue": "ECCV",
+      "scope": "공식 목록의 중복을 제거한 2,834편 제목·초록 전체",
+      "method": "AcceptedPapers 및 Downloads 전체 공개 초록 대조. 별도 후보 118편의 개별 페이지로 링크와 기여 보완.",
+      "source": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers\nhttps://eccv.ecva.net/Downloads/2026",
+      "limitations": "공식 AcceptedPapers에 publisher checks가 남은 preliminary 목록이라고 명시. 채택 확인과 최종 출판을 구분."
+    }
+  ],
+  "deduplication": [
+    {
+      "title": "Cross-modal Representation Shift Refinement for Point-supervised Video Moment Retrieval",
+      "files": [
+        "other_conferences.json",
+        "journals.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "rows": 278,
+  "totals": [
+    126,
+    120,
+    19,
+    13,
+    278
+  ],
+  "originalValuesPreserved": true,
+  "unrelatedSheetsPreserved": true,
+  "errors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "columns": [
+    "D: Training Paradigm",
+    "E: Methodological Taxonomy"
+  ]
+}

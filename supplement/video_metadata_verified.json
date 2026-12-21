@@ -1,0 +1,46 @@
+{
+  "bytes": 25256073,
+  "sha256": "4162344a7898273013f4839cc28daae901a02a66e2e99c7ef71b13029f20d6b8",
+  "tracks": [
+    {
+      "handler": "vide",
+      "timescale": 90000,
+      "duration_ticks": 4351347,
+      "duration_seconds": 48.3483,
+      "stsz_sample_count": 1449,
+      "stts_entries": [
+        [
+          1449,
+          3003
+        ]
+      ],
+      "stts_sample_count": 1449,
+      "stts_total_ticks": 4351347,
+      "codec": "avc1",
+      "fps_from_sample_timing": 29.97002997002997,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "handler": "soun",
+      "timescale": 44100,
+      "duration_ticks": 2136064,
+      "duration_seconds": 48.4368253968254,
+      "stsz_sample_count": 2086,
+      "stts_entries": [
+        [
+          2086,
+          1024
+        ]
+      ],
+      "stts_sample_count": 2086,
+      "stts_total_ticks": 2136064,
+      "codec": "mp4a"
+    }
+  ],
+  "movie": {
+    "timescale": 1000,
+    "duration_ticks": 48437,
+    "duration_seconds": 48.437
+  }
+}

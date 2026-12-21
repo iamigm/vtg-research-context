@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "run_id": "adaptive_temporal_sampling_pilot_v1",
+  "status": "specification_only",
+  "context_repository": "iamigm/vtg-research-context",
+  "context_ref": "main",
+  "context_commit": "a0824288d3fab917db04d016eeb32d32e170f3c1",
+  "server_root": "./experiments/zero-shot",
+  "output_dir": "./experiments/zero-shot/results/adaptive_temporal_sampling_pilot_v1",
+  "cohort": {
+    "source": "predictions/cohorts/pilot_300/samples.json",
+    "selection": "predictions/cohorts/pilot_300/selection.json",
+    "dataset": "charades-timelens",
+    "n_queries": 100,
+    "reselect": false,
+    "source_seed": 42,
+    "sha256": null
+  },
+  "model": {
+    "id": "Qwen3-VL-8B-Instruct",
+    "local_path": null,
+    "revision": null,
+    "processor_revision": null,
+    "dtype": "bfloat16",
+    "attention_backend": "flash_attention_2",
+    "input_order": "video_query",
+    "head": "full",
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "repetition_penalty": 1,
+    "seed": 42
+  },
+  "input": {
+    "min_tokens": 64,
+    "total_tokens_setting": 14336,
+    "max_frames_setting": 768,
+    "budget_source": "actual_2fps_input_per_sample",
+    "exact_frame_equality": true,
+    "exact_visual_token_equality": true,
+    "exact_spatial_grid_equality": true,
+    "preserve_original_timestamps": true,
+    "nonuniform_timestamp_support_verified": false,
+    "video_root": null,
+    "annotation_file": null
+  },
+  "sampling": {
+    "anchor_fraction": 0.5,
+    "window_duration_fraction": 0.4,
+    "candidate_pool": "union(actual_8fps_frames,actual_2fps_frames); expand_8fps_if_cap_limits_pool",
+    "conditions": [
+      "uniform",
+      "random_s42",
+      "gt",
+      "pred",
+      "random_s43",
+      "random_s44"
+    ],
+    "random_planner_seeds": [
+      42,
+      43,
+      44
+    ],
+    "pred_invalid_fallback": "uniform",
+    "gt_use": "oracle_planner_only"
+  },
+  "compute": {
+    "common_scout_queries": 100,
+    "primary_final_responses": 400,
+    "sensitivity_final_responses": 200,
+    "max_logical_responses": 700,
+    "per_policy_passes": 2,
+    "count_reused_scout_in_policy_cost": true,
+    "report_single_pass_uniform_separately": true
+  },
+  "evaluation": {
+    "parser": "shared TimeLens extract_time",
+    "parser_path": null,
+    "parser_sha256": null,
+    "first_interval_only": true,
+    "round_primary": false,
+    "clip_predictions": false,
+    "parse_failure_iou": 0,
+    "invalid_interval_iou": 0,
+    "rounded_compatibility": true,
+    "recall_thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "boundary_coverage_epsilon_seconds": 0.5,
+    "bootstrap": {
+      "unit": "video_cluster",
+      "paired": true,
+      "replicates": 20000,
+      "seed": 42,
+      "ci": 0.95
+    },
+    "primary_contrasts": [
+      "gt-uniform",
+      "pred-uniform"
+    ]
+  },
+  "decision": {
+    "oracle_min_delta_miou_pp": 3,
+    "pred_min_delta_miou_pp": 2,
+    "require_ci_lower_gt_zero": true,
+    "pred_max_r05_drop_pp": 1,
+    "require_positive_vs_random42": true,
+    "interim_performance_stopping": false
+  },
+  "required_preflight": [
+    "server_path_and_environment",
+    "cohort_mapping_and_hash",
+    "model_and_processor_revisions",
+    "video_and_annotation_hashes",
+    "resolve_2fps_8fps_registry_versions",
+    "read_actual_prepare_pair_and_evaluator_code",
+    "native_nonuniform_timestamp_support",
+    "uniform_input_bridge",
+    "gt_isolation",
+    "exact_frame_token_grid_budget",
+    "decoder_pixel_consistency"
+  ]
+}

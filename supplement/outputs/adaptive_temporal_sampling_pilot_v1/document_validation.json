@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "source_files_git_blob_verified": 19,
+  "export_manifest_sha256_matches": 14,
+  "protocol_json_valid": true,
+  "response_count_consistent": true,
+  "markdown_fences_balanced": true,
+  "server_or_gpu_validation_performed": false
+}

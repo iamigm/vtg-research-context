@@ -1,0 +1,11 @@
+{
+  "records": 278,
+  "evidence_levels": {
+    "full-text": 124,
+    "abstract": 122,
+    "metadata": 29,
+    "insufficient": 3
+  },
+  "training_unverified": 37,
+  "checked_at": "2026-11-03"
+}

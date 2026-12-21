@@ -1,0 +1,148 @@
+{
+  "checked_at": "2026-10-28",
+  "scope": "Primary-source verified adaptive/query-aware sampling methods and foundational sparse/multi-rate video recognition. FPS sweeps, candidate density, selected frame budgets, and spatial token budgets are explicitly distinguished.",
+  "papers": [
+    {
+      "id": "AD01", "short_name": "AKS", "title": "Adaptive Keyframe Sampling for Long Video Understanding", "year": 2025, "venue": "CVPR", "track": "Main Conference", "presentation": "미확인", "task": "Long-video QA", "evidence_type": "직접 candidate FPS sweep + 고정 출력 프레임 비교", "priority": "최우선",
+      "method": "질의 관련성과 영상 전체 coverage를 함께 최적화하며 재귀적으로 시간 구간을 나누어 keyframe을 선택한다.",
+      "sampling_controls": "후보 FPS를 1/0.5/0.25/0.125/0.1로 변경하고, downstream 입력은 각각 16/32/64프레임으로 별도 고정. 기본 후보 생성은 1 FPS.",
+      "verified_result": "LLaVA-Video-7B, 출력64프레임: LongVideoBench val 정확도는 FPS 순서대로 62.7/62.2/61.8/60.1/60.1; VideoMME는 65.3/65.1/64.9/64.0/64.2. 고정32프레임 Qwen2-VL의 LVB는 uniform55.5→AKS60.5.",
+      "evidence_location": "arXiv v1 §4.1; §4.2 Table1; §4.4 Table3(FPS), Table4(scorer)",
+      "limitation": "FPS는 최종 VLM 입력의 재생률이 아니라 selector 후보 풀의 샘플링 빈도. 높은 FPS가 항상 단조 우위는 아니며 결과는 데이터셋·프레임 예산별로 다르다.",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Tang_Adaptive_Keyframe_Sampling_for_Long_Video_Understanding_CVPR_2025_paper.pdf", "evidence_url": "https://arxiv.org/html/2502.21271v1", "code_url": "https://github.com/ncTimTang/AKS"
+    },
+    {
+      "id": "AD02", "short_name": "Frame-Voyager", "title": "Frame-Voyager: Learning to Query Frames for Video Large Language Models", "year": 2025, "venue": "ICLR", "track": "Main Conference", "presentation": "미확인", "task": "Video QA", "evidence_type": "고정 출력 예산에서 후보 프레임 수 sweep + 동적 선택", "priority": "최우선",
+      "method": "사전학습 Video-LLM의 정답 예측 loss로 frame combination 순위를 만들고, 낮은 loss를 내는 조합을 예측하도록 selector를 학습한다.",
+      "sampling_controls": "최종 선택8프레임을 고정하고 후보 M=8/16/32/64/128/256을 변경. 후보 수는 영상 전체에 대한 균등 downsampling 값이며 절대 FPS가 아니다.",
+      "verified_result": "Video-MME w/o subtitles 정확도 47.5/48.2/48.6/49.7/50.5/50.8. M=8→128은+3.0pp,128→256은+0.3pp로 포화 경향.",
+      "evidence_location": "arXiv v4(2025-03-28) §4.1; Appendix E Table5; Appendix F(dynamic frame selection)",
+      "limitation": "후보를 인코딩·채점하는 비용까지 비교해야 한다. 후보 수 증가와 downstream 프레임 증가를 혼동하면 안 된다.",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d18d208fa9c333483e5724ade7beff0f-Abstract-Conference.html", "evidence_url": "https://arxiv.org/html/2410.03226v4", "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d18d208fa9c333483e5724ade7beff0f-Paper-Conference.pdf"
+    },
+    {
+      "id": "AD03", "short_name": "SeViLA", "title": "Self-Chained Image-Language Model for Video Localization and Question Answering", "year": 2023, "venue": "NeurIPS", "track": "Main Conference", "presentation": "미확인", "task": "Video QA; Moment Retrieval", "evidence_type": "후보 수·출력 keyframe 수 ablation; 많을수록 악화되는 직접 관찰", "priority": "최우선",
+      "method": "BLIP-2 기반 Localizer가 질문에 필요한 keyframe을 선택하고 Answerer가 정답을 생성한다. Answerer의 pseudo-label로 Localizer를 self-refine한다.",
+      "sampling_controls": "Table7에서 후보→출력 수를 8→1,16→1,16→4,32→4,32→8,64→8로 비교. Moment Retrieval 평가는 별도로 고정0.5FPS를 사용.",
+      "verified_result": "후보32 고정에서 출력4→8로 늘리면 zero-shot NExT-QA 평균63.6→62.5, How2QA72.3→71.3으로 하락. 출력4 고정의 후보16→32는 NExT-QA63.4→63.6.",
+      "evidence_location": "최종 NeurIPS 논문 §4.5(0.5FPS MR); §4.6 Table6(selector 비교), Table7(입출력 프레임 수), p.9",
+      "limitation": "0.5FPS는 MR 구현 설정으로 FPS sweep 결과가 아니다. Table7은 image-LM 기반 QA의 frame budget 실험이므로 최신 video-native VLM로 일반화하지 않는다.",
+      "official_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/f22a9af8dbb348952b08bd58d4734b50-Abstract-Conference.html", "evidence_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f22a9af8dbb348952b08bd58d4734b50-Paper-Conference.pdf", "code_url": "https://github.com/Yui010206/SeViLA"
+    },
+    {
+      "id": "AD04", "short_name": "FrameOracle", "title": "FrameOracle: Learning What to See and How Much to See in Videos", "year": 2026, "venue": "ICML", "track": "Main Conference", "presentation": "미확인", "task": "Video QA", "evidence_type": "학습된 가변 프레임 예산; 비슷한 예산의 uniform 대조; 후보 수 확장", "priority": "최우선",
+      "method": "어떤 프레임을 선택할지와 몇 프레임이 필요한지를 함께 예측한다. FrameOracle-41K의 최소 충분 keyframe supervision을 포함하는 curriculum으로 학습한다.",
+      "sampling_controls": "기본16프레임 입력을 평균10.4로 줄이는 실험,64후보를 평균13.9로 줄이는 실험, uniform10과 평균10.4의 예산 대조. 절대 FPS sweep은 아님.",
+      "verified_result": "공식 초록:16→10.4는 정확도 손실 없이 감소,64→13.9는 정확도+1.5%. arXiv v2 Appendix F.3 Table12: LLaVA-OneVision-7B uniform16→10의 종합평균46.3,FrameOracle16→10.4는50.3(+4.0pp).",
+      "evidence_location": "공식 PMLR 초록; arXiv v2 §5.2 Table1; Appendix F.3 Table12; F.4 Table13",
+      "limitation": "논문이 equal frame budget이라고 부르지만 uniform10 대 adaptive평균10.4는 정확히 동일한 프레임 수가 아니다. 후보 처리·selector 비용과 선택된 프레임 수를 분리해야 한다.",
+      "official_url": "https://proceedings.mlr.press/v306/li26ci.html", "evidence_url": "https://arxiv.org/html/2510.03584v2", "paper_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26ci/li26ci.pdf"
+    },
+    {
+      "id": "AD05", "short_name": "RL Frame Selector", "title": "Efficient Frame Selection for Long Video Understanding via Reinforcement Learning", "year": 2026, "venue": "CVPR", "track": "Main Conference", "presentation": "미확인", "task": "Long-video QA", "evidence_type": "동일 프레임 예산 sampler 비교 + 출력 프레임 수 sweep", "priority": "높음",
+      "method": "CLIP relevance prior로 selector를 pre-train한 뒤 frame-level과 combination-level reward를 함께 쓰는 RL로 downstream 정답에 유용한 조합을 학습한다.",
+      "sampling_controls": "LongVideoBench에서 K=2/4/8/16, Uniform과 Selector를 같은 K로 비교. FPS 자체를 변경하는 실험이 아니다.",
+      "verified_result": "Qwen2-VL-7B: Uniform46.8/49.4/51.1/52.8,Selector52.1/54.5/56.5/55.9. Selector8프레임이 Uniform16프레임보다 높고,Selector8→16에서는56.5→55.9로 하락.",
+      "evidence_location": "최종 CVPR 논문 §5, Table6(LongVideoBench, K별 정확도); Table4(모델·데이터셋 일반성)",
+      "limitation": "질의-프레임 관련성만 최적화한 방법과 실제 downstream utility를 학습한 방법을 구분하는 데 유용. Table5의56.5는 VideoMME라고 표기되어 Table6 LVB의56.5와 혼동하지 않는다.",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Efficient_Frame_Selection_for_Long_Video_Understanding_via_Reinforcement_Learning_CVPR_2026_paper.html", "evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_Efficient_Frame_Selection_for_Long_Video_Understanding_via_Reinforcement_Learning_CVPR_2026_paper.pdf"
+    },
+    {
+      "id": "AD06", "short_name": "VideoITG", "title": "VideoITG: Multimodal Video Understanding with Instructed Temporal Grounding", "year": 2026, "venue": "CVPR", "track": "Main Conference", "presentation": "Highlight(저자 공식 저장소 확인)", "task": "Instruction-conditioned frame selection; Video QA", "evidence_type": "동일 K sampler 비교 + 적은 프레임으로 uniform 많은 프레임 대체", "priority": "높음",
+      "method": "instruction 유형별 temporal grounding supervision으로 frame relevance를 학습한다. semantic/motion/hybrid/global coverage에 따라 sampling을 달리하도록 만든다.",
+      "sampling_controls": "UNI-32와 ITG-32는 downstream32프레임을 동일하게 유지한다. 저자 구현은 기본512후보를 채점한 뒤 Top-K를 선택. Fig1은 LLaVA-Video-7B의 여러 프레임 예산 비교.",
+      "verified_result": "arXiv v2 Table3, LLaVA-Video-7B: LVB58.7→61.6,MLVU66.8→74.6,VideoMME-long52.7→55.2(모두32프레임). Fig1/본문은 ITG16프레임이 uniform64프레임과 비슷한 성능이라고 보고.",
+      "evidence_location": "arXiv v2(2026-03-17) Fig1,Table3; 저자 README의512→Top-K 설명. CVPR최종본에서는 해당 종합표가 Table4로 검색됨.",
+      "limitation": "8B selector가512후보를 보는 비용은 downstream 프레임 수에 나타나지 않으므로 선택 비용을 포함해 효율을 비교해야 한다. 사전공개2025와 채택2026을 구분.",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VideoITG_Multimodal_Video_Understanding_with_Instructed_Temporal_Grounding_CVPR_2026_paper.html", "evidence_url": "https://arxiv.org/html/2507.13353v2", "code_url": "https://github.com/NVlabs/VideoITG"
+    },
+    {
+      "id": "AD07", "short_name": "Q-Frame", "title": "Q-Frame: Query-aware Frame Selection and Multi-Resolution Adaptation for Video-LLMs", "year": 2025, "venue": "ICCV", "track": "Main Conference", "presentation": "미확인", "task": "Long-video QA", "evidence_type": "고정 프레임 수 vs 근사 고정 token budget을 구분한 실험; 후보 밀도 ablation", "priority": "높음",
+      "method": "CLIP 질의 관련성과 Gumbel-Max로 frame을 선택하고, 중요 프레임은 높은 공간 해상도, 나머지는 낮은 해상도로 배분한다.",
+      "sampling_controls": "기본128후보→8프레임 또는 그에 근접한 token budget의 multi-resolution 입력. VILA/GPT-4o에는 frame selection만, Qwen2-VL에는 resolution adaptation도 적용한다.",
+      "verified_result": "arXiv v1 Table6 LVB:8 high-res frames는2265.1tokens/57.6%;4high+8medium+32low(44frames)는2344.8tokens(+3.4%)/58.4%;4high+4medium+48low(56frames)는2370.1tokens(+4.6%)/57.4%.",
+      "evidence_location": "최종 ICCV §4.1(통제조건),Table2–3; arXiv v1 §4.3 Table6 및 Appendix B.4 Table14(candidate 수)",
+      "limitation": "해상도와 프레임 수를 함께 바꾼 실험은 순수 FPS 효과가 아니다. 실제 token 수는 전처리 때문에 완전히 같지 않아 ‘근사 고정’으로 표현해야 한다.",
+      "official_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Q-Frame_Query-aware_Frame_Selection_and_Multi-Resolution_Adaptation_for_Video-LLMs_ICCV_2025_paper.pdf", "evidence_url": "https://arxiv.org/html/2506.22139v1"
+    },
+    {
+      "id": "AD08", "short_name": "VideoAgent", "title": "VideoAgent: Long-form Video Understanding with Large Language Model as Agent", "year": 2024, "venue": "ECCV", "track": "Main Conference", "presentation": "미확인", "task": "Long-video QA", "evidence_type": "반복 검색·적응형 정지; 프레임 수/iteration ablation; 비단조 관찰", "priority": "높음",
+      "method": "LLM이 부족한 증거를 판단하고, CLIP으로 관련 구간·프레임을 추가 검색하며 충분하면 멈춘다.",
+      "sampling_controls": "전체 후보는1FPS로 decoding. EgoSchema500-question subset에서 동일 captioner/LLM을 활용한 uniform 대조와 반복 횟수 변화를 비교한다.",
+      "verified_result": "Fig3:1/2/3/4rounds에서 선택수5/7.5/8.4/9.9,정확도53.8/58.6/60.2/59.8. Uniform180frames59.6에 비해 선택평균8.4로60.2. Table4:초기3/5/8프레임은 최종평균6.4/8.4/11.0 및58.4/60.2/57.4.",
+      "evidence_location": "최종 ECCV §4.2(1FPS),§4.4 Fig3,Table4–5; supplementary §A(CLIP 비용)",
+      "limitation": "선택수8.4는 CLIP이 본 전체 후보 수가 아니다. EgoSchema captioner LaViLa는 clip 기반이므로 ‘총 decoded RGB가8.4장’으로 해석하면 안 된다. 정지·검색과 프레임 수 효과가 함께 변한다.",
+      "official_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10325_ECCV_2024_paper.php", "evidence_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/10325.pdf", "supplement_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/10325-supp.pdf"
+    },
+    {
+      "id": "AD09", "short_name": "VideoTree", "title": "VideoTree: Adaptive Tree-based Video Representation for LLM Reasoning on Long Videos", "year": 2025, "venue": "CVPR", "track": "Main Conference", "presentation": "미확인", "task": "Long-video QA", "evidence_type": "caption/frame budget sweep; 계층화에 따른 scaling 차이", "priority": "높음",
+      "method": "visual clustering과 query relevance로 breadth/depth를 적응적으로 확장해, 중요한 구간에 더 미세한 계층적 video representation을 만든다.",
+      "sampling_controls": "같은 captioner와 LLM을 사용하는 LLoVi/VideoAgent를 caption budget에 따라 비교. 순수 FPS 변경이 아니라 선택 프레임·caption 예산과 representation 구조를 비교.",
+      "verified_result": "최종 CVPR Fig3:약7/9/11caption 설정에서 LLoVi와 VideoAgent보다 평균6.5pp/2.0pp 높음. VideoAgent는11→14captions에서 하락하나 VideoTree는평균62.4captions까지 확장하며 향상한다고 보고.",
+      "evidence_location": "최종 CVPR §5.2.2 Number of Captions,Fig3,p.3278; Table5(구성요소)",
+      "limitation": "오래된 arXiv v1의15.6frames·Table2 수치를 최종본 수치와 섞지 않는다. caption 수는 dense decode/feature extraction의 전체 비용이 아니며, 구조 변경과 입력량이 함께 작용한다.",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VideoTree_Adaptive_Tree-based_Video_Representation_for_LLM_Reasoning_on_Long_CVPR_2025_paper.pdf", "evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VideoTree_Adaptive_Tree-based_Video_Representation_for_LLM_Reasoning_on_Long_CVPR_2025_paper.pdf", "project_url": "https://videotree2024.github.io/"
+    },
+    {
+      "id": "AD10", "short_name": "APVR", "title": "APVR: Hour-Level Long Video Understanding with Adaptive Pivot Visual Information Retrieval", "year": 2026, "venue": "AAAI", "track": "Main Conference / Technical Track on Computer Vision III", "presentation": "미확인", "task": "Hour-long video QA", "evidence_type": "초기 sampling stride·검색 iteration·retained frame 수 ablation; 공간 압축 동반", "priority": "높음",
+      "method": "query expansion과 CLIP/Grounding-DINO 점수로 pivot frame을 반복 검색하고, pivot token retrieval로 더 많은 프레임의 정보를 context 안에 유지한다.",
+      "sampling_controls": "arXiv v2:retained K=32/64/128/256/1024;P=3고정에서 초기 frame-index stride∇=2/4/8. ∇는 절대 FPS가 아님.",
+      "verified_result": "arXiv v2 Table3:stride2/4/8의 보고 평균62.9/64.9/63.1,Long56.4/58.3/55.1. Table2 retained K=32→1024에서 Long45.4→58.3.",
+      "evidence_location": "arXiv v2(2025-06-28) §3 Algorithm1; §4.3 Fig4,Table2–3. 학회 상태는2026 AAAI 공식 논문집으로 별도 확인.",
+      "limitation": "숫자는 명시한 arXiv v2 기준이며 최종 AAAI 본문 표를 재전사하지 않았다. frame retrieval과 token compression을 함께 사용하므로 순수 frame-rate 효과로 단정하지 않는다.",
+      "official_url": "https://ojs.aaai.org/index.php/AAAI/article/view/42406", "evidence_url": "https://arxiv.org/html/2506.04953v2", "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/42406/46367"
+    },
+    {
+      "id": "AD11", "short_name": "LongVU", "title": "LongVU: Spatiotemporal Adaptive Compression for Long Video-Language Understanding", "year": 2025, "venue": "ICML", "track": "Main Conference", "presentation": "미확인", "task": "Long-video QA", "evidence_type": "시간 프레임 제거와 공간 토큰 압축을 분리한 구성요소 ablation", "priority": "관련 방법",
+      "method": "DINOv2로 유사 프레임을 제거하고, 질의 관련 프레임의 공간 토큰은 더 많이 남기며, inter-frame redundancy에 따라 추가 압축한다.",
+      "sampling_controls": "context length8k/16k,frame별64/144/dynamic토큰,temporal reduction 및 query/STC 모듈을 비교. 고정 FPS sweep은 아님.",
+      "verified_result": "arXiv v1 §4.6에서 temporal reduction 뒤 평균약45.9%프레임을 유지한다고 보고. Table3은 context length·tokens/frame·DINO/query/STC를 분리해 보여준다.",
+      "evidence_location": "공식 ICML 논문 §3.1–3.3; arXiv v1 §4.5 Table3,§4.6 Fig4",
+      "limitation": "프레임을 적게 decoding하는 sampler가 아니라 프레임 feature/token 처리 단계의 압축이 중심. 원본 FPS를 높이는 효과와 구분해야 한다. 숫자는2024 arXiv v1 기준으로 표기.",
+      "official_url": "https://proceedings.mlr.press/v267/shen25j.html", "evidence_url": "https://arxiv.org/html/2410.17434v1", "paper_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/shen25j/shen25j.pdf"
+    },
+    {
+      "id": "AD12", "short_name": "SlowFast", "title": "SlowFast Networks for Video Recognition", "year": 2019, "venue": "ICCV", "track": "Main Conference", "presentation": "미확인", "task": "Action recognition / action detection", "evidence_type": "다중 시간 샘플링률 아키텍처; temporal rate·계산량 ablation", "priority": "기초 앵커",
+      "method": "low-rate Slow pathway는 공간 의미를,high-rate이지만 channel이얇은Fast pathway는 빠른 motion을 처리한다.",
+      "sampling_controls": "Slow input T×τ 및 Fast/Slow frame-rate ratio α를 바꾸며 Kinetics-400 정확도/GFLOPs tradeoff를 비교한다.",
+      "verified_result": "§4.2 Fig2에서 Slow-only 대비 여러 T×τ에서 SlowFast가 일관되게 유리함을 보고. Charades Table4의 대응비교는Slow39.0→SlowFast42.1mAP지만 구조도 바뀌므로 순수FPS 효과가 아님.",
+      "evidence_location": "최종 ICCV §3(architecture),§4.2 Fig2 및 Table5; Table4(Charades)",
+      "limitation": "rate뿐 아니라 경로·채널 용량·fusion도 달라지는 설계. 고정 모델에서 FPS만 바꾼 causal 비교로 읽으면 안 된다.",
+      "official_url": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf", "evidence_url": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf"
+    },
+    {
+      "id": "AD13", "short_name": "TSN", "title": "Temporal Segment Networks: Towards Good Practices for Deep Action Recognition", "year": 2016, "venue": "ECCV", "track": "Main Conference", "presentation": "미확인", "task": "Action recognition", "evidence_type": "희소 segment sampling 방법 제안·실험; FPS sweep으로는 분류하지 않음", "priority": "기초 앵커",
+      "method": "영상을 temporal segment로 나누고 각 segment에서 희소하게 snippet을 뽑아, 짧은 연속 clip만 보지 않고 전체 영상의 장기 구조를 학습한다.",
+      "sampling_controls": "segment-based sparse training sampling과 video-level supervision을 결합. 본 조사에서는 특정 FPS sweep 숫자를 전사하지 않음.",
+      "verified_result": "희소 프레임의 시간 coverage가 중요하다는 고전적 설계 근거. 공식 저자 논문과 출판 목록에서ECCV2016을 확인.",
+      "evidence_location": "저자 원문 Abstract 및 temporal segment network 방법 부분; 저자 출판 목록(2016 ECCV)",
+      "limitation": "몇 프레임이면 충분하다는 일반적 결론이 아니다. 짧고 trimmed된 action recognition의 학습 전략이며, VTG 경계 정확도나 고주파 동작 보존을 직접 검증하지 않는다.",
+      "official_url": "https://wanglimin.github.io/papers/WangXWQLTV_ECCV16.pdf", "evidence_url": "https://wanglimin.github.io/papers/WangXWQLTV_ECCV16.pdf", "venue_source_url": "https://wanglimin.github.io/"
+    },
+    {
+      "id": "AD14", "short_name": "AdaFrame", "title": "AdaFrame: Adaptive Frame Selection for Fast Video Recognition", "year": 2019, "venue": "CVPR", "track": "Main Conference", "presentation": "미확인", "task": "Untrimmed video recognition", "evidence_type": "학습된 선택·적응형 정지; 평균 관측 프레임/정확도 tradeoff", "priority": "기초 앵커",
+      "method": "global memory를 가진LSTM과 policy gradient로 다음 관측 프레임 및 계속 볼 가치를 예측하고,영상별로 조기 종료한다.",
+      "sampling_controls": "입력별 adaptive lookahead threshold를 조절해 평균 관측 프레임 수를 바꿈. FPS 자체보다 필요한 frame budget 학습의 고전 사례.",
+      "verified_result": "공식 초록에서 FCVID평균8.21프레임,ActivityNet8.65프레임으로 all-frame 성능을 맞춘다고 보고. FCVID Table3은80.2mAP/8.21평균프레임을 제시.",
+      "evidence_location": "최종 CVPR Abstract; Table2(global memory cost),Table3(reward); supplementary 평균프레임·FLOPs 표",
+      "limitation": "8.21은 global memory를 만드는 별도16프레임의 경량 feature 처리 비용을 지운 ‘총 관측 RGB 수’가 아니다. sampler/global memory overhead를 포함해 비교해야 한다.",
+      "official_url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Wu_AdaFrame_Adaptive_Frame_Selection_for_Fast_Video_Recognition_CVPR_2019_paper.html", "evidence_url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Wu_AdaFrame_Adaptive_Frame_Selection_for_Fast_Video_Recognition_CVPR_2019_paper.pdf", "supplement_url": "https://openaccess.thecvf.com/content_CVPR_2019/supplemental/Wu_AdaFrame_Adaptive_Frame_CVPR_2019_supplemental.pdf"
+    },
+    {
+      "id": "AD15", "short_name": "FrameExit", "title": "FrameExit: Conditional Early Exiting for Efficient Video Recognition", "year": 2021, "venue": "CVPR", "track": "Main Conference", "presentation": "미확인", "task": "Video recognition", "evidence_type": "프레임 예산을 정지 시점으로 적응화; accuracy–compute tradeoff", "priority": "기초 앵커",
+      "method": "복잡한 learned sampler 대신 단순 sampling과 cascade gate를 결합하여,예측이 충분히 신뢰할 만해지는 즉시 프레임 처리를 종료한다.",
+      "sampling_controls": "gate의 β와 sampling policy에 따른 accuracy/GFLOPs를 비교. 쉬운 영상은 적게,어려운 영상은 더 많은 프레임을 사용한다.",
+      "verified_result": "공식 초록은ActivityNet1.3 및mini-Kinetics에서 기존 효율 인식법보다 각각1.3×/2.1×적은GFLOPs로 더 높은 성능을 보고. §4.3은 policy function 및 early exit의 영향을 분리 분석.",
+      "evidence_location": "최종 CVPR Abstract;§4.2 Figure6(accuracy–compute),§4.3 Ablation study",
+      "limitation": "보고 비율은 FPS 증가로 인한 성능 향상이 아니라 특정 baseline 대비 계산량 절감이다. backbone/gating 추가 비용을 포함해야 한다.",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2021/html/Ghodrati_FrameExit_Conditional_Early_Exiting_for_Efficient_Video_Recognition_CVPR_2021_paper.html", "evidence_url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Ghodrati_FrameExit_Conditional_Early_Exiting_for_Efficient_Video_Recognition_CVPR_2021_paper.pdf"
+    }
+  ],
+  "excluded_or_reserve": [
+    {"title":"SCSampler: Sampling Salient Clips From Video for Efficient Action Recognition","year":2019,"venue":"ICCV","reason":"유용한 추가 고전:전체 clip의 noisy prediction이 오히려 정확도를 낮출 수 있음을 지적. 주목록은 고전 앵커 수를 줄이기 위해 제외.","url":"https://openaccess.thecvf.com/content_ICCV_2019/html/Korbar_SCSampler_Sampling_Salient_Clips_From_Video_for_Efficient_Action_Recognition_ICCV_2019_paper.html"},
+    {"title":"SMART Frame Selection for Action Recognition","year":2021,"venue":"AAAI","reason":"정확한 서지는AAAI2021(2020아님). 한프레임씩이 아니라관계·시간coverage를공동고려. 주목록중복으로제외.","url":"https://ojs.aaai.org/index.php/AAAI/article/view/16235"},
+    {"title":"QuoTA: Query-oriented Token Assignment via CoT Query Decouple for Long Video Comprehension","year":2026,"venue":"AAAI","reason":"query-aware frame-level token배분관련. 순수FPS/선택프레임실험보다tokenbudget중심이므로범위확장용예비후보.","url":"https://ojs.aaai.org/index.php/AAAI/article/view/39595"},
+    {"title":"AR-Net: Adaptive Frame Resolution for Efficient Action Recognition","year":2020,"venue":"ECCV","reason":"frame resolution은공간해상도이므로FPS와혼동하면안됨. 본질적frame-rate연구로분류하지않음.","url":"https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123520086.pdf"},
+    {"title":"DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models","year":2025,"venue":"CVPR","reason":"temporal token merging및KVcache압축이주이며원본frame sampler와구분해야함.","url":"https://openaccess.thecvf.com/content/CVPR2025/html/Tao_DyCoke_Dynamic_Compression_of_Tokens_for_Fast_Video_Large_Language_CVPR_2025_paper.html"}
+  ]
+}

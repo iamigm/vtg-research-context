@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Weakly and Single-Frame Supervised Temporal Sentence Grounding With Gaussian-Based Contrastive Proposal Learning",
+    "venue": "TPAMI",
+    "venue_full": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "year": 2026,
+    "status": "연도 보류: Crossref 2026, PubMed 2025-12-16 Early Access. 2026 권호 미확인",
+    "relation": "direct",
+    "task": "TSG",
+    "summary_ko": "제목과 출판사 등록 메타데이터 확인. 세부 방법·실험 결과는 미검토.",
+    "why_ko": "영상의 시간 구간 탐색·학습·평가 설계를 비교하기 위한 후속 검토 후보(제목 기반).",
+    "official_url": "https://ieeexplore.ieee.org/document/11301624/",
+    "paper_url": "https://ieeexplore.ieee.org/document/11301624/",
+    "code_url": "",
+    "doi": "10.1109/tpami.2025.3644900",
+    "verification": "출판사가 Crossref에 등록한 제목·저널·DOI·발행 메타데이터 확인. 초록/본문은 미검토. 상세 기법이나 성능을 확정하지 않음.",
+    "source_urls": [
+      "https://ieeexplore.ieee.org/document/11301624/",
+      "https://api.crossref.org/works/10.1109/tpami.2025.3644900"
+    ],
+    "content_review": "title_metadata",
+    "publication_year": 2026,
+    "first_online_date": null,
+    "published_date": "2026",
+    "issue_date": "2026",
+    "crossref_created_date": "2025-12-17",
+    "date_note": "2025 온라인·2026 등록연도 충돌",
+    "count_as_2026_confirmed": false,
+    "title_explicit_keywords": false,
+    "source_checked": "2026-10-29",
+    "authors": [
+      "Minghang Zheng",
+      "Yanjie Huang",
+      "Qingchao Chen",
+      "Yuxin Peng",
+      "Yang Liu"
+    ],
+    "volume": null,
+    "issue": null,
+    "pages": "1-18"
+  }
+]

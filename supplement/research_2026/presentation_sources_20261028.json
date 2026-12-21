@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-10-28",
+  "cvpr": {
+    "posterIds": {"1":36249,"2":36772,"3":36578,"4":37312,"5":37401,"6":39512,"7":38082,"8":36708,"9":39366,"10":38256,"43":38023,"44":39738,"45":37569,"46":38116,"47":39844,"48":36785},
+    "highlightIds": [7,43],
+    "oralList": "https://cvpr.thecvf.com/virtual/2026/events/Oral",
+    "oralEventCount": 141,
+    "matchingOrals": 0,
+    "method": "16편의 공식 개별 페이지에서 Poster 일정 및 선정 배지를 확인. HieraMamba와 VideoITG에 Highlight 배지. 공식 전체 Oral 141건과 제목 대조: 해당 16편 없음."
+  },
+  "eccv": {
+    "ids": [15,16,17,18,19,20,21,22,23,51,52,53,54,55,56],
+    "oralList": "https://eccv.ecva.net/virtual/2026/events/oral",
+    "spotlightList": "https://eccv.ecva.net/virtual/2026/events/spotlight",
+    "oralEventCount": 28,
+    "spotlightEventCount": 135,
+    "matchingOrals": 0,
+    "matchingSpotlights": 0,
+    "method": "공식 전체 Oral 28건 및 Spotlight 135건을 목록 제목과 대조. 해당 15편 없음. 기존에 확인한 공식 Poster 일정과 함께 Poster로 분류. 영상이 있는 논문만 나오는 Videos 목록은 전체 선정 목록으로 사용하지 않음."
+  },
+  "icml": {
+    "ids": [32,33,34,35,36,61],
+    "oralList": "https://icml.cc/virtual/2026/events/oral",
+    "spotlightList": "https://icml.cc/virtual/2026/events/2026SpotlightPosters",
+    "oralEventCount": 169,
+    "spotlightEventCount": 574,
+    "matchingOrals": 0,
+    "matchingSpotlights": 0,
+    "method": "공식 전체 Oral 169건, Spotlight Poster 574건을 제목과 대조. 해당 6편 없음. 공식 Poster 일정과 함께 Poster로 분류."
+  },
+  "iclr": {
+    "ids": [29,30,31,60],
+    "oralList": "https://iclr.cc/virtual/2026/events/oral",
+    "oralEventCount": 223,
+    "matchingOrals": 0,
+    "method": "공식 Poster 일정과 Oral 223건을 대조. 해당 4편의 Oral 선정은 없음. Spotlight 여부를 확정하는 근거를 확보하지 못해 선정 등급은 미확인으로 유지."
+  },
+  "aaai": {
+    "oralIds": [11],
+    "posterIds": [11,12,13,14,49,50],
+    "oralList": "https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf",
+    "posterList": "https://aaai.org/wp-content/uploads/2026/01/Main-track-poster-presentations-1.pdf",
+    "posterPages": {"12":148,"13":147,"14":155,"49":52,"50":150},
+    "method": "공식 Main Track Oral PDF와 Poster PDF를 대조. See, Rank, and Filter는 Oral 명시. 나머지 5편은 Poster PDF에 수록되고 Oral PDF에 제목이 확인되지 않음."
+  },
+  "wacv": {
+    "ids": [37,38],
+    "posterList": "https://wacv.thecvf.com/Conferences/2026/AcceptedPapers",
+    "method": "공식 일정에서 MomentMix는 Poster Session 1, 위치 108, Saliency-Guided DETR는 Poster Session 1, 위치 87. 별도 상위 선정 등급은 미확인."
+  },
+  "acmmm": {
+    "oralIds": [39,40],
+    "posterIds": [39,40,41],
+    "programme": "https://2026.acmmm.org/site/technical-programme.html",
+    "method": "MASRA와 Retrieving Any Relevant Moments는 공식 Oral WeVI Multimedia Language II 및 Poster Wm에 수록. SurgScope는 Poster Wa D3에 수록되지만 세부 트랙은 미확인."
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "manifest_observed_at": "2026-12-03T15:00:00.004361+09:00",
+  "scope": "CSV files listed as skipped in the source manifest. Their bytes are not present in this snapshot.",
+  "files": [
+    {
+      "path": "experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv",
+      "bytes": 13152191,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metrics/paired_samples.csv",
+      "bytes": 4053524,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/branch_parent_comparisons.csv",
+      "bytes": 1674004,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/metrics/per_query.csv",
+      "bytes": 1917756,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/per_query.csv",
+      "bytes": 1523578,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/branch_parent_comparisons.csv",
+      "bytes": 3395144,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/metrics/per_query.csv",
+      "bytes": 3852944,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/per_query.csv",
+      "bytes": 3065762,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/branch_parent_comparisons.csv",
+      "bytes": 5107857,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/per_query.csv",
+      "bytes": 5784107,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/oracle_diversity/metrics/branches.csv",
+      "bytes": 2663564,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/per_query.csv",
+      "bytes": 4604181,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/per_query.csv",
+      "bytes": 3131026,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/per_query.csv",
+      "bytes": 6318400,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/per_query.csv",
+      "bytes": 9499218,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/per_sample.csv",
+      "bytes": 1534743,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/compute_cost.csv",
+      "bytes": 4495923,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/axes.csv",
+      "bytes": 1188724,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/metrics/per_blue_step.csv",
+      "bytes": 18920016,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/first_error_distance/metrics/per_first_error.csv",
+      "bytes": 3362164,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_endpoint.csv",
+      "bytes": 4267075,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv",
+      "bytes": 49634053,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_query.csv",
+      "bytes": 5590308,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/metrics/per_step.csv",
+      "bytes": 1613724,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/metrics/step_metrics.csv",
+      "bytes": 1557377,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/numeric_uncertainty/metrics/per_step.csv",
+      "bytes": 1648862,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metrics/per_step.csv",
+      "bytes": 2530994,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metrics/sample_metrics.csv",
+      "bytes": 3597344,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/dynamics/metrics/all_token_metrics.csv",
+      "bytes": 2724749,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/generation/head_analysis/metrics/rankings.csv",
+      "bytes": 2929149,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/layer_metrics.csv",
+      "bytes": 3206565,
+      "reason": "size_limit"
+    },
+    {
+      "path": "experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/metrics.csv",
+      "bytes": 3938197,
+      "reason": "size_limit"
+    }
+  ]
+}

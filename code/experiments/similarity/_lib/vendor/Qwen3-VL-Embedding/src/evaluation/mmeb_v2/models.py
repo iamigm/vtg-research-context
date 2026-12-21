@@ -139,10 +139,10 @@ if __name__ == '__main__':
                 'instruction': 'Find images that corresponds to the given summary.',
             },
             {
-                'image': r'https://ofasys-multimodal-wlcb-5-toshanghai.oss-cn-shanghai.aliyuncs.com/embedding_proj/linqi.lmx/codes/Qwen3-VL-Embedding/data/examples/0.jpeg?OSSAccessKeyId=LTAI5tSh9E5b7zDCb5uC8EsS&Expires=1925459675&Signature=fkEZFNVHMP3QaF49Qp2I%2Fz1GG6E%3D',
+                'image': r'https://ofasys-multimodal-wlcb-5-toshanghai.oss-cn-shanghai.aliyuncs.com/embedding_proj/linqi.lmx/codes/Qwen3-VL-Embedding/data/examples/0.jpeg',
             },
             {
-                'image': r'https://ofasys-multimodal-wlcb-5-toshanghai.oss-cn-shanghai.aliyuncs.com/embedding_proj/linqi.lmx/codes/Qwen3-VL-Embedding/data/examples/1.jpg?OSSAccessKeyId=LTAI5tSh9E5b7zDCb5uC8EsS&Expires=1925459699&Signature=PDrsu6gx5ivcskrxuISu2JUlRDc%3D',
+                'image': r'https://ofasys-multimodal-wlcb-5-toshanghai.oss-cn-shanghai.aliyuncs.com/embedding_proj/linqi.lmx/codes/Qwen3-VL-Embedding/data/examples/1.jpg',
             },
         ],
     }

@@ -1,0 +1,1163 @@
+[
+  {
+    "doi": "10.1109/tip.2025.3646940",
+    "title": "Few-Shot Fine-Grained Classification With Foreground-Aware Kernelized Feature Reconstruction Network",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3651956",
+    "title": "Progressive Feature Encoding With Background Perturbation Learning for Ultra-Fine-Grained Visual Categorization",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3663039",
+    "title": "MTRAG: Multi-Target Referring and Grounding via Hybrid Semantic-Spatial Integration",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3666732",
+    "title": "Collaborated With Hallucination: Enhancing Egocentric Grounded Question Answering via Error Demonstrations",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3671609",
+    "title": "ActPrompt: In-Domain Feature Adaptation via Action Cues for Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3678069",
+    "title": "Focus on Finding Deepfakes: A Robust Proactive Detection Method Based on Orthogonal Moment Watermarking",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3694135",
+    "title": "SD-ReID: View-Aware Stable Diffusion for Aerial-Ground Person Re-Identification",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3700905",
+    "title": "P3C-DNet: Pseudo-Groundtruth Contrastive Learning With Color Calibration Dehazing Network",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3705206",
+    "title": "An Episode Memory-Guided Dual-Stage Framework for Long-Form Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3718446",
+    "title": "HG-LMM: Unleashing High-Quality Pixel Grounding Capabilities in Frozen Large Multimodal Models",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3718452",
+    "title": "InDeed: Interpretable Image Deep Decomposition With Grounded Generalizability",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3723243",
+    "title": "Training-Free Video Corpus Moment Retrieval via Synergistic Collaboration and Adaptive Calibration",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3729472",
+    "title": "Adaptive Momentum Benefits Score-Based Generative Models",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3732634",
+    "title": "GSF-3DLane: Ground Surface Fitting for 3D Lane Detection Based on Monocular Depth Estimation",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tip.2026.3740356",
+    "title": "Physics-Constrained Diffusion for Underwater Image Restoration With Spatially Varying Background Light",
+    "venue": [
+      "IEEE Transactions on Image Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1007/s11263-025-02718-7",
+    "title": "A Novel Dataset and Lightweight Distillation Baseline for Highlight Transparent Object Detection",
+    "venue": [
+      "International Journal of Computer Vision"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1007/s11263-026-02827-x",
+    "title": "ReBac: Current-to-Past Residual Background Correction for Class-Incremental Semantic Segmentation",
+    "venue": [
+      "International Journal of Computer Vision"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1007/s11263-026-02831-1",
+    "title": "Dr.V : A Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding",
+    "venue": [
+      "International Journal of Computer Vision"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1007/s11263-026-02905-0",
+    "title": "Context Aware Grounded Teacher for Source Free Object Detection",
+    "venue": [
+      "International Journal of Computer Vision"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1007/s11263-026-02980-3",
+    "title": "Evidence-Grounded Trustworthy Multimodal Reasoning and Evaluation Benchmark in Complex Urban Scenes",
+    "venue": [
+      "International Journal of Computer Vision"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1007/s11263-026-03031-7",
+    "title": "GoClick: Lightweight Element Grounding Model for Autonomous GUI Interaction",
+    "venue": [
+      "International Journal of Computer Vision"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3607387",
+    "title": "Improving Generalized Visual Grounding With Instance-Aware Joint Learning",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3609288",
+    "title": "M$^{3}$3D: A Multimodal, Multilingual and Multitask Dataset for Grounded Document-Level Information Extraction",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3615586",
+    "title": "A Survey on Video Temporal Grounding With Multimodal Large Language Model",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3619490",
+    "title": "Explicit Visual Prompting for Universal Foreground Segmentations",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3622983",
+    "title": "Fixing Background Misclassification in Few-Shot Object Detection via Product of Experts",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3630635",
+    "title": "Toward Visual Grounding: A Survey",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3633657",
+    "title": "Language-Guided Graph Representation Learning for Video Summarization",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3635152",
+    "title": "Human-Inspired Scene Understanding: A Grounded Cognition Method for Unbiased Scene Graph Generation",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2025.3644900",
+    "title": "Weakly and Single-Frame Supervised Temporal Sentence Grounding With Gaussian-Based Contrastive Proposal Learning",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3656169",
+    "title": "Momentor++: Advancing Video Large Language Models With Fine-Grained Long Video Reasoning",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3667409",
+    "title": "Local Causal Discovery With Background Knowledge",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3673741",
+    "title": "Confidence-Aware Pseudo-Label Self-Correction for Weakly Supervised Visual Grounding",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3679406",
+    "title": "MAN++: Scaling Momentum Auxiliary Network for Supervised Local Learning in Vision Tasks",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3690544",
+    "title": "Fractal-Domain Vision Graph Neural Network for Remote Sensing Ground Target Classification",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3694223",
+    "title": "Knowledge Diffusion-Based Adaptive Alignment With Hierarchical Context for Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3696458",
+    "title": "Moment-Reenacting: Inverse Motion Degradation With Cross-Shutter Guidance",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3696843",
+    "title": "Decoupled Seg Tokens Make Stronger Reasoning Video Segmenter and Grounder",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3698232",
+    "title": "High-Quality Entity Segmentation and Grounding",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3720379",
+    "title": "Sa2VA: Marrying SAM2 With MLLM for Dense Grounded Understanding of Images and Videos",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tpami.2026.3742682",
+    "title": "DAAN: Mitigating Information Asymmetries for Point-Supervised Video Moment Retrieval",
+    "venue": [
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3769088",
+    "title": "Learning Prediction-aware Prior in Transformer Network for Accurate Spatio-Temporal Video Grounding",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3772085",
+    "title": "Portrait Video Compression with Semantic-guided Animation Model and Background Incremental Coding",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3785482",
+    "title": "CVAF: A CLIP-Based View-Consistent Alignment Framework for Aerial-Ground Person Re-Identification",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3786783",
+    "title": "Conditional Modeling-Based Automatic Video Summarization",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3796721",
+    "title": "Resilient Semantic Pseudo-Text Embedding for Zero-Shot Video Moment Retrieval",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3796717",
+    "title": "Multimodal Large Language Model for Virtual Object Grounding",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3815785",
+    "title": "Multi-Granular Action Detection Based on Highlighted Categories Hierarchical Prior Knowledge",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3820781",
+    "title": "A Reciprocal Interaction Framework for Collaborative Temporal Grounding and Question Answering in Egocentric Videos",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3849706",
+    "title": "Streaming Video Moment Retrieval via Temporal Forecast Diffusion Model",
+    "venue": [
+      "ACM Transactions on Multimedia Computing, Communications, and Applications"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/taslpro.2026.3659424",
+    "title": "The Continued Value of Classic Summarization Models: Boosting Performance With High-Quality References",
+    "venue": [
+      "IEEE Transactions on Audio, Speech and Language Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/taslpro.2026.3688409",
+    "title": "Enhancing Multimodal Reasoning via Visual Semantic Summarization",
+    "venue": [
+      "IEEE Transactions on Audio, Speech and Language Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/taslpro.2026.3739171",
+    "title": "SkimEAR: Summarization of Environmental Audio Recordings Using Greedy Sequencing",
+    "venue": [
+      "IEEE Transactions on Audio, Speech and Language Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/taslpro.2026.3703224",
+    "title": "MeMo: Attentional Momentum for Real-Time Audio-Visual Target Speaker Extraction Under Impaired Visual Conditions",
+    "venue": [
+      "IEEE Transactions on Audio, Speech and Language Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/taslpro.2026.3651977",
+    "title": "Visual Knowledge-Enhanced LLaVA for Fine-Grained Multimodal Named Entity Recognition and Grounding",
+    "venue": [
+      "IEEE Transactions on Audio, Speech and Language Processing"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3786606",
+    "title": "Cross-modal Representation Shift Refinement for Point-supervised Video Moment Retrieval",
+    "venue": [
+      "ACM Transactions on Information Systems"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1145/3808220",
+    "title": "Uncovering Hidden Connections: Iterative Search and Reasoning for Video-grounded Dialog",
+    "venue": [
+      "ACM Transactions on Information Systems"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3572567",
+    "title": "Efficient Pre-Trained Semantics Refinement for Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3595547",
+    "title": "BSDM: Background Suppression Diffusion Model for Hyperspectral Anomaly Detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3596089",
+    "title": "Phrase Grounding-Based Style Transfer for Single-Domain Generalized Object Detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3596006",
+    "title": "A Comprehensive Survey on Video Summarization: Challenges and Advances",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3596242",
+    "title": "ConceptCraft: One-Shot Personalized Text-to-Image Generation via Object-Background Disentanglement",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3598078",
+    "title": "Unsupervised Background Subtraction Using Generator-Discriminator Learning",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3598710",
+    "title": "Gradient-Guided Diffusion-Based Restoration of Extremely Compressed Backgrounds for Video Coding for Machines",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3603110",
+    "title": "Annotation-Efficient Hybrid Learning for Temporal Sentence Grounding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3612574",
+    "title": "Toward Complex Backgrounds: A Unified Difference-Aware Decoder for Binary Segmentation",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3623074",
+    "title": "Reinforcement Learning for Unsupervised Video Summarization With Reward Generator Training",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3623160",
+    "title": "Momentum Centroid Alignment With Temporal-Relational Disentanglement for Cross-Domain Few-Shot Action Recognition",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3625758",
+    "title": "Summarize Before Glimpse: Brain-Inspired Non-Autoregressive Scene Text Recognizer",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3632245",
+    "title": "GC\n                    <sup>3</sup>\n                    VG: Generalized Multi-Task Visual Grounding With Coarse-to-Fine Consistency Constraints",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3637303",
+    "title": "Adaptive Momentum Mixture-of-Experts for Continual Visual Question Answering",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2025.3642691",
+    "title": "Cyclic Pseudo-Label Generation and Refinement for Weakly Supervised Referring Expression Grounding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3652352",
+    "title": "Toward Real-Time UAV Tracking With Adaptive and Background-Aware Vision Transformers",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3661835",
+    "title": "Active Defocus Blurring for Background Clutter Suppression in LWIR DoFP Polarimeter",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3661231",
+    "title": "Localized Background-Aware Generative Distillation for Enhanced Remote Sensing Object Detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3662736",
+    "title": "Hierarchical Interactive Multi-Plane Image Construction for Light Field Background and Reflection Separation",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3672052",
+    "title": "MATCH: Multi-Agentic Evidence Grounding for Explainable Hate Video Detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3675940",
+    "title": "HPE-CogVLM: Advancing Vision Language Models With a Head Pose Grounding Task",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3678930",
+    "title": "Zero-Shot Visual Grounding via Cascade Semantic Prototype Learning",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3679114",
+    "title": "BARE: Towards Bias-Aware and Reasoning-Enhanced One-Tower Visual Grounding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3680533",
+    "title": "Mismatched Pairs Dynamic Correction for Cross-Modal Alignment in Video Moment Retrieval",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3680937",
+    "title": "LiveMatte: Dynamic Scene Background Restoration and Selective Portrait Patch Enhancement",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3684576",
+    "title": "Text-Guided Vision Token Reduction With Low-Rank Adaptation for Efficient Visual Grounding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3705906",
+    "title": "Video Corpus Moment Retrieval via Decoupled Multimodal Modeling and Unified Localization",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3708456",
+    "title": "Time-Perception-Enhanced Video Grounding Framework With Density-Aware Position Encoding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3712808",
+    "title": "BHL-MOR: Background Assisted Heatmap Learning for Moving Object Recognition",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3718648",
+    "title": "DDPM-Driven Background Suppression for Efficient and Accurate Hyperspectral Anomaly Change Detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3719076",
+    "title": "DDBMNet: Dual-Domain Background Modeling Network with Anomaly Suppression for Hyperspectral Anomaly Detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3723119",
+    "title": "Coarse-to-Fine Collaborative Visual Grounding Framework for Remote Sensing Imagery",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3728702",
+    "title": "FedTVG: Personalized Federated Temporal Video Grounding over Heterogeneous Data",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3728658",
+    "title": "Spatiotemporal-Grounded Vision-Language Reasoning for Compositional Zero-Shot Surgical Video Understanding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3728813",
+    "title": "Biomimetic visual perception system inspired by rattlesnakes for complex underground environments: Imaging, fusion and detection",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3730727",
+    "title": "HCMNet: Hierarchical Concept Matching for Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3737788",
+    "title": "Not Just Foreground: Foreground-Background Collaborative Learning for Few-shot Medical Image Segmentation",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3734073",
+    "title": "IFCN: Interactive Fore-Background Cognition Network for Precision Manufacturing Cross-Domain Few-Shot Defect Segmentation",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tcsvt.2026.3743594",
+    "title": "Detecting and Grounding Semantic-Coordinated Multimodal Manipulations: A Dataset and Baseline",
+    "venue": [
+      "IEEE Transactions on Circuits and Systems for Video Technology"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2025.3639956",
+    "title": "Scene-Text Grounding for Text-Based Video Question Answering",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2025.3639913",
+    "title": "Toward Multi-Source Sky-Ground Re-Identification: A New Benchmark and an Innovative Approach",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3651016",
+    "title": "HitBack: Transformer With Hierarchical-Semantic Cross Attention and Background Contrast for Weakly Supervised Wildlife Semantic Segmentation",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3651062",
+    "title": "Weakly Semi-Supervised Temporal Sentence Grounding in Videos With Point Annotations",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3654403",
+    "title": "EFIN: A Novel Enhanced Feature Interaction Network for Temporal Sentence Grounding in Videos",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3654372",
+    "title": "Visual Position Prompt for MLLM Based Visual Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3655467",
+    "title": "Hybrid Debiasing Transformer With Adaptive Regularization for Video Moment Localization",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3660172",
+    "title": "Dual-Branch Collaborative Implicit-Explicit Mutual Learning for Weakly Supervised Video-Sentence Retrieval and Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3664998",
+    "title": "Advancing Grounded Multimodal Named Entity Recognition via LLM-Based Reformulation and Box-Based Segmentation",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3668488",
+    "title": "Rendered 2D Semantic and Generative Priors Guided 3D Multi-Object Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3668656",
+    "title": "Grounding is All You Need? Dual Temporal Grounding for Video Dialog",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3668634",
+    "title": "Refinement on Both Foreground and Background Prototype for Few–Shot Segmentation",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3673507",
+    "title": "Posterior Augmented CVAE for Pedestrian Trajectory Prediction With Momentary Observation",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3675439",
+    "title": "Finding Optimal Video Moment Without Training: Gaussian Boundary Optimization for Weakly Supervised Video Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3676163",
+    "title": "PointDiff: Conditional Diffusion Model for Point-Supervised Video Moment Retrieval",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3684315",
+    "title": "Generalizing Beyond Patterns: Dynamic Moment Query Recalibrating for Out-of-Distribution Video Temporal Localization",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3684381",
+    "title": "Progressive Visual Navigation via Hierarchical Priors: A Target-Centric Framework Based on Feature Extraction and Background Alignment",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3684717",
+    "title": "From a Glance to a Boundary: Uncertainty-Aware Distillation for Glance-Supervised Video Moment Localization",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3685800",
+    "title": "Learning Visual-Audio Dissonance for Moment Retrieval and Highlight Detection",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3686621",
+    "title": "Active Cross-Task Knowledge Transfer Learning Framework for Semi-Supervised Joint 3D Grounding and Captioning",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3694564",
+    "title": "DiffLabel: Robust Pseudo Label Generation for Semi-Supervised Temporal Language Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3695790",
+    "title": "Dynamic Graph-Enhanced Event Refinement for Temporal Sentence Grounding of Micro-Moments",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3700769",
+    "title": "Accurate and Robust: Dynamic Image Refinement for Remote Sensing Visual Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3722446",
+    "title": "Textual and Temporal-Guided Feature Decoupling for Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3722447",
+    "title": "TBSG-Net: Temporal Bipartite Scene Graph Network for Fine-Grained Video Moment Retrieval",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3723610",
+    "title": "SMART: Shot-Aware Multimodal Video Moment Retrieval with Audio-Enhanced MLLM",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3724737",
+    "title": "VIR-ReID: Learning View-Invariant Representations for Aerial-Ground Person Re-Identification",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3729111",
+    "title": "AnimateAnywhere: Rouse the Background in Human Image Animation",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3730258",
+    "title": "Open-Vocabulary Video Question Answering via Knowledge-grounded Multi-modal Prompt",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3731058",
+    "title": "SOPERM-Track: Spatial Object Permanence Modeling via Height Stability and Ground Perspective",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3734743",
+    "title": "MVP: Mapping View-bias with Prompts for Aerial-Ground Person Re-identification",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3734753",
+    "title": "Holistic Timestamp Alignment for Bidirectional Timestamp-Event Consistency in Video Temporal Grounding",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": true,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  },
+  {
+    "doi": "10.1109/tmm.2026.3742640",
+    "title": "M$^{2}$: Dual-Memory Augmentation for Long-Horizon Web Agents via Trajectory Summarization and Insight Retrieval",
+    "venue": [
+      "IEEE Transactions on Multimedia"
+    ],
+    "included": false,
+    "screen_note": "포함 여부는 영상 시간 구간 과제와의 관련성으로 판단. background/momentum/3D/image/GUI/specular 등 동음 키워드는 제외; TAL/QA/요약은 관련성이 높은 일부만 인접 목록으로 선별."
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "checked_at":"2026-10-29",
+  "scope":["NeurIPS 2026","ICML 2026","ICLR 2026"],
+  "official_indexes":[
+    {"venue":"NeurIPS","url":"https://neurips.cc/Downloads/2026","all_events_reported":9280,"unique_poster_links_parsed":9146,"source_file":"neurips_downloads.html","selected_direct":5,"selected_adjacent":14},
+    {"venue":"ICML","url":"https://icml.cc/Downloads/2026","all_events_reported":6689,"unique_poster_links_parsed":6628,"source_file":"icml_downloads.html","selected_direct":6,"selected_adjacent":8},
+    {"venue":"ICLR","url":"https://iclr.cc/Downloads/2026","all_events_reported":5513,"unique_poster_links_parsed":5467,"source_file":"iclr_downloads.html","selected_direct":5,"selected_adjacent":8}
+  ],
+  "workflow":[
+    "공식 전체 Downloads HTML을 내려받아 모든 /virtual/2026/poster/ 제목과 링크를 파싱.",
+    "video, moment, highlight, ground, temporal, summarization, frame selection, event, movie, film, clip, timestamp, when 등의 확장 키워드를 적용.",
+    "명백한 생성/복원/의료/로봇 등 비관련 주제는 제목에서 제외하되, 관련성이 의심되는 후보는 확장 검색으로 추가.",
+    "총 767개 공식 개별 포스터 페이지를 내려받아 초록을 확인; 다운로드 실패 0건. 원본 HTML은 ml_pages/, 추출 JSON은 ml_abstracts.json.",
+    "temporal grounding, temporal video grounding, moment retrieval, highlight detection, temporal localization, video moment, moment localization과 의미상 유사 과제의 초록을 대조.",
+    "직접 과제/데이터/평가가 핵심인 16편, 시간 근거·데이터·평가·후보 선택의 전이 지점이 있는 선별 인접 30편을 분리.",
+    "기존 research_2026/papers.json의 18편을 후보로만 사용하고 현재 공식 개별 페이지로 재확인. 직접 3편, 인접 25편 추가."
+  ],
+  "search_queries":[
+    "site.neurips.cc/virtual/2026 temporal grounding",
+    "site.icml.cc/virtual/2026 temporal grounding",
+    "site.iclr.cc/virtual/2026 temporal grounding",
+    "site.proceedings.mlr.press/v306 temporal video grounding",
+    "site.proceedings.iclr.cc/paper_files/paper/2026 temporal grounding",
+    "site.neurips.cc/virtual/2026/poster video grounding",
+    "site.neurips.cc/virtual/2026/poster moment retrieval",
+    "Measure Twice, Cut Once 2026 video",
+    "CACR: Reinforcing Temporal Answer Grounding 2026",
+    "VideoMind: A Chain-of-LoRA Agent 2026",
+    "Does Inference-Time Reasoning Really Improve Video Understanding?"
+  ],
+  "new_direct_papers":[
+    {"venue":"ICLR","title":"VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning","url":"https://iclr.cc/virtual/2026/poster/10011501","note":"2025 첫 preprint, 2026 ICLR 채택/발표. 학회 연도로 포함."},
+    {"venue":"ICLR","title":"Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs","url":"https://iclr.cc/virtual/2026/poster/10008438","note":"MeCo. temporal localization이라는 동의어를 사용."},
+    {"venue":"ICML","title":"CACR: Reinforcing Temporal Answer Grounding in Instructional Video via Candidate-Aware Causal Reasoning","url":"https://icml.cc/virtual/2026/poster/65882","note":"TAGV: 자연어 질문에 답하는 시간 구간을 검색하는 직접 과제."}
+  ],
+  "limitations":[
+    "전체 제목 목록을 검색했지만 전체 21,241개 포스터 초록을 모두 읽은 것은 아님. 확장 키워드 기반 767개 초록의 현재 공개 자료 조사이며 절대적 무누락을 보장하지 않음.",
+    "인접 논문은 영상 연구 전체를 전수 포함하지 않고 구간 검색·중요도 선택에 구체적 전이 지점이 있는 논문을 선별.",
+    "NeurIPS 개별 포스터는 현재 채택과 12월 발표 예정 일정을 확인하나 Main과 Evaluations & Datasets 세부 트랙을 구분할 수 있는 명시 자료가 없어 미확정으로 둠. OpenReview API가 403을 반환.",
+    "웹 검색 도구는 일부 NeurIPS/ICML 개별 페이지를 cache miss로 반환했지만 공개 HTTPS 원문 다운로드는 모두 성공. 저장된 HTML로 제목·초록·저자를 대조.",
+    "datasets 필드는 공식 초록에 등장한 이름만 기입. 비어 있어도 평가 데이터가 없다는 의미는 아님.",
+    "NeurIPS Downloads의 number of events는 워크숍·강연도 포함하며 전체 메인트랙 논문 수로 인용하지 않음. unique poster links 역시 세부 트랙 미분리 수치."
+  ],
+  "unconfirmed_or_excluded":[
+    {"title":"AnyGroundBench: A Specialized-Domain Benchmark for Video Grounding in Vision-Language Models","reason":"dev.neurips.cc 비정식/개발 인덱스에서만 발견, 현재 canonical neurips.cc 목록에 없음. 저자 홈페이지는 arXiv 2026으로 표시. NeurIPS 채택으로 단정하지 않음.","sources":["https://dev.neurips.cc/Downloads/2026","https://ryohachiuma.github.io/"]},
+    {"title":"ReGround: Grounding All Moments in Long Videos via Retrieval, Reranking and Refinement","reason":"dev.neurips.cc 인덱스에서만 발견하고 canonical 목록에서 확인되지 않음. 채택 확정 본표에서 제외.","sources":["https://dev.neurips.cc/Downloads/2026"]},
+    {"title":"Segment Any Events with Language","reason":"event camera의 open-vocabulary instance segmentation이며 일반 영상 시간 구간 검색 과제가 아님.","sources":["https://iclr.cc/virtual/2026/poster/10006403"]},
+    {"title":"Position: Video LLMs Must Not Ignore the Pixel Dynamics in Plain Sight","reason":"유익한 관점 논문이나 본 결과의 방법/benchmark 핵심 목록에서는 제외. Position track로 별도 참고 가능.","sources":["https://icml.cc/virtual/2026/poster/67127"]}
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "checked_at": "2026-10-29",
+  "scope": "2026 행사·논문집 기준. MICCAI 행사연도와 Springer 인용연도의 차이는 항목별 명시. 학술대회 Main/Findings/Datasets/Demo/Workshop를 분리.",
+  "sources": [
+    {
+      "venue": "AAAI",
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/archive",
+      "method": "공식 OJS 개별 제목·초록·날짜·DOI 검증에 더해, Crossref ISSN2374-3468의 2026 발행 등록목록 5페이지를 수집해 DOI 중복제거 4916개 제목을 scan. temporal ground/localiz, moment, highlight, NLQ, video retrieval/sampling 동의어를 검색.",
+      "coverage": "Crossref total4920건 중 DOI중복제거4916개 등록 제목 점검; 직접 MR/VTG/HD는 기존4편 재확인. 인접9편 선별.",
+      "limitations": "공식 OJS 전체 원문·초록 일괄 수집은 연결 종료, 공식 전체 poster HTML/PDF403, OAI connection refused. Crossref offset paging의 중복/변동으로 total과4건 차이가 있어 완전누락없음을 단언하지 않음. 개별 인접 논문은 공식 OJS에서 확인.",
+      "additional_url": "https://api.crossref.org/journals/2374-3468/works?filter=from-pub-date:2026-01-01,until-pub-date:2026-10-29&rows=1000"
+    },
+    {
+      "venue": "WACV",
+      "url": "https://openaccess.thecvf.com/WACV2026?day=all",
+      "method": "공식 Main 전체 831편 제목을 파싱, temporal/ground/moment/highlight/video/frame-select/dense-caption 후보 선별 후 8편 개별 페이지 메타데이터·초록 검증.",
+      "coverage": "Main 전체 제목; 선별 논문 개별 초록. 직접4, 인접4.",
+      "limitations": "Workshops 전체를 전수 검토하지 않음. TrafficRAG 워크숍 후보 발견했으나 핵심 목록에는 미수록."
+    },
+    {
+      "venue": "ACM MM",
+      "url": "https://2026.acmmm.org/site/technical-programme.html",
+      "data_url": "https://2026.acmmm.org/site/program-data.json",
+      "method": "공식 technical-programme.js가 사용하는 공개 program-data.json을 내려받아 중복 제거한 2143개 paper_id의 제목·초록을 검색. track 필드(Main Track/Datasets/Demo and Video/MMSports)별 집계.",
+      "coverage": "2026-10-28 갱신 전체 공개 프로그램 제목·초록. 직접 Main10+Datasets1, 인접 Main6. 별도 Demo1, MMSports workshop1.",
+      "limitations": "행사는 2026-11-10~14 예정. 프로그램 채택 확인과 ACM DOI/논문집 출판 완료는 다름. 일부 새 논문은 공개 원문 링크가 프로그램 외에 확인되지 않음."
+    },
+    {
+      "venue": "SIGIR",
+      "url": "https://sigir2026.org/program.html",
+      "method": "공식 프로그램 669개 제목 및 해당 초록 전부에서 후보 검색. Full/Short/TOIS badge로 논문 유형 구분.",
+      "coverage": "프로그램 전체 제목·초록. 직접 Full2+Short1. 인접 Full2. TOIS 발표 논문1은 TOIS로 분리.",
+      "limitations": "DRONE은 TOIS 2026 논문의 SIGIR 발표이며 SIGIR 신규 출판으로 중복 세면 안 됨. DOI 직접 열람이 불가한 항목은 공식 프로그램 초록에 근거."
+    },
+    {
+      "venue": "IJCAI",
+      "url": "https://ijcai.org/proceedings/2026/",
+      "method": "공식 972편 전체 제목에서 temporal/ground/moment/highlight/video 계열 검색. 인접 LFS 개별 원문 페이지 검토.",
+      "coverage": "전체 제목. 직접 과제 후보0, 인접 선별1.",
+      "limitations": "0편은 지정 검색·선별 결과이며 모든 원문에 VTG 실험이 전혀 없다는 의미는 아님. DataCube demo는 범용 video corpus 검색으로 인접 목록에서 제외."
+    },
+    {
+      "venue": "ACL",
+      "urls": [
+        "https://aclanthology.org/volumes/2026.acl-long/",
+        "https://aclanthology.org/volumes/2026.acl-short/",
+        "https://aclanthology.org/volumes/2026.findings-acl/"
+      ],
+      "method": "공식 Long2222, Short74, Findings2163편의 전체 제목·초록을 다운로드해 직접 과제 표현과 관련 기술을 검색. 선택 항목은 개별 페이지에서 저자·발행일·DOI 대조.",
+      "coverage": "Main 및 Findings 전체 제목·초록. 직접 Main2+Findings2, 인접 Main2+Findings2 선별.",
+      "limitations": "인접 VideoQA 전체를 무제한 수록하지 않고 시간 근거·프레임 선택·압축의 이전 가치가 분명한 것만 선별. Industry/Demo/Workshop 전체는 미검토."
+    },
+    {
+      "venue": "EACL",
+      "urls": [
+        "https://aclanthology.org/volumes/2026.eacl-long/",
+        "https://aclanthology.org/volumes/2026.findings-eacl/"
+      ],
+      "method": "공식 Long394, Findings354편 전체 제목·초록 검색.",
+      "coverage": "직접 SMORE (Findings) 1편 확인.",
+      "limitations": "Industry/Demo/Workshop 전체는 미검토. eacl-main URL은 404, eacl-long 공식 URL 사용."
+    },
+    {
+      "venue": "EMNLP",
+      "urls": [
+        "https://aclanthology.org/volumes/2026.emnlp-main/",
+        "https://aclanthology.org/volumes/2026.findings-emnlp/"
+      ],
+      "method": "공식 Main2704, Findings2478편 전체 제목·초록 검색 및 선별 논문 개별 메타데이터 확인.",
+      "coverage": "직접 Main3+Findings1, 인접 Main4+Findings6 선별.",
+      "limitations": "문화 맥락 benchmark처럼 제목에 요청 세 키워드가 없어도 시작·끝 시간 예측을 실제 과제로 다루면 direct에 포함. Industry/Demo/Workshop 전체는 미검토."
+    },
+    {
+      "venue": "MICCAI",
+      "url": "https://papers.miccai.org/miccai-2026/categories/",
+      "method": "공식 categories의 전체 제목을 temporal grounding/moment retrieval/highlight detection으로 검색. SurgVTG Society 원문과 Springer 출판 metadata 대조.",
+      "coverage": "직접 SurgVTG 1편.",
+      "limitations": "'Selective Confidence Fusion for Specular Highlight Detection in Medical Images'는 의료영상 반사광 검출이므로 video highlight task와 무관해 제외. SurgVTG는 행사2026/First Online2026, Springer 인용연도2027."
+    },
+    {
+      "venue": "ICASSP",
+      "url": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "method": "공식 4589개 채택 제목 전체에서 VTG/MR/HD/PRVR 및 동의어 검색. 관련 10편 개별 공식 paper 프로그램의 저자·발표 확인.",
+      "coverage": "직접6, 인접4. EAM/LARS는 IEEE 공식 초록, Sounding Highlights는 저자 arXiv 초록까지 검토.",
+      "limitations": "나머지7편은 공식 제목·저자·채택 확인까지이며 초록·원문 상세 미확인. 설명을 제목 수준으로 제한하고 상세 기법·데이터·수치는 쓰지 않음. EchoRAG는 audio-only grounding으로 영상 과제 목록에서 제외."
+    }
+  ],
+  "search_queries": [
+    "site:ojs.aaai.org/index.php/AAAI 2026 moment retrieval / temporal grounding / highlight detection",
+    "site:ojs.aaai.org/index.php/AAAI 2026 video localization / dense video captioning / spatio-temporal video grounding",
+    "site:aclanthology.org/2026 video temporal grounding / video moment / highlight detection / moment localization",
+    "site:aclanthology.org/2026 video temporal localization / grounded timestamps / time-sensitive",
+    "site:openaccess.thecvf.com/content/WACV2026 grounding / moment retrieval / highlight",
+    "site:2026.acmmm.org/site/technical-programme.html Video Temporal Grounding / moment retrieval",
+    "site:ijcai.org/proceedings/2026 video grounding / moment retrieval",
+    "ICASSP 2026 moment retrieval / temporal grounding / highlight detection",
+    "Surgical Video Temporal Grounding 2026",
+    "Crossref ISSN2374-3468 works filter2026 rows1000 offset0/1000/2000/3000/4000; temporal grounding/moment retrieval/highlight detection targeted query.title"
+  ],
+  "semantic_scan_patterns": [
+    "moment retrieval",
+    "video temporal grounding",
+    "temporal grounding",
+    "highlight detection",
+    "video grounding",
+    "temporal localization",
+    "moment localization",
+    "NLQ",
+    "video + frame selection",
+    "video + evidence",
+    "dense captioning",
+    "partially relevant video retrieval"
+  ],
+  "exclusions": [
+    {
+      "title": "Denoise-then-Retrieve: Text-Conditioned Video Denoising for Video Moment Retrieval",
+      "reason": "IJCAI2025; 2026 query 결과에 잡혔지만 공식 year2025라 제외.",
+      "url": "https://ijcai.org/proceedings/2025/180"
+    },
+    {
+      "title": "Grounded-VideoLLM: Sharpening Fine-grained Temporal Grounding in Video Large Language Models",
+      "reason": "EMNLP Findings2025, 올해 논문집 집계 제외.",
+      "url": "https://aclanthology.org/2025.findings-emnlp.50/"
+    },
+    {
+      "title": "TEMPO: Realistic Multi-Domain Benchmark for Temporal Reasoning-Intensive Retrieval",
+      "reason": "시간 관련 문서 검색이며 영상 시간 구간 검색과 다른 과제.",
+      "url": "https://aclanthology.org/2026.emnlp-main.291/"
+    },
+    {
+      "title": "From Raw Feeds to Curated Clips: A Modular AI Framework for Sports Highlight Production",
+      "reason": "publisher online2026이지만 proceedings는 ECAI2025. 올해 행사 목록에서는 제외.",
+      "url": "https://journals.sagepub.com/doi/10.3233/FAIA251467"
+    },
+    {
+      "title": "Lighthouse: A User-Friendly Library for Reproducible Video Moment Retrieval and Highlight Detection",
+      "reason": "라이브러리 README ICASSP2026 표기와 별개로 본 논문은 EMNLP2024 Demo; 2026 신규 논문으로 집계하지 않음.",
+      "url": "https://github.com/line/lighthouse"
+    }
+  ],
+  "general_limitations": [
+    "확정된 논문 metadata와 초록 중심 조사이며 모든 원문·보충자료를 정독한 것은 아님.",
+    "Adjacent는 연구 관련성에 따른 선별 목록으로 전수 집합을 정의하지 않음.",
+    "2026년 종료 전 시점이므로 추가 공개와 연말 journal publication이 남아 있을 수 있음.",
+    "ECAI, NAACL2026 개별 전수목록은 확인하지 않았으며 0편으로 보고하지 않음.",
+    "코드 URL 존재가 전체 구현·데이터·체크포인트 공개를 의미하지 않음."
+  ]
+}

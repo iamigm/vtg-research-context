@@ -1,0 +1,24 @@
+{
+  "records": 278,
+  "csv_columns": 26,
+  "xlsx_csv_json_consistent": true,
+  "original_csv_json_fields_preserved": true,
+  "files": [
+    {
+      "name": "VTG_MR_HD_2026_catalogue.json",
+      "bytes": 1030633
+    },
+    {
+      "name": "VTG_MR_HD_2026.xlsx",
+      "bytes": 186781
+    },
+    {
+      "name": "VTG_MR_HD_2026_분류근거.json",
+      "bytes": 325327
+    },
+    {
+      "name": "VTG_MR_HD_2026.csv",
+      "bytes": 281639
+    }
+  ]
+}

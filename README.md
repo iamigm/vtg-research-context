@@ -4,6 +4,8 @@
 
 **핵심 결과**　900개 질의에서 최초 예측의 평균 구간 중첩도(mIoU)는 51.95%였다. Levin Search의 탐색 예산을 512로 설정했을 때 검증 점수가 가장 높은 후보를 직접 선택하면 47.35%, 후보와 점수를 함께 제시해 구간을 다시 예측하면 53.47%였다. [전체 결과 보기](reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.md)
 
+[실험 결과표 78개](supplement/TABLES.md) · [논문 목록과 FPS 비교표](supplement/) · [오프라인 실험 예시](examples/index.html)
+
 ## 실험별 결과
 
 모델에 영상과 질의를 차례로 입력했다. 각 실험 안에서는 모든 조건에 동일한 질의를 사용했다.

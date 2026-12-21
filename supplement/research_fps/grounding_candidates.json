@@ -1,0 +1,623 @@
+{
+  "checkedAt": "2026-10-28",
+  "scope": "VTG/MR/HD 관련 sampling·FPS·frame count·temporal granularity; primary sources only",
+  "records": [
+    {
+      "id": "G01",
+      "title": "Rethinking the Video Sampling and Reasoning Strategies for Temporal Sentence Grounding",
+      "year": 2022,
+      "firstPublicYear": 2022,
+      "venue": "EMNLP 2022",
+      "track": "Findings",
+      "acceptance": "공식 ACL Anthology 확인",
+      "tasks": "TSG / VTG",
+      "relation": "직접",
+      "samplingFocus": "고정 프레임 수로 downsampling할 때 경계 유실; 이웃 프레임 보강",
+      "evidenceType": [
+        "샘플 수 ablation",
+        "방법 제안",
+        "문제 지적"
+      ],
+      "evidenceStrength": "FPS가 아닌 siamese sampling 수 비교",
+      "samplingSetup": "고정 길이 M의 anchor sequence 옆에서 같은 간격의 siamese sequence를 추가 추출. sample number K=1,2,4,8 비교.",
+      "finding": "희소 추출로 실제 시작·끝 프레임이 빠지는 boundary-bias와 query-frame 상호작용의 reasoning-bias를 명시한다. 이웃 시각 문맥과 float boundary soft label로 보완하며 샘플 보강 효과가 포화되는 지점도 관찰한다.",
+      "quantitativeEvidence": [
+        {
+          "dataset": "ActivityNet Captions",
+          "metric": "R@1 IoU=0.5 (%)",
+          "varied": "siamese sample number K",
+          "settings": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "values": [
+            50.45,
+            52.1,
+            54.49,
+            54.62
+          ]
+        },
+        {
+          "dataset": "ActivityNet Captions",
+          "metric": "R@1 IoU=0.7 (%)",
+          "settings": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "values": [
+            29.64,
+            30.78,
+            33.15,
+            33.27
+          ]
+        }
+      ],
+      "evidenceLocation": "§3.1 Siamese Sampling and Encoding; §4.4 / Table 6 (PDF p.8); Figure 3",
+      "limitation": "K는 입력 FPS가 아니다. K=4→8의 증가가 작다고 모든 영상에 고밀도 sampling이 불필요하다는 결론은 안 된다.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://aclanthology.org/2022.findings-emnlp.41/"
+        },
+        {
+          "type": "paper",
+          "url": "https://aclanthology.org/2022.findings-emnlp.41.pdf"
+        }
+      ],
+      "prioritySuggestion": "높음"
+    },
+    {
+      "id": "G02",
+      "title": "GroundVTS: Visual Token Sampling in Multimodal Large Language Models for Video Temporal Grounding",
+      "year": 2026,
+      "firstPublicYear": 2026,
+      "venue": "CVPR 2026",
+      "track": "Main Conference",
+      "acceptance": "공식 CVF 논문 및 저자 코드 확인",
+      "tasks": "VTG / MR / HD",
+      "relation": "직접",
+      "samplingFocus": "입력 FPS의 비선형 효과와 query-guided visual token 선택",
+      "evidenceType": [
+        "직접 FPS sweep",
+        "token density ablation",
+        "#frames ablation",
+        "방법 제안"
+      ],
+      "evidenceStrength": "직접 FPS 비교 확인",
+      "samplingSetup": "§3.1: pretrained Qwen2.5VL-7B, Charades-STA에서 다른 설정을 고정하고 0.2–3.0 FPS. §4.3: GroundVTS-Q dense2FPS를 고정하고 token retention ρ=.1…1.0; base는 uniform0.2…2FPS.",
+      "finding": "낮은 FPS는 시간 단서를 잃지만 과도한 FPS도 중복 토큰으로 성능을 떨어뜨릴 수 있음을 보인다. query와 관련된 토큰을 LLM 앞에서 선별하여 sparse budget에서 정확도를 유지한다.",
+      "quantitativeEvidence": [
+        {
+          "dataset": "Charades-STA",
+          "model": "pretrained Qwen2.5VL-7B",
+          "metric": "mIoU (%)",
+          "result": "0.2–3.0 FPS sweep에서 약2.0–2.4FPS가 peak, mIoU47.8. 이후 증가 시 하락."
+        },
+        {
+          "dataset": "Charades-STA",
+          "metric": "R1@0.7 (%)",
+          "result": "GroundVTS-Q effective token density1.0에서34.2; base QwenVL-G full density2.0에서30.5. GroundVTS density0.4에서도29.2."
+        }
+      ],
+      "evidenceLocation": "§3.1 / Fig.2; §4.3 / Fig.4; Supplement §10 / Fig.6 (InternVL3.5 #frames sensitivity), §11 / Table12",
+      "limitation": "effective token density=FPS×ρ이며 실제 입력 FPS와 같지 않다. 다른 FPS의 global optimum이나 모든 모델의 일반 법칙으로 확대하지 말 것.",
+      "primarySources": [
+        {
+          "type": "paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fan_GroundVTS_Visual_Token_Sampling_in_Multimodal_Large_Language_Models_for_CVPR_2026_paper.pdf"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2604.02093v1"
+        },
+        {
+          "type": "author code",
+          "url": "https://github.com/Florence365/GroundVTS"
+        }
+      ],
+      "prioritySuggestion": "최우선"
+    },
+    {
+      "id": "G03",
+      "title": "Training-free Uncertainty Guidance for Complex Visual Tasks with MLLMs",
+      "year": 2025,
+      "firstPublicYear": 2025,
+      "venue": "arXiv:2510.00705",
+      "track": "Preprint",
+      "acceptance": "학회 채택 미확인",
+      "tasks": "VTG / long-video QA / frame selection",
+      "relation": "직접",
+      "samplingFocus": "불확실성 기반 frame 선택; scoring window의 frame 수와 stride",
+      "evidenceType": [
+        "window-size ablation",
+        "scoring-stride ablation",
+        "방법 제안"
+      ],
+      "evidenceStrength": "입력 FPS sweep은 아니나 temporal density·granularity 실험이 명확",
+      "samplingSetup": "UG-Ground는 Charades-STA3FPS, ActivityNet1FPS. InternVideo2.5-8B Charades-STA에서15frame window와stride1…11 비교. UG-Sample은256개 uniform 후보에서top8frames 선택.",
+      "finding": "grounding에는 연속 문맥을 담은15frame window가 유리한 반면 QA frame selection은single-frame scoring이 유리했다. scoring stride를 늘려도 정확도 저하가 작아 계산량을 줄일 여지가 있다.",
+      "quantitativeEvidence": [
+        {
+          "dataset": "Charades-STA",
+          "model": "InternVideo2.5-8B",
+          "metric": "mIoU (%)",
+          "varied": "window/stride",
+          "settings": [
+            "7frames, stride1",
+            "15frames, stride1",
+            "15frames, stride3",
+            "15frames, stride5",
+            "15frames, stride7",
+            "15frames, stride9",
+            "15frames, stride11"
+          ],
+          "values": [
+            45.5,
+            51,
+            51,
+            50.9,
+            50.6,
+            50.2,
+            49.7
+          ]
+        }
+      ],
+      "evidenceLocation": "§4.2–4.4, Fig.3; Appendix D.2–D.3; Appendix E.2 / Table7",
+      "limitation": "동일 입력 FPS에서 uncertainty-scoring stride를 바꾼 결과다. FPS11 또는 1FPS 대3FPS의 성능 비교로 쓰면 안 된다. preprint 상태.",
+      "primarySources": [
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2510.00705"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2510.00705v1"
+        }
+      ],
+      "prioritySuggestion": "높음"
+    },
+    {
+      "id": "G04",
+      "title": "TimeSuite: Improving MLLMs for Long Video Understanding via Grounded Tuning",
+      "year": 2025,
+      "firstPublicYear": 2024,
+      "venue": "ICLR 2025",
+      "track": "Main Conference",
+      "acceptance": "논문 표지 Published as a conference paper at ICLR2025 및 저자 공식 repo 확인",
+      "tasks": "VTG / HD / long-video QA",
+      "relation": "직접",
+      "samplingFocus": "입력 프레임 수에 대한 성능과 모델 확장성; token compression",
+      "evidenceType": [
+        "#input-frames ablation",
+        "방법 제안"
+      ],
+      "evidenceStrength": "#frames 변화 곡선 확인; 정확한 곡선 값은 전사하지 않음",
+      "samplingSetup": "VideoChat-T와 원래 VideoChat2를 varying input frame numbers에서 비교. Token Shuffle로 visual tokens를 압축하고 TAPE로 시간 위치를 표현.",
+      "finding": "프레임 수 증가 시 VideoChat-T의 long-video QA와 grounding 성능은 개선되는 반면, VideoChat2는 프레임이 지나치게 늘면 심한 성능 저하를 보인다. 프레임을 많이 넣는 이득이 모델의 token 처리 설계에 의존한다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "Fig.5; §4.3의 Impact of frames; video clip encoding / token shuffling 설명",
+      "limitation": "Fig.5는 프레임 수 비교다. 영상 길이가 고정되지 않으면 #frames를 FPS와 동일하게 해석할 수 없다. 아키텍처·학습 데이터도 함께 개선된 시스템이다.",
+      "primarySources": [
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/pdf/2410.19702"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2410.19702v2"
+        },
+        {
+          "type": "author code",
+          "url": "https://github.com/OpenGVLab/TimeSuite"
+        }
+      ],
+      "prioritySuggestion": "높음"
+    },
+    {
+      "id": "G05",
+      "title": "Universal Video Temporal Grounding with Generative Multi-modal Large Language Models",
+      "shortName": "UniTime",
+      "year": 2025,
+      "firstPublicYear": 2025,
+      "venue": "NeurIPS 2025",
+      "track": "Main Conference",
+      "acceptance": "공식 proceedings의 Main Conference Track 명시 확인",
+      "tasks": "VTG / MR / grounded-video QA",
+      "relation": "직접",
+      "samplingFocus": "고정 FPS에서 긴 영상의 프레임별 spatial/token budget과 coarse-to-fine 검색",
+      "evidenceType": [
+        "token-budget ablation",
+        "temporal-granularity ablation",
+        "방법 제안"
+      ],
+      "evidenceStrength": "FPS는2로 고정; sampling·resolution trade-off 관련 실험",
+      "samplingSetup": "2FPS 고정, short/long threshold128/1024, 최대16,384tokens. 짧은 영상은frame resizing, 긴 영상은feature token compression을 사용하고 장면을 coarse-to-fine으로 검색.",
+      "finding": "프레임을 버리기보다 프레임별 표현량을 조절하여 긴 문맥을 보존한다. 길이·token budget·공간 압축 방법이 grounding 정확도와 비용을 함께 바꾼다.",
+      "quantitativeEvidence": [
+        {
+          "dataset": "Ego4D-NLQ",
+          "metric": "mIoU (%)",
+          "varied": "total token budget",
+          "settings": [
+            4096,
+            8192,
+            16384
+          ],
+          "values": [
+            15.96,
+            16.69,
+            17.25
+          ]
+        },
+        {
+          "dataset": "TaCoS 128–256s",
+          "metric": "mIoU (%)",
+          "result": "multi-stage threshold64/128에서54.57, single-stage threshold256에서42.90 (Table14)."
+        }
+      ],
+      "evidenceLocation": "§2.2 Adaptive Frame Scaling; §3.5 / Table7; Appendix E.1 / Table11; E.3 / Tables13–15",
+      "limitation": "adaptive frame scaling은 adaptive FPS가 아니다. token budget과 inference stages를 바꾼 수치를 FPS 효과로 인용하지 말 것.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5d2e24df9cfaad3189833b819c40b392-Abstract-Conference.html"
+        },
+        {
+          "type": "paper",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5d2e24df9cfaad3189833b819c40b392-Paper-Conference.pdf"
+        }
+      ],
+      "prioritySuggestion": "높음"
+    },
+    {
+      "id": "G06",
+      "title": "Zoom-Zero: Reinforced Coarse-to-Fine Video Understanding via Temporal Zoom-in",
+      "year": 2026,
+      "firstPublicYear": 2025,
+      "venue": "ICLR 2026 Workshop on Multimodal Intelligence",
+      "track": "Workshop",
+      "acceptance": "공식 OpenReview PDF 검색 색인의 표지 Published at... 확인; 직접 PDF 열기는 browser verification",
+      "tasks": "Grounded VideoQA / VTG / long-video QA",
+      "relation": "직접",
+      "samplingFocus": "전체 영상의 낮은 FPS와 검색한 구간의 높은 FPS를 결합",
+      "evidenceType": [
+        "multi-resolution method",
+        "window-size ablation",
+        "방법 제안"
+      ],
+      "evidenceStrength": "coarse/fine FPS 보고; 순수 FPS sweep 아님",
+      "samplingSetup": "coarse pass로 구간을 찾은 뒤 fine pass에서 해당 구간을 재입력. Table13의 평균 fine sampling은1FPS이며 spatial tokens/frame도 조정됨.",
+      "finding": "전체 영상의 희소 sampling으로 유지한 전역 문맥과 국소 구간의 촘촘한 시각 검증을 결합한다. 단일 zoom-in을 고정적으로 수행하며 언제 zoom할지는 완전히 adaptive하지 않다는 한계도 명시한다.",
+      "quantitativeEvidence": [
+        {
+          "dataset": "VideoMME-long",
+          "varied": "coarse → fine",
+          "result": "평균0.1→1.0FPS,256→136frames,54→76tokens/frame"
+        },
+        {
+          "dataset": "MLVU",
+          "result": "평균0.2→1.0FPS,253→86frames,64→190tokens/frame"
+        },
+        {
+          "dataset": "LVBench",
+          "result": "평균0.06→1.0FPS,256→154frames,64→62tokens/frame"
+        }
+      ],
+      "evidenceLocation": "§4.1; Appendix D.3 Tables10–11; D.4 Table13; Appendix E limitations",
+      "limitation": "FPS 외에도 입력 구간 길이, frame 수, 공간 해상도, 검색·추론 단계가 함께 바뀐다. workshop와 main을 분리해야 하며 first preprint는2025다.",
+      "primarySources": [
+        {
+          "type": "publisher PDF",
+          "url": "https://openreview.net/pdf?id=uGrsXWUxBo"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2512.14273v1"
+        },
+        {
+          "type": "author project",
+          "url": "https://xiaoqian-shen.github.io/Zoom-Zero/"
+        }
+      ],
+      "prioritySuggestion": "높음"
+    },
+    {
+      "id": "G07",
+      "title": "HieraMamba: Video Temporal Grounding via Hierarchical Anchor-Mamba Pooling",
+      "year": 2026,
+      "firstPublicYear": 2025,
+      "venue": "CVPR 2026",
+      "track": "Main Conference",
+      "selection": "Highlight",
+      "acceptance": "저자 공식 프로젝트의 CVPR2026(Highlight) 확인",
+      "tasks": "Long-video VTG",
+      "relation": "직접",
+      "samplingFocus": "over-downsampling 및 고정 sliding-window에 따른 temporal fidelity 손실",
+      "evidenceType": [
+        "문제 지적",
+        "계층적 temporal pooling 방법",
+        "구조 ablation"
+      ],
+      "evidenceStrength": "방법 제안; 직접 FPS sweep 근거는 미확인",
+      "samplingSetup": "dense frame sequence의 Anchor-MambaPooling 블록을 계층적으로 쌓아 짧은 사건부터 긴 사건까지 다른 granularity로 표현.",
+      "finding": "uniform downsampling은 짧은 순간의 evidence를 버리고 fixed window는 이벤트를 경계에서 분절시킬 수 있다고 지적한다. 각 층에서 세부 정보를 유지하는 계층 표현을 제안한다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "Fig.1; §4.3 Anchor-MambaPooling Block; §5.4–5.5; supplemental anchor-generation ablation",
+      "limitation": "영상 decoding FPS를 높이는 방법은 아니다. 모델 설계 효과와 raw frame FPS 효과를 분리해야 한다.",
+      "primarySources": [
+        {
+          "type": "author project",
+          "url": "https://vision.cs.utexas.edu/projects/hieramamba/"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2510.23043v1"
+        }
+      ],
+      "prioritySuggestion": "높음"
+    },
+    {
+      "id": "G08",
+      "title": "CONE: An Efficient COarse-to-fiNE Alignment Framework for Long Video Temporal Grounding",
+      "year": 2023,
+      "firstPublicYear": 2022,
+      "venue": "ACL 2023",
+      "track": "Main Conference",
+      "acceptance": "공식 ACL Anthology 확인",
+      "tasks": "Long-video VTG / MR",
+      "relation": "직접",
+      "samplingFocus": "고정 길이 sparse sequence가 긴 영상의 시간 정보를 잃는 문제; query-guided window selection",
+      "evidenceType": [
+        "문제 지적",
+        "coarse-to-fine window 선택 방법"
+      ],
+      "evidenceStrength": "방법·효율 실험; 입력 FPS sweep 미확인",
+      "samplingSetup": "긴 영상에 sliding windows를 만들고 query-guided coarse selection으로 필요한 window만 fine localization에 입력.",
+      "finding": "고정 프레임 수의 downsampling은 hour-long 영상에서 가시 프레임을 줄여 temporal information loss를 일으킨다는 문제를 명시한다. 시간 해상도를 전체 영상에 균일하게 희생하는 대신 관련 window를 선택한다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "§1 Introduction (PDF p.1); query-guided window selection / coarse-to-fine alignment 설명",
+      "limitation": "window 선택 및 multimodal contrastive learning의 복합 개선이다. 성능 향상을 FPS 증가의 효과로 해석할 수 없다.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://aclanthology.org/2023.acl-long.445/"
+        },
+        {
+          "type": "paper",
+          "url": "https://aclanthology.org/2023.acl-long.445.pdf"
+        },
+        {
+          "type": "author code",
+          "url": "https://github.com/houzhijian/CONE"
+        }
+      ],
+      "prioritySuggestion": "중간"
+    },
+    {
+      "id": "G09",
+      "title": "Scanning Only Once: An End-to-end Framework for Fast Temporal Grounding in Long Videos",
+      "shortName": "SOONet",
+      "year": 2023,
+      "firstPublicYear": 2023,
+      "venue": "ICCV 2023",
+      "track": "Main Conference",
+      "acceptance": "공식 CVF 논문집 확인",
+      "tasks": "Long-video VTG / MR",
+      "relation": "직접",
+      "samplingFocus": "anchor pooling에서 손실된 frame-level fine detail 복구",
+      "evidenceType": [
+        "coarse-to-fine 방법",
+        "문제 지적"
+      ],
+      "evidenceStrength": "구조 방법; 직접 FPS sweep 미확인",
+      "samplingSetup": "전체 영상을 non-overlap multi-scale anchors로 한 번 모델링하고 query에 높은 응답을 보인 anchor에서 frame content로 re-ranking과 boundary regression.",
+      "finding": "긴 영상의 sparsely sampled window가 문맥을 충분히 활용하지 못하는 문제를 다룬다. anchor partition/pooling에서 잃은 intra-anchor temporal detail을 선택적으로 복구한다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "§3.2 Pre-ranking with Anchor Knowledge; §3.3 Re-ranking with Frame Knowledge; Fig.2",
+      "limitation": "원본 FPS를 조정하는 sampler라기보다는 feature hierarchy와 선택적 fine processing이다. 발표된 end-to-end efficiency 향상을 FPS와 혼동하지 말 것.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Pan_Scanning_Only_Once_An_End-to-end_Framework_for_Fast_Temporal_Grounding_ICCV_2023_paper.html"
+        },
+        {
+          "type": "paper",
+          "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Pan_Scanning_Only_Once_An_End-to-end_Framework_for_Fast_Temporal_Grounding_ICCV_2023_paper.pdf"
+        }
+      ],
+      "prioritySuggestion": "중간"
+    },
+    {
+      "id": "G10",
+      "title": "An Empirical Study of the Effect of Video Encoders on Temporal Video Grounding",
+      "year": 2023,
+      "firstPublicYear": 2023,
+      "venue": "ICCV 2023 CLVL Workshop",
+      "track": "Workshop",
+      "acceptance": "공식 CVF ICCVW2023 논문집 확인; arXiv는2025의 후속 업로드",
+      "tasks": "VTG",
+      "relation": "직접",
+      "samplingFocus": "feature extractor·temporal receptive field·pretraining이 grounding 비교를 교란",
+      "evidenceType": [
+        "encoder / feature 비교",
+        "실험 설정 분석"
+      ],
+      "evidenceStrength": "순수 FPS sweep 아님",
+      "samplingSetup": "TMLGA grounding head를 고정에 가깝게 유지하고 여러 action backbones의 feature를 비교. 원본 sampling은25FPS, backbone마다 clip/bucket 설정과 pretraining이 다름.",
+      "finding": "동일 grounding head에서도 encoder 변경으로 큰 성능 차이가 생긴다. Table1의 f와 모델·pretraining 설정을 함께 보아야 한다는 점에서 FPS 평가의 통제 변수 설계에 유용하다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "§3 Video Representation; §4 Table1; Fig.1 prediction biases",
+      "limitation": "Table1 f를 독립적인 FPS 인과 효과로 인용하면 안 된다. 원본25FPS와 backbone별 clip/temporal setting을 구별해야 한다.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://openaccess.thecvf.com/content/ICCV2023W/CLVL/html/De_la_Jara_An_Empirical_Study_of_the_Effect_of_Video_Encoders_on_ICCVW_2023_paper.html"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2510.17007v1"
+        },
+        {
+          "type": "author code",
+          "url": "https://github.com/Mezosky/VideoFeatures_TVG"
+        }
+      ],
+      "prioritySuggestion": "중간"
+    },
+    {
+      "id": "G11",
+      "title": "Number it: Temporal Grounding Videos like Flipping Manga",
+      "shortName": "NumPro",
+      "year": 2025,
+      "firstPublicYear": 2024,
+      "venue": "CVPR 2025",
+      "track": "Main Conference",
+      "acceptance": "공식 CVF 논문집 확인",
+      "tasks": "VTG / MR / HD",
+      "relation": "직접",
+      "samplingFocus": "고정1FPS의 최적성을 검증하지 않았다는 한계; frame index→timestamp 연결",
+      "evidenceType": [
+        "한계 명시",
+        "temporal marking 방법"
+      ],
+      "evidenceStrength": "FPS 문제를 직접 인정하지만 FPS sweep은 수행하지 않음",
+      "samplingSetup": "1FPS 고정 sampling과 frame-number overlay를 사용하여 모델이 시각 내용과 시간 위치를 연결하도록 유도.",
+      "finding": "§12 Limitations의 Frame Rate Optimization 항목에서 서로 다른 sampling FPS의 성능 효과가 underexplored이며1FPS가 보편적으로 최적은 아닐 수 있다고 명시한다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "§12 Limitations / Frame Rate Optimization; Fig.8의1FPS 실패 예시",
+      "limitation": "FPS 변화의 정량 근거로 사용할 수 없다. 번호 overlay나 timestamp encoding의 이득과 frame rate 자체의 이득을 분리해야 한다.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wu_Number_it_Temporal_Grounding_Videos_like_Flipping_Manga_CVPR_2025_paper.html"
+        },
+        {
+          "type": "paper HTML",
+          "url": "https://arxiv.org/html/2411.10332v2"
+        },
+        {
+          "type": "author code",
+          "url": "https://github.com/yongliang-wu/NumPro"
+        }
+      ],
+      "prioritySuggestion": "중간"
+    },
+    {
+      "id": "G12",
+      "title": "Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal Grounding",
+      "shortName": "SumGround",
+      "year": 2026,
+      "firstPublicYear": 2026,
+      "venue": "arXiv:2609.34598",
+      "track": "Preprint",
+      "acceptance": "2026-09-28 공개, 학회 제출·채택 미확인",
+      "tasks": "Long-video VTG",
+      "relation": "직접",
+      "samplingFocus": "dense frames의 메모리 비용 vs sparse frames의 evidence 누락",
+      "evidenceType": [
+        "문제 지적",
+        "query-guided chunk compression 방법"
+      ],
+      "evidenceStrength": "초록·공개 방법 설명 확인; 직접 FPS sweep은 미확인",
+      "samplingSetup": "영상을 chunks로 나눈 뒤 query-conditioned latent KV summaries를 만들고 associative retrieval로 관련 summaries를 선택. length-aware gradient gating으로 학습 메모리 절약.",
+      "finding": "dense sampling의 학습 메모리 부담과 sparse sampling의 핵심 evidence 누락을 동시에 문제로 설정한다. 관련 정보를 query-guided 압축·검색하는 대안을 제안한다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "Abstract; query-guided chunk condensation / associative summary retrieval 방법 개요",
+      "limitation": "이 조사에서는 본문의 rate ablation 수치까지 검증하지 않았다. 제출 학회를 임의로2027로 추정하지 말 것.",
+      "primarySources": [
+        {
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2609.34598"
+        }
+      ],
+      "prioritySuggestion": "중간"
+    },
+    {
+      "id": "G13",
+      "title": "TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs",
+      "year": 2026,
+      "firstPublicYear": null,
+      "venue": "CVPR 2026",
+      "track": "Main Conference",
+      "acceptance": "공식 CVF 논문 확인",
+      "tasks": "VTG / MR",
+      "relation": "직접",
+      "samplingFocus": "sampled frame의 시간 좌표 표현 및 실제 평가 sampling protocol",
+      "evidenceType": [
+        "timestamp-encoding ablation",
+        "sampling protocol 기록"
+      ],
+      "evidenceStrength": "FPS sweep으로 확인한 연구는 아님",
+      "samplingSetup": "Table2는 raw timestamp, frame index, visual overlay, position encoding을 비교. Supplement의 GPT 평가는1FPS,50images 제한에서는 고정 frame 수 또는2×2 grid 방식으로 처리.",
+      "finding": "샘플링된 프레임의 시간 좌표를 어떻게 인코딩하는지도 grounding을 크게 바꾼다. FPS 실험에서 frame index와 실제 초 단위 timestamp를 혼동하지 않도록 참고할 연구다.",
+      "quantitativeEvidence": [],
+      "evidenceLocation": "§5.1 Timestamp Encoding / Fig.5 / Table2; Supplement evaluation protocols",
+      "limitation": "프레임 수·FPS 비교의 직접 증거로는 약함.1FPS 평가 설정이 그 FPS의 최적성을 증명하지 않는다.",
+      "primarySources": [
+        {
+          "type": "paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_TimeLens_Rethinking_Video_Temporal_Grounding_with_Multimodal_LLMs_CVPR_2026_paper.pdf"
+        },
+        {
+          "type": "supplement",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_TimeLens_Rethinking_Video_CVPR_2026_supplemental.pdf"
+        }
+      ],
+      "prioritySuggestion": "보조"
+    },
+    {
+      "id": "G14",
+      "title": "MomentMix Augmentation with Length-Aware DETR for Temporally Robust Moment Retrieval",
+      "year": 2026,
+      "firstPublicYear": null,
+      "venue": "WACV 2026",
+      "track": "Main Conference",
+      "acceptance": "공식 CVF 논문집 확인",
+      "tasks": "MR",
+      "relation": "직접",
+      "samplingFocus": "짧은 정답 moment의 제한된 feature diversity 및 경계·길이 예측 편향",
+      "evidenceType": [
+        "moment-duration 분석",
+        "length-aware augmentation / decoder 방법"
+      ],
+      "evidenceStrength": "FPS를 직접 다루는 실험 근거는 확인하지 못함",
+      "samplingSetup": "짧은 moment의 foreground/background feature 다양성을 MomentMix augmentation으로 보강하고 Length-Aware Decoder에서 길이별 matching.",
+      "finding": "짧은 이벤트에서 성능이 낮다는 현상을 sampling 누락만으로 설명하지 않고 feature diversity·center/length 예측 편향으로 분석한다. FPS 실험의 short-event slice 분석에 참고할 수 있다.",
+      "quantitativeEvidence": [
+        {
+          "dataset": "QVHighlights val short moments",
+          "metric": "mAP (%)",
+          "result": "Supplement TableA1: Baseline7.77, Length-Aware Decoder11.01. 이는 LAD ablation이며 MomentMix full-model 결과가 아님."
+        }
+      ],
+      "evidenceLocation": "Main abstract / short-moment analysis; Supplement A / TableA1; Fig.A1",
+      "limitation": "short-moment 개선을 FPS 증가·adaptive sampling 효과라고 인용하면 안 된다. 입력 sampling의 직접 연구보다 보조 관련 논문이다.",
+      "primarySources": [
+        {
+          "type": "publisher",
+          "url": "https://openaccess.thecvf.com/content/WACV2026/html/Park_MomentMix_Augmentation_with_Length-Aware_DETR_for_Temporally_Robust_Moment_Retrieval_WACV_2026_paper.html"
+        },
+        {
+          "type": "supplement",
+          "url": "https://openaccess.thecvf.com/content/WACV2026/supplemental/Park_MomentMix_Augmentation_with_WACV_2026_supplemental.pdf"
+        },
+        {
+          "type": "author code",
+          "url": "https://github.com/sjpark5800/LA-DETR"
+        }
+      ],
+      "prioritySuggestion": "보조"
+    }
+  ],
+  "exclusions": [
+    {
+      "title": "SnAG: Scalable and Accurate Video Grounding",
+      "reason": "video-centric sampling은 주로 training video/query batching이며 raw frame FPS sampling으로 오인하면 안 됨. 본 대상 목록에서 제외."
+    }
+  ],
+  "readingAdvice": "직접 FPS 효과는 GroundVTS가 가장 선명하다. SSRN의K, UG-Ground의stride/window, TimeSuite의#frames, UniTime의token budget, Zoom-Zero의coarse/fine FPS를 서로 다른 축으로 구분할 것."
+}

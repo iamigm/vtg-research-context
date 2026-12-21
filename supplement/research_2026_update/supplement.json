@@ -1,0 +1,337 @@
+[
+  {
+    "title": "ConfDiff: Confidence-Guided Representation Diffusion for Video Moment Retrieval",
+    "venue": "CVPR",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Findings",
+    "status": "Findings 공식 논문집 확인",
+    "relation": "direct",
+    "task": "MR·HD",
+    "summary_ko": "신뢰도에 따라 시간 표현에 노이즈를 주고 diffusion으로 경계 모호성을 정제한다.",
+    "why_ko": "경계 불확실성을 MR와 HD의 공동 표현에 반영한다.",
+    "official_url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Zhao_ConfDiff_Confidence-Guided_Representation_Diffusion_for_Video_Moment_Retrieval_CVPRF_2026_paper.html",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Zhao_ConfDiff_Confidence-Guided_Representation_Diffusion_for_Video_Moment_Retrieval_CVPRF_2026_paper.pdf",
+    "code_url": "",
+    "authors": [
+      "Zhao, Haiming",
+      "Wang, Tai"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026F/html/Zhao_ConfDiff_Confidence-Guided_Representation_Diffusion_for_Video_Moment_Retrieval_CVPRF_2026_paper.html"
+    ],
+    "verification": "공식 논문집 초록 확인",
+    "abstract": "Video moment retrieval (VMR) aims to localize query-relevant temporal segments in untrimmed videos and estimate reliable relevance scores. While recent transformer-based frameworks have achieved promising performance, most still adopt deterministic boundary prediction, making them insufficient for modeling boundary ambiguity and prone to positional bias in temporal representations. We present ConfDiff, a confidence-guided diffusion framework that treats segment-level temporal representations as stochastic variables and refines them through progressive denoising. Our method first aligns video and text features to build a confidence correlation map, which combines frame-level saliency and cross-modal similarity into a soft temporal prior. This prior guides selective noise injection into temporally ambiguous, low-confidence regions, enabling the denoiser to focus refinement on uncertain intervals while preserving reliable evidence. The resulting uncertainty-aware representations are then decoded by a query-guided head to produce precise temporal boundaries and calibrated relevance scores, jointly benefiting moment retrieval and highlight detection (HD). In addition, we introduce an output-space consistency objective between denoised and clean predictions to better couple generative refinement with discriminative decoding, leading to more stable training and improved generalization. Experiments on QVHighlights, Charades-STA, and TACoS demonstrate consistent gains over strong baselines across both VMR and HD tasks.",
+    "listing": "supplement",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "How Should Video LLMs Output Time? An Analysis of Efficient Temporal Grounding Paradigms",
+    "venue": "CVPR",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Workshop",
+    "status": "워크숍 공식 논문집 확인",
+    "relation": "direct",
+    "task": "VTG·출력 설계",
+    "summary_ko": "동일한 소형 VLM과 학습 조건에서 숫자 생성·시간 토큰·연속 디코딩의 정확도와 효율을 비교한다.",
+    "why_ko": "모델 규모와 출력 형식의 영향을 분리해 비교한다.",
+    "official_url": "https://openaccess.thecvf.com/content/CVPR2026W/ECV/html/Jin_How_Should_Video_LLMs_Output_Time_An_Analysis_of_Efficient_CVPRW_2026_paper.html",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/ECV/papers/Jin_How_Should_Video_LLMs_Output_Time_An_Analysis_of_Efficient_CVPRW_2026_paper.pdf",
+    "code_url": "",
+    "authors": [
+      "Jin, Shengji",
+      "Zou, Yuanhao",
+      "Zhu, Victor",
+      "Ji, Zhengping",
+      "Chen, Chen"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/ECV/html/Jin_How_Should_Video_LLMs_Output_Time_An_Analysis_of_Efficient_CVPRW_2026_paper.html"
+    ],
+    "verification": "공식 논문집 초록 확인",
+    "abstract": "While Multimodal Large Language Models (MLLMs) have advanced Video Temporal Grounding (VTG), existing methods often couple output paradigms with different backbones, datasets, and training protocols. This makes it challenging to isolate the specific impact of the output design. Additionally, as VTG systems are increasingly considered for resource-constrained edge deployment, the trade-off between output formulation and system-level efficiency requires systematic investigation. In this paper, we present a controlled empirical study comparing three dominant VTG output paradigms: Text Numeral Generation, Temporal Token Generation, and Continuous Temporal Decoding. We evaluate these paradigms across identical compact VLMs (SmolVLM2, FastVLM, and Molmo2) using consistent datasets and LoRA fine-tuning protocols. Evaluations on Charades-STA, QVHighlights, and YouCook2 measure both localization accuracy and system efficiency, including inference latency, training throughput, and parameter overhead. Our results demonstrate that the choice of output formulation significantly affects both grounding accuracy and computational cost, independent of model scale. Specifically, the continuous distribution paradigm consistently achieves the most favorable efficiency-accuracy trade-off on the Pareto frontier, delivering robust localization with minimal latency overhead. These findings provide objective empirical guidelines for designing efficient, deployment-ready VTG systems.",
+    "listing": "supplement",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "CoSTL: Comprehensive Spatial-Temporal Representation Learning for Moment Retrieval and Highlight Detection",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Preprint / Under review",
+    "status": "2026 학회·저널 채택 미확인",
+    "relation": "direct",
+    "task": "MR·HD",
+    "summary_ko": "텍스트 기반 세밀한 공간 인코딩과 다중 스케일 시간 지각.",
+    "why_ko": "이미지 내부 단서와 시간 표현의 결합.",
+    "official_url": "https://arxiv.org/abs/2606.01149",
+    "paper_url": "https://arxiv.org/pdf/2606.01149",
+    "code_url": "",
+    "authors": [
+      "Dong, Xin",
+      "Geng, Wenjia",
+      "Deng, Wenfeng",
+      "Tang, Yansong"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.01149"
+    ],
+    "verification": "arXiv 초록·Comments 또는 현재 저자 페이지 상태 확인; 채택 근거 없음",
+    "abstract": "Abstract: Video Moment Retrieval (MR) and Highlight Detection (HD) are crucial tasks in video analysis that aim to localize specific moments and estimate clip-wise relevance based on a given text query. Recent approaches treat them as similar video grounding tasks and use the same architecture to solve them. These tasks require both fine-grained comprehension at the image level and high-level temporal understanding across the entire video. Existing approaches have primarily focused on temporal modeling using frame-level features, often neglecting the rich visual information related to the text query within individual frames. This oversight leads to inaccurate grounding results. To address this limitation, we propose a Comprehensive Spatial-Temporal Representation Learning Framework (CoSTL), which captures both fine-grained image-level information and temporal dynamics. Specifically, CoSTL incorporates a text-driven progressive fine-grained image encoder, performing a two-step text-driven knowledge extraction process to learn fine-grained spatial representations. Furthermore, a multi-scale temporal perception module captures comprehensive spatial-temporal representations, enhancing the model's ability to process temporal dynamics. We demonstrate state-of-the-art performance on four public benchmarks: QVHighlights, Charades-STA, TACoS, and TVSum.",
+    "listing": "pending",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "EviDETR: Preserving Query-Relevant Temporal Evidence for Moment Retrieval and Highlight Detection",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Preprint / Under review",
+    "status": "2027 학회 제출·심사 중, 2026 채택 집계 제외",
+    "relation": "direct",
+    "task": "MR·HD",
+    "summary_ko": "SFR·sparse MoE·MR-to-HD fusion으로 질의 근거를 보존.",
+    "why_ko": "MR 결과를 clip별 HD로 전달하는 구조. 2027 제출 목록에 포함하며 채택 논문 수와 별도 집계.",
+    "official_url": "https://arxiv.org/abs/2609.30724",
+    "paper_url": "https://arxiv.org/pdf/2609.30724",
+    "code_url": "",
+    "authors": [
+      "Sun, Haoran",
+      "Li, Yufan",
+      "Zhang, Qichen",
+      "Zhao, Haoran",
+      "Wang, Shuqi"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2609.30724"
+    ],
+    "verification": "arXiv 초록·Comments 또는 현재 저자 페이지 상태 확인; 채택 근거 없음",
+    "abstract": "Abstract: Joint video moment retrieval and highlight detection requires identifying query-relevant temporal segments while estimating clip-level saliency, yet DETR-style pipelines do not explicitly preserve query-relevant evidence throughout encoding, decoding, and cross-task prediction. We propose EviDETR, an evidence-preserving framework with three components. Semantic-aware Feature Reweighting (SFR) enhances query-relevant clip representations through saliency estimation and cross-modal interaction. A Temporal Top-2 Mixture-of-Experts (TTop2MoE) decoder performs query-adaptive refinement via sparse expert routing. MR-to-HD (MR2HD) fusion transfers span-level retrieval evidence to clip-level highlight prediction through confidence-weighted multi-scale aggregation. Using CLIP+SlowFast features, EviDETR achieves 69.29 R1@0.5, 54.77 R1@0.7, and 48.41 Avg. mAP for moment retrieval on QVHighlights, together with 41.83 HD-mAP and 68.33 HIT@1. Strong results on TACoS and Charades-STA further demonstrate cross-dataset transferability.",
+    "listing": "pending",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "SuperClip Pyramid for Video Temporal Grounding",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Preprint / Under review",
+    "status": "2026 학회·저널 채택 미확인",
+    "relation": "direct",
+    "task": "VTG·MR·HD",
+    "summary_ko": "의미적으로 연결된 clip을 묶은 가변 길이 SuperClip pyramid.",
+    "why_ko": "균일 downsampling 대신 의미 경계에 맞는 계층 표현.",
+    "official_url": "https://arxiv.org/abs/2610.26925",
+    "paper_url": "https://arxiv.org/pdf/2610.26925",
+    "code_url": "",
+    "authors": [
+      "Lee, Sanghyeok",
+      "Ko, Juyeon",
+      "Choi, Joonmyung",
+      "Kim, Jongha",
+      "Ko, Dohwan",
+      "Lee, Ji Soo",
+      "Kim, Hyunwoo J."
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2610.26925"
+    ],
+    "verification": "arXiv 초록·Comments 또는 현재 저자 페이지 상태 확인; 채택 근거 없음",
+    "abstract": "Abstract: With the rapid expansion of online video content, video temporal grounding has become essential for localizing moments based on user-specific queries, comprising two subtasks: moment retrieval (MR) and highlight detection (HD). While recent approaches adopt DETR-style decoders or temporal pyramid architectures, they rely on single-scale feature maps or uniformly downsampled representations, limiting their ability to capture semantic boundaries and variable-length events. In this paper, we present SuperClip Video Temporal Grounding (SCVTG) built on a multi-scale temporal hierarchy that better captures distinctive events at various granularities. SCVTG constructs a SuperClip pyramid by grouping adjacent clips into semantically coherent segments, termed SuperClips. Further, to aggregate these SuperClips having variable duration and temporal location, we introduce a temporally adaptive kernel that aggregates SuperClips through temporally conditioned weights, enabling flexible aggregation. On top of this, we design relative saliency losses to guide the model in learning inter-clip importance, enhancing its ability to distinguish relevant events. Extensive experiments show that SCVTG achieves the best performance across five video temporal grounding benchmarks with promising gains.",
+    "listing": "pending",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "Conformal Coverage Guarantees for Any Video Temporal Grounder",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Preprint / Under review",
+    "status": "2027 학회 제출·심사 중, 2026 채택 집계 제외",
+    "relation": "direct",
+    "task": "VTG·불확실성·coverage",
+    "summary_ko": "COVER: 보정 데이터로 기존 grounder의 시간 구간을 확장해 목표 coverage를 갖는 영역을 출력.",
+    "why_ko": "단일 경계 예측을 넘어 시간 구간의 신뢰성과 coverage를 평가.",
+    "official_url": "https://arxiv.org/abs/2608.07434",
+    "paper_url": "https://arxiv.org/pdf/2608.07434",
+    "code_url": "",
+    "authors": [
+      "Mohamed, Aseel",
+      "Khanbayov, Rasul",
+      "Serpedin, Erchin",
+      "Kurban, Hasan"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2608.07434"
+    ],
+    "verification": "arXiv 초록·Comments 또는 현재 저자 페이지 상태 확인; 채택 근거 없음",
+    "abstract": "Abstract: Event boundaries in continuous video are ambiguous: re-annotate the same query-video pair and independent annotators mark moments that overlap by less than half on a large fraction of samples. The ground truth for video temporal grounding is therefore a distribution over intervals, yet every grounder returns a single interval with no statement of reliability, so at deployment a wrong interval is indistinguishable from a right one. COVER changes the output object: a post-hoc, model-agnostic wrapper that turns any grounder, a trained localizer or a black-box video--language model, into one that emits a temporal region containing the true moment with probability at least $1-\\alpha$, by calibrating the quantile of a temporal nonconformity score on held-out labels and widening the base prediction by that amount. The guarantee is finite-sample and distribution-free under exchangeability, and requires neither retraining nor white-box access. We give two score families, a two-sided boundary-widening score for grounders that emit an interval and a super-level-set score for grounders that emit a relevance signal, and develop theory specific to grounding that bounds how large the certified region becomes, when coverage survives conditioning on event length, and how it degrades when moments from one video break exchangeability. Across three benchmarks and five grounders, realized coverage tracks the target, and calibration exposes what point metrics hide.",
+    "listing": "pending",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "When Agreement Lies: Counterfactual Evidence for Detecting and Recovering False Confidence in Video Temporal Grounding",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": null,
+    "track": "Preprint / Under review",
+    "status": "2027 학회 제출·심사 중, 2026 채택 집계 제외",
+    "relation": "direct",
+    "task": "VTG·반사실 근거·신뢰성",
+    "summary_ko": "반사실 증거를 이용한 VTG의 잘못된 확신 검출·보정 연구 제목. 공개 원문 미확보.",
+    "why_ko": "진행 중 연구 추적용. 2026 채택 논문 집계에서 제외.",
+    "official_url": "https://margaretcaim.github.io/publications/",
+    "paper_url": "https://margaretcaim.github.io/publications/",
+    "code_url": "",
+    "authors": [],
+    "source_urls": [
+      "https://margaretcaim.github.io/publications/"
+    ],
+    "verification": "현재 저자 페이지의 제목·2027 학회 심사 상태 확인. 공개 초록·논문 원문 미확보.",
+    "abstract": "",
+    "listing": "pending",
+    "checked_at": "2026-10-29",
+    "content_review": "title_metadata"
+  },
+  {
+    "title": "VERDICT: Unleashing Cross-Method Complementarity for Spatio-Temporal Video Grounding through Debate",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": null,
+    "track": "Preprint / Under review",
+    "status": "2027 학회 제출·심사 중, 2026 채택 집계 제외",
+    "relation": "adjacent",
+    "task": "STVG·다중 방법·debate",
+    "summary_ko": "토론을 통한 시공간 grounding 기법의 상호 보완 연구 제목. 공개 원문 미확보.",
+    "why_ko": "진행 중 연구 추적용. 2026 채택 논문 집계에서 제외.",
+    "official_url": "https://wjysite.com/",
+    "paper_url": "https://wjysite.com/",
+    "code_url": "",
+    "authors": [],
+    "source_urls": [
+      "https://wjysite.com/"
+    ],
+    "verification": "현재 저자 페이지의 제목·2027 학회 심사 상태 확인. 공개 초록·논문 원문 미확보.",
+    "abstract": "",
+    "listing": "pending",
+    "checked_at": "2026-10-29",
+    "content_review": "title_metadata"
+  },
+  {
+    "title": "Cultural Video Corpus Moment Retrieval",
+    "venue": "arXiv/저자 공개",
+    "year": 2026,
+    "publication_year": null,
+    "track": "Preprint / Under review",
+    "status": "2027 학회 제출·심사 중, 2026 채택 집계 제외",
+    "relation": "direct",
+    "task": "VCMR·문화 맥락",
+    "summary_ko": "문화적 맥락의 검색을 영상 코퍼스 모먼트 검색으로 확장하는 진행 중 연구. 저자 페이지에 preprint 미공개 명시.",
+    "why_ko": "진행 중 연구 추적용. 2026 채택 논문 집계에서 제외.",
+    "official_url": "https://buraksatar.github.io/publications/cultural-vcmr/",
+    "paper_url": "https://buraksatar.github.io/publications/cultural-vcmr/",
+    "code_url": "",
+    "authors": [
+      "Burak Satar",
+      "Zhixin Ma",
+      "Chong-Wah Ngo"
+    ],
+    "source_urls": [
+      "https://buraksatar.github.io/publications/cultural-vcmr/"
+    ],
+    "verification": "현재 저자 페이지의 제목·2027 학회 심사 상태 확인. 공개 초록·논문 원문 미확보.",
+    "abstract": "",
+    "listing": "pending",
+    "checked_at": "2026-10-29",
+    "content_review": "title_metadata"
+  },
+  {
+    "title": "Towards Robust Zero-Shot Video Temporal Grounding",
+    "venue": "CVPR",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Workshop",
+    "status": "워크숍 공식 논문집 확인",
+    "relation": "direct",
+    "task": "Zero-shot VTG·평가",
+    "summary_ko": "의미 검색과 시각적 경계 보정을 분리하고 테스트셋 튜닝을 허용하지 않는 프로토콜을 제시한다.",
+    "why_ko": "zero-shot 성능의 공정한 비교와 경계 보정 기준.",
+    "official_url": "https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/html/Banditakkarakul_Towards_Robust_Zero-Shot_Video_Temporal_Grounding_CVPRW_2026_paper.html",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/papers/Banditakkarakul_Towards_Robust_Zero-Shot_Video_Temporal_Grounding_CVPRW_2026_paper.pdf",
+    "code_url": "",
+    "authors": [
+      "Banditakkarakul, Nutthadech",
+      "Chen, Bo",
+      "Gould, Stephen"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/html/Banditakkarakul_Towards_Robust_Zero-Shot_Video_Temporal_Grounding_CVPRW_2026_paper.html"
+    ],
+    "verification": "공식 논문집 초록 확인",
+    "abstract": "Zero-shot video temporal grounding retrieves moments in untrimmed videos using pretrained vision-language models. However, because these models lack intrinsic understanding of event boundaries, their frame-query similarity scores often exhibit high variance, addressed in prior work using complex post-processing heuristics for moment predictions. While such designs perform well under existing evaluation protocols that permit dataset-specific hyperparameter tuning using the test set, their performance degrades substantially under a more realistic zero-shot setting where test-set tuning is prohibited, limiting their practicality as plug-and-play grounding tools. To tackle this challenge, we propose a two-stage framework that decouples semantic retrieval from boundary refinement. By using the frame with the highest similarity to the query as a key-frame anchor, we transfer moment localization to a visual-only domain and exploit the natural temporal continuity of video frames. This produces lower-variance frame-query similarity scores and reduces reliance on complex heuristics. Importantly, our approach introduces an adaptive algorithm that eliminates manual hyperparameter tuning for the moment localization step. By extending our framework with key-frame ensembling and a moment verification module, we further improve performance and robustness. Under a strict no-tuning protocol, our approach achieves state-of-the-art results across multiple benchmarks while maintaining a simple design.",
+    "listing": "supplement",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "A Paradigm Shift: Fully End-to-End Training for Temporal Sentence Grounding in Videos",
+    "venue": "CVPR",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Workshop",
+    "status": "워크숍 공식 논문집 확인",
+    "relation": "direct",
+    "task": "TSGV·end-to-end",
+    "summary_ko": "고정된 시각 특징 대신 영상 backbone과 localization head를 함께 학습하고 문장 조건부 SCADA를 제안한다.",
+    "why_ko": "동결 특징의 한계와 문장 조건부 backbone 적응 비교.",
+    "official_url": "https://openaccess.thecvf.com/content/CVPR2026W/PVUW/html/He_A_Paradigm_Shift_Fully_End-to-End_Training_for_Temporal_Sentence_Grounding_CVPRW_2026_paper.html",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/PVUW/papers/He_A_Paradigm_Shift_Fully_End-to-End_Training_for_Temporal_Sentence_Grounding_CVPRW_2026_paper.pdf",
+    "code_url": "",
+    "authors": [
+      "He, Allen",
+      "Liu, Qi",
+      "Liu, Kun",
+      "Liu, Xinchen",
+      "Liu, Wu"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026W/PVUW/html/He_A_Paradigm_Shift_Fully_End-to-End_Training_for_Temporal_Sentence_Grounding_CVPRW_2026_paper.html"
+    ],
+    "verification": "공식 논문집 초록 확인",
+    "abstract": "Temporal sentence grounding in videos (TSGV) aims to localize a temporal segment that semantically corresponds to a sentence query from an untrimmed video. Most current methods adopt pre-trained query-agnostic visual encoders for offline feature extraction, and the video backbones are frozen and not optimized for TSGV. This leads to a task discrepancy issue for the video backbone - trained for visual classification, but utilized for TSGV. To bridge this gap, we propose a fully end-to-end paradigm that jointly optimizes the video backbone and localization head. We first conduct an empirical study validating the effectiveness of end-to-end learning over frozen baselines across different model scales. Furthermore, we introduce a Sentence Conditioned Adapter (SCADA), which leverages sentence features to train a small portion of video backbone parameters adaptively.  SCADA facilitates the deployment of deeper network  backbones with reduced memory and significantly enhances visual representation by modulating feature maps through precise integration of linguistic embeddings. Experiments on two benchmarks show that our method outperforms state-of-the-art approaches. The code and models will be released.",
+    "listing": "supplement",
+    "checked_at": "2026-10-29"
+  },
+  {
+    "title": "Mamba-VMR: Multimodal Query Augmentation via Generated Videos for Precise Temporal Grounding",
+    "venue": "CVPR",
+    "year": 2026,
+    "publication_year": 2026,
+    "track": "Findings",
+    "status": "공식 Findings Poster 채택 확인",
+    "relation": "direct",
+    "task": "VCMR·생성 질의 증강",
+    "summary_ko": "생성한 짧은 영상을 시간 prior로 활용하고 질의 관련 토큰 선택 및 양방향 상태 공간 모델로 영상과 구간을 함께 찾는다.",
+    "why_ko": "다중 행동 질의에서 텍스트·정적 이미지의 동작 정보 부족을 보완한다.",
+    "official_url": "https://cvpr.thecvf.com/virtual/2026/poster/41311",
+    "paper_url": "https://arxiv.org/pdf/2603.22121",
+    "code_url": "",
+    "authors": [
+      "Sun, Yunzhuo",
+      "Liu, Xinyue",
+      "Li, Yanyang",
+      "Wu, Nanding",
+      "Zong, Linlin",
+      "Zhang, Xianchao",
+      "Liang, Wenxin"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2603.22121",
+      "https://cvpr.thecvf.com/virtual/2026/poster/41311"
+    ],
+    "verification": "공식 Findings Poster 표시와 arXiv 초록 확인",
+    "abstract": "Abstract: Video Corpus Moment Retrieval (VCMR) aims to retrieve both the correct video and its temporal segment corresponding to a natural-language query, a task that is especially challenging for multi-verb queries where temporal action ordering is critical. Existing approaches often rely solely on text or static images and struggle to capture implicit motion dynamics, leading to retrieval errors and temporal misalignment. We propose GenSpan, a generation-calibrated VCMR framework that constructs short auxiliary videos from LLM-selected subtitle cues and decomposed sub-events, using these as temporal priors rather than direct retrieval targets. A token selector filters candidate-video features aligned with generated motion, and a bidirectional state-space model efficiently predicts video-moment tuples. Experiments on TVR and ActivityNet-Captions demonstrate that GenSpan improves corpus-level retrieval and moment localization, particularly for complex multi-action queries, while reducing computational cost compared to state-of-the-art multimodal baselines.",
+    "listing": "supplement",
+    "checked_at": "2026-10-29"
+  }
+]

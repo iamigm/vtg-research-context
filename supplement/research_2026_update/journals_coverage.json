@@ -1,0 +1,367 @@
+{
+  "checked_at": "2026-10-29",
+  "records": 79,
+  "relation_counts": {
+    "adjacent": 21,
+    "direct": 58
+  },
+  "venue_counts": {
+    "ACM TOMM": 5,
+    "IEEE/CAA JAS": 1,
+    "IJCV": 2,
+    "Knowledge-Based Systems": 3,
+    "Pattern Recognition": 6,
+    "TCSS": 1,
+    "TCSVT": 14,
+    "TIP": 4,
+    "TMI": 1,
+    "TMM": 18,
+    "TOIS": 2,
+    "TPAMI": 6,
+    "ACM TIST": 1,
+    "Big Data Research": 1,
+    "Computer Vision and Image Understanding": 2,
+    "Expert Systems with Applications": 2,
+    "Image and Vision Computing": 1,
+    "Information Fusion": 2,
+    "International Journal of Machine Learning and Cybernetics": 1,
+    "Multimedia Systems": 2,
+    "Neural Networks": 1,
+    "Neurocomputing": 2,
+    "The Visual Computer": 1
+  },
+  "content_review_counts": {
+    "abstract": 45,
+    "title_metadata": 33,
+    "abstract_author_or_secondary_crosscheck": 1
+  },
+  "method": "6개 동의어 query.title 검색×상위200건 screening을 시행한 후, 8개 핵심저널 TPAMI/IJCV/TIP/TMM/TCSVT/TOIS/TOMM/TASLP의 2026 전체 등록 제목6450건 census로 보완. 나머지 확장 저널은 query 기반·개별 DOI 검증.",
+  "crossref_queries": [
+    "video temporal grounding",
+    "video moment retrieval",
+    "temporal sentence grounding",
+    "video highlight detection",
+    "natural language video localization",
+    "video summarization"
+  ],
+  "crossref_filter": "from-pub-date:2026-01-01,until-pub-date:2026-10-29,type:journal-article; rows=200",
+  "primary_sources": [
+    "https://api.crossref.org/works",
+    "https://link.springer.com/article/10.1007/s11263-026-02777-4",
+    "https://link.springer.com/article/10.1007/s11263-026-02831-1",
+    "https://doi.org/10.1145/3786606",
+    "https://www.sciencedirect.com/",
+    "https://arxiv.org/"
+  ],
+  "limitations": [
+    "8개 핵심저널은 2026년 Crossref 등록 전체 제목(고유 DOI=total)을 screening했지만, 모든 확장저널의 전체 TOC census까지 수행한 것은 아님.",
+    "제목에 알려진 동의어가 없는 논문, 아직 Crossref에 등록되지 않은 Early Access, 발행 metadata가2027만표시하는2026온라인논문은 추가 누락 가능. 전체 본문 검색 census는 아님.",
+    "IEEE 본문은 bot-check 및 접근 제한으로 대체로 미확인. content_review=title_metadata는 초록/본문 미검토이며 방법 세부·성능을 요약하지 않음.",
+    "adjacent 영상 요약/QA/STVG는 참고 가치에 따라 선별하였고 그 과제 전체의 전수 목록이 아님.",
+    "TASLP 및 TIP/TPAMI 등의 간접 audio-only 시간 grounding까지 포함한 전수는 수행하지 않음. 이 조사 범위는 영상 과제 중심.",
+    "Crossref created는 DOI 등록일이며 first-online 날짜로 취급하지 않음.",
+    "2025-12-16 Early Access로 보이는 TPAMI CPL은 Crossref2026/issue미정이 충돌하여 journals_pending.json에 보류."
+  ],
+  "year_boundary": {
+    "online_2026_issue_2027": [
+      "LOGA: A multimodal benchmark and audio-visual fusion baseline for long-form mobile game highlight localization",
+      "A scalable late-fusion framework for weakly supervised video temporal grounding"
+    ],
+    "issue_2027_online_date_unverified": [
+      "Temporal grounding of Video Large Language Model via holistic event perception and matching"
+    ],
+    "pending": [
+      "Weakly and Single-Frame Supervised Temporal Sentence Grounding With Gaussian-Based Contrastive Proposal Learning"
+    ]
+  },
+  "confirmed_2026_with_2027_online_supplement": 74,
+  "date_pending_in_main_file": [
+    "Evidential learning for Uncertainty-Aware Video Temporal Grounding and Rejection",
+    "Moment alignment transformer for video-to-video moment retrieval",
+    "Beyond aggregate metrics: Scale-balanced temporal grounding via semantic diffusion encoding and structure-aware decoding",
+    "Self-paced contrastive learning with multiple negative proposals for weakly supervised temporal sentence grounding",
+    "Temporal grounding of Video Large Language Model via holistic event perception and matching"
+  ],
+  "date_verification_attempts": {
+    "sciencedirect": "공개 페이지 403 Forbidden",
+    "elsevier_meta_api": "401 Unauthorized",
+    "crossref": "published-online 없음; created는 등록일로만 취급"
+  },
+  "title_census": {
+    "method": "Crossref journals/{ISSN}/works: 2026-01-01~2026-12-31 journal-article 전체 제목·DOI·발행 metadata 내려받기. 페이지당1000건, 필요한 마지막 페이지 포함. TCSVT는 offset중복 발생 후 created asc로 재다운로드해 고유DOI=total 일치 확인.",
+    "snapshot_date": "2026-10-29",
+    "journals": [
+      {
+        "venue": "TIP",
+        "issn": "1057-7149",
+        "total_results": 804,
+        "downloaded": 804,
+        "pages": [
+          804
+        ],
+        "errors": [],
+        "sort": null,
+        "unique_dois": 804,
+        "complete": true
+      },
+      {
+        "venue": "TASLP",
+        "issn": "2329-9290",
+        "total_results": 0,
+        "downloaded": 0,
+        "pages": [
+          0
+        ],
+        "errors": [
+          "HTTP Error 429: Too Many Requests"
+        ],
+        "sort": null,
+        "unique_dois": 0,
+        "complete": true
+      },
+      {
+        "venue": "IJCV",
+        "issn": "0920-5691",
+        "total_results": 472,
+        "downloaded": 472,
+        "pages": [
+          472
+        ],
+        "errors": [],
+        "sort": null,
+        "unique_dois": 472,
+        "complete": true
+      },
+      {
+        "venue": "TPAMI",
+        "issn": "0162-8828",
+        "total_results": 1188,
+        "downloaded": 1188,
+        "pages": [
+          1000,
+          188
+        ],
+        "errors": [
+          "HTTP Error 429: Too Many Requests"
+        ],
+        "sort": null,
+        "unique_dois": 1188,
+        "complete": true
+      },
+      {
+        "venue": "TOMM",
+        "issn": "1551-6857",
+        "total_results": 370,
+        "downloaded": 370,
+        "pages": [
+          370
+        ],
+        "errors": [],
+        "sort": null,
+        "unique_dois": 370,
+        "complete": true
+      },
+      {
+        "venue": "TASLP(new title)",
+        "issn": "2998-4173",
+        "total_results": 373,
+        "downloaded": 373,
+        "pages": [
+          373
+        ],
+        "errors": [],
+        "sort": null,
+        "unique_dois": 373,
+        "complete": true
+      },
+      {
+        "venue": "TOIS",
+        "issn": "1046-8188",
+        "total_results": 169,
+        "downloaded": 169,
+        "pages": [
+          169
+        ],
+        "errors": [],
+        "sort": null,
+        "unique_dois": 169,
+        "complete": true
+      },
+      {
+        "venue": "TCSVT",
+        "issn": "1051-8215",
+        "total_results": 1573,
+        "downloaded": 1573,
+        "pages": [
+          1000,
+          573
+        ],
+        "errors": [],
+        "sort": "created asc; offset0,1000",
+        "unique_dois": 1573,
+        "complete": true
+      },
+      {
+        "venue": "TMM",
+        "issn": "1520-9210",
+        "total_results": 1501,
+        "downloaded": 1501,
+        "pages": [
+          1000,
+          501
+        ],
+        "errors": [],
+        "sort": null,
+        "unique_dois": 1501,
+        "complete": true
+      }
+    ],
+    "total_unique_records": 6450,
+    "screen_terms": [
+      "temporal grounding",
+      "temporal sentence grounding",
+      "temporal language grounding",
+      "natural language video localization",
+      "video temporal localization",
+      "moment retrieval",
+      "moment localization",
+      "highlight detection",
+      "highlight localization",
+      "video summarization"
+    ],
+    "new_direct_titles": [
+      "DiffLabel: Robust Pseudo Label Generation for Semi-Supervised Temporal Language Grounding"
+    ],
+    "new_adjacent_titles": [
+      "Collaborated With Hallucination: Enhancing Egocentric Grounded Question Answering via Error Demonstrations",
+      "Uncovering Hidden Connections: Iterative Search and Reasoning for Video-grounded Dialog",
+      "Decoupled Seg Tokens Make Stronger Reasoning Video Segmenter and Grounder",
+      "MGCA-Net: Multi-Grained Category-Aware Network for Open-Vocabulary Temporal Action Localization",
+      "Bidirectional Temporal-Sensitive Adaptation for Generalized Zero-Shot Temporal Action Localization"
+    ],
+    "additional_broad_candidates": 129,
+    "taslp_rename": "옛 IEEE/ACM TASLP ISSN2329-9290은2026결과0. 현 IEEE TASLP ISSN2998-4173으로 재조회해373/373확인.",
+    "max_metadata_created_date": "2026-10-28"
+  },
+  "core_journal_census": {
+    "checked_at": "2026-10-29",
+    "total_unique_dois": 6450,
+    "complete_journals": 8,
+    "journals": [
+      {
+        "venue": "TIP",
+        "issn": "1057-7149",
+        "total_records": 804,
+        "unique_dois": 804,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/1057-7149/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          804
+        ],
+        "transient_errors_resolved": []
+      },
+      {
+        "venue": "IJCV",
+        "issn": "0920-5691",
+        "total_records": 472,
+        "unique_dois": 472,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/0920-5691/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          472
+        ],
+        "transient_errors_resolved": []
+      },
+      {
+        "venue": "TPAMI",
+        "issn": "0162-8828",
+        "total_records": 1188,
+        "unique_dois": 1188,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/0162-8828/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          1000,
+          188
+        ],
+        "transient_errors_resolved": [
+          "HTTP Error 429: Too Many Requests"
+        ]
+      },
+      {
+        "venue": "TOMM",
+        "issn": "1551-6857",
+        "total_records": 370,
+        "unique_dois": 370,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/1551-6857/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          370
+        ],
+        "transient_errors_resolved": []
+      },
+      {
+        "venue": "TASLP(new title)",
+        "issn": "2998-4173",
+        "total_records": 373,
+        "unique_dois": 373,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/2998-4173/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          373
+        ],
+        "transient_errors_resolved": []
+      },
+      {
+        "venue": "TOIS",
+        "issn": "1046-8188",
+        "total_records": 169,
+        "unique_dois": 169,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/1046-8188/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          169
+        ],
+        "transient_errors_resolved": []
+      },
+      {
+        "venue": "TCSVT",
+        "issn": "1051-8215",
+        "total_records": 1573,
+        "unique_dois": 1573,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/1051-8215/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          1000,
+          573
+        ],
+        "transient_errors_resolved": []
+      },
+      {
+        "venue": "TMM",
+        "issn": "1520-9210",
+        "total_records": 1501,
+        "unique_dois": 1501,
+        "status": "complete",
+        "limitations": "Crossref에 등록된 2026 journal-article 제목 census. 미등록 논문·제목에 관련성이 나타나지 않는 논문·일부2027권호선공개는별도보완필요.",
+        "url": "https://api.crossref.org/journals/1520-9210/works?filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=1000",
+        "pagination": [
+          1000,
+          501
+        ],
+        "transient_errors_resolved": []
+      }
+    ],
+    "notes": [
+      "TCSVT는 created asc의고정정렬로2페이지재다운로드하여1573고유DOI와total일치를확인.",
+      "TASLP는현ISSN2998-4173사용. 옛IEEE/ACMISSN2329-9290의2026결과0을논문없음으로일반화하지않음.",
+      "Crossref.created는등록일이며온라인출판일로취급하지않음."
+    ]
+  }
+}

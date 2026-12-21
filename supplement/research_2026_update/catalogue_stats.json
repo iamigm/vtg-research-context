@@ -1,0 +1,260 @@
+{
+  "total": 278,
+  "listings": {
+    "direct": 126,
+    "adjacent": 120,
+    "supplement": 19,
+    "pending": 13
+  },
+  "by_venue": {
+    "CVPR": {
+      "direct": 10,
+      "adjacent": 20,
+      "supplement": 5,
+      "pending": 0
+    },
+    "ECCV": {
+      "direct": 13,
+      "adjacent": 17,
+      "supplement": 0,
+      "pending": 0
+    },
+    "NeurIPS": {
+      "direct": 5,
+      "adjacent": 14,
+      "supplement": 0,
+      "pending": 0
+    },
+    "ICML": {
+      "direct": 6,
+      "adjacent": 8,
+      "supplement": 0,
+      "pending": 0
+    },
+    "AAAI": {
+      "direct": 4,
+      "adjacent": 9,
+      "supplement": 0,
+      "pending": 0
+    },
+    "ICLR": {
+      "direct": 5,
+      "adjacent": 8,
+      "supplement": 0,
+      "pending": 0
+    },
+    "ACM MM": {
+      "direct": 11,
+      "adjacent": 6,
+      "supplement": 2,
+      "pending": 0
+    },
+    "ACL": {
+      "direct": 2,
+      "adjacent": 2,
+      "supplement": 4,
+      "pending": 0
+    },
+    "EMNLP": {
+      "direct": 3,
+      "adjacent": 4,
+      "supplement": 7,
+      "pending": 0
+    },
+    "SIGIR": {
+      "direct": 3,
+      "adjacent": 2,
+      "supplement": 0,
+      "pending": 0
+    },
+    "WACV": {
+      "direct": 4,
+      "adjacent": 4,
+      "supplement": 0,
+      "pending": 0
+    },
+    "ICASSP": {
+      "direct": 6,
+      "adjacent": 4,
+      "supplement": 0,
+      "pending": 0
+    },
+    "MICCAI": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TPAMI": {
+      "direct": 4,
+      "adjacent": 2,
+      "supplement": 0,
+      "pending": 1
+    },
+    "IJCV": {
+      "direct": 1,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TIP": {
+      "direct": 3,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TMM": {
+      "direct": 15,
+      "adjacent": 3,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TCSVT": {
+      "direct": 8,
+      "adjacent": 6,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TOIS": {
+      "direct": 1,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TOMM": {
+      "direct": 3,
+      "adjacent": 2,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Big Data Research": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Expert Systems with Applications": {
+      "direct": 2,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Image and Vision Computing": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Information Fusion": {
+      "direct": 2,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "International Journal of Machine Learning and Cybernetics": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Knowledge-Based Systems": {
+      "direct": 2,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Multimedia Systems": {
+      "direct": 2,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Neural Networks": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Neurocomputing": {
+      "direct": 2,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "Pattern Recognition": {
+      "direct": 2,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 3
+    },
+    "TIST": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "The Visual Computer": {
+      "direct": 1,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 0
+    },
+    "IJCAI": {
+      "direct": 0,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "IEEE/CAA JAS": {
+      "direct": 0,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TCSS": {
+      "direct": 0,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "TMI": {
+      "direct": 0,
+      "adjacent": 1,
+      "supplement": 0,
+      "pending": 0
+    },
+    "EACL": {
+      "direct": 0,
+      "adjacent": 0,
+      "supplement": 1,
+      "pending": 0
+    },
+    "Computer Vision and Image Understanding": {
+      "direct": 0,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 2
+    },
+    "arXiv/저자 공개": {
+      "direct": 0,
+      "adjacent": 0,
+      "supplement": 0,
+      "pending": 7
+    }
+  },
+  "duplicates_removed": [
+    {
+      "title": "Cross-modal Representation Shift Refinement for Point-supervised Video Moment Retrieval",
+      "files": [
+        "other_conferences.json",
+        "journals.json"
+      ]
+    }
+  ],
+  "pending_future_issue": [
+    "Evidential learning for Uncertainty-Aware Video Temporal Grounding and Rejection",
+    "Moment alignment transformer for video-to-video moment retrieval",
+    "Beyond aggregate metrics: Scale-balanced temporal grounding via semantic diffusion encoding and structure-aware decoding",
+    "Self-paced contrastive learning with multiple negative proposals for weakly supervised temporal sentence grounding"
+  ]
+}
