@@ -3802,3 +3802,11 @@
 - code/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/web/detail.js
 - reports/experiments/zero-shot/README.md
 - reports/experiments/zero-shot/artifacts/README.md
+
+## 2026-12-21T18:00:00.000456+09:00
+
+원본 파일 직접 관찰: 19개 실행, 895개 코드·의존성 파일. 이전 commit: 5c0dc7ec5bd30b36453e20de5aa0adf4cdeb954e.
+
+추가 1 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/self_rollout_replay.py
