@@ -1,9 +1,10 @@
 # VTG 실험 페이지
 
-[저장소 ZIP](https://github.com/iamigm/vtg-research-context/archive/refs/heads/main.zip)을 풀고 브라우저에서 `examples/index.html`을 연다. GitHub의 파일 보기 화면에서는 영상과 스크립트가 실행되지 않는다. 세 페이지 모두 서버, GPU, 모델 가중치 없이 동작한다.
+[저장소 ZIP](https://github.com/iamigm/vtg-research-context/archive/refs/heads/main.zip)을 풀고 브라우저에서 `examples/index.html`을 연다. GitHub의 파일 보기 화면에서는 영상과 스크립트가 실행되지 않는다. 아래 네 페이지 모두 서버, GPU, 모델 가중치 없이 동작한다.
 
 | 화면 | 확인할 내용 |
 | --- | --- |
+| [시작 시각 분기 비교](branch.html) | 네 모델이 공통으로 평가한 질의를 검색한다. [96개 표본 파일럿](../reports/experiments/vtg-branch/results/grounding/start_branch/pilot/96/REPORT.md)의 정답과 예측 구간을 시간축으로 재생한다. 두 대표 사례는 Branch-RFT와 Base의 IoU 차이가 각각 가장 크고 작은 경우다. |
 | [재생과 히트맵](index.html) | 입력 순서에 따라 구간 예측이 달라진 여섯 사례. Charades 두 건은 셀을 선택하면 해당 레이어와 영상 시각으로 이동한다. 별도 MTLA 파일럿 300건의 상관계수 표도 볼 수 있다. |
 | [입력 순서 비교](consistency.html) | 9,404건의 질의·표본 ID·영상명 검색, 필터, 반올림 전후 구간 비교. 두 대표 사례의 입력 순서별 응답 네 개를 펼쳐 볼 수 있다. |
 | [Attention 분석](attention.html) | 전체 9,404쌍의 정답 구간 비중 변화와 두 분포 사이의 거리. 표본 ID를 선택하면 입력 순서 비교 화면으로 연결된다. |

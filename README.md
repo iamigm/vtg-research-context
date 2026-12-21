@@ -4,9 +4,11 @@
 
 **핵심 결과**　900개 질의에서 최초 예측의 평균 구간 중첩도(mIoU)는 51.95%였다. Levin Search의 탐색 예산을 512로 설정했을 때 검증 점수가 가장 높은 후보를 직접 선택하면 47.35%, 후보와 점수를 함께 제시해 구간을 다시 예측하면 53.47%였다. [전체 결과 보기](reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.md)
 
-[실험별 결과표](supplement/TABLES.md) · [압축 CSV와 복원 방법](supplement/SERVER_TABLES.md) · [논문 목록과 FPS 비교표](supplement/) · [실험 화면 사용법](examples/)
+[실험별 결과표](supplement/TABLES.md) · [압축 CSV와 복원 방법](supplement/SERVER_TABLES.md) · [논문 목록과 FPS 비교표](supplement/) · [실험 화면 사용법](examples/) · [새 실험 보관 기준](docs/backup.md)
 
 **실험 화면 열기**　[저장소 ZIP](https://github.com/iamigm/vtg-research-context/archive/refs/heads/main.zip)을 풀고 `examples/index.html`을 브라우저에서 연다. 9,404건의 예측과 Attention 수치를 검색할 수 있다. 두 대표 사례에 실측 행렬 네 개와 시간별 분포를 보여 주는 MP4 두 편을 연결했다. 데이터셋 영상은 공개 사본에서 제외했다.
+
+**시작 시각 분기 실험**　[96개 질의 파일럿 보고서](reports/experiments/vtg-branch/results/grounding/start_branch/pilot/96/REPORT.md)와 [모델별 결과표](evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/)를 함께 볼 수 있다. `examples/branch.html`에서 Base, GT-SFT, Branch-SFT, Branch-RFT의 예측 구간을 같은 시간축에 표시한다.
 
 ## 실험별 결과
 
