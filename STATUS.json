@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-21T20:32:19.354200+09:00",
+  "observed_at": "2026-12-22T00:00:00.005088+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -31,6 +31,16 @@
       "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/qwen/status.json",
       "source_modified_at": "2026-10-29T19:37:41.297150+09:00",
       "sha256": "216939bb5dfc3fcc0d33a59b0d51cf20e07e7bfcdbca0fc0e7a153e22af7d4a9"
+    },
+    {
+      "path": "evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metadata/status.json",
+      "source_modified_at": "2026-12-21T23:19:51.595038+09:00",
+      "sha256": "b40e529cbbfff874226a18242b39b4f0d69d8aba3a02df632504ca5e40ff4123"
+    },
+    {
+      "path": "evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/metadata/status.json",
+      "source_modified_at": "2026-12-21T22:55:56.077120+09:00",
+      "sha256": "4d8c1c2465f62311dc0cc8b0b80c8f0a3f03746f1db976e6fe678104a26e5015"
     },
     {
       "path": "evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metadata/status.json",

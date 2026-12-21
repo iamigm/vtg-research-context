@@ -1,0 +1,17 @@
+{
+  "project": "vtg-baselines",
+  "project_label": "VTG Baselines",
+  "topic": "grounding",
+  "topic_title": "Video temporal grounding",
+  "family": "gt_sft",
+  "title": "Base와 GT-SFT 구간 비교",
+  "href": "vtg-baselines/results/grounding/gt_sft/viewer.html",
+  "manifest": "vtg-baselines/artifacts/runs/grounding/gt_sft/overview/web/view_manifest.json",
+  "default": "pilot/96/detail.html",
+  "entry_count": 4,
+  "html_count": 1,
+  "scopes": [
+    "pilot · 96 queries"
+  ],
+  "search": "Base와 GT-SFT 구간 비교 · Charades-TimeLens pilot 96 query pilot/96/detail.html pilot · 96 queries 부록 · Charades-TimeLens pilot 96 query pilot/96/APPENDIX.md pilot · 96 queries VTG · Base와 GT-SFT 비교 · Charades-TimeLens pilot 96 query pilot/96/REPORT.md pilot · 96 queries 실험 명세서 · GT-SFT · Charades-TimeLens pilot 96 query pilot/96/SPECIFICATION.md pilot · 96 queries"
+}

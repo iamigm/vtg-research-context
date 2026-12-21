@@ -1,6 +1,6 @@
 # 실험별 정량 결과표
 
-2026-12-21 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,301개를 아래에 연결했다. 현재 확인한 압축 표 38개를 더하면 총 1,339개다.
+2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,306개를 아래에 연결했다. 현재 확인한 압축 표 38개를 더하면 총 1,344개다.
 
 [압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 38개 · 이전 사본 0개 · 사본 없음 0개
 
@@ -1336,3 +1336,13 @@
 | grounding/start_branch/pilot/96 | [rollout.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/rollout.csv) | 2 | 24 |
 | grounding/start_branch/pilot/96 | [timing.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/timing.csv) | 13 | 4 |
 | grounding/start_branch/pilot/96 | [training.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/training.csv) | 3 | 13 |
+
+## vtg-baselines · 5개
+
+| 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
+| --- | --- | ---: | ---: |
+| grounding/gt_sft/pilot/96 | [dev.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/dev.csv) | 6 | 39 |
+| grounding/gt_sft/pilot/96 | [free.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/free.csv) | 2 | 25 |
+| grounding/gt_sft/pilot/96 | [paired.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/paired.csv) | 6 | 8 |
+| grounding/gt_sft/pilot/96 | [thresholds.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/thresholds.csv) | 3 | 11 |
+| grounding/gt_sft/pilot/96 | [training.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/training.csv) | 5 | 12 |

@@ -5315,3 +5315,46 @@
 - code/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/models.py
 
 결과표 1301개 · 압축 CSV 38개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-22T00:00:00.005088+09:00
+
+원본 파일 직접 관찰: 21개 실행, 993개 코드·의존성 파일. 이전 commit: 4a01c180ece6b2964a98131c362285409c024fab.
+
+추가 34 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/vtg-baselines/run.sh
+- code/experiments/vtg-baselines/_lib/baseline_core.py
+- code/experiments/vtg-baselines/_lib/baseline_data.py
+- code/experiments/vtg-baselines/_lib/baseline_dev.py
+- code/experiments/vtg-baselines/_lib/baseline_publish.py
+- code/experiments/vtg-baselines/_lib/baseline_report.py
+- code/experiments/vtg-baselines/_lib/baseline_validate.py
+- code/experiments/vtg-baselines/_lib/baseline_view.py
+- code/experiments/vtg-baselines/_lib/eval_baselines.py
+- code/experiments/vtg-baselines/_lib/finish.py
+- code/experiments/vtg-baselines/_lib/serve_index.py
+- code/experiments/vtg-baselines/_lib/train_gt.py
+- evidence/experiments/vtg-baselines/artifacts/common/charades_pilot/evaluation.json
+- evidence/experiments/vtg-baselines/artifacts/common/charades_pilot/protocol.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/overview/web/catalog_entry.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/overview/web/view_manifest.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metadata/config.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metadata/status.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/dev.csv
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/free.csv
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/paired.csv
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/thresholds.csv
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/training.csv
+- code/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/web/baseline.css
+- code/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/web/baseline.js
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/web/sources.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/metadata/config.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/metadata/status.json
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/protocol/protocol.json
+- code/experiments/vtg-baselines/results/grounding/gt_sft/viewer.html
+- reports/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/APPENDIX.md
+- reports/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/REPORT.md
+- reports/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/SPECIFICATION.md
+- code/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/detail.html
+
+결과표 1306개 · 압축 CSV 38개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

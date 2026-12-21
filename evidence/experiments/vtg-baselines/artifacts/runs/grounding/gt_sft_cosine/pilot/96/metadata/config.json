@@ -1,0 +1,54 @@
+{
+  "run_id": "charades-gt-sft-e9ebd7aa0dc7",
+  "model": "/home/irteam/backbones/models/Qwen3-VL-8B-Instruct",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "seed": 42,
+  "conditions": [
+    "Base",
+    "GT-SFT"
+  ],
+  "train": 256,
+  "eval": 96,
+  "fps": 2,
+  "area": 100352,
+  "input_order": "video_query",
+  "prompt": "Please find the visual event described by the sentence '{}', determining its starting and ending times. The format should be: 'The event happens in <start time> - <end time> seconds'.",
+  "gt_format": "The event happens in 1.2 - 3.4 seconds.",
+  "max_tokens": 64,
+  "dtype": "bfloat16",
+  "attention": "flash_attention_2",
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "trainable": 3833856,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 2e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "clip": 1,
+    "accumulation": 4,
+    "microbatch": 1,
+    "epochs": 5,
+    "schedule": "cosine",
+    "warmup_steps": 10
+  },
+  "steps_per_epoch": 64,
+  "total_steps": 320,
+  "split_sha256": "31956caa837833a3fb2cb8589a6aece1a35ed24e4f468a51fea68b2c908ef9ac",
+  "order_sha256": "e856b7d4aa1f3117cba6a9987e67515a21220711aaad3551739976dd4cdec9e8",
+  "loss": "Ground-truth interval and EOS only, full vocabulary cross entropy",
+  "checkpoint_selection": "last epoch",
+  "train_filter": null,
+  "eval_batch_size": 1
+}
