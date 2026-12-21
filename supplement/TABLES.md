@@ -1,6 +1,10 @@
 # 실험별 정량 결과표
 
-2026년 12월 3일 수집한 CSV 78개를 아래에 연결했다. 당시 크기 제한으로 누락됐던 [CSV 32개와 복원 방법](SERVER_TABLES.md)을 더해 실험 결과표는 총 110개다. 행 수는 열 이름을 제외한 레코드 수다. 질의 하나에 여러 조건이나 토큰이 대응할 수 있으므로 행 수를 표본 수로 해석하지 않는다.
+2026-12-21 [실험 목록](../EXPERIMENTS.json)에 포함된 표 78개를 아래에 연결했다. 현재 확인한 압축 표 32개를 더하면 총 110개다.
+
+[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 32개 · 이전 사본 0개 · 사본 없음 0개
+
+이전 사본과 사본이 없는 표는 현재 합계에서 제외했다. 행 수는 열 이름과 빈 줄을 제외한 레코드 수다. 질의 하나에 여러 조건이나 토큰이 대응할 수 있어 표본 수와 다를 수 있다.
 
 ## 기준선·숫자 불확실성·후보 탐색 · 51개
 
@@ -104,4 +108,3 @@
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [compute_cost.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/compute_cost.csv) | 7,200 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [metrics.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/metrics.csv) | 360 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [spatial_inputs.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/spatial_inputs.csv) | 1,800 | 14 |
-

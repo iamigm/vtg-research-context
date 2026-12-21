@@ -1,9 +1,16 @@
 # VTG experiment history policy
 
-- This private repository records VTG experiments INCLUDING relevant conversation context: user requests and final assistant reports. Exclude unrelated chats, tool dumps, internal reasoning and routine operation logs.
+- This public repository records VTG experiments INCLUDING relevant conversation context: user requests and final assistant reports. Exclude unrelated chats, tool dumps, internal reasoning and routine operation logs.
 - Group related research questions. Keep full benchmarks, pilots, input-order comparisons, attention measurements, sampling interventions and failure analyses distinct.
 - Each run must link purpose, model/revision, dataset/cohort/sample count, settings, changes from parent runs, quantitative results, outputs, limitations, unfinished work and associated code.
-- Preserve exact current code bytes with SHA-256. Do not claim current code is the historical executing revision without provenance. Keep model weights, datasets, raw arrays, frame caches, credentials and unrelated topics out.
+- Preserve exact current code bytes with SHA-256 except for access information. Document any redactions separately. Do not claim current code is the historical executing revision without provenance. Preserve all lightweight research deliverables, including result tables. For large media, matrices or model artifacts, include only a few redistributable examples needed by the viewer. Do not publish credentials, signed URLs, full datasets, model checkpoints, raw trace collections, frame caches or unrelated topics.
 - Distinguish source modification time from observation time; original report claims from direct verification; in-progress from completed; deleted/retired results from current evidence. Do not rerun experiments to document them.
 - Important enduring workflow policy belongs in AGENTS.md; routine troubleshooting and collector administration do not belong in experiment history.
 - Read EXPERIMENTS.md, EXPERIMENTS.json and linked reports at latest main. CURRENT.md/STATUS.json are experiment pointers/status only. Keep relevant conversations linked to experiment families; deleted or archived sources retain previous snapshots and are not actively tracked.
+
+## Integrated backup
+
+- Keep one public history on `iamigm/vtg-research-context` main. Preserve the curated README, docs, examples, research supplements, historical copies and licenses across collections.
+- Register new VTG series under the existing experiment families, a named `vtg-*` project, or a project with a `.vtg-experiment` marker. Put results under `results/` and run artifacts under `artifacts/runs/`. Keep reports, code, small settings, metrics and result tables. Restore compressed CSVs with `python3 supplement/restore_csv.py DEST`. Verify both the table manifest and `supplement/SHA256SUMS`. Keep prior copies separate from current evidence.
+- For new interactive pages provide at most two representative, rights-cleared examples per family. Test them offline, with no service or credentials. Never include full media collections or model weights. Mark missing or unapproved examples as pending.
+- Scrub access parameters before publication. Keep original and public digests distinct whenever bytes differ. Do not infer historical execution revisions from current code.
