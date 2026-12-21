@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "title": "CLIP / Qwen cosine similarity (2 FPS)",
+  "project": "similarity",
+  "family": "frame_query/cosine_2fps",
+  "default": "full/9404/report.html",
+  "entries": [
+    {
+      "id": "full/9404/report.html",
+      "href": "full/9404/report.html",
+      "title": "Frame–query similarity · Full 9,404",
+      "kind": "html",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    },
+    {
+      "id": "full/9404/APPENDIX.md",
+      "href": "full/9404/APPENDIX.md",
+      "title": "Appendix · Frame–query similarity: full 9,404",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    },
+    {
+      "id": "full/9404/REPORT.md",
+      "href": "full/9404/REPORT.md",
+      "title": "Frame–query similarity: full 9,404",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    },
+    {
+      "id": "pilot/300/report.html",
+      "href": "pilot/300/report.html",
+      "title": "Frame–query similarity · Pilot 300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Appendix · Frame–query similarity: pilot 300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Frame–query similarity: pilot 300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · frame_query/cosine_2fps",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "CLIP / Qwen cosine similarity (2 FPS)",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "full",
+        "label": "full",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "full/9404",
+            "label": "full · 9,404 queries",
+            "queries": 9404,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "full/9404::",
+                "path": [],
+                "label": "CLIP / Qwen cosine similarity (2 FPS)",
+                "entries": [
+                  "full/9404/report.html",
+                  "full/9404/APPENDIX.md",
+                  "full/9404/REPORT.md"
+                ],
+                "result": "full/9404/report.html",
+                "report": "full/9404/REPORT.md",
+                "documents": [
+                  "full/9404/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "CLIP / Qwen cosine similarity (2 FPS)",
+                "entries": [
+                  "pilot/300/report.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/REPORT.md"
+                ],
+                "result": "pilot/300/report.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "CLIP / Qwen cosine similarity (2 FPS)",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

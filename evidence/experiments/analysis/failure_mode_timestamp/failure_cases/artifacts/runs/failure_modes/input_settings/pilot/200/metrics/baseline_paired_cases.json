@@ -1,0 +1,6402 @@
+[
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FLLUJ/2",
+    "video_id": "FLLUJ",
+    "query": "A person is sitting on the bed",
+    "gt": [
+      0,
+      30
+    ],
+    "baseline_iou": 0.7,
+    "timestamp_iou": 0.967741935483871,
+    "delta_iou": 0.26774193548387104,
+    "baseline_prediction": [
+      [
+        0,
+        21
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        31
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 6697,
+    "timestamp_input_tokens": 6978,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/0FM93/1",
+    "video_id": "0FM93",
+    "query": "A person walks outside the door",
+    "gt": [
+      0,
+      22
+    ],
+    "baseline_iou": 0.17391304347826086,
+    "timestamp_iou": 0.08,
+    "delta_iou": -0.09391304347826086,
+    "baseline_prediction": [
+      [
+        18,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        20,
+        25
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13898,
+    "timestamp_input_tokens": 14251,
+    "timestamp_image_groups": 38
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/L8RW8/0",
+    "video_id": "L8RW8",
+    "query": "A person is unbuttoning their clothes in front of the sink",
+    "gt": [
+      10,
+      16
+    ],
+    "baseline_iou": 0.75,
+    "timestamp_iou": 0.3125,
+    "delta_iou": -0.4375,
+    "baseline_prediction": [
+      [
+        8,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        15
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 6703,
+    "timestamp_input_tokens": 6984,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/X11CU/0",
+    "video_id": "X11CU",
+    "query": "person stands by the window looking out",
+    "gt": [
+      4,
+      13
+    ],
+    "baseline_iou": 0.6666666666666666,
+    "timestamp_iou": 0.6363636363636364,
+    "delta_iou": -0.030303030303030276,
+    "baseline_prediction": [
+      [
+        1,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        2,
+        11
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 6918,
+    "timestamp_input_tokens": 7208,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/T42IZ/0",
+    "video_id": "T42IZ",
+    "query": "person closes the fridge door",
+    "gt": [
+      22,
+      25
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.6,
+    "baseline_prediction": [
+      [
+        20,
+        25
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        25,
+        30
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 10621,
+    "timestamp_input_tokens": 10893,
+    "timestamp_image_groups": 29
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/OU3XH/1",
+    "video_id": "OU3XH",
+    "query": "A person drank the water in the cup",
+    "gt": [
+      27,
+      31
+    ],
+    "baseline_iou": 0.375,
+    "timestamp_iou": 0.2857142857142857,
+    "delta_iou": -0.0892857142857143,
+    "baseline_prediction": [
+      [
+        28,
+        35
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        29,
+        34
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "shifted",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13668,
+    "timestamp_input_tokens": 13985,
+    "timestamp_image_groups": 34
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/XT9D4/2",
+    "video_id": "XT9D4",
+    "query": "A person's phone rang, so he closed the refrigerator door",
+    "gt": [
+      27,
+      29
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.3333333333333333,
+    "baseline_prediction": [
+      [
+        25,
+        31
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13437,
+    "timestamp_input_tokens": 13745,
+    "timestamp_image_groups": 33
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/12XD3/0",
+    "video_id": "12XD3",
+    "query": "A person picks up food, eats, and looks out the window",
+    "gt": [
+      11,
+      13
+    ],
+    "baseline_iou": 0.07692307692307693,
+    "timestamp_iou": 0.125,
+    "delta_iou": 0.04807692307692307,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        19
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13753,
+    "timestamp_input_tokens": 13935,
+    "timestamp_image_groups": 19
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FQGW4/0",
+    "video_id": "FQGW4",
+    "query": "person put the cup",
+    "gt": [
+      6,
+      8
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        17,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        20,
+        25
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13239,
+    "timestamp_input_tokens": 13475,
+    "timestamp_image_groups": 25
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/4BIMI/0",
+    "video_id": "4BIMI",
+    "query": "A person kicks off their shoes",
+    "gt": [
+      12,
+      16
+    ],
+    "baseline_iou": 0.36363636363636365,
+    "timestamp_iou": 0.375,
+    "delta_iou": 0.011363636363636354,
+    "baseline_prediction": [
+      [
+        8,
+        19
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        13,
+        20
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13534,
+    "timestamp_input_tokens": 13878,
+    "timestamp_image_groups": 37
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FFYL6/0",
+    "video_id": "FFYL6",
+    "query": "a person puts a broom into the closet",
+    "gt": [
+      0,
+      4
+    ],
+    "baseline_iou": 0.8,
+    "timestamp_iou": 0.4,
+    "delta_iou": -0.4,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 9429,
+    "timestamp_input_tokens": 9557,
+    "timestamp_image_groups": 13
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/6ZWSU/3",
+    "video_id": "6ZWSU",
+    "query": "A person takes off her shoes",
+    "gt": [
+      12,
+      17
+    ],
+    "baseline_iou": 0.625,
+    "timestamp_iou": 0.35714285714285715,
+    "delta_iou": -0.26785714285714285,
+    "baseline_prediction": [
+      [
+        10,
+        18
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        24
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/YPRUL/2",
+    "video_id": "YPRUL",
+    "query": "A person walks over and closes the door",
+    "gt": [
+      15,
+      23
+    ],
+    "baseline_iou": 0.7777777777777778,
+    "timestamp_iou": 0.5555555555555556,
+    "delta_iou": -0.2222222222222222,
+    "baseline_prediction": [
+      [
+        16,
+        24
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        18,
+        24
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13328,
+    "timestamp_input_tokens": 13609,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/VAV4C/3",
+    "video_id": "VAV4C",
+    "query": "person walk out the doorway",
+    "gt": [
+      45,
+      47
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.14285714285714285,
+    "delta_iou": -0.2571428571428572,
+    "baseline_prediction": [
+      [
+        43,
+        48
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        46,
+        52
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13883,
+    "timestamp_input_tokens": 14317,
+    "timestamp_image_groups": 47
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/IV1S7/1",
+    "video_id": "IV1S7",
+    "query": "person puts the glass on the table",
+    "gt": [
+      10,
+      11
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        6,
+        11
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        19
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 11587,
+    "timestamp_input_tokens": 11742,
+    "timestamp_image_groups": 16
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/SJ4QF/0",
+    "video_id": "SJ4QF",
+    "query": "person washes a glass",
+    "gt": [
+      6,
+      13
+    ],
+    "baseline_iou": 0.7,
+    "timestamp_iou": 0.25,
+    "delta_iou": -0.44999999999999996,
+    "baseline_prediction": [
+      [
+        4,
+        14
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        18
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13985,
+    "timestamp_input_tokens": 14266,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/YMD74/0",
+    "video_id": "YMD74",
+    "query": "A woman gets out of bed",
+    "gt": [
+      2,
+      7
+    ],
+    "baseline_iou": 0.42857142857142855,
+    "timestamp_iou": 0.5,
+    "delta_iou": 0.07142857142857145,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        3,
+        10
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "success",
+    "outcome": "recovered",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/2XXH8/0",
+    "video_id": "2XXH8",
+    "query": "person probably washes hands",
+    "gt": [
+      14,
+      19
+    ],
+    "baseline_iou": 0.4166666666666667,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.4166666666666667,
+    "baseline_prediction": [
+      [
+        12,
+        24
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13985,
+    "timestamp_input_tokens": 14266,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/T9Y1N/0",
+    "video_id": "T9Y1N",
+    "query": "A man smiles at the mirror",
+    "gt": [
+      23,
+      30
+    ],
+    "baseline_iou": 0.7,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.7,
+    "baseline_prediction": [
+      [
+        21,
+        31
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        34
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/YJ1KW/1",
+    "video_id": "YJ1KW",
+    "query": "A person is sitting on the bed with a laptop on their lap",
+    "gt": [
+      0,
+      31
+    ],
+    "baseline_iou": 0.3870967741935484,
+    "timestamp_iou": 0.3225806451612903,
+    "delta_iou": -0.06451612903225806,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 6924,
+    "timestamp_input_tokens": 7214,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/2FPB3/2",
+    "video_id": "2FPB3",
+    "query": "A person is sneezing continuously at the book in their hands",
+    "gt": [
+      4,
+      8
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.36363636363636365,
+    "delta_iou": 0.03030303030303033,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        11
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 7145,
+    "timestamp_input_tokens": 7444,
+    "timestamp_image_groups": 32
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/120YL/7",
+    "video_id": "120YL",
+    "query": "A person is carrying a plate toward the table",
+    "gt": [
+      31,
+      36
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": -0.33333333333333337,
+    "baseline_prediction": [
+      [
+        28,
+        35
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        24,
+        33
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13929,
+    "timestamp_input_tokens": 14318,
+    "timestamp_image_groups": 42
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/U9NI5/5",
+    "video_id": "U9NI5",
+    "query": "person the runs to a mirror on the wall",
+    "gt": [
+      11,
+      14
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.125,
+    "delta_iou": -0.375,
+    "baseline_prediction": [
+      [
+        10,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        13,
+        19
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 7713,
+    "timestamp_input_tokens": 7913,
+    "timestamp_image_groups": 21
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/6FJBD/1",
+    "video_id": "6FJBD",
+    "query": "the person puts down the laptop",
+    "gt": [
+      11,
+      14
+    ],
+    "baseline_iou": 0.2857142857142857,
+    "timestamp_iou": 0.3333333333333333,
+    "delta_iou": 0.047619047619047616,
+    "baseline_prediction": [
+      [
+        7,
+        13
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        17
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/W0YVE/2",
+    "video_id": "W0YVE",
+    "query": "A person closed the window door",
+    "gt": [
+      13,
+      15
+    ],
+    "baseline_iou": 0.2857142857142857,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2857142857142857,
+    "baseline_prediction": [
+      [
+        10,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        18,
+        23
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 6982,
+    "timestamp_input_tokens": 7164,
+    "timestamp_image_groups": 19
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/9LWQ6/0",
+    "video_id": "9LWQ6",
+    "query": "a person undresses",
+    "gt": [
+      2,
+      8
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.5,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 14276,
+    "timestamp_input_tokens": 14485,
+    "timestamp_image_groups": 22
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/WT46G/2",
+    "video_id": "WT46G",
+    "query": "A person wearing red is watching TV and laughing",
+    "gt": [
+      11,
+      30
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 0.7894736842105263,
+    "delta_iou": 0.18947368421052635,
+    "baseline_prediction": [
+      [
+        10,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        29
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13839,
+    "timestamp_input_tokens": 14156,
+    "timestamp_image_groups": 34
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/TKAUR/5",
+    "video_id": "TKAUR",
+    "query": "person puts the book down",
+    "gt": [
+      16,
+      17
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": -0.033333333333333354,
+    "baseline_prediction": [
+      [
+        16,
+        21
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        16,
+        22
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13595,
+    "timestamp_input_tokens": 13975,
+    "timestamp_image_groups": 41
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FQOGZ/2",
+    "video_id": "FQOGZ",
+    "query": "a person puts food into a bowl for a cat",
+    "gt": [
+      5,
+      8
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        10,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        16
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 2982,
+    "timestamp_input_tokens": 3281,
+    "timestamp_image_groups": 32
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/2Y8XQ/3",
+    "video_id": "2Y8XQ",
+    "query": "A man drinks water with a glass",
+    "gt": [
+      16,
+      20
+    ],
+    "baseline_iou": 0.8,
+    "timestamp_iou": 0.2222222222222222,
+    "delta_iou": -0.5777777777777778,
+    "baseline_prediction": [
+      [
+        15,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        18,
+        25
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13327,
+    "timestamp_input_tokens": 13608,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/OHOFG/0",
+    "video_id": "OHOFG",
+    "query": "This person is working at the table while eating from a plate",
+    "gt": [
+      7,
+      33
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.8666666666666667,
+    "delta_iou": 0.3666666666666667,
+    "baseline_prediction": [
+      [
+        10,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        4,
+        34
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 10537,
+    "timestamp_input_tokens": 10863,
+    "timestamp_image_groups": 35
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/21O5C/0",
+    "video_id": "21O5C",
+    "query": "A person is running in the room",
+    "gt": [
+      5,
+      7
+    ],
+    "baseline_iou": 0.14285714285714285,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": 0.023809523809523808,
+    "baseline_prediction": [
+      [
+        0,
+        6
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13987,
+    "timestamp_input_tokens": 14268,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/3OLX3/0",
+    "video_id": "3OLX3",
+    "query": "A man takes a bottle from the shelf and puts it on the table",
+    "gt": [
+      1,
+      3
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.2,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 11384,
+    "timestamp_input_tokens": 11656,
+    "timestamp_image_groups": 29
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/A9YQJ/0",
+    "video_id": "A9YQJ",
+    "query": "A man is tidying his hair",
+    "gt": [
+      25,
+      33
+    ],
+    "baseline_iou": 0.6153846153846154,
+    "timestamp_iou": 0.375,
+    "delta_iou": -0.24038461538461542,
+    "baseline_prediction": [
+      [
+        21,
+        34
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        29,
+        32
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13507,
+    "timestamp_input_tokens": 13806,
+    "timestamp_image_groups": 32
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/GGN5G/0",
+    "video_id": "GGN5G",
+    "query": "A person wearing a purple sweater opens the kitchen cabinet",
+    "gt": [
+      2,
+      5
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 0.3,
+    "delta_iou": -0.3,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13990,
+    "timestamp_input_tokens": 14271,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/JR6VG/1",
+    "video_id": "JR6VG",
+    "query": "A person opens the door and then closes it",
+    "gt": [
+      12,
+      14
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.3333333333333333,
+    "delta_iou": -0.06666666666666671,
+    "baseline_prediction": [
+      [
+        12,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        18
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 2071,
+    "timestamp_input_tokens": 2280,
+    "timestamp_image_groups": 22
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/EG0VZ/1",
+    "video_id": "EG0VZ",
+    "query": "A woman wakes up from the sofa",
+    "gt": [
+      7,
+      15
+    ],
+    "baseline_iou": 0.75,
+    "timestamp_iou": 0.75,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        7,
+        13
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        8,
+        14
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13769,
+    "timestamp_input_tokens": 14014,
+    "timestamp_image_groups": 26
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/4RT06/5",
+    "video_id": "4RT06",
+    "query": "A person takes out a plate and puts it on the cupboard",
+    "gt": [
+      15,
+      18
+    ],
+    "baseline_iou": 0.125,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.125,
+    "baseline_prediction": [
+      [
+        10,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        28,
+        32
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13960,
+    "timestamp_input_tokens": 14250,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/61IVZ/1",
+    "video_id": "61IVZ",
+    "query": "The person put down the bag in their hand",
+    "gt": [
+      8,
+      10
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        10,
+        15
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        11,
+        16
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 11119,
+    "timestamp_input_tokens": 11355,
+    "timestamp_image_groups": 25
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/APLZS/1",
+    "video_id": "APLZS",
+    "query": "the person opens a box",
+    "gt": [
+      20,
+      22
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.25,
+    "baseline_prediction": [
+      [
+        18,
+        26
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        22,
+        30
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13505,
+    "timestamp_input_tokens": 13768,
+    "timestamp_image_groups": 28
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/OT35M/5",
+    "video_id": "OT35M",
+    "query": "A man yawned",
+    "gt": [
+      0,
+      1
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.3333333333333333,
+    "baseline_prediction": [
+      [
+        0,
+        3
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        13,
+        17
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 9425,
+    "timestamp_input_tokens": 9553,
+    "timestamp_image_groups": 13
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FAO7J/1",
+    "video_id": "FAO7J",
+    "query": "person turns the light off",
+    "gt": [
+      37,
+      38
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        41,
+        45
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        44,
+        49
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13565,
+    "timestamp_input_tokens": 13981,
+    "timestamp_image_groups": 45
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/O76GM/0",
+    "video_id": "O76GM",
+    "query": "this person opens a few cabinets",
+    "gt": [
+      2,
+      13
+    ],
+    "baseline_iou": 0.7692307692307693,
+    "timestamp_iou": 0.6153846153846154,
+    "delta_iou": -0.15384615384615385,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 4226,
+    "timestamp_input_tokens": 4525,
+    "timestamp_image_groups": 32
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/QLEN3/0",
+    "video_id": "QLEN3",
+    "query": "person open the closet",
+    "gt": [
+      14,
+      18
+    ],
+    "baseline_iou": 0.6666666666666666,
+    "timestamp_iou": 0.2857142857142857,
+    "delta_iou": -0.38095238095238093,
+    "baseline_prediction": [
+      [
+        14,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        16,
+        21
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 3249,
+    "timestamp_input_tokens": 3575,
+    "timestamp_image_groups": 35
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/0F7LW/2",
+    "video_id": "0F7LW",
+    "query": "person turns off the light",
+    "gt": [
+      26,
+      27
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        27,
+        31
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        34
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13325,
+    "timestamp_input_tokens": 13606,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/P5YNX/1",
+    "video_id": "P5YNX",
+    "query": "A man answered the phone",
+    "gt": [
+      13,
+      29
+    ],
+    "baseline_iou": 0.23529411764705882,
+    "timestamp_iou": 0.375,
+    "delta_iou": 0.13970588235294118,
+    "baseline_prediction": [
+      [
+        12,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        20
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13521,
+    "timestamp_input_tokens": 13793,
+    "timestamp_image_groups": 29
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/TK1VC/1",
+    "video_id": "TK1VC",
+    "query": "A person is sneezing",
+    "gt": [
+      2,
+      5
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        0,
+        6
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        21,
+        26
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 7346,
+    "timestamp_input_tokens": 7537,
+    "timestamp_image_groups": 20
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/W8P6Q/1",
+    "video_id": "W8P6Q",
+    "query": "A woman gets up from a chair and lies down on the floor",
+    "gt": [
+      13,
+      18
+    ],
+    "baseline_iou": 0.375,
+    "timestamp_iou": 0.2,
+    "delta_iou": -0.175,
+    "baseline_prediction": [
+      [
+        10,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        16,
+        23
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "shifted",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13843,
+    "timestamp_input_tokens": 14160,
+    "timestamp_image_groups": 34
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/W8CWW/1",
+    "video_id": "W8CWW",
+    "query": "A person is sitting and playing on the computer",
+    "gt": [
+      9,
+      30
+    ],
+    "baseline_iou": 0.9090909090909091,
+    "timestamp_iou": 0.8571428571428571,
+    "delta_iou": -0.051948051948051965,
+    "baseline_prediction": [
+      [
+        10,
+        31
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        30
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13329,
+    "timestamp_input_tokens": 13610,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/ZJ37U/3",
+    "video_id": "ZJ37U",
+    "query": "A person turns off the TV and puts down the remote control",
+    "gt": [
+      29,
+      31
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.4,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        28,
+        33
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        29,
+        34
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 14048,
+    "timestamp_image_groups": 35
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/0Z1PC/0",
+    "video_id": "0Z1PC",
+    "query": "The boy puts the scarf into the wardrobe",
+    "gt": [
+      21,
+      22
+    ],
+    "baseline_iou": 0.1,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": 0.06666666666666665,
+    "baseline_prediction": [
+      [
+        13,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        21,
+        27
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 5008,
+    "timestamp_input_tokens": 5361,
+    "timestamp_image_groups": 38
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/TIWRY/0",
+    "video_id": "TIWRY",
+    "query": "A person puts a cup on the table",
+    "gt": [
+      0,
+      1
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.25,
+    "baseline_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        21,
+        26
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13770,
+    "timestamp_input_tokens": 14015,
+    "timestamp_image_groups": 26
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/AIJ0M/1",
+    "video_id": "AIJ0M",
+    "query": "person opens the door",
+    "gt": [
+      9,
+      10
+    ],
+    "baseline_iou": 0.125,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.125,
+    "baseline_prediction": [
+      [
+        6,
+        14
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        17
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13952,
+    "timestamp_input_tokens": 14242,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/0UPBN/2",
+    "video_id": "0UPBN",
+    "query": "A person is putting on clothes",
+    "gt": [
+      0,
+      17
+    ],
+    "baseline_iou": 0.9411764705882353,
+    "timestamp_iou": 0.7058823529411765,
+    "delta_iou": -0.23529411764705876,
+    "baseline_prediction": [
+      [
+        0,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 7359,
+    "timestamp_input_tokens": 7667,
+    "timestamp_image_groups": 33
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/9O0NP/0",
+    "video_id": "9O0NP",
+    "query": "a person throws a book into a box",
+    "gt": [
+      7,
+      8
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        10,
+        15
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        17
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13328,
+    "timestamp_input_tokens": 13609,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/LFDQF/0",
+    "video_id": "LFDQF",
+    "query": "person drinking a glass of water",
+    "gt": [
+      2,
+      20
+    ],
+    "baseline_iou": 0.15,
+    "timestamp_iou": 0.3157894736842105,
+    "delta_iou": 0.16578947368421051,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        21
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/3B97C/0",
+    "video_id": "3B97C",
+    "query": "A person is running into the kitchen with a laptop",
+    "gt": [
+      7,
+      12
+    ],
+    "baseline_iou": 0.375,
+    "timestamp_iou": 0.375,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        4,
+        10
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        4,
+        10
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "shifted",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 14070,
+    "timestamp_input_tokens": 14261,
+    "timestamp_image_groups": 20
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FQGW4/3",
+    "video_id": "FQGW4",
+    "query": "person watch television",
+    "gt": [
+      22,
+      25
+    ],
+    "baseline_iou": 0.42857142857142855,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.42857142857142855,
+    "baseline_prediction": [
+      [
+        19,
+        26
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        25,
+        32
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13238,
+    "timestamp_input_tokens": 13474,
+    "timestamp_image_groups": 25
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/WKVWF/3",
+    "video_id": "WKVWF",
+    "query": "The girl puts the red cup on the table",
+    "gt": [
+      11,
+      13
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.4,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        10,
+        15
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        11,
+        16
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13525,
+    "timestamp_input_tokens": 13797,
+    "timestamp_image_groups": 29
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/93REJ/0",
+    "video_id": "93REJ",
+    "query": "A person puts clothes into a bucket",
+    "gt": [
+      11,
+      12
+    ],
+    "baseline_iou": 0.16666666666666666,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.16666666666666666,
+    "baseline_prediction": [
+      [
+        10,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        23
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 6697,
+    "timestamp_input_tokens": 6978,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FNBYE/0",
+    "video_id": "FNBYE",
+    "query": "A person picks up a cup to fill it with water",
+    "gt": [
+      7,
+      18
+    ],
+    "baseline_iou": 0.9090909090909091,
+    "timestamp_iou": 0.6153846153846154,
+    "delta_iou": -0.29370629370629364,
+    "baseline_prediction": [
+      [
+        7,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        20
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13181,
+    "timestamp_input_tokens": 13534,
+    "timestamp_image_groups": 38
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/8SXHK/2",
+    "video_id": "8SXHK",
+    "query": "A person picks up a cup from the stool",
+    "gt": [
+      19,
+      20
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        17,
+        22
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        20,
+        24
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 10625,
+    "timestamp_input_tokens": 10897,
+    "timestamp_image_groups": 29
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/Y44TV/0",
+    "video_id": "Y44TV",
+    "query": "one person takes a pillow",
+    "gt": [
+      7,
+      23
+    ],
+    "baseline_iou": 0.29411764705882354,
+    "timestamp_iou": 0.375,
+    "delta_iou": 0.08088235294117646,
+    "baseline_prediction": [
+      [
+        6,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        7,
+        13
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 13945,
+    "timestamp_image_groups": 23
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/CUQYX/2",
+    "video_id": "CUQYX",
+    "query": "person throw the bag against the wall softly",
+    "gt": [
+      22,
+      26
+    ],
+    "baseline_iou": 0.125,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.125,
+    "baseline_prediction": [
+      [
+        25,
+        30
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        28,
+        33
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13988,
+    "timestamp_input_tokens": 14269,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/L0QNM/0",
+    "video_id": "L0QNM",
+    "query": "the person is watching television",
+    "gt": [
+      0,
+      10
+    ],
+    "baseline_iou": 0.8333333333333334,
+    "timestamp_iou": 1.0,
+    "delta_iou": 0.16666666666666663,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13325,
+    "timestamp_input_tokens": 13606,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/PT4XS/2",
+    "video_id": "PT4XS",
+    "query": "A person is holding another person",
+    "gt": [
+      23,
+      31
+    ],
+    "baseline_iou": 0.8,
+    "timestamp_iou": 0.75,
+    "delta_iou": -0.050000000000000044,
+    "baseline_prediction": [
+      [
+        21,
+        31
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        25,
+        31
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 6917,
+    "timestamp_input_tokens": 7207,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/ICQZX/0",
+    "video_id": "ICQZX",
+    "query": "The woman opened the wardrobe door",
+    "gt": [
+      1,
+      4
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 0.6,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/4H935/4",
+    "video_id": "4H935",
+    "query": "A person is getting dressed",
+    "gt": [
+      24,
+      32
+    ],
+    "baseline_iou": 0.7272727272727273,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": -0.5606060606060607,
+    "baseline_prediction": [
+      [
+        23,
+        34
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        36
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13505,
+    "timestamp_input_tokens": 13804,
+    "timestamp_image_groups": 32
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/OQ54Y/3",
+    "video_id": "OQ54Y",
+    "query": "Someone pours milk into a glass",
+    "gt": [
+      8,
+      10
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        21,
+        26
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        20,
+        26
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13431,
+    "timestamp_input_tokens": 13739,
+    "timestamp_image_groups": 33
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/NW0KT/1",
+    "video_id": "NW0KT",
+    "query": "A person is wiping a book",
+    "gt": [
+      12,
+      15
+    ],
+    "baseline_iou": 0.21428571428571427,
+    "timestamp_iou": 0.1875,
+    "delta_iou": -0.026785714285714274,
+    "baseline_prediction": [
+      [
+        10,
+        24
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        26
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 12806,
+    "timestamp_input_tokens": 13258,
+    "timestamp_image_groups": 49
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/O1LMX/4",
+    "video_id": "O1LMX",
+    "query": "the person looks at the book",
+    "gt": [
+      7,
+      12
+    ],
+    "baseline_iou": 0.625,
+    "timestamp_iou": 0.25,
+    "delta_iou": -0.375,
+    "baseline_prediction": [
+      [
+        4,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        15
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13986,
+    "timestamp_input_tokens": 14267,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/5NG6Q/0",
+    "video_id": "5NG6Q",
+    "query": "person pours some more things into a cup",
+    "gt": [
+      11,
+      19
+    ],
+    "baseline_iou": 0.7777777777777778,
+    "timestamp_iou": 0.5,
+    "delta_iou": -0.2777777777777778,
+    "baseline_prediction": [
+      [
+        10,
+        18
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        21
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13988,
+    "timestamp_input_tokens": 14269,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/PRTAJ/3",
+    "video_id": "PRTAJ",
+    "query": "A person put on a piece of clothing",
+    "gt": [
+      15,
+      28
+    ],
+    "baseline_iou": 0.7692307692307693,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.7692307692307693,
+    "baseline_prediction": [
+      [
+        17,
+        27
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        38,
+        41
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13928,
+    "timestamp_input_tokens": 14317,
+    "timestamp_image_groups": 42
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/MUE2B/4",
+    "video_id": "MUE2B",
+    "query": "the person opens the door to the bathroom",
+    "gt": [
+      1,
+      3
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.2,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13770,
+    "timestamp_input_tokens": 14060,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/TCJWE/0",
+    "video_id": "TCJWE",
+    "query": "A person took seasoning from the cupboard",
+    "gt": [
+      14,
+      19
+    ],
+    "baseline_iou": 0.8333333333333334,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.8333333333333334,
+    "baseline_prediction": [
+      [
+        14,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        29,
+        34
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 6697,
+    "timestamp_input_tokens": 6978,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/T5SI3/1",
+    "video_id": "T5SI3",
+    "query": "A person closed the cardboard box",
+    "gt": [
+      10,
+      13
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.125,
+    "delta_iou": -0.20833333333333331,
+    "baseline_prediction": [
+      [
+        7,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        18
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 9426,
+    "timestamp_input_tokens": 9554,
+    "timestamp_image_groups": 13
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/OPMF7/1",
+    "video_id": "OPMF7",
+    "query": "A person puts on a coat",
+    "gt": [
+      7,
+      11
+    ],
+    "baseline_iou": 0.4444444444444444,
+    "timestamp_iou": 0.2857142857142857,
+    "delta_iou": -0.15873015873015872,
+    "baseline_prediction": [
+      [
+        3,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        9,
+        14
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "shifted",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 6254,
+    "timestamp_input_tokens": 6418,
+    "timestamp_image_groups": 17
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/RBQ9Y/7",
+    "video_id": "RBQ9Y",
+    "query": "A man picks up a brown shirt from the bed",
+    "gt": [
+      11,
+      13
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.4,
+    "baseline_prediction": [
+      [
+        10,
+        15
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        13,
+        18
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 12830,
+    "timestamp_input_tokens": 13363,
+    "timestamp_image_groups": 58
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/81VSN/0",
+    "video_id": "81VSN",
+    "query": "The woman leaves the TV and walks outside",
+    "gt": [
+      19,
+      24
+    ],
+    "baseline_iou": 0.375,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.375,
+    "baseline_prediction": [
+      [
+        21,
+        27
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        39,
+        44
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 14080,
+    "timestamp_image_groups": 39
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/PZ0ND/0",
+    "video_id": "PZ0ND",
+    "query": "A person is getting dressed",
+    "gt": [
+      5,
+      11
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.5454545454545454,
+    "delta_iou": 0.5454545454545454,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        11
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "success",
+    "outcome": "recovered",
+    "baseline_input_tokens": 7985,
+    "timestamp_input_tokens": 8095,
+    "timestamp_image_groups": 11
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/3YQE2/0",
+    "video_id": "3YQE2",
+    "query": "person turn off the light",
+    "gt": [
+      24,
+      27
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.4,
+    "baseline_prediction": [
+      [
+        25,
+        29
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        28,
+        32
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 2795,
+    "timestamp_input_tokens": 3076,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/XPXWY/0",
+    "video_id": "XPXWY",
+    "query": "A person opens the pantry door",
+    "gt": [
+      0,
+      3
+    ],
+    "baseline_iou": 0.75,
+    "timestamp_iou": 0.2,
+    "delta_iou": -0.55,
+    "baseline_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        1,
+        10
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13431,
+    "timestamp_input_tokens": 13739,
+    "timestamp_image_groups": 33
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FQ8FN/0",
+    "video_id": "FQ8FN",
+    "query": "A person puts on his shoes",
+    "gt": [
+      15,
+      24
+    ],
+    "baseline_iou": 0.6666666666666666,
+    "timestamp_iou": 0.75,
+    "delta_iou": 0.08333333333333337,
+    "baseline_prediction": [
+      [
+        12,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        15,
+        27
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 2887,
+    "timestamp_input_tokens": 3177,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/9LWQ6/2",
+    "video_id": "9LWQ6",
+    "query": "A person puts the shoes they took off next to the cardboard box",
+    "gt": [
+      19,
+      22
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        18,
+        24
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        22,
+        27
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 14285,
+    "timestamp_input_tokens": 14494,
+    "timestamp_image_groups": 22
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/62AC0/0",
+    "video_id": "62AC0",
+    "query": "A person took a sip of milk",
+    "gt": [
+      5,
+      6
+    ],
+    "baseline_iou": 0.16666666666666666,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.16666666666666666,
+    "baseline_prediction": [
+      [
+        4,
+        10
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        6,
+        12
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 6547,
+    "timestamp_input_tokens": 6640,
+    "timestamp_image_groups": 9
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/RIZ7Y/0",
+    "video_id": "RIZ7Y",
+    "query": "An adult man runs out of the house from beside the cabinet",
+    "gt": [
+      29,
+      31
+    ],
+    "baseline_iou": 0.16666666666666666,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        25,
+        30
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        35
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 6923,
+    "timestamp_input_tokens": 7213,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/MK16R/1",
+    "video_id": "MK16R",
+    "query": "A woman wearing an orange-red top is closing a closet door",
+    "gt": [
+      27,
+      29
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        28,
+        32
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        29,
+        34
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13960,
+    "timestamp_input_tokens": 14250,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/O0349/1",
+    "video_id": "O0349",
+    "query": "A woman takes out a machine to clean the floor",
+    "gt": [
+      24,
+      30
+    ],
+    "baseline_iou": 0.8333333333333334,
+    "timestamp_iou": 0.3333333333333333,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        25,
+        30
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        28,
+        30
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 11354,
+    "timestamp_input_tokens": 11644,
+    "timestamp_image_groups": 31
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/L8CC0/0",
+    "video_id": "L8CC0",
+    "query": "A person is laughing",
+    "gt": [
+      30,
+      36
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        10,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        36,
+        41
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13168,
+    "timestamp_input_tokens": 13503,
+    "timestamp_image_groups": 36
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/AYZS4/0",
+    "video_id": "AYZS4",
+    "query": "a person is eating",
+    "gt": [
+      7,
+      19
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 0.4,
+    "delta_iou": -0.19999999999999996,
+    "baseline_prediction": [
+      [
+        0,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        30
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13000,
+    "timestamp_input_tokens": 13452,
+    "timestamp_image_groups": 49
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/KWZSA/1",
+    "video_id": "KWZSA",
+    "query": "a person was sitting at a table",
+    "gt": [
+      0,
+      15
+    ],
+    "baseline_iou": 0.9375,
+    "timestamp_iou": 0.9375,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        16
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        16
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 3967,
+    "timestamp_input_tokens": 4248,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/LSFJG/3",
+    "video_id": "LSFJG",
+    "query": "The man took a look at the back of the mirror",
+    "gt": [
+      20,
+      21
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        15,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        24,
+        28
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13895,
+    "timestamp_input_tokens": 14122,
+    "timestamp_image_groups": 24
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/0PVKV/0",
+    "video_id": "0PVKV",
+    "query": "The girl picks up the medicine bottle",
+    "gt": [
+      0,
+      1
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        32,
+        37
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 12579,
+    "timestamp_input_tokens": 12878,
+    "timestamp_image_groups": 32
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/8LLI3/1",
+    "video_id": "8LLI3",
+    "query": "person takes a picture of food with their camera",
+    "gt": [
+      6,
+      10
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.36363636363636365,
+    "delta_iou": 0.03030303030303033,
+    "baseline_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        11
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13749,
+    "timestamp_input_tokens": 13931,
+    "timestamp_image_groups": 19
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/WD35N/3",
+    "video_id": "WD35N",
+    "query": "A person walks to the front of the cabinet",
+    "gt": [
+      3,
+      5
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.4,
+    "delta_iou": 0.2,
+    "baseline_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        1,
+        6
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 7479,
+    "timestamp_input_tokens": 7760,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/GL7E6/0",
+    "video_id": "GL7E6",
+    "query": "A person is taking medicine",
+    "gt": [
+      21,
+      24
+    ],
+    "baseline_iou": 0.2727272727272727,
+    "timestamp_iou": 0.23076923076923078,
+    "delta_iou": -0.041958041958041925,
+    "baseline_prediction": [
+      [
+        13,
+        24
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        25
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13985,
+    "timestamp_input_tokens": 14266,
+    "timestamp_image_groups": 30
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/S2S7I/1",
+    "video_id": "S2S7I",
+    "query": "A person walks to the table",
+    "gt": [
+      2,
+      3
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.2,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        2,
+        7
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13431,
+    "timestamp_input_tokens": 13739,
+    "timestamp_image_groups": 33
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/OOKN5/0",
+    "video_id": "OOKN5",
+    "query": "A boy takes out a jacket from the box",
+    "gt": [
+      22,
+      25
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        21
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 4749,
+    "timestamp_input_tokens": 5084,
+    "timestamp_image_groups": 36
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/FC2SK/0",
+    "video_id": "FC2SK",
+    "query": "A person opened the door",
+    "gt": [
+      5,
+      8
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.25,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        6,
+        13
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13767,
+    "timestamp_input_tokens": 14012,
+    "timestamp_image_groups": 26
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "charades-timelens",
+    "sample_id": "charades-timelens/2P7A9/1",
+    "video_id": "2P7A9",
+    "query": "A person is arranging photos",
+    "gt": [
+      22,
+      31
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.5,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        23,
+        38
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        24,
+        36
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13169,
+    "timestamp_input_tokens": 13504,
+    "timestamp_image_groups": 36
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/trcIoufeEgM_210.0_360.0/0",
+    "video_id": "trcIoufeEgM_210.0_360.0",
+    "query": "A yellow dog is next to the wood",
+    "gt": [
+      75,
+      96
+    ],
+    "baseline_iou": 0.14285714285714285,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.14285714285714285,
+    "baseline_prediction": [
+      [
+        89,
+        92
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        152
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/71Fa81Wr-dE_360.0_510.0/0",
+    "video_id": "71Fa81Wr-dE_360.0_510.0",
+    "query": "A little boy wearing black shorts is lying down sleeping",
+    "gt": [
+      49,
+      53
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": -1.0,
+    "baseline_prediction": [
+      [
+        49,
+        53
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        146,
+        146
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "invalid_interval",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/idvZpkYWOMQ_510.0_660.0/0",
+    "video_id": "idvZpkYWOMQ_510.0_660.0",
+    "query": "A man wearing a blue jacket puts his clenched fist to his mouth",
+    "gt": [
+      17,
+      21
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        18,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13724,
+    "timestamp_input_tokens": 15135,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/m0cZFcXa5sc_210.0_360.0/0",
+    "video_id": "m0cZFcXa5sc_210.0_360.0",
+    "query": "A woman is washing her hands in the sink",
+    "gt": [
+      73,
+      84
+    ],
+    "baseline_iou": 0.7272727272727273,
+    "timestamp_iou": 0.45454545454545453,
+    "delta_iou": -0.27272727272727276,
+    "baseline_prediction": [
+      [
+        74,
+        82
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        74,
+        79
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/hm4l6e_V-hQ_360.0_510.0/0",
+    "video_id": "hm4l6e_V-hQ_360.0_510.0",
+    "query": "A woman shares her experiences and feelings on a cruise ship",
+    "gt": [
+      0,
+      150
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.04666666666666667,
+    "delta_iou": -0.9533333333333334,
+    "baseline_prediction": [
+      [
+        0,
+        150
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/h6sCcWcLU7A_660.0_810.0/0",
+    "video_id": "h6sCcWcLU7A_660.0_810.0",
+    "query": "The girl is having a birthday party",
+    "gt": [
+      0,
+      150
+    ],
+    "baseline_iou": 0.03333333333333333,
+    "timestamp_iou": 0.02666666666666667,
+    "delta_iou": -0.0066666666666666645,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/6IO6lBl332U_510.0_660.0/0",
+    "video_id": "6IO6lBl332U_510.0_660.0",
+    "query": "Teen girl sits in front of her padded headboard",
+    "gt": [
+      0,
+      143
+    ],
+    "baseline_iou": 0.03496503496503497,
+    "timestamp_iou": 0.027972027972027972,
+    "delta_iou": -0.006993006993006996,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/bP5KfdFJzC4_210.0_360.0/0",
+    "video_id": "bP5KfdFJzC4_210.0_360.0",
+    "query": "A woman is cooking in the kitchen",
+    "gt": [
+      44,
+      150
+    ],
+    "baseline_iou": 0.07547169811320754,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.07547169811320754,
+    "baseline_prediction": [
+      [
+        45,
+        53
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        152
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/aG3duH53XDs_60.0_210.0/0",
+    "video_id": "aG3duH53XDs_60.0_210.0",
+    "query": "The scene shows the items in the cloakroom",
+    "gt": [
+      0,
+      30
+    ],
+    "baseline_iou": 0.16666666666666666,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        2,
+        7
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/4IYQN95j6ok_510.0_660.0/0",
+    "video_id": "4IYQN95j6ok_510.0_660.0",
+    "query": "Two women wearing kimonos and a man bow slightly toward the camera",
+    "gt": [
+      121,
+      122
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        124,
+        128
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        122,
+        126
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13724,
+    "timestamp_input_tokens": 15135,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/bX9rzBk4maI_60.0_210.0/0",
+    "video_id": "bX9rzBk4maI_60.0_210.0",
+    "query": "People are picking up money on the street",
+    "gt": [
+      137,
+      150
+    ],
+    "baseline_iou": 0.23076923076923078,
+    "timestamp_iou": 0.058823529411764705,
+    "delta_iou": -0.17194570135746606,
+    "baseline_prediction": [
+      [
+        140,
+        143
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        149,
+        154
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/ocLUzCNodj4_510.0_660.0/0",
+    "video_id": "ocLUzCNodj4_510.0_660.0",
+    "query": "A blonde woman sits in a dark car while it's raining outside speaking towards a camera",
+    "gt": [
+      87,
+      119
+    ],
+    "baseline_iou": 0.21875,
+    "timestamp_iou": 0.21875,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        89,
+        96
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        88,
+        95
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/L9cUEhaXnK4_660.0_810.0/0",
+    "video_id": "L9cUEhaXnK4_660.0_810.0",
+    "query": "A family stops a their car to look at a grazing herd on a lush field",
+    "gt": [
+      62,
+      69
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        55,
+        62
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13726,
+    "timestamp_input_tokens": 15137,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/QHFy-nWNJYk_360.0_510.0/0",
+    "video_id": "QHFy-nWNJYk_360.0_510.0",
+    "query": "A yellow helicopter is spinning its rotor blades on the ground",
+    "gt": [
+      85,
+      87
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        84,
+        88
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        87,
+        90
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/E6yFTWlChmE_510.0_660.0/0",
+    "video_id": "E6yFTWlChmE_510.0_660.0",
+    "query": "A man with light brown hair is speaking to the camera",
+    "gt": [
+      42,
+      53
+    ],
+    "baseline_iou": 0.75,
+    "timestamp_iou": 0.45454545454545453,
+    "delta_iou": -0.29545454545454547,
+    "baseline_prediction": [
+      [
+        41,
+        51
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        42,
+        47
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/eRqYUTA5JJo_360.0_510.0/0",
+    "video_id": "eRqYUTA5JJo_360.0_510.0",
+    "query": "Many people's legs appeared on the screen",
+    "gt": [
+      1,
+      7
+    ],
+    "baseline_iou": 0.5714285714285714,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5714285714285714,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        35
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/v9bV5ERmcCk_60.0_210.0/0",
+    "video_id": "v9bV5ERmcCk_60.0_210.0",
+    "query": "a man with black shirt and sunglasses is on the back of taxi cab talking to camera as the car is moving",
+    "gt": [
+      0,
+      49
+    ],
+    "baseline_iou": 0.9423076923076923,
+    "timestamp_iou": 0.3310810810810811,
+    "delta_iou": -0.6112266112266111,
+    "baseline_prediction": [
+      [
+        0,
+        52
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        148
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13732,
+    "timestamp_input_tokens": 15143,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/mpVKDcu6R5Y_360.0_510.0/0",
+    "video_id": "mpVKDcu6R5Y_360.0_510.0",
+    "query": "The woman holds a bottle of white powder and sprinkles it onto the hand of the woman in red",
+    "gt": [
+      141,
+      146
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.2222222222222222,
+    "delta_iou": -0.2777777777777778,
+    "baseline_prediction": [
+      [
+        143,
+        147
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        144,
+        150
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13730,
+    "timestamp_input_tokens": 15141,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/lWO0pIpnmIw_360.0_510.0/0",
+    "video_id": "lWO0pIpnmIw_360.0_510.0",
+    "query": "A woman wearing a yellow headscarf is talking on the phone",
+    "gt": [
+      60,
+      62
+    ],
+    "baseline_iou": 0.6666666666666666,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.6666666666666666,
+    "baseline_prediction": [
+      [
+        59,
+        62
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        100,
+        105
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13723,
+    "timestamp_input_tokens": 15134,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/hWr2e0vQaLA_60.0_210.0/0",
+    "video_id": "hWr2e0vQaLA_60.0_210.0",
+    "query": "While riding in a tour bus a person films breathtaking mountain scenery",
+    "gt": [
+      76,
+      77
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        60,
+        67
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/PS5rtWdxn3A_510.0_660.0/0",
+    "video_id": "PS5rtWdxn3A_510.0_660.0",
+    "query": "A woman wearing a purple hat picks up the handheld mini fan placed on the table",
+    "gt": [
+      14,
+      18
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 1.0,
+    "delta_iou": 0.4,
+    "baseline_prediction": [
+      [
+        13,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        18
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13726,
+    "timestamp_input_tokens": 15137,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/23YBs2JxE-k_60.0_210.0/0",
+    "video_id": "23YBs2JxE-k_60.0_210.0",
+    "query": "A traveller on the way to airport from a car and witnessing empty roads",
+    "gt": [
+      8,
+      50
+    ],
+    "baseline_iou": 0.21428571428571427,
+    "timestamp_iou": 0.04,
+    "delta_iou": -0.17428571428571427,
+    "baseline_prediction": [
+      [
+        10,
+        19
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13724,
+    "timestamp_input_tokens": 15135,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/kE-LxJdtTT0_60.0_210.0/0",
+    "video_id": "kE-LxJdtTT0_60.0_210.0",
+    "query": "Three women patting their chests while taking photos",
+    "gt": [
+      13,
+      16
+    ],
+    "baseline_iou": 0.75,
+    "timestamp_iou": 0.6,
+    "delta_iou": -0.15000000000000002,
+    "baseline_prediction": [
+      [
+        13,
+        17
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        13,
+        18
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/UvgDldse9KU_60.0_210.0/0",
+    "video_id": "UvgDldse9KU_60.0_210.0",
+    "query": "The woman puts the wrapped chicken into the oven",
+    "gt": [
+      140,
+      150
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        143,
+        148
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        154
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/7cNySQnKFaE_60.0_210.0/0",
+    "video_id": "7cNySQnKFaE_60.0_210.0",
+    "query": "man giving reviews on truck",
+    "gt": [
+      0,
+      150
+    ],
+    "baseline_iou": 0.9868421052631579,
+    "timestamp_iou": 0.04666666666666667,
+    "delta_iou": -0.9401754385964912,
+    "baseline_prediction": [
+      [
+        0,
+        152
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13715,
+    "timestamp_input_tokens": 15126,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Z3-IZ3HAmIA_60.0_210.0/0",
+    "video_id": "Z3-IZ3HAmIA_60.0_210.0",
+    "query": "A person is standing with their back facing inside the cabin, while others are sitting",
+    "gt": [
+      95,
+      98
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.5,
+    "baseline_prediction": [
+      [
+        94,
+        100
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        110,
+        114
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13726,
+    "timestamp_input_tokens": 15137,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/iB1iaveR00c_210.0_360.0/0",
+    "video_id": "iB1iaveR00c_210.0_360.0",
+    "query": "The camera faces the window, zooms in, then a hand is placed in front of the window, and the scenery outside the window is still visible",
+    "gt": [
+      55,
+      61
+    ],
+    "baseline_iou": 0.625,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.625,
+    "baseline_prediction": [
+      [
+        56,
+        63
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        96,
+        102
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13740,
+    "timestamp_input_tokens": 15151,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/BxujMCkwFLI_360.0_510.0/0",
+    "video_id": "BxujMCkwFLI_360.0_510.0",
+    "query": "A teenage girl with braces is walking on a road near palm trees",
+    "gt": [
+      6,
+      20
+    ],
+    "baseline_iou": 0.6363636363636364,
+    "timestamp_iou": 0.4,
+    "delta_iou": -0.23636363636363633,
+    "baseline_prediction": [
+      [
+        0,
+        22
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        14
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13723,
+    "timestamp_input_tokens": 15134,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/X3B-d-QsWXY_360.0_510.0/0",
+    "video_id": "X3B-d-QsWXY_360.0_510.0",
+    "query": "A woman wearing a dress walks down the stairs",
+    "gt": [
+      81,
+      88
+    ],
+    "baseline_iou": 0.42857142857142855,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.42857142857142855,
+    "baseline_prediction": [
+      [
+        84,
+        87
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        114,
+        117
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/WEpnzfufxJQ_60.0_210.0/0",
+    "video_id": "WEpnzfufxJQ_60.0_210.0",
+    "query": "Masked man walks down the street at night",
+    "gt": [
+      0,
+      145
+    ],
+    "baseline_iou": 0.15862068965517243,
+    "timestamp_iou": 0.027586206896551724,
+    "delta_iou": -0.1310344827586207,
+    "baseline_prediction": [
+      [
+        0,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/A_MFAuOwK5k_360.0_510.0/0",
+    "video_id": "A_MFAuOwK5k_360.0_510.0",
+    "query": "Man turns the machine to make spaghetti",
+    "gt": [
+      23,
+      36
+    ],
+    "baseline_iou": 0.125,
+    "timestamp_iou": 0.0625,
+    "delta_iou": -0.0625,
+    "baseline_prediction": [
+      [
+        20,
+        25
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        20,
+        24
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/VRoXu96WlbM_60.0_210.0/0",
+    "video_id": "VRoXu96WlbM_60.0_210.0",
+    "query": "A little girl is showing her toy",
+    "gt": [
+      108,
+      123
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/M0aeShHuNvg_360.0_510.0/0",
+    "video_id": "M0aeShHuNvg_360.0_510.0",
+    "query": "Woman in white top walk down the street",
+    "gt": [
+      130,
+      142
+    ],
+    "baseline_iou": 0.16666666666666666,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.16666666666666666,
+    "baseline_prediction": [
+      [
+        130,
+        132
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        1,
+        6
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/SyMt-tik9q0_210.0_360.0/0",
+    "video_id": "SyMt-tik9q0_210.0_360.0",
+    "query": "A group of men approach a white sign post and take photographs beside it",
+    "gt": [
+      86,
+      120
+    ],
+    "baseline_iou": 0.29411764705882354,
+    "timestamp_iou": 0.11428571428571428,
+    "delta_iou": -0.17983193277310927,
+    "baseline_prediction": [
+      [
+        104,
+        114
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        116,
+        121
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13724,
+    "timestamp_input_tokens": 15135,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/EE0NcEec_mo_210.0_360.0/0",
+    "video_id": "EE0NcEec_mo_210.0_360.0",
+    "query": "The man wearing a black hat ate a cookie while driving",
+    "gt": [
+      32,
+      38
+    ],
+    "baseline_iou": 0.6666666666666666,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.6666666666666666,
+    "baseline_prediction": [
+      [
+        32,
+        36
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        120,
+        124
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/NzyjaMWxNrU_60.0_210.0/0",
+    "video_id": "NzyjaMWxNrU_60.0_210.0",
+    "query": "Two TV show hosts sit on a red couch and discuss the news",
+    "gt": [
+      66,
+      89
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.21739130434782608,
+    "delta_iou": -0.11594202898550723,
+    "baseline_prediction": [
+      [
+        65,
+        74
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        67,
+        72
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13723,
+    "timestamp_input_tokens": 15134,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/UdiR9BWQKew_60.0_210.0/0",
+    "video_id": "UdiR9BWQKew_60.0_210.0",
+    "query": "Woman wears a mask around her chin in the car",
+    "gt": [
+      126,
+      150
+    ],
+    "baseline_iou": 0.20833333333333334,
+    "timestamp_iou": 0.04,
+    "delta_iou": -0.16833333333333333,
+    "baseline_prediction": [
+      [
+        130,
+        135
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        149,
+        151
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/VRoXu96WlbM_510.0_660.0/0",
+    "video_id": "VRoXu96WlbM_510.0_660.0",
+    "query": "A young girl eats a Brussel Sprout and reacts badly whilst her mother raises a toast",
+    "gt": [
+      38,
+      48
+    ],
+    "baseline_iou": 0.21428571428571427,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.21428571428571427,
+    "baseline_prediction": [
+      [
+        34,
+        41
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        15
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13729,
+    "timestamp_input_tokens": 15140,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Y2GVVC_cD_E_210.0_360.0/0",
+    "video_id": "Y2GVVC_cD_E_210.0_360.0",
+    "query": "A man wearing white clothes is standing next to the swimming pool",
+    "gt": [
+      32,
+      56
+    ],
+    "baseline_iou": 0.125,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.125,
+    "baseline_prediction": [
+      [
+        35,
+        38
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        125,
+        129
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/oQeSC0A1wuc_210.0_360.0/0",
+    "video_id": "oQeSC0A1wuc_210.0_360.0",
+    "query": "Man puts on his mask in the car",
+    "gt": [
+      16,
+      23
+    ],
+    "baseline_iou": 0.7142857142857143,
+    "timestamp_iou": 0.2,
+    "delta_iou": -0.5142857142857142,
+    "baseline_prediction": [
+      [
+        18,
+        23
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        21,
+        26
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/-4Mlqc7PbZY_510.0_660.0/0",
+    "video_id": "-4Mlqc7PbZY_510.0_660.0",
+    "query": "Different cards are on display on a shelf",
+    "gt": [
+      123,
+      149
+    ],
+    "baseline_iou": 0.19230769230769232,
+    "timestamp_iou": 0.19230769230769232,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        126,
+        131
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        124,
+        129
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/A0JmK8Dwv3Q_660.0_810.0/0",
+    "video_id": "A0JmK8Dwv3Q_660.0_810.0",
+    "query": "Man with fur coat drives a car at night",
+    "gt": [
+      96,
+      150
+    ],
+    "baseline_iou": 0.1111111111111111,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.1111111111111111,
+    "baseline_prediction": [
+      [
+        97,
+        103
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        154
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/kMuq1MNhP00_360.0_510.0/0",
+    "video_id": "kMuq1MNhP00_360.0_510.0",
+    "query": "A person reached out and touched a child's head",
+    "gt": [
+      28,
+      30
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.25,
+    "baseline_prediction": [
+      [
+        29,
+        32
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        30
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "invalid_interval",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/9A_pVLuhN4Q_60.0_210.0/0",
+    "video_id": "9A_pVLuhN4Q_60.0_210.0",
+    "query": "A woman in a blue suit is speaking",
+    "gt": [
+      88,
+      92
+    ],
+    "baseline_iou": 0.4,
+    "timestamp_iou": 0.4,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        87,
+        90
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        90,
+        93
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "shifted",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 12626,
+    "timestamp_input_tokens": 13918,
+    "timestamp_image_groups": 138
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/4HeSJ7tMo48_60.0_210.0/0",
+    "video_id": "4HeSJ7tMo48_60.0_210.0",
+    "query": "See a stone split into two halves",
+    "gt": [
+      120,
+      123
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": -0.8333333333333334,
+    "baseline_prediction": [
+      [
+        120,
+        123
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        122,
+        126
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "shifted",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/iuMlh75-tzs_510.0_660.0/0",
+    "video_id": "iuMlh75-tzs_510.0_660.0",
+    "query": "A woman is getting a tour of the empty LA Lakers stadium decorating in purple and gold",
+    "gt": [
+      0,
+      38
+    ],
+    "baseline_iou": 0.21052631578947367,
+    "timestamp_iou": 0.15789473684210525,
+    "delta_iou": -0.05263157894736842,
+    "baseline_prediction": [
+      [
+        14,
+        22
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        6
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 12621,
+    "timestamp_input_tokens": 13813,
+    "timestamp_image_groups": 128
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/DDiq5C34KL4_360.0_510.0/0",
+    "video_id": "DDiq5C34KL4_360.0_510.0",
+    "query": "A man wearing a sky blue shirt is standing in a museum giving an explanation",
+    "gt": [
+      7,
+      18
+    ],
+    "baseline_iou": 0.6111111111111112,
+    "timestamp_iou": 0.6363636363636364,
+    "delta_iou": 0.025252525252525193,
+    "baseline_prediction": [
+      [
+        0,
+        18
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        7,
+        14
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13725,
+    "timestamp_input_tokens": 15136,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/pmGyw055pQg_60.0_210.0/0",
+    "video_id": "pmGyw055pQg_60.0_210.0",
+    "query": "The video shows many fabrics in the fabric store",
+    "gt": [
+      0,
+      135
+    ],
+    "baseline_iou": 0.05185185185185185,
+    "timestamp_iou": 0.05185185185185185,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/DTInxNfWXVc_360.0_510.0/0",
+    "video_id": "DTInxNfWXVc_360.0_510.0",
+    "query": "Man in black shirt speaks in front of a tree at night",
+    "gt": [
+      0,
+      21
+    ],
+    "baseline_iou": 0.9523809523809523,
+    "timestamp_iou": 0.5714285714285714,
+    "delta_iou": -0.38095238095238093,
+    "baseline_prediction": [
+      [
+        0,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        12
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/c2iz3qqVRbg_60.0_210.0/0",
+    "video_id": "c2iz3qqVRbg_60.0_210.0",
+    "query": "The man lies on the sofa with his leg raised",
+    "gt": [
+      55,
+      59
+    ],
+    "baseline_iou": 0.75,
+    "timestamp_iou": 0.75,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        56,
+        59
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        56,
+        59
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/bImK3gPEvc4_60.0_210.0/0",
+    "video_id": "bImK3gPEvc4_60.0_210.0",
+    "query": "Biden speaks between two American flags",
+    "gt": [
+      79,
+      94
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        80,
+        83
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        115,
+        118
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Ehpo8gXg27I_660.0_810.0/0",
+    "video_id": "Ehpo8gXg27I_660.0_810.0",
+    "query": "The man clinks glasses with another person before drinking the beverage",
+    "gt": [
+      108,
+      114
+    ],
+    "baseline_iou": 0.8333333333333334,
+    "timestamp_iou": 0.1111111111111111,
+    "delta_iou": -0.7222222222222223,
+    "baseline_prediction": [
+      [
+        108,
+        113
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        113,
+        117
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/gpDpN44mky0_360.0_510.0/0",
+    "video_id": "gpDpN44mky0_360.0_510.0",
+    "query": "Two women are applying facial masks",
+    "gt": [
+      133,
+      150
+    ],
+    "baseline_iou": 0.17647058823529413,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.17647058823529413,
+    "baseline_prediction": [
+      [
+        133,
+        136
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        152
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13716,
+    "timestamp_input_tokens": 15127,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/KDpsbJHx1RI_210.0_360.0/0",
+    "video_id": "KDpsbJHx1RI_210.0_360.0",
+    "query": "A part resembling a cassette tape is displayed alone on the orange desktop",
+    "gt": [
+      72,
+      80
+    ],
+    "baseline_iou": 0.3,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.3,
+    "baseline_prediction": [
+      [
+        77,
+        82
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        109,
+        113
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13723,
+    "timestamp_input_tokens": 15134,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/xRClGm0DmzU_60.0_210.0/0",
+    "video_id": "xRClGm0DmzU_60.0_210.0",
+    "query": "The girl in a plaid shirt waves to the camera",
+    "gt": [
+      95,
+      98
+    ],
+    "baseline_iou": 0.6,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.6,
+    "baseline_prediction": [
+      [
+        93,
+        98
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        116,
+        119
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "no_overlap",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/OR7oOU8S7Jc_360.0_510.0/0",
+    "video_id": "OR7oOU8S7Jc_360.0_510.0",
+    "query": "A black woman sits at the edge of the beach, letting the waves wash over her",
+    "gt": [
+      27,
+      38
+    ],
+    "baseline_iou": 0.5454545454545454,
+    "timestamp_iou": 0.45454545454545453,
+    "delta_iou": -0.09090909090909088,
+    "baseline_prediction": [
+      [
+        29,
+        35
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        28,
+        33
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Z2hmY5JrQmo_210.0_360.0/0",
+    "video_id": "Z2hmY5JrQmo_210.0_360.0",
+    "query": "Man and kids do pushups on the floor",
+    "gt": [
+      29,
+      39
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.4,
+    "delta_iou": -0.09999999999999998,
+    "baseline_prediction": [
+      [
+        29,
+        34
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        30,
+        34
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/eGBKPpkSoM0_60.0_210.0/0",
+    "video_id": "eGBKPpkSoM0_60.0_210.0",
+    "query": "The woman in black took a bite of food with a fork",
+    "gt": [
+      98,
+      99
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.25,
+    "baseline_prediction": [
+      [
+        96,
+        100
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        99,
+        102
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/_t21xx94wZw_60.0_210.0/0",
+    "video_id": "_t21xx94wZw_60.0_210.0",
+    "query": "The man picks up the suitcase and puts it into the trunk of the white car",
+    "gt": [
+      21,
+      25
+    ],
+    "baseline_iou": 0.5,
+    "timestamp_iou": 0.375,
+    "delta_iou": -0.125,
+    "baseline_prediction": [
+      [
+        22,
+        27
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        17,
+        24
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13726,
+    "timestamp_input_tokens": 15137,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/qBe1PUrRHUo_510.0_660.0/0",
+    "video_id": "qBe1PUrRHUo_510.0_660.0",
+    "query": "The woman takes off her mask",
+    "gt": [
+      37,
+      38
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        38,
+        40
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        100,
+        104
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13716,
+    "timestamp_input_tokens": 15127,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/iWBU-K5dbhE_210.0_360.0/0",
+    "video_id": "iWBU-K5dbhE_210.0_360.0",
+    "query": "The video shows scenes of the city’s devastation after the war",
+    "gt": [
+      8,
+      14
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        30,
+        35
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        108,
+        112
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Ps1SNAGQTc0_360.0_510.0/0",
+    "video_id": "Ps1SNAGQTc0_360.0_510.0",
+    "query": "A woman is going over her ingredients which include lemons, and salmon",
+    "gt": [
+      0,
+      46
+    ],
+    "baseline_iou": 0.13043478260869565,
+    "timestamp_iou": 0.10869565217391304,
+    "delta_iou": -0.021739130434782608,
+    "baseline_prediction": [
+      [
+        14,
+        20
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        12,
+        17
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13724,
+    "timestamp_input_tokens": 15135,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/XzxRMH7G8Lk_60.0_210.0/0",
+    "video_id": "XzxRMH7G8Lk_60.0_210.0",
+    "query": "There are four eggs in the plastic box",
+    "gt": [
+      21,
+      25
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.6,
+    "delta_iou": -0.4,
+    "baseline_prediction": [
+      [
+        21,
+        25
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        22,
+        26
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/ngen9r1T-5w_210.0_360.0/0",
+    "video_id": "ngen9r1T-5w_210.0_360.0",
+    "query": "A man demonstrates tips on how to use an iPhone to create high-quality videos and photos",
+    "gt": [
+      0,
+      150
+    ],
+    "baseline_iou": 0.04666666666666667,
+    "timestamp_iou": 0.04666666666666667,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/pu5p_ojK6BI_210.0_360.0/0",
+    "video_id": "pu5p_ojK6BI_210.0_360.0",
+    "query": "A man wearing a black and white striped vest is tasting orange juice",
+    "gt": [
+      0,
+      24
+    ],
+    "baseline_iou": 0.9230769230769231,
+    "timestamp_iou": 0.5416666666666666,
+    "delta_iou": -0.3814102564102565,
+    "baseline_prediction": [
+      [
+        0,
+        26
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        13
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13723,
+    "timestamp_input_tokens": 15134,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/NM0rYteX0DU_60.0_210.0/0",
+    "video_id": "NM0rYteX0DU_60.0_210.0",
+    "query": "A little girl is sitting in a baby seat in the car",
+    "gt": [
+      46,
+      70
+    ],
+    "baseline_iou": 0.16666666666666666,
+    "timestamp_iou": 0.16666666666666666,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        48,
+        52
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        48,
+        52
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/VUV77-5ERxA_60.0_210.0/0",
+    "video_id": "VUV77-5ERxA_60.0_210.0",
+    "query": "People are filing out of a bus at night",
+    "gt": [
+      36,
+      63
+    ],
+    "baseline_iou": 0.18518518518518517,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.18518518518518517,
+    "baseline_prediction": [
+      [
+        37,
+        42
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Gwdizqh16JY_360.0_510.0/0",
+    "video_id": "Gwdizqh16JY_360.0_510.0",
+    "query": "A teacher giving a lecture to a group of children",
+    "gt": [
+      131,
+      133
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.25,
+    "baseline_prediction": [
+      [
+        132,
+        135
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        133,
+        137
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/av5DZl8MvcQ_360.0_510.0/0",
+    "video_id": "av5DZl8MvcQ_360.0_510.0",
+    "query": "The woman opens a lipstick set box and then puts the lid of the box on the table",
+    "gt": [
+      65,
+      68
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        44,
+        49
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        6,
+        12
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13728,
+    "timestamp_input_tokens": 15139,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Ehpo8gXg27I_60.0_210.0/0",
+    "video_id": "Ehpo8gXg27I_60.0_210.0",
+    "query": "The two men are speaking while driving to their hotel",
+    "gt": [
+      22,
+      150
+    ],
+    "baseline_iou": 0.046875,
+    "timestamp_iou": 0.007575757575757576,
+    "delta_iou": -0.039299242424242424,
+    "baseline_prediction": [
+      [
+        23,
+        29
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        149,
+        154
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13720,
+    "timestamp_input_tokens": 15131,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/x1m7B8s1sQ0_210.0_360.0/0",
+    "video_id": "x1m7B8s1sQ0_210.0_360.0",
+    "query": "Three tweets are displayed side by side, with a blue background",
+    "gt": [
+      88,
+      99
+    ],
+    "baseline_iou": 0.5454545454545454,
+    "timestamp_iou": 0.75,
+    "delta_iou": 0.20454545454545459,
+    "baseline_prediction": [
+      [
+        92,
+        98
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        90,
+        100
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "success",
+    "outcome": "both_success",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/tb6Br2F4KQM_360.0_510.0/0",
+    "video_id": "tb6Br2F4KQM_360.0_510.0",
+    "query": "Teen boy in white tank shows what is in a bag",
+    "gt": [
+      72,
+      88
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.25,
+    "baseline_prediction": [
+      [
+        75,
+        79
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        149,
+        154
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/pA6Z-qYhSNg_210.0_360.0/0",
+    "video_id": "pA6Z-qYhSNg_210.0_360.0",
+    "query": "The sticker on the refrigerator is shown",
+    "gt": [
+      2,
+      4
+    ],
+    "baseline_iou": 0.3333333333333333,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.3333333333333333,
+    "baseline_prediction": [
+      [
+        1,
+        3
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        4,
+        9
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/2vFzBa_WKNg_210.0_360.0/0",
+    "video_id": "2vFzBa_WKNg_210.0_360.0",
+    "query": "Asian woman holds up beauty products to the camera",
+    "gt": [
+      0,
+      19
+    ],
+    "baseline_iou": 0.2631578947368421,
+    "timestamp_iou": 0.2631578947368421,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        1,
+        6
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/x6IuCndPqkU_210.0_360.0/0",
+    "video_id": "x6IuCndPqkU_210.0_360.0",
+    "query": "Two people are talking, and in the background, the tablet that the child in the car’s back seat was playing with is taken away by a person next to them",
+    "gt": [
+      74,
+      76
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        84,
+        92
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        154
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13743,
+    "timestamp_input_tokens": 15154,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/E6yFTWlChmE_210.0_360.0/0",
+    "video_id": "E6yFTWlChmE_210.0_360.0",
+    "query": "Two athletes are playing a table tennis match",
+    "gt": [
+      0,
+      36
+    ],
+    "baseline_iou": 0.4166666666666667,
+    "timestamp_iou": 0.1111111111111111,
+    "delta_iou": -0.3055555555555556,
+    "baseline_prediction": [
+      [
+        0,
+        15
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/q4WEUoz2wHc_360.0_510.0/0",
+    "video_id": "q4WEUoz2wHc_360.0_510.0",
+    "query": "A large group of people have their phones up",
+    "gt": [
+      102,
+      127
+    ],
+    "baseline_iou": 0.8,
+    "timestamp_iou": 0.2,
+    "delta_iou": -0.6000000000000001,
+    "baseline_prediction": [
+      [
+        104,
+        124
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        110,
+        115
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/MkdG8OXExIo_660.0_810.0/0",
+    "video_id": "MkdG8OXExIo_660.0_810.0",
+    "query": "A woman in pink top is putting flowers in a vase and then showing close up view",
+    "gt": [
+      112,
+      130
+    ],
+    "baseline_iou": 0.3888888888888889,
+    "timestamp_iou": 0.3888888888888889,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        120,
+        127
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        113,
+        120
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/B1RpWUrs06U_60.0_210.0/0",
+    "video_id": "B1RpWUrs06U_60.0_210.0",
+    "query": "A man is sitting in a car talking, with a woman sitting beside him",
+    "gt": [
+      79,
+      99
+    ],
+    "baseline_iou": 0.2,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.2,
+    "baseline_prediction": [
+      [
+        79,
+        83
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        154
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13725,
+    "timestamp_input_tokens": 15136,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/pmGyw055pQg_360.0_510.0/0",
+    "video_id": "pmGyw055pQg_360.0_510.0",
+    "query": "Vlogger goes shopping for plants",
+    "gt": [
+      0,
+      10
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.4,
+    "delta_iou": -0.6,
+    "baseline_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13716,
+    "timestamp_input_tokens": 15127,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/4IYQN95j6ok_210.0_360.0/0",
+    "video_id": "4IYQN95j6ok_210.0_360.0",
+    "query": "The girl wearing a dark blue coat in the video is pretending to vomit",
+    "gt": [
+      75,
+      80
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        34,
+        39
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        148,
+        152
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13725,
+    "timestamp_input_tokens": 15136,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/zKs0TO6ZTBI_60.0_210.0/0",
+    "video_id": "zKs0TO6ZTBI_60.0_210.0",
+    "query": "A girl in short black shorts is climbing through a moving truck over objects inside of it",
+    "gt": [
+      54,
+      70
+    ],
+    "baseline_iou": 0.4117647058823529,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.4117647058823529,
+    "baseline_prediction": [
+      [
+        53,
+        61
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        14,
+        19
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/T9ptpjvuIP8_210.0_360.0/0",
+    "video_id": "T9ptpjvuIP8_210.0_360.0",
+    "query": "Man and woman walk through a glass tunnel together",
+    "gt": [
+      41,
+      56
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        36,
+        41
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        11,
+        15
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/DHHHHFojz3E_510.0_660.0/0",
+    "video_id": "DHHHHFojz3E_510.0_660.0",
+    "query": "Man in red jacket sits next to a statue",
+    "gt": [
+      116,
+      132
+    ],
+    "baseline_iou": 0.25,
+    "timestamp_iou": 0.1875,
+    "delta_iou": -0.0625,
+    "baseline_prediction": [
+      [
+        120,
+        124
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        117,
+        120
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13719,
+    "timestamp_input_tokens": 15130,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/2iW3ei-5fpE_60.0_210.0/0",
+    "video_id": "2iW3ei-5fpE_60.0_210.0",
+    "query": "A woman wearing a red T-shirt is making a phone call in front of the stairs",
+    "gt": [
+      24,
+      37
+    ],
+    "baseline_iou": 0.325,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.325,
+    "baseline_prediction": [
+      [
+        0,
+        40
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        7
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/eBFyZ-JI_1s_210.0_360.0/0",
+    "video_id": "eBFyZ-JI_1s_210.0_360.0",
+    "query": "A woman faces the sea and speaks to the camera",
+    "gt": [
+      28,
+      50
+    ],
+    "baseline_iou": 0.2727272727272727,
+    "timestamp_iou": 0.4090909090909091,
+    "delta_iou": 0.1363636363636364,
+    "baseline_prediction": [
+      [
+        29,
+        35
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        28,
+        37
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 12446,
+    "timestamp_input_tokens": 13717,
+    "timestamp_image_groups": 136
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/Kuq50cVSFbw_360.0_510.0/0",
+    "video_id": "Kuq50cVSFbw_360.0_510.0",
+    "query": "A man in a white shirt is holding up a silver laptop and reviwing it",
+    "gt": [
+      53,
+      91
+    ],
+    "baseline_iou": 0.21052631578947367,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.21052631578947367,
+    "baseline_prediction": [
+      [
+        54,
+        62
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        130,
+        135
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13727,
+    "timestamp_input_tokens": 15138,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/a2KIsaS9iJg_210.0_360.0/0",
+    "video_id": "a2KIsaS9iJg_210.0_360.0",
+    "query": "A woman is cleaning a stone floor with a mop and bucket",
+    "gt": [
+      24,
+      49
+    ],
+    "baseline_iou": 0.4827586206896552,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.4827586206896552,
+    "baseline_prediction": [
+      [
+        20,
+        38
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        154
+      ]
+    ],
+    "baseline_failure": "shifted",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13722,
+    "timestamp_input_tokens": 15133,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/M2MuFhHSfIU_360.0_510.0/0",
+    "video_id": "M2MuFhHSfIU_360.0_510.0",
+    "query": "The boys are chatting in the locker room",
+    "gt": [
+      123,
+      150
+    ],
+    "baseline_iou": 0.07407407407407407,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.07407407407407407,
+    "baseline_prediction": [
+      [
+        128,
+        130
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        152
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/xUeRLu1o0v4_210.0_360.0/0",
+    "video_id": "xUeRLu1o0v4_210.0_360.0",
+    "query": "A man is cooking in a pot on an open fire",
+    "gt": [
+      121,
+      143
+    ],
+    "baseline_iou": 0.22727272727272727,
+    "timestamp_iou": 0.18181818181818182,
+    "delta_iou": -0.04545454545454544,
+    "baseline_prediction": [
+      [
+        123,
+        128
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        121,
+        125
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/av5DZl8MvcQ_60.0_210.0/0",
+    "video_id": "av5DZl8MvcQ_60.0_210.0",
+    "query": "A woman is talking in a parked car",
+    "gt": [
+      0,
+      19
+    ],
+    "baseline_iou": 0.5263157894736842,
+    "timestamp_iou": 0.3157894736842105,
+    "delta_iou": -0.21052631578947367,
+    "baseline_prediction": [
+      [
+        0,
+        10
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        6
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/X6g8OD7TdcY_60.0_210.0/0",
+    "video_id": "X6g8OD7TdcY_60.0_210.0",
+    "query": "A girl is showing her adorable hotel room",
+    "gt": [
+      47,
+      86
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        4
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13718,
+    "timestamp_input_tokens": 15129,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/g614xfyWKoE_210.0_360.0/1",
+    "video_id": "g614xfyWKoE_210.0_360.0",
+    "query": "A woman is brushing her teeth in front of a mirror",
+    "gt": [
+      58,
+      61
+    ],
+    "baseline_iou": 0.375,
+    "timestamp_iou": 0.2857142857142857,
+    "delta_iou": -0.0892857142857143,
+    "baseline_prediction": [
+      [
+        53,
+        61
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        54,
+        60
+      ]
+    ],
+    "baseline_failure": "overextended",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13721,
+    "timestamp_input_tokens": 15132,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/XzxRMH7G8Lk_510.0_660.0/0",
+    "video_id": "XzxRMH7G8Lk_510.0_660.0",
+    "query": "The man in blue holds a small iron bowl in one hand and pours its contents into a small plastic bowl held in the other hand",
+    "gt": [
+      147,
+      148
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.25,
+    "delta_iou": 0.25,
+    "baseline_prediction": [
+      [
+        130,
+        136
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        146,
+        150
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "overextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13736,
+    "timestamp_input_tokens": 15147,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/eeeYIo6nxcA_210.0_360.0/0",
+    "video_id": "eeeYIo6nxcA_210.0_360.0",
+    "query": "A man and a woman are talking, and family photos and videos of Disneyland are being shown",
+    "gt": [
+      0,
+      150
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.09333333333333334,
+    "delta_iou": -0.9066666666666666,
+    "baseline_prediction": [
+      [
+        0,
+        150
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        14
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "underextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13728,
+    "timestamp_input_tokens": 15139,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/DTh3uCDtres_360.0_510.0/0",
+    "video_id": "DTh3uCDtres_360.0_510.0",
+    "query": "A person is riding a jet ski quickly on the green water surface, stirring up many splashes",
+    "gt": [
+      20,
+      77
+    ],
+    "baseline_iou": 0.12280701754385964,
+    "timestamp_iou": 0.08771929824561403,
+    "delta_iou": -0.03508771929824561,
+    "baseline_prediction": [
+      [
+        21,
+        28
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        21,
+        26
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "underextended",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13729,
+    "timestamp_input_tokens": 15140,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/hoalP6K54Tk_360.0_510.0/0",
+    "video_id": "hoalP6K54Tk_360.0_510.0",
+    "query": "Unboxing a package of energy drink",
+    "gt": [
+      41,
+      58
+    ],
+    "baseline_iou": 0.23529411764705882,
+    "timestamp_iou": 0.0,
+    "delta_iou": -0.23529411764705882,
+    "baseline_prediction": [
+      [
+        41,
+        45
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        10,
+        14
+      ]
+    ],
+    "baseline_failure": "underextended",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13717,
+    "timestamp_input_tokens": 15128,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/tlQPRLVDyH4_60.0_210.0/0",
+    "video_id": "tlQPRLVDyH4_60.0_210.0",
+    "query": "A blonde woman in beige suite and white blouse is talking in front of a camera",
+    "gt": [
+      5,
+      10
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        46,
+        54
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        45,
+        49
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13726,
+    "timestamp_input_tokens": 15137,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/MkdG8OXExIo_510.0_660.0/0",
+    "video_id": "MkdG8OXExIo_510.0_660.0",
+    "query": "There is a candle burning",
+    "gt": [
+      0,
+      2
+    ],
+    "baseline_iou": 1.0,
+    "timestamp_iou": 0.4,
+    "delta_iou": -0.6,
+    "baseline_prediction": [
+      [
+        0,
+        2
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        0,
+        5
+      ]
+    ],
+    "baseline_failure": "success",
+    "timestamp_failure": "overextended",
+    "outcome": "regressed",
+    "baseline_input_tokens": 13715,
+    "timestamp_input_tokens": 15126,
+    "timestamp_image_groups": 150
+  },
+  {
+    "model_key": "qwen25",
+    "dataset": "qvhighlights-timelens",
+    "sample_id": "qvhighlights-timelens/T9ptpjvuIP8_360.0_510.0/0",
+    "video_id": "T9ptpjvuIP8_360.0_510.0",
+    "query": "A man opened the door",
+    "gt": [
+      50,
+      52
+    ],
+    "baseline_iou": 0.0,
+    "timestamp_iou": 0.0,
+    "delta_iou": 0.0,
+    "baseline_prediction": [
+      [
+        132,
+        136
+      ]
+    ],
+    "timestamp_prediction": [
+      [
+        150,
+        152
+      ]
+    ],
+    "baseline_failure": "no_overlap",
+    "timestamp_failure": "no_overlap",
+    "outcome": "both_fail",
+    "baseline_input_tokens": 13715,
+    "timestamp_input_tokens": 15126,
+    "timestamp_image_groups": 150
+  }
+]

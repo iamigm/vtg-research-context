@@ -1,0 +1,34 @@
+[
+  {
+    "path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Thinking/config.json",
+    "sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661"
+  },
+  {
+    "path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Thinking/generation_config.json",
+    "sha256": "fe72e86576da6dc6886b1083d9216296dcfa085e7a86feb3c8888a1faa52e656"
+  },
+  {
+    "path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Thinking/chat_template.json",
+    "sha256": "7dc0b863a3cf9320e063574e0adb1382a22a089f1eeb8bfbe33cc69c5c2cc1e5"
+  },
+  {
+    "path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Thinking/preprocessor_config.json",
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Thinking/video_preprocessor_config.json",
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Thinking/model.safetensors.index.json",
+    "sha256": "520b2e05079402e9468a8701d03d1154d14b2599593afb6effa7fb60c1bff070"
+  },
+  {
+    "path": "/home1/irteam/experiments/shared/timelens/_lib/timelens_inputs.py",
+    "sha256": "c68819c09230b12535a2b2deaadca4d385856875dd4de4621148a762eadcdd92"
+  },
+  {
+    "path": "/home1/irteam/experiments/shared/timelens/vendor/TimeLens/evaluation/utils.py",
+    "sha256": "a7fa8759b4bdf32c8d83f06ee1f8ee60e789aa3c88b6de7d3d67e1a595bccea9"
+  }
+]

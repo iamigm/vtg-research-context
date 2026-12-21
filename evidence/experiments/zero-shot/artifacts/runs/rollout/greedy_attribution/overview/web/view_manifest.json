@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "title": "greedy attribution",
+  "project": "zero-shot",
+  "family": "rollout/greedy_attribution",
+  "default": "pilot/300/detail.html",
+  "entries": [
+    {
+      "id": "pilot/3/chefer_maps/detail.html",
+      "href": "pilot/3/chefer_maps/detail.html",
+      "title": "Chefer decoder maps · pilot3",
+      "kind": "html",
+      "scope_key": "pilot/3",
+      "scope": "pilot · 3 queries",
+      "queries": 3,
+      "analysis": "chefer_maps",
+      "analysis_path": [
+        "chefer_maps"
+      ],
+      "report": "pilot/3/chefer_maps/REPORT.md"
+    },
+    {
+      "id": "pilot/3/chefer_maps/REPORT.md",
+      "href": "pilot/3/chefer_maps/REPORT.md",
+      "title": "Chefer decoder maps · pilot3",
+      "kind": "md",
+      "scope_key": "pilot/3",
+      "scope": "pilot · 3 queries",
+      "queries": 3,
+      "analysis": "chefer_maps",
+      "analysis_path": [
+        "chefer_maps"
+      ],
+      "report": "pilot/3/chefer_maps/REPORT.md"
+    },
+    {
+      "id": "pilot/300/detail.html",
+      "href": "pilot/300/detail.html",
+      "title": "Greedy attribution · pilot300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Greedy attribution · 상세 정의와 층화 결과",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Greedy attribution · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/600/detail.html",
+      "href": "pilot/600/detail.html",
+      "title": "Greedy attribution · pilot600",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/APPENDIX.md",
+      "href": "pilot/600/APPENDIX.md",
+      "title": "Greedy attribution · 상세 정의와 층화 결과",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/REPORT.md",
+      "href": "pilot/600/REPORT.md",
+      "title": "Greedy attribution · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/900/detail.html",
+      "href": "pilot/900/detail.html",
+      "title": "Greedy attribution · pilot900",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX.md",
+      "href": "pilot/900/APPENDIX.md",
+      "title": "Greedy attribution · 상세 정의와 층화 결과",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/REPORT.md",
+      "href": "pilot/900/REPORT.md",
+      "title": "Greedy attribution · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · rollout/greedy_attribution/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "greedy attribution",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/3",
+            "label": "pilot · 3 queries",
+            "queries": 3,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/3::",
+                "path": [],
+                "label": "greedy attribution",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/3::chefer_maps",
+                    "path": [
+                      "chefer_maps"
+                    ],
+                    "label": "Chefer maps",
+                    "entries": [
+                      "pilot/3/chefer_maps/detail.html",
+                      "pilot/3/chefer_maps/REPORT.md"
+                    ],
+                    "result": "pilot/3/chefer_maps/detail.html",
+                    "report": "pilot/3/chefer_maps/REPORT.md",
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "greedy attribution",
+                "entries": [
+                  "pilot/300/detail.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/REPORT.md"
+                ],
+                "result": "pilot/300/detail.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/600",
+            "label": "pilot · 600 queries",
+            "queries": 600,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/600::",
+                "path": [],
+                "label": "greedy attribution",
+                "entries": [
+                  "pilot/600/detail.html",
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/REPORT.md"
+                ],
+                "result": "pilot/600/detail.html",
+                "report": "pilot/600/REPORT.md",
+                "documents": [
+                  "pilot/600/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "greedy attribution",
+                "entries": [
+                  "pilot/900/detail.html",
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/REPORT.md"
+                ],
+                "result": "pilot/900/detail.html",
+                "report": "pilot/900/REPORT.md",
+                "documents": [
+                  "pilot/900/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "greedy attribution",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

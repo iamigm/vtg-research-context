@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "title": "probability budget",
+  "project": "zero-shot",
+  "family": "rollout/probability_budget",
+  "default": "pilot/300/detail.html",
+  "entries": [
+    {
+      "id": "pilot/300/detail.html",
+      "href": "pilot/300/detail.html",
+      "title": "Probability budget · pilot300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Appendix · Probability budget · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX_COMPUTE.md",
+      "href": "pilot/300/APPENDIX_COMPUTE.md",
+      "title": "Compute cost · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX_OVERLAP.md",
+      "href": "pilot/300/APPENDIX_OVERLAP.md",
+      "title": "후보 구간의 중복 · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Probability budget · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/SPEC.md",
+      "href": "pilot/300/SPEC.md",
+      "title": "Probability budget · pilot300 · 실행 명세",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/end_to_end/detail.html",
+      "href": "pilot/300/end_to_end/detail.html",
+      "title": "End-to-end completion · pilot300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/300/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/300/end_to_end/APPENDIX.md",
+      "href": "pilot/300/end_to_end/APPENDIX.md",
+      "title": "Appendix · End-to-end completion · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/300/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/300/end_to_end/REPORT.md",
+      "href": "pilot/300/end_to_end/REPORT.md",
+      "title": "End-to-end completion · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/300/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/300/end_to_end/SPEC.md",
+      "href": "pilot/300/end_to_end/SPEC.md",
+      "title": "End-to-end completion · pilot300 · 실행 명세",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/300/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/900/detail.html",
+      "href": "pilot/900/detail.html",
+      "title": "Probability budget · pilot900",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX.md",
+      "href": "pilot/900/APPENDIX.md",
+      "title": "Appendix · Probability budget · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX_COMPUTE.md",
+      "href": "pilot/900/APPENDIX_COMPUTE.md",
+      "title": "Compute cost · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX_OVERLAP.md",
+      "href": "pilot/900/APPENDIX_OVERLAP.md",
+      "title": "후보 구간의 중복 · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/REPORT.md",
+      "href": "pilot/900/REPORT.md",
+      "title": "Probability budget · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/SPEC.md",
+      "href": "pilot/900/SPEC.md",
+      "title": "Probability budget · pilot900 · 실행 명세",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/end_to_end/detail.html",
+      "href": "pilot/900/end_to_end/detail.html",
+      "title": "End-to-end completion · pilot900",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/900/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/900/end_to_end/APPENDIX.md",
+      "href": "pilot/900/end_to_end/APPENDIX.md",
+      "title": "Appendix · End-to-end completion · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/900/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/900/end_to_end/REPORT.md",
+      "href": "pilot/900/end_to_end/REPORT.md",
+      "title": "End-to-end completion · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/900/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/900/end_to_end/SPEC.md",
+      "href": "pilot/900/end_to_end/SPEC.md",
+      "title": "End-to-end completion · pilot900 · 실행 명세",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "end_to_end",
+      "analysis_path": [
+        "end_to_end"
+      ],
+      "report": "pilot/900/end_to_end/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · rollout/probability_budget/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "probability budget",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "probability budget",
+                "entries": [
+                  "pilot/300/detail.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/APPENDIX_COMPUTE.md",
+                  "pilot/300/APPENDIX_OVERLAP.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/SPEC.md"
+                ],
+                "result": "pilot/300/detail.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/APPENDIX_COMPUTE.md",
+                  "pilot/300/APPENDIX_OVERLAP.md",
+                  "pilot/300/SPEC.md"
+                ],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::end_to_end",
+                    "path": [
+                      "end_to_end"
+                    ],
+                    "label": "End to end",
+                    "entries": [
+                      "pilot/300/end_to_end/detail.html",
+                      "pilot/300/end_to_end/APPENDIX.md",
+                      "pilot/300/end_to_end/REPORT.md",
+                      "pilot/300/end_to_end/SPEC.md"
+                    ],
+                    "result": "pilot/300/end_to_end/detail.html",
+                    "report": "pilot/300/end_to_end/REPORT.md",
+                    "documents": [
+                      "pilot/300/end_to_end/APPENDIX.md",
+                      "pilot/300/end_to_end/SPEC.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "probability budget",
+                "entries": [
+                  "pilot/900/detail.html",
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_COMPUTE.md",
+                  "pilot/900/APPENDIX_OVERLAP.md",
+                  "pilot/900/REPORT.md",
+                  "pilot/900/SPEC.md"
+                ],
+                "result": "pilot/900/detail.html",
+                "report": "pilot/900/REPORT.md",
+                "documents": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_COMPUTE.md",
+                  "pilot/900/APPENDIX_OVERLAP.md",
+                  "pilot/900/SPEC.md"
+                ],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/900::end_to_end",
+                    "path": [
+                      "end_to_end"
+                    ],
+                    "label": "End to end",
+                    "entries": [
+                      "pilot/900/end_to_end/detail.html",
+                      "pilot/900/end_to_end/APPENDIX.md",
+                      "pilot/900/end_to_end/REPORT.md",
+                      "pilot/900/end_to_end/SPEC.md"
+                    ],
+                    "result": "pilot/900/end_to_end/detail.html",
+                    "report": "pilot/900/end_to_end/REPORT.md",
+                    "documents": [
+                      "pilot/900/end_to_end/APPENDIX.md",
+                      "pilot/900/end_to_end/SPEC.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "probability budget",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "title": "Input-order consistency",
+  "project": "zero-shot",
+  "family": "baseline/input_order",
+  "default": "overview/consistency/report.html",
+  "entries": [
+    {
+      "id": "overview/REPORT.md",
+      "href": "overview/REPORT.md",
+      "title": "Zero-shot 성능 비교 · 전체 full9404 · pilot300 (질문 수)",
+      "kind": "md",
+      "scope_key": "overview",
+      "scope": "family overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "overview/REPORT.md"
+    },
+    {
+      "id": "overview/consistency/report.html",
+      "href": "overview/consistency/report.html",
+      "title": "input order 비교 · TimeLens-Bench",
+      "kind": "html",
+      "scope_key": "overview",
+      "scope": "family overview",
+      "queries": 0,
+      "analysis": "consistency",
+      "analysis_path": [
+        "consistency"
+      ],
+      "report": "overview/consistency/REPORT.md"
+    },
+    {
+      "id": "overview/consistency/REPORT.md",
+      "href": "overview/consistency/REPORT.md",
+      "title": "Qwen3 input order에 따른 예측 일관성 · 전체 full9404 · pilot300 (질문 수)",
+      "kind": "md",
+      "scope_key": "overview",
+      "scope": "family overview",
+      "queries": 0,
+      "analysis": "consistency",
+      "analysis_path": [
+        "consistency"
+      ],
+      "report": "overview/consistency/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Input-order consistency",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "overview",
+        "label": "overview",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "overview",
+            "label": "family overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "overview::",
+                "path": [],
+                "label": "Input-order consistency",
+                "entries": [
+                  "overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "overview/REPORT.md",
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "overview::consistency",
+                    "path": [
+                      "consistency"
+                    ],
+                    "label": "Input order consistency",
+                    "entries": [
+                      "overview/consistency/report.html",
+                      "overview/consistency/REPORT.md"
+                    ],
+                    "result": "overview/consistency/report.html",
+                    "report": "overview/consistency/REPORT.md",
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

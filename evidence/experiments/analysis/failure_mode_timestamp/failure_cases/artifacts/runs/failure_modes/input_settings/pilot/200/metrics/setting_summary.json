@@ -1,0 +1,122 @@
+{
+  "complete": true,
+  "settings": [
+    {
+      "key": "qwen25_native",
+      "label": "Qwen2.5 native"
+    },
+    {
+      "key": "qwen25_timelens7b_input",
+      "label": "Qwen2.5 + TimeLens-7B input"
+    },
+    {
+      "key": "qwen3_native",
+      "label": "Qwen3 native (text timestamps)"
+    }
+  ],
+  "groups": {
+    "qwen25_native/charades-timelens": {
+      "n": 100,
+      "mIoU": 41.22573308460096,
+      "R1@0.3": 62.0,
+      "R1@0.5": 39.0,
+      "R1@0.7": 21.0,
+      "failure_counts": {
+        "success": 39,
+        "underextended": 5,
+        "overextended": 39,
+        "no_overlap": 11,
+        "shifted": 6
+      },
+      "out_of_bounds": 12,
+      "out_of_bounds_over_1_second": 4,
+      "rounding_flips_05": 4
+    },
+    "qwen25_native/qvhighlights-timelens": {
+      "n": 100,
+      "mIoU": 37.20235611010958,
+      "R1@0.3": 47.0,
+      "R1@0.5": 36.0,
+      "R1@0.7": 18.0,
+      "failure_counts": {
+        "underextended": 41,
+        "success": 36,
+        "no_overlap": 14,
+        "shifted": 4,
+        "overextended": 5
+      },
+      "out_of_bounds": 1,
+      "out_of_bounds_over_1_second": 1,
+      "rounding_flips_05": 1
+    },
+    "qwen25_timelens7b_input/charades-timelens": {
+      "n": 100,
+      "mIoU": 25.9983276208406,
+      "R1@0.3": 40.0,
+      "R1@0.5": 20.0,
+      "R1@0.7": 10.0,
+      "failure_counts": {
+        "success": 20,
+        "underextended": 7,
+        "overextended": 30,
+        "no_overlap": 35,
+        "shifted": 8
+      },
+      "out_of_bounds": 26,
+      "out_of_bounds_over_1_second": 23,
+      "rounding_flips_05": 2
+    },
+    "qwen25_timelens7b_input/qvhighlights-timelens": {
+      "n": 100,
+      "mIoU": 14.818934169464901,
+      "R1@0.3": 21.0,
+      "R1@0.5": 8.0,
+      "R1@0.7": 3.0,
+      "failure_counts": {
+        "no_overlap": 44,
+        "invalid_interval": 2,
+        "underextended": 36,
+        "overextended": 5,
+        "shifted": 5,
+        "success": 8
+      },
+      "out_of_bounds": 15,
+      "out_of_bounds_over_1_second": 14,
+      "rounding_flips_05": 1
+    },
+    "qwen3_native/charades-timelens": {
+      "n": 100,
+      "mIoU": 47.5427597805559,
+      "R1@0.3": 68.0,
+      "R1@0.5": 53.0,
+      "R1@0.7": 25.0,
+      "failure_counts": {
+        "success": 53,
+        "no_overlap": 11,
+        "overextended": 26,
+        "shifted": 6,
+        "underextended": 4
+      },
+      "out_of_bounds": 12,
+      "out_of_bounds_over_1_second": 0,
+      "rounding_flips_05": 2
+    },
+    "qwen3_native/qvhighlights-timelens": {
+      "n": 100,
+      "mIoU": 63.58600503727955,
+      "R1@0.3": 76.0,
+      "R1@0.5": 68.0,
+      "R1@0.7": 56.00000000000001,
+      "failure_counts": {
+        "no_overlap": 16,
+        "success": 68,
+        "underextended": 7,
+        "overextended": 5,
+        "shifted": 4
+      },
+      "out_of_bounds": 0,
+      "out_of_bounds_over_1_second": 0,
+      "rounding_flips_05": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_csv_sha256": "825359d20c02ab3218dac09f8b2fcd1c3595b71fcce62eb890dfaa2bb109279f",
+  "script_sha256": "665036c136ad9255f562797e3385aa6b77dcc0cabaccf474635f1d310214ca06",
+  "entropy": "renormalized raw top30",
+  "candidate_probabilities": "raw top30 renormalized to sum one",
+  "high_entropy_quantile": 0.75,
+  "strata": [
+    "model",
+    "dataset",
+    "endpoint",
+    "role"
+  ],
+  "bootstrap_seed": 42,
+  "bootstrap_repeats": 500
+}

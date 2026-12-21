@@ -1,0 +1,1969 @@
+[
+  {
+    "sample_key": "Charades-STA_06",
+    "dataset": "Charades-STA",
+    "query": "person tidying up a blanket",
+    "gt_windows": [
+      [
+        14.9,
+        29.4
+      ]
+    ],
+    "duration": 29.975429975429975,
+    "early_mass": 0.15778444222890642,
+    "gt_start_fraction": 0.4970737704918033,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 19
+    }
+  },
+  {
+    "sample_key": "Charades-STA_12",
+    "dataset": "Charades-STA",
+    "query": "a person is putting on clothes",
+    "gt_windows": [
+      [
+        3.3,
+        15.3
+      ]
+    ],
+    "duration": 30.945399793961485,
+    "early_mass": 0.13244650642843456,
+    "gt_start_fraction": 0.10663943661971831,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 9
+    }
+  },
+  {
+    "sample_key": "Charades-STA_14",
+    "dataset": "Charades-STA",
+    "query": "person puts the jar down on a table",
+    "gt_windows": [
+      [
+        14.0,
+        18.0
+      ]
+    ],
+    "duration": 17.5,
+    "early_mass": 0.18600842682184043,
+    "gt_start_fraction": 0.8,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 16
+    }
+  },
+  {
+    "sample_key": "Charades-STA_16",
+    "dataset": "Charades-STA",
+    "query": "laughing a person holding a bag with medicine",
+    "gt_windows": [
+      [
+        9.2,
+        15.3
+      ]
+    ],
+    "duration": 29.533333333333335,
+    "early_mass": 0.3414539016412304,
+    "gt_start_fraction": 0.3115124153498871,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 11
+    }
+  },
+  {
+    "sample_key": "Charades-STA_21",
+    "dataset": "Charades-STA",
+    "query": "the person puts the groceries on the table",
+    "gt_windows": [
+      [
+        3.1,
+        10.9
+      ]
+    ],
+    "duration": 30.064878603437897,
+    "early_mass": 0.19181180734418005,
+    "gt_start_fraction": 0.10311034482758621,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 2,
+      "GT_peak": 4
+    }
+  },
+  {
+    "sample_key": "Charades-STA_25",
+    "dataset": "Charades-STA",
+    "query": "a person opens the closet door",
+    "gt_windows": [
+      [
+        11.5,
+        18.8
+      ]
+    ],
+    "duration": 31.77739083846772,
+    "early_mass": 0.17281015911006592,
+    "gt_start_fraction": 0.36189251844046366,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 15
+    }
+  },
+  {
+    "sample_key": "Charades-STA_30",
+    "dataset": "Charades-STA",
+    "query": "a person puts a light inside of a refrigerator",
+    "gt_windows": [
+      [
+        12.5,
+        17.6
+      ]
+    ],
+    "duration": 30.22492970946579,
+    "early_mass": 0.1670697398145864,
+    "gt_start_fraction": 0.41356589147286826,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 14
+    }
+  },
+  {
+    "sample_key": "Charades-STA_35",
+    "dataset": "Charades-STA",
+    "query": "person puts the broom down",
+    "gt_windows": [
+      [
+        5.4,
+        11.2
+      ]
+    ],
+    "duration": 17.6,
+    "early_mass": 0.19724319359683762,
+    "gt_start_fraction": 0.3068181818181818,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 6
+    }
+  },
+  {
+    "sample_key": "Charades-STA_36",
+    "dataset": "Charades-STA",
+    "query": "looking in mirror,then person starts undressing",
+    "gt_windows": [
+      [
+        7.1,
+        18.8
+      ]
+    ],
+    "duration": 31.39297999532445,
+    "early_mass": 0.2011976078771799,
+    "gt_start_fraction": 0.22616521276595744,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 10
+    }
+  },
+  {
+    "sample_key": "Charades-STA_38",
+    "dataset": "Charades-STA",
+    "query": "person holding a towel in the other hand",
+    "gt_windows": [
+      [
+        13.5,
+        19.5
+      ]
+    ],
+    "duration": 30.633333333333333,
+    "early_mass": 0.19481101219923586,
+    "gt_start_fraction": 0.44069640914036995,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 2,
+      "GT_peak": 17
+    }
+  },
+  {
+    "sample_key": "Charades-STA_42",
+    "dataset": "Charades-STA",
+    "query": "person takes a laptop out the open the laptop",
+    "gt_windows": [
+      [
+        11.9,
+        21.7
+      ]
+    ],
+    "duration": 31.998633333333334,
+    "early_mass": 0.18995867916805936,
+    "gt_start_fraction": 0.37189088283978794,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 16
+    }
+  },
+  {
+    "sample_key": "Charades-STA_46",
+    "dataset": "Charades-STA",
+    "query": "person throws a pair of shoes toward a sofa",
+    "gt_windows": [
+      [
+        9.7,
+        16.7
+      ]
+    ],
+    "duration": 30.32304551459109,
+    "early_mass": 0.24016869304497515,
+    "gt_start_fraction": 0.3198887128712871,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 14
+    }
+  },
+  {
+    "sample_key": "Charades-STA_48",
+    "dataset": "Charades-STA",
+    "query": "the person laughs at their book",
+    "gt_windows": [
+      [
+        7.2,
+        13.6
+      ]
+    ],
+    "duration": 24.98367080339647,
+    "early_mass": 0.2345008693661052,
+    "gt_start_fraction": 0.2881882352941177,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 9
+    }
+  },
+  {
+    "sample_key": "Charades-STA_51",
+    "dataset": "Charades-STA",
+    "query": "person watching something on a laptop",
+    "gt_windows": [
+      [
+        19.7,
+        26.0
+      ]
+    ],
+    "duration": 41.306436119116235,
+    "early_mass": 0.3166340621389554,
+    "gt_start_fraction": 0.47692325581395345,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 23
+    }
+  },
+  {
+    "sample_key": "Charades-STA_53",
+    "dataset": "Charades-STA",
+    "query": "person he takes out his camera",
+    "gt_windows": [
+      [
+        7.1,
+        13.0
+      ]
+    ],
+    "duration": 30.433333333333334,
+    "early_mass": 0.14148431106160025,
+    "gt_start_fraction": 0.23329682365826943,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 11
+    }
+  },
+  {
+    "sample_key": "Charades-STA_54",
+    "dataset": "Charades-STA",
+    "query": "person opens a closet",
+    "gt_windows": [
+      [
+        10.8,
+        18.3
+      ]
+    ],
+    "duration": 32.89150711831124,
+    "early_mass": 0.1965828607642489,
+    "gt_start_fraction": 0.3283522388059702,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 15
+    }
+  },
+  {
+    "sample_key": "Charades-STA_61",
+    "dataset": "Charades-STA",
+    "query": "a person opens a door",
+    "gt_windows": [
+      [
+        9.9,
+        18.9
+      ]
+    ],
+    "duration": 30.974894033257254,
+    "early_mass": 0.1768830158711625,
+    "gt_start_fraction": 0.3196136842105263,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 12
+    }
+  },
+  {
+    "sample_key": "Charades-STA_63",
+    "dataset": "Charades-STA",
+    "query": "person takes new clothes from a box",
+    "gt_windows": [
+      [
+        5.2,
+        11.8
+      ]
+    ],
+    "duration": 46.53571189951226,
+    "early_mass": 0.12791784897932362,
+    "gt_start_fraction": 0.11174213926776742,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 4,
+      "GT_peak": 9
+    }
+  },
+  {
+    "sample_key": "Charades-STA_69",
+    "dataset": "Charades-STA",
+    "query": "person take out some food",
+    "gt_windows": [
+      [
+        7.2,
+        15.3
+      ]
+    ],
+    "duration": 34.6,
+    "early_mass": 0.14757459663045758,
+    "gt_start_fraction": 0.20809248554913296,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 10
+    }
+  },
+  {
+    "sample_key": "Charades-STA_74",
+    "dataset": "Charades-STA",
+    "query": "person sitting in a chair smiling",
+    "gt_windows": [
+      [
+        9.7,
+        16.2
+      ]
+    ],
+    "duration": 32.955542063010185,
+    "early_mass": 0.30731271976948665,
+    "gt_start_fraction": 0.29433592630501537,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 12
+    }
+  },
+  {
+    "sample_key": "Charades-STA_78",
+    "dataset": "Charades-STA",
+    "query": "person eating food",
+    "gt_windows": [
+      [
+        6.7,
+        18.9
+      ]
+    ],
+    "duration": 31.066666666666666,
+    "early_mass": 0.29040265538560006,
+    "gt_start_fraction": 0.21566523605150215,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 10
+    }
+  },
+  {
+    "sample_key": "Charades-STA_81",
+    "dataset": "Charades-STA",
+    "query": "the person fixes some messy homework papers on the table",
+    "gt_windows": [
+      [
+        11.4,
+        15.8
+      ]
+    ],
+    "duration": 39.497791666666664,
+    "early_mass": 0.13487379764479301,
+    "gt_start_fraction": 0.2886237310735727,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 2,
+      "GT_peak": 13
+    }
+  },
+  {
+    "sample_key": "Charades-STA_83",
+    "dataset": "Charades-STA",
+    "query": "the person throws the blanket off of the bed",
+    "gt_windows": [
+      [
+        26.8,
+        32.1
+      ]
+    ],
+    "duration": 33.416666666666664,
+    "early_mass": 0.1838446032053508,
+    "gt_start_fraction": 0.801995012468828,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 27
+    }
+  },
+  {
+    "sample_key": "Charades-STA_84",
+    "dataset": "Charades-STA",
+    "query": "the person opens a door leading outside",
+    "gt_windows": [
+      [
+        13.2,
+        23.0
+      ]
+    ],
+    "duration": 22.373248331027845,
+    "early_mass": 0.140680681000809,
+    "gt_start_fraction": 0.5899903225806451,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 18
+    }
+  },
+  {
+    "sample_key": "Charades-STA_85",
+    "dataset": "Charades-STA",
+    "query": "person awakening o the sofa under a blanket sneezes",
+    "gt_windows": [
+      [
+        7.9,
+        15.8
+      ]
+    ],
+    "duration": 31.81286549707602,
+    "early_mass": 0.22094158953774623,
+    "gt_start_fraction": 0.24832720588235296,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 11
+    }
+  },
+  {
+    "sample_key": "Charades-STA_92",
+    "dataset": "Charades-STA",
+    "query": "person start running again",
+    "gt_windows": [
+      [
+        11.6,
+        22.0
+      ]
+    ],
+    "duration": 20.733333333333334,
+    "early_mass": 0.23553402769370801,
+    "gt_start_fraction": 0.5594855305466238,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 14
+    }
+  },
+  {
+    "sample_key": "Charades-STA_96",
+    "dataset": "Charades-STA",
+    "query": "a person is on the sofa sneezing",
+    "gt_windows": [
+      [
+        6.8,
+        13.5
+      ]
+    ],
+    "duration": 30.263566666666666,
+    "early_mass": 0.25984523559038636,
+    "gt_start_fraction": 0.22469261719537353,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 9
+    }
+  },
+  {
+    "sample_key": "Charades-STA_98",
+    "dataset": "Charades-STA",
+    "query": "person closed the refrigerator door",
+    "gt_windows": [
+      [
+        25.5,
+        30.6
+      ]
+    ],
+    "duration": 33.46953491166927,
+    "early_mass": 0.22695095130457,
+    "gt_start_fraction": 0.7618868940754039,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 27
+    }
+  },
+  {
+    "sample_key": "Charades-STA_100",
+    "dataset": "Charades-STA",
+    "query": "the person takes a towel",
+    "gt_windows": [
+      [
+        13.6,
+        19.4
+      ]
+    ],
+    "duration": 32.73734575673634,
+    "early_mass": 0.15776283555309706,
+    "gt_start_fraction": 0.4154276923076923,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 18
+    }
+  },
+  {
+    "sample_key": "QVHighlights_02",
+    "dataset": "QVHighlights",
+    "query": "A woman eating burgers from a place with red wrappers.",
+    "gt_windows": [
+      [
+        50,
+        82
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.1731923814356951,
+    "gt_start_fraction": 0.33329659664179234,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 0,
+      "GT_peak": 30
+    }
+  },
+  {
+    "sample_key": "QVHighlights_03",
+    "dataset": "QVHighlights",
+    "query": "Blonde woman drives a car with her children in the back.",
+    "gt_windows": [
+      [
+        98,
+        120
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.1427438819478541,
+    "gt_start_fraction": 0.6533333333333333,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 4,
+      "early_other": 0,
+      "GT_peak": 49
+    }
+  },
+  {
+    "sample_key": "QVHighlights_04",
+    "dataset": "QVHighlights",
+    "query": "Tourist family checking out of airt port",
+    "gt_windows": [
+      [
+        66,
+        84
+      ],
+      [
+        86,
+        106
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.19647704448594636,
+    "gt_start_fraction": 0.4399270454316326,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 2,
+      "GT_peak": 33
+    }
+  },
+  {
+    "sample_key": "QVHighlights_06",
+    "dataset": "QVHighlights",
+    "query": "A man is looking at tree like pillars decorated with yellow lights.",
+    "gt_windows": [
+      [
+        22,
+        54
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.1789860410734742,
+    "gt_start_fraction": 0.14665050252238865,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 5,
+      "early_other": 0,
+      "GT_peak": 12
+    }
+  },
+  {
+    "sample_key": "QVHighlights_13",
+    "dataset": "QVHighlights",
+    "query": "A woman is biting and tasting different macarons and showing the insides of them.",
+    "gt_windows": [
+      [
+        48,
+        104
+      ],
+      [
+        112,
+        118
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.19036527803960324,
+    "gt_start_fraction": 0.32,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 28
+    }
+  },
+  {
+    "sample_key": "QVHighlights_15",
+    "dataset": "QVHighlights",
+    "query": "Woman gets in the car while carrying coffee.",
+    "gt_windows": [
+      [
+        26,
+        42
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.2606595226652409,
+    "gt_start_fraction": 0.17330459365488554,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 15
+    }
+  },
+  {
+    "sample_key": "QVHighlights_21",
+    "dataset": "QVHighlights",
+    "query": "Teen girl does her skin care routine.",
+    "gt_windows": [
+      [
+        96,
+        108
+      ],
+      [
+        118,
+        122
+      ],
+      [
+        130,
+        138
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.1383174145195809,
+    "gt_start_fraction": 0.64,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 66
+    }
+  },
+  {
+    "sample_key": "QVHighlights_25",
+    "dataset": "QVHighlights",
+    "query": "Crowd of people applaud a young girl.",
+    "gt_windows": [
+      [
+        88,
+        92
+      ],
+      [
+        100,
+        104
+      ],
+      [
+        128,
+        134
+      ],
+      [
+        138,
+        142
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.10914521047164577,
+    "gt_start_fraction": 0.5866020100895546,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 45
+    }
+  },
+  {
+    "sample_key": "QVHighlights_30",
+    "dataset": "QVHighlights",
+    "query": "Man wears headphones around his neck while on the bus with his friend.",
+    "gt_windows": [
+      [
+        66,
+        68
+      ],
+      [
+        116,
+        126
+      ],
+      [
+        132,
+        136
+      ],
+      [
+        140,
+        150
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.13106096220647745,
+    "gt_start_fraction": 0.44,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 4,
+      "early_other": 1,
+      "GT_peak": 59
+    }
+  },
+  {
+    "sample_key": "QVHighlights_39",
+    "dataset": "QVHighlights",
+    "query": "Some people of different ages having fun at a pool.",
+    "gt_windows": [
+      [
+        44,
+        60
+      ],
+      [
+        72,
+        88
+      ],
+      [
+        90,
+        98
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.13136420059048023,
+    "gt_start_fraction": 0.2933010050447773,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 0,
+      "GT_peak": 25
+    }
+  },
+  {
+    "sample_key": "QVHighlights_40",
+    "dataset": "QVHighlights",
+    "query": "A man is driving fast on the motorway on the bike.",
+    "gt_windows": [
+      [
+        94,
+        142
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.26659389878950257,
+    "gt_start_fraction": 0.6266666666666667,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 70
+    }
+  },
+  {
+    "sample_key": "QVHighlights_49",
+    "dataset": "QVHighlights",
+    "query": "While riding in a tour bus a person films breathtaking mountain scenery.",
+    "gt_windows": [
+      [
+        20,
+        32
+      ],
+      [
+        56,
+        66
+      ],
+      [
+        70,
+        74
+      ],
+      [
+        76,
+        78
+      ],
+      [
+        84,
+        88
+      ],
+      [
+        94,
+        96
+      ]
+    ],
+    "duration": 150.01668335001668,
+    "early_mass": 0.18652499866894107,
+    "gt_start_fraction": 0.1333185053380783,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 3,
+      "GT_peak": 38
+    }
+  },
+  {
+    "sample_key": "QVHighlights_50",
+    "dataset": "QVHighlights",
+    "query": "Man in gray top walks from outside to inside.",
+    "gt_windows": [
+      [
+        26,
+        46
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.20073395569571678,
+    "gt_start_fraction": 0.17331423025373202,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 2,
+      "GT_peak": 13
+    }
+  },
+  {
+    "sample_key": "QVHighlights_51",
+    "dataset": "QVHighlights",
+    "query": "Girl calling her cute dog on coming back at home",
+    "gt_windows": [
+      [
+        98,
+        126
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.1420278645788457,
+    "gt_start_fraction": 0.6533333333333333,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 60
+    }
+  },
+  {
+    "sample_key": "QVHighlights_52",
+    "dataset": "QVHighlights",
+    "query": "Road view from a moving car's mirror",
+    "gt_windows": [
+      [
+        76,
+        116
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.2582859505682299,
+    "gt_start_fraction": 0.5066666666666667,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 4,
+      "early_other": 7,
+      "GT_peak": 39
+    }
+  },
+  {
+    "sample_key": "QVHighlights_54",
+    "dataset": "QVHighlights",
+    "query": "A happy couple takes their happy baby to a tree-lined riverside on a beautify sunny, windy, and cold day",
+    "gt_windows": [
+      [
+        36,
+        148
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.19962541003344947,
+    "gt_start_fraction": 0.2399735495820905,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 69
+    }
+  },
+  {
+    "sample_key": "QVHighlights_55",
+    "dataset": "QVHighlights",
+    "query": "Vloggers go past a tea cart.",
+    "gt_windows": [
+      [
+        28,
+        44
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.1659617788270601,
+    "gt_start_fraction": 0.18666666666666668,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 15
+    }
+  },
+  {
+    "sample_key": "QVHighlights_56",
+    "dataset": "QVHighlights",
+    "query": "A cricket team with a red uniform is celebrating a win on the field.",
+    "gt_windows": [
+      [
+        36,
+        50
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.19933170391759447,
+    "gt_start_fraction": 0.24,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 18
+    }
+  },
+  {
+    "sample_key": "QVHighlights_58",
+    "dataset": "QVHighlights",
+    "query": "Woman talks directly to camera on a windy day.",
+    "gt_windows": [
+      [
+        76,
+        150
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.2809316148560767,
+    "gt_start_fraction": 0.5066666666666667,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 2,
+      "GT_peak": 38
+    }
+  },
+  {
+    "sample_key": "QVHighlights_60",
+    "dataset": "QVHighlights",
+    "query": "Woman in black bra drinks multiple drinks.",
+    "gt_windows": [
+      [
+        80,
+        100
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.1923021190658069,
+    "gt_start_fraction": 0.533244903553494,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 6,
+      "GT_peak": 45
+    }
+  },
+  {
+    "sample_key": "QVHighlights_63",
+    "dataset": "QVHighlights",
+    "query": "A blonde woman is walking in the rain under a green floral umbrella.",
+    "gt_windows": [
+      [
+        60,
+        92
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.17193088679482452,
+    "gt_start_fraction": 0.4,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 32
+    }
+  },
+  {
+    "sample_key": "QVHighlights_67",
+    "dataset": "QVHighlights",
+    "query": "A man and a woman pose dressed like characters from a video game.",
+    "gt_windows": [
+      [
+        16,
+        48
+      ],
+      [
+        84,
+        106
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.14164866072294074,
+    "gt_start_fraction": 0.10666666666666667,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 10
+    }
+  },
+  {
+    "sample_key": "QVHighlights_70",
+    "dataset": "QVHighlights",
+    "query": "A man with long hair is petting and sitting beside a large lizard in a terrarium.",
+    "gt_windows": [
+      [
+        24,
+        72
+      ],
+      [
+        84,
+        96
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.24444676695748885,
+    "gt_start_fraction": 0.1599734710660482,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 2,
+      "GT_peak": 13
+    }
+  },
+  {
+    "sample_key": "QVHighlights_72",
+    "dataset": "QVHighlights",
+    "query": "Videographer goes to a restaurant and orders drinks and food.",
+    "gt_windows": [
+      [
+        36,
+        38
+      ],
+      [
+        82,
+        110
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.1216211430852413,
+    "gt_start_fraction": 0.24,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 3,
+      "GT_peak": 41
+    }
+  },
+  {
+    "sample_key": "QVHighlights_74",
+    "dataset": "QVHighlights",
+    "query": "Chef puts food into tupperware.",
+    "gt_windows": [
+      [
+        112,
+        150
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.16552259361761212,
+    "gt_start_fraction": 0.7465843764776149,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 73
+    }
+  },
+  {
+    "sample_key": "QVHighlights_80",
+    "dataset": "QVHighlights",
+    "query": "Woman monologues while lying in bed.",
+    "gt_windows": [
+      [
+        58,
+        94
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.1762662532181083,
+    "gt_start_fraction": 0.38660255507628316,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 2,
+      "GT_peak": 29
+    }
+  },
+  {
+    "sample_key": "QVHighlights_81",
+    "dataset": "QVHighlights",
+    "query": "People give press conferences with a American flag to the left.",
+    "gt_windows": [
+      [
+        106,
+        110
+      ],
+      [
+        112,
+        120
+      ],
+      [
+        138,
+        144
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.18088414886832663,
+    "gt_start_fraction": 0.7065887848805998,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 4,
+      "early_other": 3,
+      "GT_peak": 53
+    }
+  },
+  {
+    "sample_key": "QVHighlights_89",
+    "dataset": "QVHighlights",
+    "query": "The blonde girl in the grey sweater is drinking from her clear plastic cup.",
+    "gt_windows": [
+      [
+        46,
+        50
+      ],
+      [
+        52,
+        54
+      ],
+      [
+        56,
+        58
+      ],
+      [
+        60,
+        66
+      ],
+      [
+        98,
+        100
+      ],
+      [
+        102,
+        104
+      ],
+      [
+        108,
+        110
+      ],
+      [
+        114,
+        120
+      ],
+      [
+        122,
+        132
+      ],
+      [
+        138,
+        142
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.1600177036165202,
+    "gt_start_fraction": 0.30661581954325906,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 0,
+      "GT_peak": 24
+    }
+  },
+  {
+    "sample_key": "QVHighlights_90",
+    "dataset": "QVHighlights",
+    "query": "A group of photos and small trinkets are on display in a museum.",
+    "gt_windows": [
+      [
+        44,
+        78
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.08937937609144786,
+    "gt_start_fraction": 0.2933010050447773,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 30
+    }
+  },
+  {
+    "sample_key": "QVHighlights_93",
+    "dataset": "QVHighlights",
+    "query": "Friends hug each other on the bed.",
+    "gt_windows": [
+      [
+        126,
+        136
+      ],
+      [
+        138,
+        146
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.14099883426198823,
+    "gt_start_fraction": 0.84,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 70
+    }
+  },
+  {
+    "sample_key": "QVHighlights_94",
+    "dataset": "QVHighlights",
+    "query": "Woman does her makeup then puts it in the bag.",
+    "gt_windows": [
+      [
+        70,
+        88
+      ]
+    ],
+    "duration": 150.01653333333334,
+    "early_mass": 0.14418378072381785,
+    "gt_start_fraction": 0.4666152352985093,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 35
+    }
+  },
+  {
+    "sample_key": "QVHighlights_95",
+    "dataset": "QVHighlights",
+    "query": "Woman reads the synopsis of a book and comments on it.",
+    "gt_windows": [
+      [
+        84,
+        116
+      ]
+    ],
+    "duration": 150.024875,
+    "early_mass": 0.13097807689947863,
+    "gt_start_fraction": 0.5599071487311688,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 42
+    }
+  },
+  {
+    "sample_key": "QVHighlights_97",
+    "dataset": "QVHighlights",
+    "query": "A man in a backwards cap is visiting various stone monuments.",
+    "gt_windows": [
+      [
+        86,
+        108
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.22777834963464136,
+    "gt_start_fraction": 0.5733333333333334,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 50
+    }
+  },
+  {
+    "sample_key": "QVHighlights_99",
+    "dataset": "QVHighlights",
+    "query": "A fashionably dressed young woman does some yoga at home to stretch out",
+    "gt_windows": [
+      [
+        70,
+        98
+      ]
+    ],
+    "duration": 150.0,
+    "early_mass": 0.1618461998375732,
+    "gt_start_fraction": 0.4666666666666667,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 4,
+      "early_other": 2,
+      "GT_peak": 38
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_01",
+    "dataset": "ActivityNet-Captions",
+    "query": " The man touches his cheek and jaw",
+    "gt_windows": [
+      [
+        29.79,
+        40.37
+      ]
+    ],
+    "duration": 192.66666666666666,
+    "early_mass": 0.15967279394106795,
+    "gt_start_fraction": 0.15461937716262977,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 18
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_05",
+    "dataset": "ActivityNet-Captions",
+    "query": " The girls do handstands together",
+    "gt_windows": [
+      [
+        88.27,
+        107.19
+      ]
+    ],
+    "duration": 115.0,
+    "early_mass": 0.17129151972733256,
+    "gt_start_fraction": 0.7675652173913043,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 5,
+      "GT_peak": 47
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_08",
+    "dataset": "ActivityNet-Captions",
+    "query": " Next,the man throws the frisbee far and the dog goes to fetch it in the air",
+    "gt_windows": [
+      [
+        93.37,
+        138.58
+      ]
+    ],
+    "duration": 148.66666666666666,
+    "early_mass": 0.17987764031140183,
+    "gt_start_fraction": 0.6280493273542601,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 0,
+      "GT_peak": 58
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_11",
+    "dataset": "ActivityNet-Captions",
+    "query": "The game continues and the line of boys throw the rock and take turns until the game is over",
+    "gt_windows": [
+      [
+        124.76,
+        191.94
+      ]
+    ],
+    "duration": 192.33333333333334,
+    "early_mass": 0.13322329382652082,
+    "gt_start_fraction": 0.6486655112651646,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 84
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_12",
+    "dataset": "ActivityNet-Captions",
+    "query": " A man puts nails to new planks in the roof",
+    "gt_windows": [
+      [
+        62.45,
+        101.75
+      ]
+    ],
+    "duration": 140.66666666666666,
+    "early_mass": 0.15878505173058766,
+    "gt_start_fraction": 0.44395734597156405,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 5,
+      "GT_peak": 43
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_21",
+    "dataset": "ActivityNet-Captions",
+    "query": "  The person puts several more clear coats over the nails",
+    "gt_windows": [
+      [
+        162.23,
+        204.75
+      ]
+    ],
+    "duration": 224.33333333333334,
+    "early_mass": 0.20823088272034435,
+    "gt_start_fraction": 0.7231649331352153,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 3,
+      "GT_peak": 86
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_25",
+    "dataset": "ActivityNet-Captions",
+    "query": "The two men are smiling but the child does not look happy and is screaming and crying then throws something on the ground",
+    "gt_windows": [
+      [
+        11.79,
+        19.2
+      ]
+    ],
+    "duration": 23.0,
+    "early_mass": 0.19165434307204318,
+    "gt_start_fraction": 0.5126086956521739,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "GT_peak": 8
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_27",
+    "dataset": "ActivityNet-Captions",
+    "query": " The woman continues speaking to the camera while holding up the glass of alcohol and ending by speaking more",
+    "gt_windows": [
+      [
+        35.33,
+        95.51
+      ]
+    ],
+    "duration": 111.0,
+    "early_mass": 0.24906103657790352,
+    "gt_start_fraction": 0.31828828828828826,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 3,
+      "GT_peak": 41
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_38",
+    "dataset": "ActivityNet-Captions",
+    "query": " They continue playing for the rest of the video, changing goals and kicking the ball",
+    "gt_windows": [
+      [
+        37.02,
+        49.37
+      ]
+    ],
+    "duration": 49.666666666666664,
+    "early_mass": 0.22169280800073132,
+    "gt_start_fraction": 0.7453691275167786,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 18
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_39",
+    "dataset": "ActivityNet-Captions",
+    "query": "  People are interviewed and then the actual pool is shown",
+    "gt_windows": [
+      [
+        22.75,
+        45.51
+      ]
+    ],
+    "duration": 190.0,
+    "early_mass": 0.16915825240825932,
+    "gt_start_fraction": 0.11973684210526316,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 3,
+      "GT_peak": 13
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_43",
+    "dataset": "ActivityNet-Captions",
+    "query": " He bends down to pick up the ball off the ground",
+    "gt_windows": [
+      [
+        15.17,
+        17.7
+      ]
+    ],
+    "duration": 72.66666666666667,
+    "early_mass": 0.2143567882256579,
+    "gt_start_fraction": 0.20876146788990824,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 3,
+      "GT_peak": 8
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_46",
+    "dataset": "ActivityNet-Captions",
+    "query": " A man is seen speaking to the camera while more clips are shown of people smoking",
+    "gt_windows": [
+      [
+        55.97,
+        164.41
+      ]
+    ],
+    "duration": 233.66666666666666,
+    "early_mass": 0.15914848396683126,
+    "gt_start_fraction": 0.23952924393723252,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 43
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_47",
+    "dataset": "ActivityNet-Captions",
+    "query": " The video ends with the picture of the lawn showing the company name and website",
+    "gt_windows": [
+      [
+        181.68,
+        202.99
+      ]
+    ],
+    "duration": 203.33333333333334,
+    "early_mass": 0.32765853264852884,
+    "gt_start_fraction": 0.8935081967213114,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 90
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_51",
+    "dataset": "ActivityNet-Captions",
+    "query": "  She says not to straigh your neck and not to lift your head with arms",
+    "gt_windows": [
+      [
+        51.61,
+        221.68
+      ]
+    ],
+    "duration": 235.0,
+    "early_mass": 0.104903362239837,
+    "gt_start_fraction": 0.21961702127659574,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 0,
+      "GT_peak": 32
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_53",
+    "dataset": "ActivityNet-Captions",
+    "query": " A man's hand brings out shoe polishing supplies",
+    "gt_windows": [
+      [
+        36.27,
+        71.4
+      ]
+    ],
+    "duration": 227.0,
+    "early_mass": 0.1331145528581434,
+    "gt_start_fraction": 0.1597797356828194,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 28
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_55",
+    "dataset": "ActivityNet-Captions",
+    "query": "  A bowl is washed and rinsed next, followed by a spatula",
+    "gt_windows": [
+      [
+        26.12,
+        47.41
+      ]
+    ],
+    "duration": 194.0,
+    "early_mass": 0.17500832486575799,
+    "gt_start_fraction": 0.13463917525773197,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 14
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_62",
+    "dataset": "ActivityNet-Captions",
+    "query": " The leader of the team slips but recovers her footing",
+    "gt_windows": [
+      [
+        32.84,
+        40.65
+      ]
+    ],
+    "duration": 156.66666666666666,
+    "early_mass": 0.24759267715417294,
+    "gt_start_fraction": 0.2096170212765958,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 19
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_64",
+    "dataset": "ActivityNet-Captions",
+    "query": " Bare wooden surfaces of shelving is shown, and then we see the improvement as is is covered with a coat of white paint",
+    "gt_windows": [
+      [
+        72.93,
+        78.91
+      ]
+    ],
+    "duration": 120.0,
+    "early_mass": 0.16136942122131614,
+    "gt_start_fraction": 0.60775,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 5,
+      "GT_peak": 37
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_67",
+    "dataset": "ActivityNet-Captions",
+    "query": "The girl then  grabs one of her legs in the air and twirl around to practice her balance",
+    "gt_windows": [
+      [
+        22.53,
+        51.63
+      ]
+    ],
+    "duration": 94.33333333333333,
+    "early_mass": 0.17831559214946724,
+    "gt_start_fraction": 0.23883392226148412,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 19
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_69",
+    "dataset": "ActivityNet-Captions",
+    "query": " The person then puts soap all around the car and washes it off with a hose",
+    "gt_windows": [
+      [
+        36.21,
+        103.84
+      ]
+    ],
+    "duration": 137.0,
+    "early_mass": 0.18508504240808876,
+    "gt_start_fraction": 0.2643065693430657,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 3,
+      "early_other": 1,
+      "GT_peak": 28
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_71",
+    "dataset": "ActivityNet-Captions",
+    "query": " We see the design briefly",
+    "gt_windows": [
+      [
+        80.1,
+        85.92
+      ]
+    ],
+    "duration": 129.66666666666666,
+    "early_mass": 0.17714011027512983,
+    "gt_start_fraction": 0.6177377892030849,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 41
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_72",
+    "dataset": "ActivityNet-Captions",
+    "query": " They explain how to keep shoes clean, by displaying a toothbrush and several spray cans",
+    "gt_windows": [
+      [
+        99.18,
+        138.28
+      ]
+    ],
+    "duration": 191.0,
+    "early_mass": 0.12351717607050908,
+    "gt_start_fraction": 0.5192670157068063,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 9,
+      "early_other": 1,
+      "GT_peak": 52
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_74",
+    "dataset": "ActivityNet-Captions",
+    "query": " Then man continuously rides on the machine while the camera captures him from several angles",
+    "gt_windows": [
+      [
+        128.41,
+        179.22
+      ]
+    ],
+    "duration": 185.33333333333334,
+    "early_mass": 0.1717031503959101,
+    "gt_start_fraction": 0.6928597122302158,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 5,
+      "GT_peak": 69
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_76",
+    "dataset": "ActivityNet-Captions",
+    "query": "A man wearing a multicolored jersey and blue gloves starts down a BMX course from the start block and continues the course while doing a wheelie",
+    "gt_windows": [
+      [
+        58.27,
+        86.94
+      ]
+    ],
+    "duration": 185.33333333333334,
+    "early_mass": 0.15964278422489478,
+    "gt_start_fraction": 0.3144064748201439,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 4,
+      "GT_peak": 30
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_79",
+    "dataset": "ActivityNet-Captions",
+    "query": " The girl stretches her leg in the air",
+    "gt_windows": [
+      [
+        38.38,
+        43.35
+      ]
+    ],
+    "duration": 142.66666666666666,
+    "early_mass": 0.27100165778029395,
+    "gt_start_fraction": 0.2690186915887851,
+    "strong": true,
+    "selected_bins": {
+      "early_peak": 2,
+      "early_other": 0,
+      "GT_peak": 21
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_89",
+    "dataset": "ActivityNet-Captions",
+    "query": " He pauses for a woman and then continues jumping back into the pit several more times",
+    "gt_windows": [
+      [
+        36.35,
+        82.62
+      ]
+    ],
+    "duration": 83.0,
+    "early_mass": 0.13828610027404417,
+    "gt_start_fraction": 0.4379518072289157,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 3,
+      "GT_peak": 37
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_91",
+    "dataset": "ActivityNet-Captions",
+    "query": " The man swings near the pinata",
+    "gt_windows": [
+      [
+        59.97,
+        86.29
+      ]
+    ],
+    "duration": 86.66666666666667,
+    "early_mass": 0.18223623989147758,
+    "gt_start_fraction": 0.6919615384615384,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 1,
+      "early_other": 0,
+      "GT_peak": 42
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_92",
+    "dataset": "ActivityNet-Captions",
+    "query": " The man walks around the room to grab more plaster and finishes the ceiling and walks away",
+    "gt_windows": [
+      [
+        34.9,
+        51.3
+      ]
+    ],
+    "duration": 52.333333333333336,
+    "early_mass": 0.171565859618111,
+    "gt_start_fraction": 0.6668789808917197,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 1,
+      "GT_peak": 17
+    }
+  },
+  {
+    "sample_key": "ActivityNet-Captions_94",
+    "dataset": "ActivityNet-Captions",
+    "query": " We see the doctor put the contact in the for the lady",
+    "gt_windows": [
+      [
+        51.66,
+        62.53
+      ]
+    ],
+    "duration": 136.333,
+    "early_mass": 0.17892486307419075,
+    "gt_start_fraction": 0.3789251318462881,
+    "strong": false,
+    "selected_bins": {
+      "early_peak": 0,
+      "early_other": 4,
+      "GT_peak": 27
+    }
+  }
+]

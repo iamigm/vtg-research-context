@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "title": "TimeLens Thinking attention",
+  "project": "attention",
+  "family": "input_order/timelens_thinking",
+  "default": "pilot/300/FINAL_REPORT.md",
+  "entries": [
+    {
+      "id": "pilot/300/FINAL_REPORT.md",
+      "href": "pilot/300/FINAL_REPORT.md",
+      "title": "Thinking pilot 300 × input order 2종 — 최종 요약",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/FINAL_REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Qwen3-VL-8B-Thinking pilot input-order attention",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/FINAL_REPORT.md"
+    },
+    {
+      "id": "pilot/300/SCHEMA.md",
+      "href": "pilot/300/SCHEMA.md",
+      "title": "저장 구조",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/FINAL_REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · input_order/timelens_thinking",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "TimeLens Thinking attention",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "TimeLens Thinking attention",
+                "entries": [
+                  "pilot/300/FINAL_REPORT.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/SCHEMA.md"
+                ],
+                "result": null,
+                "report": "pilot/300/FINAL_REPORT.md",
+                "documents": [
+                  "pilot/300/REPORT.md",
+                  "pilot/300/SCHEMA.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "TimeLens Thinking attention",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

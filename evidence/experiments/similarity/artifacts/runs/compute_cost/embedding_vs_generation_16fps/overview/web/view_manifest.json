@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "title": "Embedding vs generation cost (16 FPS)",
+  "project": "similarity",
+  "family": "compute_cost/embedding_vs_generation_16fps",
+  "default": "pilot/300/report.html",
+  "entries": [
+    {
+      "id": "pilot/300/report.html",
+      "href": "pilot/300/report.html",
+      "title": "Frame–query similarity · Pilot 300 · 16fps",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Appendix · Pilot 300 · 16fps 유사도와 Instruct 생성 비용 비교",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Pilot 300 · 16fps 유사도와 Instruct 생성 비용 비교",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · compute_cost/embedding_vs_generation_16fps",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Embedding vs generation cost (16 FPS)",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "Embedding vs generation cost (16 FPS)",
+                "entries": [
+                  "pilot/300/report.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/REPORT.md"
+                ],
+                "result": "pilot/300/report.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Embedding vs generation cost (16 FPS)",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

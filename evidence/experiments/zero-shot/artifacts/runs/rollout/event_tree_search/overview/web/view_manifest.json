@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "title": "Event proposal and tree search",
+  "project": "zero-shot",
+  "family": "rollout/event_tree_search",
+  "default": "pilot/900/viewer.html",
+  "entries": [
+    {
+      "id": "pilot/300/viewer.html",
+      "href": "pilot/300/viewer.html",
+      "title": "Event proposal and tree search",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Appendix · Event proposal and tree search · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Event proposal and tree search · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/STRATA.md",
+      "href": "pilot/300/STRATA.md",
+      "title": "Stratified results · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/600/viewer.html",
+      "href": "pilot/600/viewer.html",
+      "title": "Event proposal and tree search",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/APPENDIX.md",
+      "href": "pilot/600/APPENDIX.md",
+      "title": "Appendix · Event proposal and tree search · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/REPORT.md",
+      "href": "pilot/600/REPORT.md",
+      "title": "Event proposal and tree search · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/STRATA.md",
+      "href": "pilot/600/STRATA.md",
+      "title": "Stratified results · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/900/viewer.html",
+      "href": "pilot/900/viewer.html",
+      "title": "Event proposal and tree search",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX.md",
+      "href": "pilot/900/APPENDIX.md",
+      "title": "Appendix · Event proposal and tree search · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/FINDINGS.md",
+      "href": "pilot/900/FINDINGS.md",
+      "title": "Failure analysis · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/REPORT.md",
+      "href": "pilot/900/REPORT.md",
+      "title": "Event proposal and tree search · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/SPEC.md",
+      "href": "pilot/900/SPEC.md",
+      "title": "Event proposal and tree search · pilot900 · Methods",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/STRATA.md",
+      "href": "pilot/900/STRATA.md",
+      "title": "Stratified results · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · rollout/event_tree_search/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Event proposal and tree search",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "Event proposal and tree search",
+                "entries": [
+                  "pilot/300/viewer.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/STRATA.md"
+                ],
+                "result": "pilot/300/viewer.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/STRATA.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/600",
+            "label": "pilot · 600 queries",
+            "queries": 600,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/600::",
+                "path": [],
+                "label": "Event proposal and tree search",
+                "entries": [
+                  "pilot/600/viewer.html",
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/REPORT.md",
+                  "pilot/600/STRATA.md"
+                ],
+                "result": "pilot/600/viewer.html",
+                "report": "pilot/600/REPORT.md",
+                "documents": [
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/STRATA.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "Event proposal and tree search",
+                "entries": [
+                  "pilot/900/viewer.html",
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/FINDINGS.md",
+                  "pilot/900/REPORT.md",
+                  "pilot/900/SPEC.md",
+                  "pilot/900/STRATA.md"
+                ],
+                "result": "pilot/900/viewer.html",
+                "report": "pilot/900/REPORT.md",
+                "documents": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/FINDINGS.md",
+                  "pilot/900/SPEC.md",
+                  "pilot/900/STRATA.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Event proposal and tree search",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/deterministic_rollout300.py",
+      "sha256": "6a381aee59b81a2c8a2d405e8664f87f943921fde0c1d81e49f2f5ec45e4eb2c"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/deterministic_rollout300_report.py",
+      "sha256": "ec4acf9d897a8844fa41ddc9a3d163b9e384fd04b283df50e156de0e518c6a22"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/conditional_rollout_budget.py",
+      "sha256": "4efd134ec12673dca8fdbaf13092021fcd1729a66e7f4706f9faacc1eb332be2"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/fps_spatial_control.py",
+      "sha256": "0bd3e83459bb2654ba9403c5f137c54284ec19d7353efd958d593144bfa88903"
+    }
+  ],
+  "cohort_sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf",
+  "model_manifest_sha256": "b46e05a76269102d42ba5ba1ce20f1447a456e660c4b16eb0328b030ce7fdfb7",
+  "cpu_max": "1200000 100000",
+  "memory_max": "171798691840"
+}

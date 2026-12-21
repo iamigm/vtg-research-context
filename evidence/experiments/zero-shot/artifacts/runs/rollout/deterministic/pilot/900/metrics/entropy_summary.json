@@ -1,0 +1,1669 @@
+{
+  "counts": {
+    "unique_prefixes": 199189,
+    "candidates": 27460,
+    "queries": 900,
+    "greedy_candidates": 900,
+    "greedy_supported_candidates": 879,
+    "greedy_free_risk_occurrences": 4615,
+    "greedy_free_posterror_occurrences": 3995,
+    "alternative_free_candidates": 26560,
+    "alternative_free_supported_candidates": 26034,
+    "conditioning_risk_occurrences_excluded": 89737,
+    "conditioning_first_errors_excluded": 29933,
+    "alternative_free_free_posterror_occurrences": 78419,
+    "alternative_free_free_risk_occurrences": 37493,
+    "same_prechoice_distribution_pairs": 26560,
+    "unique_videos": 892,
+    "unique_risk_decisions": 42108
+  },
+  "excluded": {
+    "branch_no_later_numeric_same_endpoint": 12276,
+    "branch_later_role_mismatch": 1881,
+    "greedy_unsupported_candidates": 21,
+    "alternative_free_unsupported_candidates": 526,
+    "branch_unsupported_endpoint": 593
+  },
+  "detection": [
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "all",
+      "queries": 879,
+      "tp": 1266,
+      "fn": 35,
+      "fp": 2093,
+      "tn": 1221,
+      "sensitivity": 0.973097617217525,
+      "fpr": 0.6315630657815329,
+      "precision": 0.3768978862756773
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "integer",
+      "queries": 879,
+      "tp": 1076,
+      "fn": 24,
+      "fp": 1639,
+      "tn": 123,
+      "sensitivity": 0.9781818181818182,
+      "fpr": 0.9301929625425652,
+      "precision": 0.39631675874769795
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 524,
+      "tp": 187,
+      "fn": 0,
+      "fp": 454,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "fpr": 1.0,
+      "precision": 0.2917316692667707
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "format",
+      "queries": 535,
+      "tp": 3,
+      "fn": 11,
+      "fp": 0,
+      "tn": 1098,
+      "sensitivity": 0.21428571428571427,
+      "fpr": 0.0,
+      "precision": 1.0
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 753,
+      "tp": 667,
+      "fn": 47,
+      "fp": 767,
+      "tn": 264,
+      "sensitivity": 0.9341736694677871,
+      "fpr": 0.7439379243452958,
+      "precision": 0.46513249651324967
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 619,
+      "tp": 503,
+      "fn": 24,
+      "fp": 454,
+      "tn": 123,
+      "sensitivity": 0.9544592030360531,
+      "fpr": 0.7868284228769498,
+      "precision": 0.5256008359456635
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 524,
+      "tp": 164,
+      "fn": 23,
+      "fp": 313,
+      "tn": 141,
+      "sensitivity": 0.8770053475935828,
+      "fpr": 0.6894273127753304,
+      "precision": 0.3438155136268344
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "all",
+      "queries": 854,
+      "tp": 11060,
+      "fn": 269,
+      "fp": 14607,
+      "tn": 11557,
+      "sensitivity": 0.976255627151558,
+      "fpr": 0.5582861947714417,
+      "precision": 0.4309034947598083
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "integer",
+      "queries": 777,
+      "tp": 8918,
+      "fn": 188,
+      "fp": 11401,
+      "tn": 957,
+      "sensitivity": 0.9793542719086317,
+      "fpr": 0.9225602848357339,
+      "precision": 0.43889955214331416
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 741,
+      "tp": 2119,
+      "fn": 0,
+      "fp": 3197,
+      "tn": 2,
+      "sensitivity": 1.0,
+      "fpr": 0.9993748046264458,
+      "precision": 0.3986079759217457
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "format",
+      "queries": 768,
+      "tp": 23,
+      "fn": 81,
+      "fp": 9,
+      "tn": 10598,
+      "sensitivity": 0.22115384615384615,
+      "fpr": 0.0008484962760441218,
+      "precision": 0.71875
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 800,
+      "tp": 7099,
+      "fn": 289,
+      "fp": 6767,
+      "tn": 1175,
+      "sensitivity": 0.9608825121819167,
+      "fpr": 0.8520523797532108,
+      "precision": 0.5119717294100677
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 644,
+      "tp": 5081,
+      "fn": 188,
+      "fp": 3786,
+      "tn": 957,
+      "sensitivity": 0.9643196052381856,
+      "fpr": 0.7982289690069576,
+      "precision": 0.5730235705424608
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 741,
+      "tp": 2018,
+      "fn": 101,
+      "fp": 2981,
+      "tn": 218,
+      "sensitivity": 0.9523360075507314,
+      "fpr": 0.9318537042825883,
+      "precision": 0.40368073614722944
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "all",
+      "queries": 291,
+      "tp": 439,
+      "fn": 12,
+      "fp": 641,
+      "tn": 345,
+      "sensitivity": 0.9733924611973392,
+      "fpr": 0.6501014198782962,
+      "precision": 0.4064814814814815
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "integer",
+      "queries": 291,
+      "tp": 389,
+      "fn": 8,
+      "fp": 511,
+      "tn": 35,
+      "sensitivity": 0.9798488664987406,
+      "fpr": 0.9358974358974359,
+      "precision": 0.43222222222222223
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 145,
+      "tp": 49,
+      "fn": 0,
+      "fp": 130,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "fpr": 1.0,
+      "precision": 0.2737430167597765
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "format",
+      "queries": 150,
+      "tp": 1,
+      "fn": 4,
+      "fp": 0,
+      "tn": 310,
+      "sensitivity": 0.2,
+      "fpr": 0.0,
+      "precision": 1.0
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 242,
+      "tp": 234,
+      "fn": 15,
+      "fp": 204,
+      "tn": 87,
+      "sensitivity": 0.9397590361445783,
+      "fpr": 0.7010309278350515,
+      "precision": 0.5342465753424658
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 208,
+      "tp": 192,
+      "fn": 8,
+      "fp": 126,
+      "tn": 35,
+      "sensitivity": 0.96,
+      "fpr": 0.782608695652174,
+      "precision": 0.6037735849056604
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 145,
+      "tp": 42,
+      "fn": 7,
+      "fp": 78,
+      "tn": 52,
+      "sensitivity": 0.8571428571428571,
+      "fpr": 0.6,
+      "precision": 0.35
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "all",
+      "queries": 284,
+      "tp": 4318,
+      "fn": 90,
+      "fp": 4693,
+      "tn": 3057,
+      "sensitivity": 0.9795825771324864,
+      "fpr": 0.6055483870967742,
+      "precision": 0.4791920985462213
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "integer",
+      "queries": 263,
+      "tp": 3700,
+      "fn": 64,
+      "fp": 3867,
+      "tn": 254,
+      "sensitivity": 0.9829968119022316,
+      "fpr": 0.9383644746420772,
+      "precision": 0.4889652438218581
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 231,
+      "tp": 610,
+      "fn": 0,
+      "fp": 823,
+      "tn": 1,
+      "sensitivity": 1.0,
+      "fpr": 0.9987864077669902,
+      "precision": 0.42568039078855546
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "format",
+      "queries": 242,
+      "tp": 8,
+      "fn": 26,
+      "fp": 3,
+      "tn": 2802,
+      "sensitivity": 0.23529411764705882,
+      "fpr": 0.0010695187165775401,
+      "precision": 0.7272727272727273
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 262,
+      "tp": 2678,
+      "fn": 104,
+      "fp": 1810,
+      "tn": 364,
+      "sensitivity": 0.9626168224299065,
+      "fpr": 0.8325666973321068,
+      "precision": 0.5967023172905526
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 229,
+      "tp": 2108,
+      "fn": 64,
+      "fp": 1096,
+      "tn": 254,
+      "sensitivity": 0.9705340699815838,
+      "fpr": 0.8118518518518518,
+      "precision": 0.6579275905118602
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 231,
+      "tp": 570,
+      "fn": 40,
+      "fp": 714,
+      "tn": 110,
+      "sensitivity": 0.9344262295081968,
+      "fpr": 0.866504854368932,
+      "precision": 0.4439252336448598
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "all",
+      "queries": 300,
+      "tp": 447,
+      "fn": 7,
+      "fp": 635,
+      "tn": 388,
+      "sensitivity": 0.9845814977973568,
+      "fpr": 0.6207233626588465,
+      "precision": 0.41312384473197783
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "integer",
+      "queries": 300,
+      "tp": 362,
+      "fn": 4,
+      "fp": 489,
+      "tn": 12,
+      "sensitivity": 0.9890710382513661,
+      "fpr": 0.9760479041916168,
+      "precision": 0.42538190364277323
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 193,
+      "tp": 84,
+      "fn": 0,
+      "fp": 146,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "fpr": 1.0,
+      "precision": 0.3652173913043478
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "format",
+      "queries": 195,
+      "tp": 1,
+      "fn": 3,
+      "fp": 0,
+      "tn": 376,
+      "sensitivity": 0.25,
+      "fpr": 0.0,
+      "precision": 1.0
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 257,
+      "tp": 221,
+      "fn": 16,
+      "fp": 212,
+      "tn": 48,
+      "sensitivity": 0.9324894514767933,
+      "fpr": 0.8153846153846154,
+      "precision": 0.5103926096997691
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 180,
+      "tp": 149,
+      "fn": 4,
+      "fp": 102,
+      "tn": 12,
+      "sensitivity": 0.9738562091503268,
+      "fpr": 0.8947368421052632,
+      "precision": 0.5936254980079682
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 193,
+      "tp": 72,
+      "fn": 12,
+      "fp": 110,
+      "tn": 36,
+      "sensitivity": 0.8571428571428571,
+      "fpr": 0.7534246575342466,
+      "precision": 0.3956043956043956
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "all",
+      "queries": 287,
+      "tp": 3475,
+      "fn": 69,
+      "fp": 4062,
+      "tn": 3744,
+      "sensitivity": 0.9805304740406321,
+      "fpr": 0.5203689469638739,
+      "precision": 0.4610587767016054
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "integer",
+      "queries": 253,
+      "tp": 2754,
+      "fn": 41,
+      "fp": 2979,
+      "tn": 73,
+      "sensitivity": 0.9853309481216458,
+      "fpr": 0.9760812581913499,
+      "precision": 0.4803767660910518
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 261,
+      "tp": 717,
+      "fn": 0,
+      "fp": 1080,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "fpr": 1.0,
+      "precision": 0.3989983305509182
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "format",
+      "queries": 268,
+      "tp": 4,
+      "fn": 28,
+      "fp": 3,
+      "tn": 3671,
+      "sensitivity": 0.125,
+      "fpr": 0.0008165487207403375,
+      "precision": 0.5714285714285714
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 271,
+      "tp": 2129,
+      "fn": 56,
+      "fp": 1826,
+      "tn": 100,
+      "sensitivity": 0.974370709382151,
+      "fpr": 0.9480789200415368,
+      "precision": 0.5383059418457649
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 174,
+      "tp": 1427,
+      "fn": 41,
+      "fp": 773,
+      "tn": 73,
+      "sensitivity": 0.9720708446866485,
+      "fpr": 0.9137115839243499,
+      "precision": 0.6486363636363637
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 261,
+      "tp": 702,
+      "fn": 15,
+      "fp": 1053,
+      "tn": 27,
+      "sensitivity": 0.9790794979079498,
+      "fpr": 0.975,
+      "precision": 0.4
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "all",
+      "queries": 288,
+      "tp": 380,
+      "fn": 16,
+      "fp": 817,
+      "tn": 488,
+      "sensitivity": 0.9595959595959596,
+      "fpr": 0.6260536398467433,
+      "precision": 0.31746031746031744
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "integer",
+      "queries": 288,
+      "tp": 325,
+      "fn": 12,
+      "fp": 639,
+      "tn": 76,
+      "sensitivity": 0.9643916913946587,
+      "fpr": 0.8937062937062937,
+      "precision": 0.33713692946058094
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 186,
+      "tp": 54,
+      "fn": 0,
+      "fp": 178,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "fpr": 1.0,
+      "precision": 0.23275862068965517
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "region": "format",
+      "queries": 190,
+      "tp": 1,
+      "fn": 4,
+      "fp": 0,
+      "tn": 412,
+      "sensitivity": 0.2,
+      "fpr": 0.0,
+      "precision": 1.0
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 254,
+      "tp": 212,
+      "fn": 16,
+      "fp": 351,
+      "tn": 129,
+      "sensitivity": 0.9298245614035088,
+      "fpr": 0.73125,
+      "precision": 0.3765541740674956
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 231,
+      "tp": 162,
+      "fn": 12,
+      "fp": 226,
+      "tn": 76,
+      "sensitivity": 0.9310344827586207,
+      "fpr": 0.7483443708609272,
+      "precision": 0.4175257731958763
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 186,
+      "tp": 50,
+      "fn": 4,
+      "fp": 125,
+      "tn": 53,
+      "sensitivity": 0.9259259259259259,
+      "fpr": 0.702247191011236,
+      "precision": 0.2857142857142857
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "all",
+      "queries": 283,
+      "tp": 3267,
+      "fn": 110,
+      "fp": 5852,
+      "tn": 4756,
+      "sensitivity": 0.9674267100977199,
+      "fpr": 0.551659125188537,
+      "precision": 0.35826296743063935
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "integer",
+      "queries": 261,
+      "tp": 2464,
+      "fn": 83,
+      "fp": 4555,
+      "tn": 630,
+      "sensitivity": 0.9674126423243031,
+      "fpr": 0.8784956605593057,
+      "precision": 0.3510471577147742
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "fractional",
+      "queries": 249,
+      "tp": 792,
+      "fn": 0,
+      "fp": 1294,
+      "tn": 1,
+      "sensitivity": 1.0,
+      "fpr": 0.9992277992277993,
+      "precision": 0.3796740172579099
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "region": "format",
+      "queries": 258,
+      "tp": 11,
+      "fn": 27,
+      "fp": 3,
+      "tn": 4125,
+      "sensitivity": 0.2894736842105263,
+      "fpr": 0.0007267441860465116,
+      "precision": 0.7857142857142857
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "all",
+      "queries": 267,
+      "tp": 2292,
+      "fn": 129,
+      "fp": 3131,
+      "tn": 711,
+      "sensitivity": 0.9467162329615861,
+      "fpr": 0.8149401353461738,
+      "precision": 0.4226442928268486
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "integer",
+      "queries": 241,
+      "tp": 1546,
+      "fn": 83,
+      "fp": 1917,
+      "tn": 630,
+      "sensitivity": 0.949048496009822,
+      "fpr": 0.7526501766784452,
+      "precision": 0.4464337279815189
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "region": "fractional",
+      "queries": 249,
+      "tp": 746,
+      "fn": 46,
+      "fp": 1214,
+      "tn": 81,
+      "sensitivity": 0.9419191919191919,
+      "fpr": 0.9374517374517375,
+      "precision": 0.3806122448979592
+    }
+  ],
+  "within": [
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "token",
+      "endpoint_paths": 728,
+      "contrast": {
+        "queries": 557,
+        "mean": 0.8462103628965858,
+        "ci95": [
+          0.7507799341862846,
+          0.9344063229798275
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "kind": "greedy",
+      "basis": "numeric",
+      "endpoint_paths": 202,
+      "contrast": {
+        "queries": 180,
+        "mean": 0.41327935538249266,
+        "ci95": [
+          0.28077476234741994,
+          0.538558770907533
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "token",
+      "endpoint_paths": 7057,
+      "contrast": {
+        "queries": 694,
+        "mean": 1.7471484834474122,
+        "ci95": [
+          1.6589102820788262,
+          1.8367980939501736
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "endpoint_paths": 1786,
+      "contrast": {
+        "queries": 291,
+        "mean": 0.16714917241361976,
+        "ci95": [
+          0.05416144738425339,
+          0.28514552820389544
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "endpoint_paths": 254,
+      "contrast": {
+        "queries": 186,
+        "mean": 0.7288642967305824,
+        "ci95": [
+          0.5747982180167022,
+          0.861922767674539
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "endpoint_paths": 64,
+      "contrast": {
+        "queries": 53,
+        "mean": 0.5451624595666513,
+        "ci95": [
+          0.3206709958804773,
+          0.769401297395439
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "endpoint_paths": 2665,
+      "contrast": {
+        "queries": 235,
+        "mean": 1.5630470927917144,
+        "ci95": [
+          1.416926956441652,
+          1.7088828589496166
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "endpoint_paths": 691,
+      "contrast": {
+        "queries": 98,
+        "mean": 0.08324645646862106,
+        "ci95": [
+          -0.13390564633151983,
+          0.3145392421619538
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "endpoint_paths": 241,
+      "contrast": {
+        "queries": 191,
+        "mean": 1.117528473312761,
+        "ci95": [
+          0.9691810972577928,
+          1.2607753521144007
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "endpoint_paths": 42,
+      "contrast": {
+        "queries": 40,
+        "mean": -0.05532321018690285,
+        "ci95": [
+          -0.341760017323605,
+          0.20201872489698044
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "endpoint_paths": 2106,
+      "contrast": {
+        "queries": 227,
+        "mean": 2.0996744259897837,
+        "ci95": [
+          1.9443738693026411,
+          2.257115311250677
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "endpoint_paths": 272,
+      "contrast": {
+        "queries": 60,
+        "mean": -0.07656543832949213,
+        "ci95": [
+          -0.3147061104680511,
+          0.1736187570944158
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "token",
+      "endpoint_paths": 233,
+      "contrast": {
+        "queries": 180,
+        "mean": 0.6795693029931813,
+        "ci95": [
+          0.5239515204448593,
+          0.8216339011380234
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "greedy",
+      "basis": "numeric",
+      "endpoint_paths": 96,
+      "contrast": {
+        "queries": 87,
+        "mean": 0.5483862301068076,
+        "ci95": [
+          0.38521557508844834,
+          0.711717687616679
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "token",
+      "endpoint_paths": 2286,
+      "contrast": {
+        "queries": 232,
+        "mean": 1.5887020948567687,
+        "ci95": [
+          1.4497952157400873,
+          1.7221335389335013
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "kind": "alternative_free",
+      "basis": "numeric",
+      "endpoint_paths": 823,
+      "contrast": {
+        "queries": 133,
+        "mean": 0.33891866720457153,
+        "ci95": [
+          0.19184830565693736,
+          0.49003137939026215
+        ]
+      }
+    }
+  ],
+  "branches": [
+    {
+      "dataset": "all",
+      "fork_role": "all",
+      "entropy_direction": "lower",
+      "pairs": 7205,
+      "queries": 863,
+      "improved": 2340,
+      "worsened": 3915,
+      "unchanged": 950,
+      "mean_delta_iou": {
+        "queries": 863,
+        "mean": -0.015959258911008717,
+        "ci95": [
+          -0.02211614901713926,
+          -0.009849798528037372
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 863,
+        "mean": -0.2042935431175489,
+        "ci95": [
+          -0.21971716680546557,
+          -0.18827439906867022
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "fork_role": "all",
+      "entropy_direction": "higher",
+      "pairs": 4605,
+      "queries": 820,
+      "improved": 2060,
+      "worsened": 1797,
+      "unchanged": 748,
+      "mean_delta_iou": {
+        "queries": 820,
+        "mean": -0.010916830882168818,
+        "ci95": [
+          -0.018580528436189372,
+          -0.003263487115956155
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 820,
+        "mean": 0.34585863593086846,
+        "ci95": [
+          0.3150481815226232,
+          0.3783857656342363
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "fork_role": "all",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "fork_role": "integer",
+      "entropy_direction": "lower",
+      "pairs": 7205,
+      "queries": 863,
+      "improved": 2340,
+      "worsened": 3915,
+      "unchanged": 950,
+      "mean_delta_iou": {
+        "queries": 863,
+        "mean": -0.015959258911008717,
+        "ci95": [
+          -0.02211614901713926,
+          -0.009849798528037372
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 863,
+        "mean": -0.2042935431175489,
+        "ci95": [
+          -0.21971716680546557,
+          -0.18827439906867022
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "fork_role": "integer",
+      "entropy_direction": "higher",
+      "pairs": 4605,
+      "queries": 820,
+      "improved": 2060,
+      "worsened": 1797,
+      "unchanged": 748,
+      "mean_delta_iou": {
+        "queries": 820,
+        "mean": -0.010916830882168818,
+        "ci95": [
+          -0.018580528436189372,
+          -0.003263487115956155
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 820,
+        "mean": 0.34585863593086846,
+        "ci95": [
+          0.3150481815226232,
+          0.3783857656342363
+        ]
+      }
+    },
+    {
+      "dataset": "all",
+      "fork_role": "integer",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "fork_role": "all",
+      "entropy_direction": "lower",
+      "pairs": 2323,
+      "queries": 283,
+      "improved": 720,
+      "worsened": 1221,
+      "unchanged": 382,
+      "mean_delta_iou": {
+        "queries": 283,
+        "mean": -0.011859633141414545,
+        "ci95": [
+          -0.022101643431824185,
+          -0.0014640827212643415
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 283,
+        "mean": -0.1761712103463933,
+        "ci95": [
+          -0.20073920461477937,
+          -0.15374354800725154
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "fork_role": "all",
+      "entropy_direction": "higher",
+      "pairs": 1686,
+      "queries": 279,
+      "improved": 708,
+      "worsened": 653,
+      "unchanged": 325,
+      "mean_delta_iou": {
+        "queries": 279,
+        "mean": -0.022201958565889163,
+        "ci95": [
+          -0.03432426264932049,
+          -0.010217569030911628
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 279,
+        "mean": 0.28184898474646636,
+        "ci95": [
+          0.24630003866186695,
+          0.3226229723725554
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "fork_role": "all",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "lower",
+      "pairs": 2323,
+      "queries": 283,
+      "improved": 720,
+      "worsened": 1221,
+      "unchanged": 382,
+      "mean_delta_iou": {
+        "queries": 283,
+        "mean": -0.011859633141414545,
+        "ci95": [
+          -0.022101643431824185,
+          -0.0014640827212643415
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 283,
+        "mean": -0.1761712103463933,
+        "ci95": [
+          -0.20073920461477937,
+          -0.15374354800725154
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "higher",
+      "pairs": 1686,
+      "queries": 279,
+      "improved": 708,
+      "worsened": 653,
+      "unchanged": 325,
+      "mean_delta_iou": {
+        "queries": 279,
+        "mean": -0.022201958565889163,
+        "ci95": [
+          -0.03432426264932049,
+          -0.010217569030911628
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 279,
+        "mean": 0.28184898474646636,
+        "ci95": [
+          0.24630003866186695,
+          0.3226229723725554
+        ]
+      }
+    },
+    {
+      "dataset": "activitynet-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "fork_role": "all",
+      "entropy_direction": "lower",
+      "pairs": 2518,
+      "queries": 290,
+      "improved": 787,
+      "worsened": 1454,
+      "unchanged": 277,
+      "mean_delta_iou": {
+        "queries": 290,
+        "mean": -0.024221384749522117,
+        "ci95": [
+          -0.03657002457791902,
+          -0.012499592974264723
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 290,
+        "mean": -0.2126907618846563,
+        "ci95": [
+          -0.2500242054391994,
+          -0.1797908770841435
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "fork_role": "all",
+      "entropy_direction": "higher",
+      "pairs": 1329,
+      "queries": 264,
+      "improved": 720,
+      "worsened": 416,
+      "unchanged": 193,
+      "mean_delta_iou": {
+        "queries": 264,
+        "mean": 0.006764815104424358,
+        "ci95": [
+          -0.008763054342079824,
+          0.02171222764229531
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 264,
+        "mean": 0.43896025267868544,
+        "ci95": [
+          0.36821382651265716,
+          0.5175136923632675
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "fork_role": "all",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "lower",
+      "pairs": 2518,
+      "queries": 290,
+      "improved": 787,
+      "worsened": 1454,
+      "unchanged": 277,
+      "mean_delta_iou": {
+        "queries": 290,
+        "mean": -0.024221384749522117,
+        "ci95": [
+          -0.03657002457791902,
+          -0.012499592974264723
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 290,
+        "mean": -0.2126907618846563,
+        "ci95": [
+          -0.2500242054391994,
+          -0.1797908770841435
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "higher",
+      "pairs": 1329,
+      "queries": 264,
+      "improved": 720,
+      "worsened": 416,
+      "unchanged": 193,
+      "mean_delta_iou": {
+        "queries": 264,
+        "mean": 0.006764815104424358,
+        "ci95": [
+          -0.008763054342079824,
+          0.02171222764229531
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 264,
+        "mean": 0.43896025267868544,
+        "ci95": [
+          0.36821382651265716,
+          0.5175136923632675
+        ]
+      }
+    },
+    {
+      "dataset": "charades-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "fork_role": "all",
+      "entropy_direction": "lower",
+      "pairs": 2364,
+      "queries": 290,
+      "improved": 833,
+      "worsened": 1240,
+      "unchanged": 291,
+      "mean_delta_iou": {
+        "queries": 290,
+        "mean": -0.011697802357995831,
+        "ci95": [
+          -0.019848245925365337,
+          -0.0029584615977098715
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 290,
+        "mean": -0.2233398421926381,
+        "ci95": [
+          -0.24793561902218725,
+          -0.1972891761125704
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "fork_role": "all",
+      "entropy_direction": "higher",
+      "pairs": 1590,
+      "queries": 277,
+      "improved": 632,
+      "worsened": 728,
+      "unchanged": 230,
+      "mean_delta_iou": {
+        "queries": 277,
+        "mean": -0.016402043577846154,
+        "ci95": [
+          -0.029049636376999623,
+          -0.003508428898361762
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 277,
+        "mean": 0.321598223869585,
+        "ci95": [
+          0.2861003812703995,
+          0.36277725095668606
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "fork_role": "all",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "lower",
+      "pairs": 2364,
+      "queries": 290,
+      "improved": 833,
+      "worsened": 1240,
+      "unchanged": 291,
+      "mean_delta_iou": {
+        "queries": 290,
+        "mean": -0.011697802357995831,
+        "ci95": [
+          -0.019848245925365337,
+          -0.0029584615977098715
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 290,
+        "mean": -0.2233398421926381,
+        "ci95": [
+          -0.24793561902218725,
+          -0.1972891761125704
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "higher",
+      "pairs": 1590,
+      "queries": 277,
+      "improved": 632,
+      "worsened": 728,
+      "unchanged": 230,
+      "mean_delta_iou": {
+        "queries": 277,
+        "mean": -0.016402043577846154,
+        "ci95": [
+          -0.029049636376999623,
+          -0.003508428898361762
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 277,
+        "mean": 0.321598223869585,
+        "ci95": [
+          0.2861003812703995,
+          0.36277725095668606
+        ]
+      }
+    },
+    {
+      "dataset": "qvhighlights-timelens",
+      "fork_role": "integer",
+      "entropy_direction": "equal",
+      "pairs": 0,
+      "queries": 0,
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 0,
+      "mean_delta_iou": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "mean_delta_entropy": {
+        "queries": 0,
+        "mean": null,
+        "ci95": [
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "branch_pairs": 11810,
+  "branch_queries": 891,
+  "seed": 42,
+  "bootstrap_repeats": 1000
+}

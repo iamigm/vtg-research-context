@@ -1,6 +1,6 @@
 {
   "path": "code/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/models.py",
-  "reason": "Access parameters removed from two vendor image URLs. EXPERIMENTS.json retains the original observation, byte count and checksum.",
+  "reason": "URL access parameters removed. SHA-256 in the file list verifies the public copy.",
   "source_sha256": "53917b6bd60b6d45b8322711b16c01966f7e42812db8f30e4ee58566e7e3d07e",
   "source_bytes": 6119,
   "public_sha256": "271ec0a619dc27e70b9377817df5ada2d34a35409db73c6525bfc5c65f88ca0a",

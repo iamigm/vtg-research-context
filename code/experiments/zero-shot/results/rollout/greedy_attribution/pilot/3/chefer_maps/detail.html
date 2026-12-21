@@ -1,0 +1,250 @@
+<!doctype html><html lang="ko" data-experiment-detail><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chefer decoder maps · pilot3</title><style>
+main{max-width:1800px;margin:auto;padding:24px}h1,h2,h3,p{margin-top:0}.page-heading{margin:-24px -24px 22px}.eyebrow{font-size:11px;letter-spacing:.12em;color:var(--ui-accent)}.panel{padding:20px;margin:16px 0;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:12px;min-width:0}.small{font-size:12px;line-height:1.8;color:var(--ui-muted)}.notice{padding:12px 16px;border-left:3px solid #b88c42;background:#faf7ef;font-size:13px;line-height:1.8}.toolbar{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.toolbar label{display:flex;align-items:center;gap:8px;font-size:12px}select,button{padding:8px}#sample-select{max-width:100%;width:550px}#target-description{font-size:13px;margin:14px 0;line-height:1.8}.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}.map-card{border:1px solid var(--ui-line);border-radius:10px;overflow:hidden;min-width:0;background:var(--ui-surface)}.map-heading{padding:15px 15px 12px;min-height:150px}.map-heading h3{font-size:17px;margin:0 0 7px}.map-heading p{font-size:11px;color:var(--ui-muted);line-height:1.7;margin:0}.map-heading .toolbar{gap:8px;margin-top:8px}.map-heading select{padding:4px;max-width:100%;font-size:11px}.video-stage{position:relative;width:100%;height:280px;background:#101817;overflow:hidden}.video-stage video{display:block;width:100%;height:100%;object-fit:contain}.map-overlay{position:absolute;pointer-events:none;image-rendering:pixelated;z-index:2}.map-overlay[hidden]{display:none!important}.map-empty{position:absolute;left:12px;top:12px;padding:6px 9px;border-radius:5px;background:rgba(255,255,255,.92);color:#34453c;font-size:11px;pointer-events:none;z-index:3}.map-empty[hidden]{display:none!important}.map-meta{font-size:11px;line-height:1.8;padding:12px 14px;min-height:68px;color:var(--ui-muted)}.legend-gradient{height:7px;background:linear-gradient(90deg,#30123b,#3250b4,#14b496,#c8e628,#f57814,#820014);border-radius:4px;margin-bottom:5px}.legend-labels{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}.player-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}#time-seek{flex:1;min-width:160px}#time-readout{font-size:12px;font-variant-numeric:tabular-nums;min-width:110px}.frame-timeline{display:flex;gap:4px;overflow-x:auto;padding:6px 2px 12px;margin-top:12px}.frame-button{padding:6px 8px!important;min-width:58px;font-size:11px;white-space:nowrap}.frame-button b,.frame-button small{display:block}.frame-button small{font-size:10px;color:var(--ui-muted);margin-top:3px}.frame-button.selected{background:var(--ui-soft)!important;border-color:var(--ui-accent)!important;outline:1px solid var(--ui-accent)}.frame-button.paired{box-shadow:inset 0 -3px #b0cbbd}.frame-button .repeat{font-size:9px}#frame-summary{font-size:12px;line-height:1.8;min-height:22px}#frame-select{max-width:280px}.source-links a{font-size:12px;margin-right:16px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}td,th{padding:8px;border-bottom:1px solid var(--ui-line);text-align:left}pre{font-size:11px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto}summary{cursor:pointer;font-size:13px;font-weight:600}.embedded .page-heading{display:none}body.embedded main{padding-top:8px}#sample-state:empty{display:none}input[type=range]{accent-color:var(--ui-accent)}
+@media(max-width:1000px){.comparison{grid-template-columns:1fr}.map-heading{min-height:0}.video-stage{height:310px}}@media(max-width:600px){main{padding:14px}.page-heading{margin:-14px -14px 15px}.panel{padding:14px}.toolbar{gap:10px}.toolbar label{flex-wrap:wrap}.comparison{gap:12px}.video-stage{height:230px}#sample-select{width:100%}.player-controls{gap:8px}.map-heading{padding:12px}#frame-select{max-width:225px}}
+</style><link rel="stylesheet" href="../../../../../../../_lib/experiment_theme.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../../_lib/history_controls.js"></script></head><body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div><main>
+<header class="page-heading"><p class="eyebrow">GREEDY ATTRIBUTION / PILOT 3 / CHEFER MAPS</p><h1>같은 순간, attention rollout과 final C</h1><p>원래 attention 경로와 gradient로 가중한 LRP 경로를 비교합니다</p></header>
+<p class="notice" id="study-status">지도 완료 3/3 query · complete. 기존 극단3사례이며 아직 계산하지 않은 지도는 미측정으로 표시합니다.</p>
+<section class="panel"><div class="toolbar"><label>Query<select id="sample-select"><option value="qvhighlights-timelens_00229">qvhighlights-timelens_00229 · A blonde woman in beige suite and white blouse is talking in front of a camera</option><option value="activitynet-timelens_00812">activitynet-timelens_00812 · She shows off the contact in her eye</option><option value="charades-timelens_00810">charades-timelens_00810 · A person is standing and eating some food</option></select></label></div><h2 id="query-title" style="margin-top:18px"></h2><p id="target-description"></p><p id="sample-state" class="notice"></p>
+<div class="toolbar"><label><input type="checkbox" id="overlay-visible" checked> Heatmap 표시</label><label>투명도<input id="transparency" type="range" min="0" max="100" value="40"><output id="transparency-value">40%</output></label><span class="small">0%: Heatmap만 · 100%: 원영상만</span></div>
+<div class="comparison" id="comparison"><article class="map-card" id="attention-panel"><div class="map-heading"><h3>Attention rollout</h3><p>원래 attention A · residual + 행 정규화 · target gradient 없음</p></div><div class="video-stage"><video id="attention-video" class="map-video" controls muted playsinline preload="metadata" aria-label="Attention rollout 원영상"></video><canvas id="attention-map" class="map-overlay" aria-label="Attention rollout heatmap" hidden></canvas><div id="attention-empty" class="map-empty">지도 미측정</div></div><div class="map-meta"><div class="legend-gradient"></div><div class="legend-labels"><span>0 · 낮음</span><span id="attention-maximum">미측정</span></div><div>해당 지도 전체 frame의 고정 색 범위</div></div></article><article class="map-card" id="final-panel"><div class="map-heading"><h3>Final C</h3><p>Gradient × LRP relevance · residual 경로와 모든 decoder layer 합성</p></div><div class="video-stage"><video id="final-video" class="map-video" controls muted playsinline preload="metadata" aria-label="Final C 원영상"></video><canvas id="final-map" class="map-overlay" aria-label="Final C heatmap" hidden></canvas><div id="final-empty" class="map-empty">지도 미측정</div></div><div class="map-meta"><div class="legend-gradient"></div><div class="legend-labels"><span>0 · 낮음</span><span id="final-maximum">미측정</span></div><div>해당 지도 전체 frame의 고정 색 범위</div></div></article></div>
+<div class="player-controls"><button id="play-toggle" type="button">동기 재생</button><input id="time-seek" type="range" min="0" max="1" step="0.001" value="0" aria-label="두 영상 동기 탐색"><output id="time-readout"></output></div>
+<div class="toolbar" style="margin-top:14px"><button id="previous-frame" type="button" aria-label="이전 입력 frame">←</button><label>Input frame<select id="frame-select"></select></label><button id="next-frame" type="button" aria-label="다음 입력 frame">→</button></div>
+<p id="frame-summary"></p><div id="frame-timeline" class="frame-timeline" aria-label="입력 frame index와 실제 timestamp"></div>
+<p class="small" id="input-description"></p><p class="small">각 지도의 모든 frame에서 최대값을 고정합니다. 색상은 해당 지도 내부의 상대 크기이며 panel 사이 절댓값 비교가 아닙니다. 지도는 contextual visual token 위치이며 pixel별 causal effect나 확률이 아닙니다.</p>
+<details><summary>검증·원자료</summary><p class="source-links"><a id="raw-link" target="_blank" rel="noopener" hidden>Query 원자료 ↗</a><a id="maps-link" target="_blank" rel="noopener" hidden>지도 gzip JSON ↗</a></p><pre id="validation-data"></pre></details></section>
+<p class="small">Chefer et al. CVPR2021의 decoder 적용 분석 · <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Chefer_Transformer_Interpretability_Beyond_Attention_Visualization_CVPR_2021_paper.pdf" target="_blank" rel="noopener">논문 ↗</a> · <a href="https://github.com/hila-chefer/Transformer-Explainability/tree/c3e578f76b954e8528afeaaee26de3f07e3fe559" target="_blank" rel="noopener">공식 구현 ↗</a>. 수식·Qwen 이식 가정·정량 해석은 대표 viewer의 보고서 탭에서 확인합니다.</p>
+</main><script type="application/json" id="viewer-data">{"samples": [{"key": "qvhighlights-timelens_00229", "dataset": "qvhighlights-timelens", "query": "A blonde woman in beige suite and white blouse is talking in front of a camera", "duration": 150.0, "video": "../../../../../../artifacts/runs/uncertainty/token_analysis/full/9404/media/3cf41bc41e04d4e0e43f.mp4", "timestamps": [0.0, 0.5005, 1.001, 1.5015, 2.002, 2.5025, 3.003, 3.5035, 4.004, 4.5045, 5.005, 5.5055, 6.006, 6.5065, 7.007, 7.5075, 8.008, 8.5085, 9.009, 9.5095, 10.01, 10.5105, 11.011, 11.5115, 12.012, 12.5125, 13.013, 13.5135, 14.014, 14.5145, 15.015, 15.5155, 16.016, 16.5165, 16.983633333333334, 17.484133333333332, 17.984633333333335, 18.485133333333334, 18.985633333333332, 19.486133333333335, 19.986633333333334, 20.487133333333333, 20.987633333333335, 21.488133333333334, 21.988633333333333, 22.489133333333335, 22.989633333333334, 23.490133333333333, 23.990633333333335, 24.491133333333334, 24.991633333333333, 25.492133333333335, 25.992633333333334, 26.493133333333333, 26.99363333333333, 27.494133333333334, 27.994633333333333, 28.49513333333333, 28.995633333333334, 29.496133333333333, 29.99663333333333, 30.497133333333334, 30.997633333333333, 31.49813333333333, 31.998633333333334, 32.49913333333333, 32.999633333333335, 33.50013333333333, 34.00063333333333, 34.501133333333335, 35.00163333333333, 35.50213333333333, 36.002633333333335, 36.50313333333333, 37.00363333333333, 37.504133333333336, 38.00463333333333, 38.50513333333333, 39.005633333333336, 39.50613333333333, 40.00663333333333, 40.507133333333336, 41.00763333333333, 41.50813333333333, 42.008633333333336, 42.50913333333333, 43.00963333333333, 43.510133333333336, 44.01063333333333, 44.51113333333333, 45.011633333333336, 45.51213333333333, 46.01263333333333, 46.513133333333336, 47.01363333333333, 47.514133333333334, 48.014633333333336, 48.51513333333333, 49.015633333333334, 49.516133333333336, 50.01663333333333, 50.48376666666667, 50.98426666666667, 51.484766666666665, 51.98526666666667, 52.48576666666666, 52.986266666666666, 53.48676666666667, 53.98726666666666, 54.487766666666666, 54.98826666666667, 55.48876666666666, 55.989266666666666, 56.48976666666667, 56.99026666666666, 57.490766666666666, 57.99126666666667, 58.49176666666666, 58.992266666666666, 59.49276666666667, 59.99326666666666, 60.493766666666666, 60.99426666666667, 61.49476666666666, 61.995266666666666, 62.49576666666667, 62.99626666666666, 63.496766666666666, 63.99726666666667, 64.49776666666666, 64.99826666666667, 65.49876666666667, 65.99926666666667, 66.49976666666667, 67.00026666666666, 67.50076666666666, 68.00126666666667, 68.50176666666667, 69.00226666666667, 69.50276666666667, 70.00326666666666, 70.50376666666666, 71.00426666666667, 71.50476666666667, 72.00526666666667, 72.50576666666667, 73.00626666666666, 73.50676666666666, 74.00726666666667, 74.50776666666667, 75.00826666666667, 75.50876666666667, 76.00926666666666, 76.50976666666666, 77.01026666666667, 77.51076666666667, 78.01126666666667, 78.51176666666667, 79.01226666666666, 79.51276666666666, 80.01326666666667, 80.51376666666667, 81.01426666666667, 81.51476666666667, 82.01526666666666, 82.51576666666666, 83.01626666666667, 83.4834, 83.9839, 84.4844, 84.9849, 85.4854, 85.9859, 86.4864, 86.9869, 87.4874, 87.9879, 88.4884, 88.9889, 89.4894, 89.9899, 90.4904, 90.9909, 91.4914, 91.9919, 92.4924, 92.9929, 93.4934, 93.9939, 94.4944, 94.9949, 95.4954, 95.9959, 96.4964, 96.9969, 97.4974, 97.9979, 98.4984, 98.9989, 99.4994, 99.9999, 100.5004, 101.0009, 101.5014, 102.0019, 102.5024, 103.0029, 103.5034, 104.0039, 104.5044, 105.0049, 105.5054, 106.0059, 106.5064, 107.0069, 107.5074, 108.0079, 108.5084, 109.0089, 109.5094, 110.0099, 110.5104, 111.0109, 111.5114, 112.0119, 112.5124, 113.0129, 113.5134, 114.0139, 114.5144, 115.0149, 115.5154, 116.0159, 116.5164, 116.98353333333333, 117.48403333333333, 117.98453333333333, 118.48503333333333, 118.98553333333334, 119.48603333333334, 119.98653333333333, 120.48703333333333, 120.98753333333333, 121.48803333333333, 121.98853333333334, 122.48903333333334, 122.98953333333333, 123.49003333333333, 123.99053333333333, 124.49103333333333, 124.99153333333334, 125.49203333333334, 125.99253333333333, 126.49303333333333, 126.99353333333333, 127.49403333333333, 127.99453333333334, 128.49503333333334, 128.99553333333333, 129.49603333333334, 129.99653333333333, 130.49703333333332, 130.99753333333334, 131.49803333333332, 131.99853333333334, 132.49903333333333, 132.99953333333335, 133.50003333333333, 134.00053333333332, 134.50103333333334, 135.00153333333333, 135.50203333333334, 136.00253333333333, 136.50303333333332, 137.00353333333334, 137.50403333333333, 138.00453333333334, 138.50503333333333, 139.00553333333335, 139.50603333333333, 140.00653333333332, 140.50703333333334, 141.00753333333333, 141.50803333333334, 142.00853333333333, 142.50903333333332, 143.00953333333334, 143.51003333333333, 144.01053333333334, 144.51103333333333, 145.01153333333335, 145.51203333333333, 146.01253333333332, 146.51303333333334, 147.01353333333333, 147.51403333333334, 148.01453333333333, 148.51503333333332, 149.01553333333334, 149.51603333333333, 149.98316666666668, 149.98316666666668], "grid": [151, 14, 26], "input_hw": [224, 416], "target": {"step": 5, "token_id": 19, "text": "4", "objective": "logit"}, "greedy": {"ids": [785, 1538, 8573, 304, 220, 19, 20, 13, 15, 481, 220, 20, 20, 13, 15, 6486, 13, 151645], "span": [45.0, 55.0], "iou": 0.0}, "oracle": {"ids": [785, 1538, 8573, 304, 220, 20, 13, 15, 481, 220, 16, 15, 13, 15, 6486, 13, 151645], "span": [5.0, 10.0], "iou": 1.0, "index": 8, "chain": [{"parent": 1, "child": 8, "roles": ["start.seconds.10^1"], "raw_token_probability": 0.043614007414188825, "parent_overlaps_oracle": false, "child_overlaps_oracle": true, "parent_child_relation": "disjoint"}]}, "gt": [[5, 10]], "complete": true, "maps": "../../../../../../artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/maps/qvhighlights-timelens_00229.json.gz", "raw": "../../../../../../artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/queries/qvhighlights-timelens_00229.json", "validation": {"passed": true, "input_hashes_match": true, "source_checksums_match": true, "native_greedy_argmax_match": true, "source_top30_probability_max_error": 7.450580596923828e-09, "source_top30_probability_tolerance": 0.001, "gradient_native_logit_max_error": 0.0, "capture": {"fields": 474, "bytes": 70028562944, "gradient_segments": 216, "deepstack_layers": [0, 1, 2], "preserves_native_dtype": true, "checkpoint_recomputation_overwrites": false}, "reconstruction_relative_rms_tolerance": 0.03, "softmax_row_tolerance": 2e-06, "decoder_layers": 36, "full_causal_rows": true, "full_matrix_equivalent_target_row": true, "lrp_conservation_guaranteed": false, "gate_scope": "Source hashes and saved greedy/top30 parity; exact gradient-on/native logits; complete native captures; attention reconstruction RMS, causal zeros and softmax row sums; finite nonnegative maps and unit-mass normalized baseline. LRP conservation is diagnostic only."}, "cost": {"wall_seconds": 208.11126266792417}}, {"key": "activitynet-timelens_00812", "dataset": "activitynet-timelens", "query": "She shows off the contact in her eye", "duration": 79.6, "video": "../../../../../../artifacts/runs/uncertainty/token_analysis/full/9404/media/3d8c6f71a5a88b1bbd6d.mp4", "timestamps": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5, 11.0, 11.5, 12.0, 12.5, 13.0, 13.5, 14.0, 14.5, 15.0, 15.5, 16.0, 16.5, 17.0, 17.5, 18.0, 18.5, 19.0, 19.5, 20.0, 20.5, 21.0, 21.5, 22.0, 22.5, 23.0, 23.5, 24.0, 24.5, 25.0, 25.5, 26.0, 26.5, 27.0, 27.5, 28.0, 28.5, 29.0, 29.5, 30.0, 30.5, 31.0, 31.5, 32.0, 32.5, 33.0, 33.5, 34.0, 34.5, 35.0, 35.5, 36.0, 36.5, 37.0, 37.5, 38.0, 38.5, 39.0, 39.5, 40.0, 40.5, 41.0, 41.5, 42.0, 42.5, 43.0, 43.5, 44.0, 44.5, 45.0, 45.5, 46.0, 46.5, 47.0, 47.5, 48.0, 48.5, 49.0, 49.5, 50.0, 50.5, 51.0, 51.5, 52.0, 52.5, 53.0, 53.5, 54.0, 54.5, 55.0, 55.5, 56.0, 56.5, 57.0, 57.5, 58.0, 58.5, 59.0, 59.5, 60.0, 60.5, 61.0, 61.5, 62.0, 62.5, 63.0, 63.5, 64.0, 64.5, 65.0, 65.5, 66.0, 66.5, 67.0, 67.5, 68.0, 68.5, 69.0, 69.5, 70.0, 70.5, 71.0, 71.5, 72.0, 72.5, 73.0, 73.5, 74.0, 74.5, 75.0, 75.5, 76.0, 76.5, 77.0, 77.5, 78.0, 78.5, 79.0, 79.5], "grid": [80, 22, 18], "input_hw": [352, 288], "target": {"step": 5, "token_id": 16, "text": "1", "objective": "logit"}, "greedy": {"ids": [785, 1538, 8573, 304, 220, 16, 13, 15, 481, 220, 16, 15, 13, 15, 6486, 13, 151645], "span": [1.0, 10.0], "iou": 0.0}, "oracle": {"ids": [785, 1538, 8573, 304, 220, 22, 20, 13, 15, 481, 220, 22, 24, 13, 15, 6486, 13, 151645], "span": [75.0, 79.0], "iou": 1.0, "index": 2, "chain": [{"parent": 1, "child": 2, "roles": ["start.seconds.10^0"], "raw_token_probability": 0.2498806990233377, "parent_overlaps_oracle": false, "child_overlaps_oracle": true, "parent_child_relation": "disjoint"}]}, "gt": [[75, 79]], "complete": true, "maps": "../../../../../../artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/maps/activitynet-timelens_00812.json.gz", "raw": "../../../../../../artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/queries/activitynet-timelens_00812.json", "validation": {"passed": true, "input_hashes_match": true, "source_checksums_match": true, "native_greedy_argmax_match": true, "source_top30_probability_max_error": 1.4901161193847656e-08, "source_top30_probability_tolerance": 0.001, "gradient_native_logit_max_error": 0.0, "capture": {"fields": 474, "bytes": 40012375040, "gradient_segments": 216, "deepstack_layers": [0, 1, 2], "preserves_native_dtype": true, "checkpoint_recomputation_overwrites": false}, "reconstruction_relative_rms_tolerance": 0.03, "softmax_row_tolerance": 2e-06, "decoder_layers": 36, "full_causal_rows": true, "full_matrix_equivalent_target_row": true, "lrp_conservation_guaranteed": false, "gate_scope": "Source hashes and saved greedy/top30 parity; exact gradient-on/native logits; complete native captures; attention reconstruction RMS, causal zeros and softmax row sums; finite nonnegative maps and unit-mass normalized baseline. LRP conservation is diagnostic only."}, "cost": {"wall_seconds": 107.07450588047504}}, {"key": "charades-timelens_00810", "dataset": "charades-timelens", "query": "A person is standing and eating some food", "duration": 29.496133333333333, "video": "../../../../../../artifacts/runs/uncertainty/token_analysis/full/9404/media/be5634fe6219b7085111.mp4", "timestamps": [0.0, 0.46713333333333334, 1.001, 1.4681333333333333, 2.002, 2.469133333333333, 3.003, 3.4701333333333335, 4.004, 4.471133333333333, 5.005, 5.472133333333334, 6.006, 6.473133333333333, 7.007, 7.4741333333333335, 8.008, 8.475133333333334, 9.009, 9.476133333333333, 10.01, 10.477133333333333, 11.011, 11.478133333333334, 12.012, 12.479133333333333, 13.013, 13.480133333333333, 14.014, 14.481133333333334, 15.015, 15.482133333333334, 16.016, 16.483133333333335, 17.017, 17.484133333333332, 18.018, 18.485133333333334, 19.019, 19.486133333333335, 20.02, 20.487133333333333, 21.021, 21.488133333333334, 22.022, 22.489133333333335, 23.023, 23.490133333333333, 24.024, 24.491133333333334, 25.025, 25.492133333333335, 26.026, 26.493133333333333, 27.027, 27.494133333333334, 28.028, 28.49513333333333, 29.029, 29.029], "grid": [30, 26, 14], "input_hw": [416, 224], "target": {"step": 5, "token_id": 15, "text": "0", "objective": "logit"}, "greedy": {"ids": [785, 1538, 8573, 304, 220, 15, 13, 15, 481, 220, 21, 13, 15, 6486, 13, 151645], "span": [0.0, 6.0], "iou": 0.0}, "oracle": {"ids": [785, 1538, 8573, 304, 220, 17, 16, 13, 15, 481, 220, 17, 24, 13, 15, 6486, 13, 151645], "span": [21.0, 29.0], "iou": 1.0, "index": 4, "chain": [{"parent": 1, "child": 2, "roles": ["start.seconds.10^0"], "raw_token_probability": 0.32257871488683926, "parent_overlaps_oracle": false, "child_overlaps_oracle": true, "parent_child_relation": "disjoint"}, {"parent": 2, "child": 4, "roles": ["start.seconds.10^0"], "raw_token_probability": 0.26912273539276027, "parent_overlaps_oracle": true, "child_overlaps_oracle": true, "parent_child_relation": "overlapping"}]}, "gt": [[21, 29]], "complete": true, "maps": "../../../../../../artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/maps/charades-timelens_00810.json.gz", "raw": "../../../../../../artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/queries/charades-timelens_00810.json", "validation": {"passed": true, "input_hashes_match": true, "source_checksums_match": true, "native_greedy_argmax_match": true, "source_top30_probability_max_error": 3.725290298461914e-09, "source_top30_probability_tolerance": 0.001, "gradient_native_logit_max_error": 0.0, "capture": {"fields": 474, "bytes": 14043468800, "gradient_segments": 216, "deepstack_layers": [0, 1, 2], "preserves_native_dtype": true, "checkpoint_recomputation_overwrites": false}, "reconstruction_relative_rms_tolerance": 0.03, "softmax_row_tolerance": 2e-06, "decoder_layers": 36, "full_causal_rows": true, "full_matrix_equivalent_target_row": true, "lrp_conservation_guaranteed": false, "gate_scope": "Source hashes and saved greedy/top30 parity; exact gradient-on/native logits; complete native captures; attention reconstruction RMS, causal zeros and softmax row sums; finite nonnegative maps and unit-mass normalized baseline. LRP conservation is diagnostic only."}, "cost": {"wall_seconds": 30.71968187391758}}], "status": {"state": "complete", "stage": "complete", "completed": 3, "total": 3, "scope": "pilot", "eta_seconds": null, "eta_scope": "unknown while queued; excludes queue wait when measured", "resources": {"other_gpu_pids": [], "gpu_free_mib": 143156, "host_nonreclaimable_bytes": 10017210368, "host_headroom_gib": 150.67074584960938, "disk_free_gib": 34487.159271240234}, "idle_checks": 2, "timestamp": "2026-11-16T16:02:17.243373+09:00", "elapsed_seconds": 447.8854194022715, "percentage": 100.0, "sample_key": "qvhighlights-timelens_00229", "context_tokens": 15209, "layer": 0, "decoder_layers": 36}}</script><script>
+(() => {
+  const cfg = JSON.parse(document.getElementById('viewer-data').textContent);
+  const $ = id => document.getElementById(id);
+  const videos = [...document.querySelectorAll('.map-video')];
+  const names = ['attention', 'final'];
+  const cache = new Map();
+  let current = null, payload = null, generation = 0, manualFrame = null, manualTime = null;
+  let syncing = false, selectedFrame = -1, activeMaps = {}, maxima = {}, lastMapKey = '';
+  const finite = value => typeof value === 'number' && Number.isFinite(value);
+  const number = value => !finite(value) ? '—' : value !== 0 && Math.abs(value) < .0001 ? value.toExponential(3) : value.toPrecision(5);
+  const timestamps = () => current?.timestamps || [];
+  if (window.self !== window.top) document.body.classList.add('embedded');
+
+  function remember() {
+    if (!current) return;
+    const url = new URL(location.href);
+    url.hash = new URLSearchParams({sample: current.key, frame: String(Math.max(0, selectedFrame))});
+    history.replaceState(null, '', url);
+    window.dispatchEvent(new Event('rollout:context'));
+  }
+
+  async function loadMaps(url) {
+    if (!cache.has(url)) cache.set(url, (async () => {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`지도 HTTP ${response.status}`);
+      const bytes = new Uint8Array(await response.arrayBuffer());
+      if (bytes[0] === 31 && bytes[1] === 139) {
+        if (!window.DecompressionStream) throw new Error('이 브라우저는 gzip 지도 해제를 지원하지 않습니다.');
+        return JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+      }
+      return JSON.parse(new TextDecoder().decode(bytes));
+    })());
+    try { return await cache.get(url); } catch (error) { cache.delete(url); throw error; }
+  }
+
+  function maximum(map) {
+    let result = 0;
+    for (const frame of map || []) for (const row of frame || []) for (const value of row || []) if (finite(value)) result = Math.max(result, value);
+    return result;
+  }
+
+  function updateMaps() {
+    activeMaps = {attention: payload?.attention_rollout, final: payload?.final_c};
+    maxima = Object.fromEntries(names.map(name => [name, maximum(activeMaps[name])]));
+    lastMapKey = '';
+    paintFrame();
+    remember();
+  }
+
+  function nearestFrame(time) {
+    const points = timestamps();
+    let best = 0, distance = Infinity;
+    for (let index = 0; index < points.length; index++) {
+      const next = Math.abs(points[index] - time);
+      if (next < distance) { best = index; distance = next; }
+    }
+    return best;
+  }
+
+  function color(ratio) {
+    const palette = [[48,18,59],[50,80,180],[20,180,150],[200,230,40],[245,120,20],[130,0,20]];
+    const x = Math.max(0, Math.min(1, ratio)) * (palette.length - 1);
+    const index = Math.min(palette.length - 2, Math.floor(x)), fraction = x - index;
+    return palette[index].map((value, i) => Math.round(value + fraction * (palette[index + 1][i] - value)));
+  }
+
+  function alignOverlay(name) {
+    const video = $(`${name}-video`), stage = video.parentElement, canvas = $(`${name}-map`);
+    const width = video.videoWidth, height = video.videoHeight;
+    if (!width || !height || !stage.clientWidth || !stage.clientHeight) return;
+    const scale = Math.min(stage.clientWidth / width, stage.clientHeight / height);
+    Object.assign(canvas.style, {left: `${(stage.clientWidth-width*scale)/2}px`, top: `${(stage.clientHeight-height*scale)/2}px`, width: `${width*scale}px`, height: `${height*scale}px`});
+  }
+
+  function appearance() {
+    const transparency = Number($('transparency').value);
+    $('transparency-value').value = `${transparency}%`;
+    for (const name of names) {
+      const canvas = $(`${name}-map`);
+      canvas.style.opacity = String(1-transparency/100);
+      canvas.hidden = !$('overlay-visible').checked || !activeMaps[name];
+    }
+  }
+
+  function paintFrame() {
+    if (!current) return;
+    const time = videos[0].currentTime || 0;
+    const preserveManual = manualFrame !== null && videos[0].paused && Math.abs(time-manualTime) < .08;
+    const frame = preserveManual ? manualFrame : nearestFrame(time);
+    selectedFrame = frame;
+    const pair = Math.floor(frame/2), points = timestamps();
+    const mapKey = String(pair);
+    $('frame-select').value = String(frame);
+    $('time-readout').textContent = `${time.toFixed(3)} / ${Number(current.duration || videos[0].duration || 0).toFixed(3)} s`;
+    $('time-seek').value = String(time);
+    $('frame-summary').textContent = points.length ? `Input slot ${frame} · ${points[frame].toFixed(3)} s · 공동 visual pair ${pair}: ${points[pair*2]?.toFixed(3)} / ${points[Math.min(pair*2+1,points.length-1)]?.toFixed(3)} s${frame > 0 && points[frame] === points[frame-1] ? ' · 반복 입력 slot' : ''}` : '입력 frame timestamp 준비 중';
+    document.querySelectorAll('.frame-button').forEach(button => {
+      button.classList.toggle('selected', Number(button.dataset.frame) === frame);
+      button.classList.toggle('paired', Math.floor(Number(button.dataset.frame)/2) === pair);
+      button.setAttribute('aria-pressed', String(Number(button.dataset.frame) === frame));
+    });
+    if (mapKey !== lastMapKey) {
+      for (const name of names) {
+        const map = activeMaps[name], values = map?.[pair], canvas = $(`${name}-map`), empty = $(`${name}-empty`);
+        empty.hidden = !!values;
+        empty.textContent = payload ? '이 지도는 미측정' : current.complete ? '지도 불러오는 중' : cfg.status.state === 'failed' ? '실행 실패 · 지도 미측정' : cfg.status.state === 'queued' ? 'GPU 대기 · 지도 미측정' : '계산 대기/진행 · 지도 미측정';
+        if (!values?.length || !values[0]?.length) {
+          canvas.hidden = true;
+          $(`${name}-maximum`).textContent = '미측정';
+          continue;
+        }
+        canvas.width = values[0].length; canvas.height = values.length;
+        const context = canvas.getContext('2d');
+        const image = context.createImageData(canvas.width, canvas.height);
+        for (let row=0; row<canvas.height; row++) for (let col=0; col<canvas.width; col++) {
+          const value = values[row][col], rgb = color(maxima[name] > 0 ? value/maxima[name] : 0);
+          const offset = (row*canvas.width+col)*4;
+          image.data.set([...rgb, 255], offset);
+        }
+        context.putImageData(image,0,0);
+        canvas.dataset.pair = String(pair); canvas.dataset.maximum = String(maxima[name]);
+        $(`${name}-maximum`).textContent = `${number(maxima[name])}${maxima[name] === 0 ? ' · 전체 값0' : ''}`;
+        alignOverlay(name);
+      }
+      lastMapKey = mapKey;
+      appearance();
+    }
+  }
+
+  function seek(time, frame = null) {
+    videos.forEach(video => video.pause());
+    manualFrame = frame; manualTime = frame === null ? null : time;
+    syncing = true;
+    for (const video of videos) if (Number.isFinite(time) && Math.abs(video.currentTime-time) > .001) video.currentTime = time;
+    syncing = false;
+    paintFrame(); remember();
+  }
+
+  async function play() {
+    if (syncing) return;
+    manualFrame = null; manualTime = null; syncing = true;
+    const time = videos[0].currentTime;
+    for (const video of videos.slice(1)) if (Math.abs(video.currentTime-time) > .03) video.currentTime = time;
+    await Promise.allSettled(videos.map(video => video.play()));
+    syncing = false;
+    $('play-toggle').textContent = videos[0].paused ? '동기 재생' : '일시정지';
+  }
+
+  function pause() {
+    syncing = true; videos.forEach(video => video.pause()); syncing = false;
+    $('play-toggle').textContent = '동기 재생';
+    remember();
+  }
+
+  async function chooseSample(key, desiredFrame = 0) {
+    const token = ++generation;
+    pause(); current = cfg.samples.find(sample => sample.key === key) || cfg.samples[0];
+    if (!current) return;
+    payload = null; activeMaps = {}; maxima = {}; lastMapKey = ''; selectedFrame = -1;
+    $('comparison').dataset.sample=current.key;
+    $('comparison').dataset.ready=current.complete?'loading':'pending';
+    $('sample-select').value = current.key;
+    $('query-title').textContent = current.query;
+    const target = current.target;
+    $('target-description').textContent = `원래 greedy step ${target.step} · token ${JSON.stringify(target.text || '')} (ID ${target.token_id}) · objective: ${target.objective || 'logit'} · 두 화면은 동일 target`;
+    $('sample-state').textContent = current.complete ? '완료된 지도를 불러오는 중입니다.' : cfg.status.state === 'failed' ? '실행 실패 · 지도 미측정. 실패 원인은 현재 상태 원자료에 기록됩니다.' : cfg.status.state === 'queued' ? 'GPU 사용 가능 상태를 기다립니다. 원영상은 탐색할 수 있으며 지도는 아직 측정되지 않았습니다.' : '계산 대기 또는 진행 중인 사례입니다. 지도는 아직 측정되지 않았습니다.';
+    $('input-description').textContent = `모델 입력 ${current.input_hw?.join(' × ') || '미확인'} · visual token은 실제 입력 frame 두 장의 contextual representation · 가장 가까운 저장 timestamp, 보간 없음`;
+    $('time-seek').max = String(current.duration || timestamps().at(-1) || 1);
+    $('frame-select').replaceChildren(...timestamps().map((time,index) => {
+      const option = document.createElement('option'); option.value = String(index);
+      option.textContent = `Input ${index} · ${time.toFixed(3)} s${index>0 && time===timestamps()[index-1] ? ' · 반복 slot' : ''}`; return option;
+    }));
+    $('frame-timeline').replaceChildren(...timestamps().map((time,index) => {
+      const button = document.createElement('button'); button.type='button'; button.className='frame-button'; button.dataset.frame=String(index);
+      const label=document.createElement('b');label.textContent=String(index);
+      const seconds=document.createElement('small');seconds.textContent=`${time.toFixed(3)} s`;
+      button.append(label,seconds);button.onclick=()=>seek(time,index);return button;
+    }));
+    $('raw-link').hidden=!current.raw; if(current.raw)$('raw-link').href=current.raw;
+    $('maps-link').hidden=!current.maps; if(current.maps)$('maps-link').href=current.maps;
+    $('validation-data').textContent=JSON.stringify({validation:current.validation,cost:current.cost},null,2);
+    for (const video of videos) { if (video.getAttribute('src') !== current.video) { video.src=current.video; video.load(); } }
+    desiredFrame=Math.max(0,Math.min(timestamps().length-1,desiredFrame));
+    seek(timestamps()[desiredFrame] || 0, desiredFrame);
+    updateMaps();
+    if (current.complete && current.maps) {
+      try {
+        const loaded=await loadMaps(current.maps); if(token!==generation)return;
+        payload=loaded; $('sample-state').textContent=''; $('comparison').dataset.ready='true';
+        updateMaps();
+      } catch(error) { if(token===generation){$('sample-state').textContent=`지도 로딩 실패: ${error.message}`;$('comparison').dataset.ready='error';} }
+    } else $('comparison').dataset.ready='pending';
+    $('comparison').dataset.sample=current.key;
+  }
+
+  videos.forEach((video,index) => {
+    video.addEventListener('loadedmetadata',()=>{
+      alignOverlay(names[index]);
+      if(manualFrame!==null && finite(manualTime) && Math.abs(video.currentTime-manualTime)>.001)video.currentTime=manualTime;
+      paintFrame();
+    });
+    video.addEventListener('play',()=>{
+      if(syncing)return;
+      if(index!==0 && Math.abs(videos[0].currentTime-video.currentTime)>.03)videos[0].currentTime=video.currentTime;
+      play();
+    });
+    video.addEventListener('pause',()=>{if(!syncing && videos.some(other=>!other.paused))pause();});
+    video.addEventListener('seeking',()=>{
+      if(syncing)return;
+      const time=video.currentTime;
+      if(manualTime!==null && Math.abs(time-manualTime)>.08){manualFrame=null;manualTime=null;}
+      syncing=true;videos.forEach(other=>{if(other!==video && Math.abs(other.currentTime-time)>.03)other.currentTime=time;});syncing=false;
+      paintFrame();
+    });
+    video.addEventListener('timeupdate',()=>{
+      if(index!==0)return;
+      if(!video.paused){for(const other of videos.slice(1))if(Math.abs(other.currentTime-video.currentTime)>.12)other.currentTime=video.currentTime;}
+      paintFrame();
+    });
+  });
+  const observer=new ResizeObserver(()=>names.forEach(alignOverlay));
+  document.querySelectorAll('.video-stage').forEach(stage=>observer.observe(stage));
+  $('sample-select').onchange=()=>chooseSample($('sample-select').value);
+  $('transparency').oninput=appearance; $('overlay-visible').onchange=appearance;
+  $('frame-select').onchange=()=>{const index=Number($('frame-select').value);seek(timestamps()[index],index);};
+  $('time-seek').oninput=()=>seek(Number($('time-seek').value));
+  $('play-toggle').onclick=()=>videos[0].paused?play():pause();
+  $('previous-frame').onclick=()=>{const index=Math.max(0,selectedFrame-1);seek(timestamps()[index],index);};
+  $('next-frame').onclick=()=>{const index=Math.min(timestamps().length-1,selectedFrame+1);seek(timestamps()[index],index);};
+  function restore(){const params=new URLSearchParams(location.hash.slice(1));chooseSample(params.get('sample'),Number(params.get('frame')||0));}
+  window.addEventListener('hashchange',restore);
+  restore();
+})();
+</script></body></html>

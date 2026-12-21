@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "title": "Spatial–temporal allocation",
+  "project": "zero-shot",
+  "family": "sampling/spatial_allocation",
+  "default": "allocation_sweep/pilot/900/REPORT.md",
+  "entries": [
+    {
+      "id": "budget_comparison/pilot/300/APPENDIX.md",
+      "href": "budget_comparison/pilot/300/APPENDIX.md",
+      "title": "Appendix · 중첩 pilot 300개",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/300/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/300/REPORT.md",
+      "href": "budget_comparison/pilot/300/REPORT.md",
+      "title": "중첩 pilot 300개",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/300/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/600/APPENDIX.md",
+      "href": "budget_comparison/pilot/600/APPENDIX.md",
+      "title": "Appendix · 중첩 pilot 600개",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/600/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/600/REPORT.md",
+      "href": "budget_comparison/pilot/600/REPORT.md",
+      "title": "중첩 pilot 600개",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/600/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/APPENDIX.md",
+      "href": "allocation_sweep/pilot/900/APPENDIX.md",
+      "title": "Appendix · 두 공간 예산의 전체·경계 집중: pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/A_high.md",
+      "href": "allocation_sweep/pilot/900/A_high.md",
+      "title": "A / high: 상세 비교",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/A_low.md",
+      "href": "allocation_sweep/pilot/900/A_low.md",
+      "title": "A / low: 상세 비교",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/B_high.md",
+      "href": "allocation_sweep/pilot/900/B_high.md",
+      "title": "B / high: 상세 비교",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/B_low.md",
+      "href": "allocation_sweep/pilot/900/B_low.md",
+      "title": "B / low: 상세 비교",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/REPORT.md",
+      "href": "allocation_sweep/pilot/900/REPORT.md",
+      "title": "두 공간 예산의 전체·경계 집중: pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/900/SPEC.md",
+      "href": "allocation_sweep/pilot/900/SPEC.md",
+      "title": "공간 통제 전체 sweep — pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/900/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/900/APPENDIX.md",
+      "href": "budget_comparison/pilot/900/APPENDIX.md",
+      "title": "Appendix · spatial resolution를 맞췄을 때 사건 전체 집중의 효과",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/900/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/900/REPORT.md",
+      "href": "budget_comparison/pilot/900/REPORT.md",
+      "title": "spatial resolution를 맞췄을 때 사건 전체 집중의 효과",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/900/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/900/SPEC.md",
+      "href": "budget_comparison/pilot/900/SPEC.md",
+      "title": "공간 예산 통제 실험",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/900/REPORT.md"
+    },
+    {
+      "id": "allocation_sweep/pilot/overview/REPORT.md",
+      "href": "allocation_sweep/pilot/overview/REPORT.md",
+      "title": "Pilot overview · sampling/spatial_allocation/allocation_sweep/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "report": "allocation_sweep/pilot/overview/REPORT.md"
+    },
+    {
+      "id": "budget_comparison/pilot/overview/REPORT.md",
+      "href": "budget_comparison/pilot/overview/REPORT.md",
+      "title": "Pilot overview · sampling/spatial_allocation/budget_comparison/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "report": "budget_comparison/pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Spatial–temporal allocation",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "Spatial–temporal allocation",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::budget_comparison",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "label": "공간 예산 비교",
+                    "entries": [
+                      "budget_comparison/pilot/300/APPENDIX.md",
+                      "budget_comparison/pilot/300/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "budget_comparison/pilot/300/REPORT.md",
+                    "documents": [
+                      "budget_comparison/pilot/300/APPENDIX.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/600",
+            "label": "pilot · 600 queries",
+            "queries": 600,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/600::",
+                "path": [],
+                "label": "Spatial–temporal allocation",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/600::budget_comparison",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "label": "공간 예산 비교",
+                    "entries": [
+                      "budget_comparison/pilot/600/APPENDIX.md",
+                      "budget_comparison/pilot/600/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "budget_comparison/pilot/600/REPORT.md",
+                    "documents": [
+                      "budget_comparison/pilot/600/APPENDIX.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "Spatial–temporal allocation",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/900::allocation_sweep",
+                    "path": [
+                      "allocation_sweep"
+                    ],
+                    "label": "공간·시간 배정",
+                    "entries": [
+                      "allocation_sweep/pilot/900/APPENDIX.md",
+                      "allocation_sweep/pilot/900/A_high.md",
+                      "allocation_sweep/pilot/900/A_low.md",
+                      "allocation_sweep/pilot/900/B_high.md",
+                      "allocation_sweep/pilot/900/B_low.md",
+                      "allocation_sweep/pilot/900/REPORT.md",
+                      "allocation_sweep/pilot/900/SPEC.md"
+                    ],
+                    "result": null,
+                    "report": "allocation_sweep/pilot/900/REPORT.md",
+                    "documents": [
+                      "allocation_sweep/pilot/900/APPENDIX.md",
+                      "allocation_sweep/pilot/900/A_high.md",
+                      "allocation_sweep/pilot/900/A_low.md",
+                      "allocation_sweep/pilot/900/B_high.md",
+                      "allocation_sweep/pilot/900/B_low.md",
+                      "allocation_sweep/pilot/900/SPEC.md"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/900::budget_comparison",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "label": "공간 예산 비교",
+                    "entries": [
+                      "budget_comparison/pilot/900/APPENDIX.md",
+                      "budget_comparison/pilot/900/REPORT.md",
+                      "budget_comparison/pilot/900/SPEC.md"
+                    ],
+                    "result": null,
+                    "report": "budget_comparison/pilot/900/REPORT.md",
+                    "documents": [
+                      "budget_comparison/pilot/900/APPENDIX.md",
+                      "budget_comparison/pilot/900/SPEC.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Spatial–temporal allocation",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/overview::allocation_sweep",
+                    "path": [
+                      "allocation_sweep"
+                    ],
+                    "label": "공간·시간 배정",
+                    "entries": [
+                      "allocation_sweep/pilot/overview/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "allocation_sweep/pilot/overview/REPORT.md",
+                    "documents": [],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/overview::budget_comparison",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "label": "공간 예산 비교",
+                    "entries": [
+                      "budget_comparison/pilot/overview/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "budget_comparison/pilot/overview/REPORT.md",
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

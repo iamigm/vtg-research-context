@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "paired_samples": 9404,
+  "source_records": 18808,
+  "same_sample_identity": true,
+  "original_parser_rounding_verified": true,
+  "gt_iou_recomputed": true,
+  "published_metrics_reproduced": true,
+  "success_tables_sum_verified": true
+}

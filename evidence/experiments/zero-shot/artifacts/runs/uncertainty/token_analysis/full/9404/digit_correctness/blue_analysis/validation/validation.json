@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "blue_steps": 42033,
+  "candidate_selected_safe": true,
+  "top30_entropy_recomputed": true,
+  "probability_bounds_checked": true,
+  "three_axes": [
+    "candidate_axis",
+    "future_axis",
+    "position_axis",
+    "three_axis_cross",
+    "candidate_future",
+    "length_control"
+  ],
+  "fixtures": 10
+}

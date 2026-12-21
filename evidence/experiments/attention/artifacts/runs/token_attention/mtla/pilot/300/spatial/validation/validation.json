@@ -1,0 +1,21 @@
+{
+  "arrays": {
+    "merged_patch_coordinates": true,
+    "spatial_temporal_sums": true,
+    "selected_videos": 25,
+    "all_sampled_frames": 2668,
+    "control_forwards": 50,
+    "original_reproduction_forwards": 25,
+    "all_original_attention_bit_identical": true,
+    "gt_selection": true
+  },
+  "browser": {
+    "local_file_mode": true,
+    "sample_selection": true,
+    "gt_jump": true,
+    "last_frame": true,
+    "map_changes": true,
+    "autoplay": true,
+    "page_errors": []
+  }
+}

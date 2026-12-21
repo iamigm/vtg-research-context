@@ -1,0 +1,205 @@
+{
+  "completed": 600,
+  "samples": 300,
+  "groups": {
+    "charades-timelens/video_query": {
+      "n": 100,
+      "miou": 0.42357456665701493,
+      "r05": 0.47,
+      "r07": 0.24,
+      "reasoning_mean": 379.94,
+      "reasoning_median": 133.5,
+      "reasoning_p95": 1625.799999999999,
+      "reasoning_max": 4629,
+      "answer_mean": 18.57,
+      "truncated": 0,
+      "unclosed_thinking": 0,
+      "parse_failures": 1,
+      "attention_gib": 10.535153428092599
+    },
+    "charades-timelens/query_video": {
+      "n": 100,
+      "miou": 0.4403661488746185,
+      "r05": 0.5,
+      "r07": 0.23,
+      "reasoning_mean": 1374.33,
+      "reasoning_median": 952.0,
+      "reasoning_p95": 3718.6999999999994,
+      "reasoning_max": 6171,
+      "answer_mean": 17.37,
+      "truncated": 0,
+      "unclosed_thinking": 0,
+      "parse_failures": 0,
+      "attention_gib": 41.08160564862192
+    },
+    "activitynet-timelens/video_query": {
+      "n": 100,
+      "miou": 0.4215369471061232,
+      "r05": 0.44,
+      "r07": 0.29,
+      "reasoning_mean": 394.81,
+      "reasoning_median": 170.5,
+      "reasoning_p95": 1544.2999999999997,
+      "reasoning_max": 2496,
+      "answer_mean": 14.88,
+      "truncated": 0,
+      "unclosed_thinking": 0,
+      "parse_failures": 0,
+      "attention_gib": 14.276827175170183
+    },
+    "activitynet-timelens/query_video": {
+      "n": 100,
+      "miou": 0.38981403747893106,
+      "r05": 0.42,
+      "r07": 0.25,
+      "reasoning_mean": 1910.72,
+      "reasoning_median": 1440.0,
+      "reasoning_p95": 5109.4,
+      "reasoning_max": 15787,
+      "answer_mean": 17.29,
+      "truncated": 0,
+      "unclosed_thinking": 0,
+      "parse_failures": 0,
+      "attention_gib": 74.54664898104966
+    },
+    "qvhighlights-timelens/video_query": {
+      "n": 100,
+      "miou": 0.613505004956036,
+      "r05": 0.63,
+      "r07": 0.55,
+      "reasoning_mean": 400.85,
+      "reasoning_median": 114.5,
+      "reasoning_p95": 709.1499999999993,
+      "reasoning_max": 16384,
+      "answer_mean": 14.91,
+      "truncated": 1,
+      "unclosed_thinking": 1,
+      "parse_failures": 1,
+      "attention_gib": 18.59458272624761
+    },
+    "qvhighlights-timelens/query_video": {
+      "n": 100,
+      "miou": 0.6071853380125919,
+      "r05": 0.65,
+      "r07": 0.5,
+      "reasoning_mean": 1010.65,
+      "reasoning_median": 646.0,
+      "reasoning_p95": 3200.999999999999,
+      "reasoning_max": 6558,
+      "answer_mean": 19.19,
+      "truncated": 0,
+      "unclosed_thinking": 0,
+      "parse_failures": 0,
+      "attention_gib": 40.0226495238021
+    },
+    "all/video_query": {
+      "n": 300,
+      "miou": 0.48620550623972475,
+      "r05": 0.5133333333333333,
+      "r07": 0.36,
+      "reasoning_mean": 391.8666666666667,
+      "reasoning_median": 138.0,
+      "reasoning_p95": 1542.3000000000002,
+      "reasoning_max": 16384,
+      "answer_mean": 16.12,
+      "truncated": 1,
+      "unclosed_thinking": 1,
+      "parse_failures": 2,
+      "attention_gib": 43.40656332951039
+    },
+    "all/query_video": {
+      "n": 300,
+      "miou": 0.4791218414553805,
+      "r05": 0.5233333333333333,
+      "r07": 0.32666666666666666,
+      "reasoning_mean": 1431.9,
+      "reasoning_median": 967.5,
+      "reasoning_p95": 3870.700000000001,
+      "reasoning_max": 15787,
+      "answer_mean": 17.95,
+      "truncated": 0,
+      "unclosed_thinking": 0,
+      "parse_failures": 0,
+      "attention_gib": 155.65090415347368
+    }
+  },
+  "paired_comparisons": {
+    "charades-timelens": {
+      "delta_miou": 0.01679158221760354,
+      "paired_bootstrap_95ci": [
+        -0.02928141371802988,
+        0.06277516647727346
+      ],
+      "improved": 51,
+      "worse": 32,
+      "tied": 17
+    },
+    "activitynet-timelens": {
+      "delta_miou": -0.03172290962719208,
+      "paired_bootstrap_95ci": [
+        -0.08074266603673637,
+        0.01569017781563551
+      ],
+      "improved": 33,
+      "worse": 36,
+      "tied": 31
+    },
+    "qvhighlights-timelens": {
+      "delta_miou": -0.006319666943444182,
+      "paired_bootstrap_95ci": [
+        -0.04918451533275454,
+        0.03692279823774262
+      ],
+      "improved": 41,
+      "worse": 41,
+      "tied": 18
+    },
+    "all": {
+      "delta_miou": -0.007083664784344245,
+      "paired_bootstrap_95ci": [
+        -0.03391527340508864,
+        0.019113524043788944
+      ],
+      "improved": 125,
+      "worse": 109,
+      "tied": 66
+    }
+  },
+  "method_counts": {
+    "live": 415,
+    "replay": 184,
+    "replay_saved_generation": 1
+  },
+  "completion_timestamp": "2026-10-25T19:54:21+0900",
+  "wall_elapsed_seconds": 20028.43703532219,
+  "validation": {
+    "all_records_passed": true,
+    "unique_complete_manifest_pairs": true,
+    "file_sizes_match": true,
+    "full_attention_checksums_recomputed_in_this_summary": false,
+    "max_category_sum_error": 3.039836883544922e-06
+  },
+  "truncated_cases": [
+    {
+      "sample_key": "qvhighlights-timelens_00147",
+      "order": "video_query",
+      "tokens": 16384
+    }
+  ],
+  "parse_failure_cases": [
+    {
+      "sample_key": "charades-timelens_01482",
+      "order": "video_query"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00147",
+      "order": "video_query"
+    }
+  ],
+  "limitations": [
+    "Single seed=42 and one rollout per order; no repeated-seed uncertainty.",
+    "Scores reuse the current parser and first predicted span versus single GT; not an official leaderboard evaluation.",
+    "Paired bootstrap is over the fixed pilot pairs; it does not account for sampling-seed variability.",
+    "Attention patterns have been captured and validated, but this summary does not infer visual grounding or causal reliance from them."
+  ]
+}

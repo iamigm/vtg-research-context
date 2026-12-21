@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "title": "temporal mode search",
+  "project": "zero-shot",
+  "family": "rollout/temporal_mode_search",
+  "default": "pilot/900/capped_rollouts/detail.html",
+  "entries": [
+    {
+      "id": "pilot/300/capped_rollouts/detail.html",
+      "href": "pilot/300/capped_rollouts/detail.html",
+      "title": "Temporal mode search · capped rollouts · pilot300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/300/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/300/capped_rollouts/APPENDIX.md",
+      "href": "pilot/300/capped_rollouts/APPENDIX.md",
+      "title": "Appendix · Temporal mode search · capped rollouts · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/300/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/300/capped_rollouts/REPORT.md",
+      "href": "pilot/300/capped_rollouts/REPORT.md",
+      "title": "Temporal mode search · capped rollouts · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/300/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/300/capped_rollouts/SPEC.md",
+      "href": "pilot/300/capped_rollouts/SPEC.md",
+      "title": "Temporal mode search · capped rollouts · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/300/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/600/detail.html",
+      "href": "pilot/600/detail.html",
+      "title": "Temporal mode search · pilot600",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/APPENDIX.md",
+      "href": "pilot/600/APPENDIX.md",
+      "title": "Appendix · Temporal mode search · pilot600 · 결과 보고서",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/REPORT.md",
+      "href": "pilot/600/REPORT.md",
+      "title": "Temporal mode search · pilot600 · 결과 보고서",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/SPEC.md",
+      "href": "pilot/600/SPEC.md",
+      "title": "Temporal mode search · pilot600 · 실행 명세",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/capped_rollouts/detail.html",
+      "href": "pilot/600/capped_rollouts/detail.html",
+      "title": "Temporal mode search · capped rollouts · pilot600",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/600/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/600/capped_rollouts/APPENDIX.md",
+      "href": "pilot/600/capped_rollouts/APPENDIX.md",
+      "title": "Appendix · Temporal mode search · capped rollouts · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/600/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/600/capped_rollouts/REPORT.md",
+      "href": "pilot/600/capped_rollouts/REPORT.md",
+      "title": "Temporal mode search · capped rollouts · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/600/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/600/capped_rollouts/SPEC.md",
+      "href": "pilot/600/capped_rollouts/SPEC.md",
+      "title": "Temporal mode search · capped rollouts · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/600/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/900/capped_rollouts/detail.html",
+      "href": "pilot/900/capped_rollouts/detail.html",
+      "title": "Temporal mode search · capped rollouts · pilot900",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/900/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/900/capped_rollouts/APPENDIX.md",
+      "href": "pilot/900/capped_rollouts/APPENDIX.md",
+      "title": "Appendix · Temporal mode search · capped rollouts · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/900/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/900/capped_rollouts/REPORT.md",
+      "href": "pilot/900/capped_rollouts/REPORT.md",
+      "title": "Temporal mode search · capped rollouts · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/900/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/900/capped_rollouts/SPEC.md",
+      "href": "pilot/900/capped_rollouts/SPEC.md",
+      "title": "Temporal mode search · capped rollouts · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/900/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · rollout/temporal_mode_search/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/capped_rollouts/REPORT.md",
+      "href": "pilot/overview/capped_rollouts/REPORT.md",
+      "title": "Temporal mode search · 누적 pilot300·600·900",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "capped_rollouts",
+      "analysis_path": [
+        "capped_rollouts"
+      ],
+      "report": "pilot/overview/capped_rollouts/REPORT.md"
+    },
+    {
+      "id": "shared/design_principles/APPENDIX.md",
+      "href": "shared/design_principles/APPENDIX.md",
+      "title": "Appendix · Temporal mode search: 설계 원리와 기대 효과",
+      "kind": "md",
+      "scope_key": "shared",
+      "scope": "shared resources",
+      "queries": 0,
+      "analysis": "design_principles",
+      "analysis_path": [
+        "design_principles"
+      ],
+      "report": "shared/design_principles/REPORT.md"
+    },
+    {
+      "id": "shared/design_principles/REPORT.md",
+      "href": "shared/design_principles/REPORT.md",
+      "title": "Temporal mode search: 설계 원리와 기대 효과",
+      "kind": "md",
+      "scope_key": "shared",
+      "scope": "shared resources",
+      "queries": 0,
+      "analysis": "design_principles",
+      "analysis_path": [
+        "design_principles"
+      ],
+      "report": "shared/design_principles/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "temporal mode search",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "temporal mode search",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::capped_rollouts",
+                    "path": [
+                      "capped_rollouts"
+                    ],
+                    "label": "Capped rollouts",
+                    "entries": [
+                      "pilot/300/capped_rollouts/detail.html",
+                      "pilot/300/capped_rollouts/APPENDIX.md",
+                      "pilot/300/capped_rollouts/REPORT.md",
+                      "pilot/300/capped_rollouts/SPEC.md"
+                    ],
+                    "result": "pilot/300/capped_rollouts/detail.html",
+                    "report": "pilot/300/capped_rollouts/REPORT.md",
+                    "documents": [
+                      "pilot/300/capped_rollouts/APPENDIX.md",
+                      "pilot/300/capped_rollouts/SPEC.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/600",
+            "label": "pilot · 600 queries",
+            "queries": 600,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/600::",
+                "path": [],
+                "label": "temporal mode search",
+                "entries": [
+                  "pilot/600/detail.html",
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/REPORT.md",
+                  "pilot/600/SPEC.md"
+                ],
+                "result": "pilot/600/detail.html",
+                "report": "pilot/600/REPORT.md",
+                "documents": [
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/SPEC.md"
+                ],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/600::capped_rollouts",
+                    "path": [
+                      "capped_rollouts"
+                    ],
+                    "label": "Capped rollouts",
+                    "entries": [
+                      "pilot/600/capped_rollouts/detail.html",
+                      "pilot/600/capped_rollouts/APPENDIX.md",
+                      "pilot/600/capped_rollouts/REPORT.md",
+                      "pilot/600/capped_rollouts/SPEC.md"
+                    ],
+                    "result": "pilot/600/capped_rollouts/detail.html",
+                    "report": "pilot/600/capped_rollouts/REPORT.md",
+                    "documents": [
+                      "pilot/600/capped_rollouts/APPENDIX.md",
+                      "pilot/600/capped_rollouts/SPEC.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "temporal mode search",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/900::capped_rollouts",
+                    "path": [
+                      "capped_rollouts"
+                    ],
+                    "label": "Capped rollouts",
+                    "entries": [
+                      "pilot/900/capped_rollouts/detail.html",
+                      "pilot/900/capped_rollouts/APPENDIX.md",
+                      "pilot/900/capped_rollouts/REPORT.md",
+                      "pilot/900/capped_rollouts/SPEC.md"
+                    ],
+                    "result": "pilot/900/capped_rollouts/detail.html",
+                    "report": "pilot/900/capped_rollouts/REPORT.md",
+                    "documents": [
+                      "pilot/900/capped_rollouts/APPENDIX.md",
+                      "pilot/900/capped_rollouts/SPEC.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "temporal mode search",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/overview::capped_rollouts",
+                    "path": [
+                      "capped_rollouts"
+                    ],
+                    "label": "Capped rollouts",
+                    "entries": [
+                      "pilot/overview/capped_rollouts/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "pilot/overview/capped_rollouts/REPORT.md",
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "mode",
+        "id": "shared",
+        "label": "shared",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "shared",
+            "label": "shared resources",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "shared::",
+                "path": [],
+                "label": "temporal mode search",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "shared::design_principles",
+                    "path": [
+                      "design_principles"
+                    ],
+                    "label": "Design principles",
+                    "entries": [
+                      "shared/design_principles/APPENDIX.md",
+                      "shared/design_principles/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "shared/design_principles/REPORT.md",
+                    "documents": [
+                      "shared/design_principles/APPENDIX.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

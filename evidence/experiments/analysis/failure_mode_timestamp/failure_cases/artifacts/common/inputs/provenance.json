@@ -1,0 +1,30 @@
+{
+  "seed": 20261007,
+  "sampling": "uniform random queries independently per dataset, 100 each; common samples across models; no replacement",
+  "counts": {
+    "charades-timelens": {
+      "queries": 3363,
+      "videos": 1313,
+      "missing_videos": 0,
+      "gt_beyond_duration": 12
+    },
+    "qvhighlights-timelens": {
+      "queries": 1541,
+      "videos": 1511,
+      "missing_videos": 0,
+      "gt_beyond_duration": 0
+    }
+  },
+  "annotations": {
+    "charades-timelens": {
+      "path": "/data/video/MR/TimeLens/TimeLens-Bench/charades-timelens.json",
+      "sha256": "03fce0f6ae7471d7bbaa0e9b86aaee3688d54884aac81a959fd37c4fc7d1cefd"
+    },
+    "qvhighlights-timelens": {
+      "path": "/data/video/MR/TimeLens/TimeLens-Bench/qvhighlights-timelens.json",
+      "sha256": "a7f70291a531eaee6efde598c0a1674f0fef05c0a57a01aa3a1f5fb30390189d"
+    }
+  },
+  "official_repository": "https://github.com/TencentARC/TimeLens",
+  "official_commit": "5d2110fb3faf74f4b0fc5957cd7ab73bea4763dc"
+}

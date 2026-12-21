@@ -1,0 +1,3608 @@
+{
+  "manifest": "artifacts/common/predictions/legacy/cohorts/pilot_300/samples.json",
+  "manifest_sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf",
+  "records": [
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00027",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00027.json",
+      "sha256": "39942be4d0ae8b5bfa30a25070acd619e66f30dd77c77f04a5be86feea9763a7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00103",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00103.json",
+      "sha256": "a6c798284d8931740f6541055181bbddd0b97b694459ea20380918f7c0d54d1d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00109",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00109.json",
+      "sha256": "727cc26bae445f3a816a6bbcc5f4968abb41ca34578b408f08e900f14452cf76"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00123",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00123.json",
+      "sha256": "62cd96c72eb19b4d67a431b5990ce173c8381b9dc069c0774f91eb708e80d3fc"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00131",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00131.json",
+      "sha256": "027c853b7a2bb6c305e969baa7e2caef2cfc2472e7f6fe4c2969d4809f9a3e3e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00178",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00178.json",
+      "sha256": "878abb98d6b0bebaaede2de48d7cd2573587aaccae5b6faa4f96fc79ed450a9b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00188",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00188.json",
+      "sha256": "e54cbe0a1bc7a6c77bf43661c8102d72e28887ec788765e87c6c31a491aa1b66"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00285",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00285.json",
+      "sha256": "b0715ed7c5f14b6e7347c8c6ca9d1120f04b5a237675d5252b0823c76db0de2e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00293",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00293.json",
+      "sha256": "e5b65e1319ed2951bf7181452f6a9300dd98d5792158af1bdcbd0ae4eb8f9807"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00323",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00323.json",
+      "sha256": "ff608e91ee7de3a172ee2aa01d5c69857320ef6bc4a18db7f42d41ae3dd57d06"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00327",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00327.json",
+      "sha256": "37dfa4b9153e98110c94c0391dc00b72fa35bd07230fd7744f4fc8dc61ccb90c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00357",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00357.json",
+      "sha256": "be23d169041fe82c29de23e43557e35fc124ffffdc5bed604473f89fc56ec31b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00380",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00380.json",
+      "sha256": "aacc3d6c8430f6a90719028ff5e0d15f1ea98672d60c9d439c1c6e023f65717d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00384",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00384.json",
+      "sha256": "4ebd8aaba0e30b64347ef283702315f0b155d9d029095812764df3c47681314a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00397",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00397.json",
+      "sha256": "4a5143a24e9a4405775fd1346181c49c85f810eee6bec40a272dd369acfde989"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00414",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00414.json",
+      "sha256": "ab06703a82d8ec0a811a032ffbce9f14b71846a39b4775b279d47962083f6664"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00419",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00419.json",
+      "sha256": "f84e8f1ffec6e4df858e3793b5ab8c7b2258daeec11628b34ca6821b4be59c6c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00420",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00420.json",
+      "sha256": "c4740a8ac562c68422d37349cf1e9ade59c242219c2c52cca87e4a0dea20f51c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00457",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00457.json",
+      "sha256": "90fdc7c0149cda44269e88a07848f7d7d1053ce3e176c84331b71282c52775c9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00512",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00512.json",
+      "sha256": "e4c89f71655c1edbca566405d12d18eed1a35ddaf3920efa78db91ed9e4cf39f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00572",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00572.json",
+      "sha256": "bdeb60536815d5959ea24c61db3ba0256f03f57b47b528369a2bbc63dfdf0fb2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00637",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00637.json",
+      "sha256": "078d507fb86cd1353849d78b99a42250466ce75eb00e86c6541600789c290b72"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00654",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00654.json",
+      "sha256": "639d4c7236893013400146c39cbf3be40284f0fc5ee1234afd62d1f28f696a59"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00667",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00667.json",
+      "sha256": "e198170072362fa16eb4345a1363dfdc238c6f660e562742a84ba1fadfb0f536"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00701",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00701.json",
+      "sha256": "4db8988dd138e835119235f281865a96668e30e6ee595e0201dcc88a60161fa8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00788",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00788.json",
+      "sha256": "09f8af164216b015865a0e68eb27832f2156fd7596bbba578f3ff5a59a04ac01"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00815",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00815.json",
+      "sha256": "806ca64b4038e9921af0d55b7f2613bc82f2860d22e819e247b64b3131ebd05a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00859",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00859.json",
+      "sha256": "0a5150e1b639f093d4d4644380b9d6f73d73d58d8d3488e42fca3bc2d6eea088"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00882",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00882.json",
+      "sha256": "8670fffde0e719fa87c14d7486afb2e9c42d6cfdbf2ce3f71c44ed2ba23499bb"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00896",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00896.json",
+      "sha256": "836547f525d4153841d6dd2a04edf1f52768a8694b08a1d61b339524cb915af8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00903",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00903.json",
+      "sha256": "91b1a717487a3849aec572fc05c934b7179340a47e4bda5ac9dabfd4f5faed8f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00915",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00915.json",
+      "sha256": "7d2b5b5a9617d7b1cc73461f4e07e63097efa19e400458e499fada81b651c364"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00934",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00934.json",
+      "sha256": "a0d1091e6608a5cf9636ed53df97c5e8715f4ee48f01737efcd4986984e90323"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00953",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00953.json",
+      "sha256": "4331f096c7a8214da36804c729021b9c4db8ae8745929ccf5d6ace082d5e294d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_00954",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_00954.json",
+      "sha256": "076be39b34dacc67353c6f15512e9d69727c44b18c4968a3672b62815531f110"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01003",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01003.json",
+      "sha256": "4446e6a4d461119995f0971a408c986062fae38d0b460bd85ccf42f680d56365"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01004",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01004.json",
+      "sha256": "62d58df89773a3c8ce22bfeac48f7addd3ae2a3fba1ee4d42d356bcdf3430519"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01084",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01084.json",
+      "sha256": "b78cdf08a9423f2eb393be8afac9e5ea337d0fde781821f84626be90ac36b08c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01094",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01094.json",
+      "sha256": "3890ec9cea58e1469e52f69a73759a29b8d3c91d59be4c9c473deabd74bcd42a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01127",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01127.json",
+      "sha256": "f963d7497966ef7d243011f7397839ccfea19dc1853783ad0b6fb8b48f819b52"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01139",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01139.json",
+      "sha256": "0f84708d333d6a7a87abf24dc5d3bc04b30fd2f403a9d5904a704edb294d2cb0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01140",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01140.json",
+      "sha256": "c71583d8adc0f65bb459458f9afbd55553bc98042d319d413c294762e73bffcb"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01186",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01186.json",
+      "sha256": "846010a85b737a7147672f2389dd3dee857be0d360ac0ba1480b3a3954ed7696"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01201",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01201.json",
+      "sha256": "8cd501339ff0a26fdbfc187d59231b8d08ba3adec308ce2a1be7c0aa42653b9c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01379",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01379.json",
+      "sha256": "ab6280839f32eb533d00b9890cdb479e87201826888c8b9c926d294c95fa4c55"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01394",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01394.json",
+      "sha256": "8b7c51242ac2b89eeefb5a1bb36ee8d2e02b920bd1137d79702edb1cc3ccb853"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01409",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01409.json",
+      "sha256": "92fa136bd3165f5be3c0a324fbaf9e4bdae9d3369df81aea2356a1dbb0c13858"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01456",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01456.json",
+      "sha256": "7a0d56a6ebc847a42b616049f84799caebd976ffb8c69f4fd10a65c69c8d29f7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01471",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01471.json",
+      "sha256": "690b5d4f1e344ebb18b5399d0a68172854af87d6f896b3fbd7eaece9e84cd709"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01482",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01482.json",
+      "sha256": "ff6e78a38123a53a73cc78cafd6cf4fc91712261eeb7ef6406e9769997438961"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01495",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01495.json",
+      "sha256": "d39c7b80bde36fcf6002cd73027b2312eb53a098f9aa5e1ea6dd8d904abab35f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01517",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01517.json",
+      "sha256": "8a90e57bcc9c72d05516b128ff5b6b741132b58ce379b0c1abd550c8e522ca60"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01551",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01551.json",
+      "sha256": "c786b4650f3a954e8d950f0c3aa3319bc5a671b76b21acef659f20d0d00683d6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01557",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01557.json",
+      "sha256": "31c6585ca8e620dc9a73ebcf28c18c83b4369c5ae39804a78ff586c9bc3351b3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01719",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01719.json",
+      "sha256": "105fb81e5b21a33e1711cb78239ef2a3117a24087d36f76c0a72cb4f4f7c5c8d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01729",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01729.json",
+      "sha256": "846a45c46fa94c00bca2c65f37836eecbebf1fa7a54bd3010b1c9edc9803912f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01732",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01732.json",
+      "sha256": "fd9e06c2d55474bb95054c876542e908a9503efbeb8e40f8d2065a1b700a756a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01840",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01840.json",
+      "sha256": "b55912ba4378bd71d0244534a997af5c6cb7bdbd9c1d8f2ce42e0b7f2dda2341"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01858",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01858.json",
+      "sha256": "e1e34fecf43de0d8a9d6208fb8d06f6574dc5a8974a1a79e07b1a0e4ac77669e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_01882",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_01882.json",
+      "sha256": "324a2227e0bfdd1142ca5ea85d87be530c31b5d7ba115e525cf8c3708e27b2ef"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02070",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02070.json",
+      "sha256": "25114b00846c983b7b67b5c35327fbeb2330eba0bdf4b983207339bda1f3efd0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02188",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02188.json",
+      "sha256": "b39029a8379c048b4662b34cd032ecabeb7426f5b0bd7dadd249dc91d4e648ca"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02197",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02197.json",
+      "sha256": "388caf97f6343928d15a718476598d2571872dfdd3baec5cdd18b702b191aab3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02233",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02233.json",
+      "sha256": "2d467f8c87f44849ed65f1ef01fc32672392581f37fcc0b95c6663b2b62f73cf"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02234",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02234.json",
+      "sha256": "c44f7abfcd59414f9115ba406252d8bd59ecc5d7dafffc35f269f561934ab658"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02262",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02262.json",
+      "sha256": "ad5097918b642ac895ffef54e3815b1556d9445ed9b42d1cc03912bcc55dbf37"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02299",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02299.json",
+      "sha256": "455218cdc2ddcc8d4ae7fa5eea809986c3352ec5731f68892a41a80e6751fc1e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02365",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02365.json",
+      "sha256": "e18d44054196d82d196b0e7d8d458f00bbad132f4bbc57b48288a5db33646dfa"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02414",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02414.json",
+      "sha256": "aea3ff9babaea51069723c2a1555d81e071792f9413f986a7a014bef8d572062"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02419",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02419.json",
+      "sha256": "bdac3e6574591b18ec5e4c4ef04fe571b6d4aeb695a36dc63e79159d9ec3411b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02466",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02466.json",
+      "sha256": "6827e5c3c5139d9206214a250791c7d4ed04ac4003de13d086e7ceee2670bc3b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02473",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02473.json",
+      "sha256": "8c7ff57546a3c695ff912f2506b0c754507d3a5122590959ba276da2a8e0d9e9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02496",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02496.json",
+      "sha256": "043f55fc1b4d064c573e0d77f269158bca2e0a4cfae41b87a7735392b9e39872"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02534",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02534.json",
+      "sha256": "b3a42a4af1e969a640098f5774498a1367695a33380d4aca6e96d2d7f50416a5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02575",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02575.json",
+      "sha256": "09b954f10a93efda1910407382e5ec936daf454905cabd0dd34049a9dc5d4109"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02601",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02601.json",
+      "sha256": "f873a60b4dc2cf33180be502aceb4c2afbbb53512a85fe45b2b4627a7bf2b799"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02604",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02604.json",
+      "sha256": "0b7e144b5acfc38a10406193267b69d4d6a3d2d6c0c3037ed22c467d655055d2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02620",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02620.json",
+      "sha256": "4914dd219a55e62a7f50d6a1053320325c6a363d3e631674be0ce9f6f264d8a3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02655",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02655.json",
+      "sha256": "7e3079726c6df7a011bd0d425bbd407b4120a364e5d403128f75df0528f2a168"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02662",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02662.json",
+      "sha256": "48feb6f06e5fcede1cf10016c4b847fbd922de98e13cc356d2e5960a1661dd42"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02709",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02709.json",
+      "sha256": "883e32e8691f48bb091d701938cf6cfd2e4b2ffdd201f7ed71a38ee9a25d3f50"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02746",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02746.json",
+      "sha256": "edb78ab37c1355ed23182e62986fb9b6043dd939fd05f1ba54ed4a22b812fcb9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02772",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02772.json",
+      "sha256": "6b7ad3ff3d663de7937c47149a3bb553718a70d83622a815a515ecfb69d436da"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02800",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02800.json",
+      "sha256": "b4377fed60b43d91bde521b19941e67beb414f67ca6d0fe3e1fa6d3ce4949b4b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02860",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02860.json",
+      "sha256": "50325af79d9d15bda68e3df873439c622f49a8fde6ec2aff45a7722539e9804a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02873",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02873.json",
+      "sha256": "10f7b6110003bd458585e290178160136c56098526e4eb9e02b6abcb82ef7019"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02875",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02875.json",
+      "sha256": "4f7f7476a579a648da7fddec3c72ee4f6f68e7085dc1edf66232baded39dd006"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02886",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02886.json",
+      "sha256": "5bdb8c419db044af38fc23dc242a6c223a37ed1f5efa652f9d13221e8af22854"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02933",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02933.json",
+      "sha256": "d9f7ae9cb76ecc818d6b4e86a4faf71c5137f3b08b201ba52d2f4e11b3b84e34"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02987",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02987.json",
+      "sha256": "d3e93f6e80628c8619a1d1ed024bb90ecaf00d22896f21364f92f4746e7fb5f5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_02989",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_02989.json",
+      "sha256": "19e8ed0cf8b56dbbe71f92ff7a5f2e3c5ad6ad1082b1b305e68579658ca8bffd"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03017",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03017.json",
+      "sha256": "f6a4880769ad0adb4b03cc2bc45001bbdac39b43845e69ec6be9da8ccc39d253"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03034",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03034.json",
+      "sha256": "bed4a213aa7065d9b6b26db82280532a27528d890e9d11b4f4385ef2c21cf140"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03038",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03038.json",
+      "sha256": "c2b5272fbc7e0a915982f8cacd61fe2e3d23a2f91893ed66a7a8897590bcf14f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03109",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03109.json",
+      "sha256": "3bff377839a2744721bb68350b0fe2925f90af373eeb3b1b8c3b48afa729f63d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03128",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03128.json",
+      "sha256": "35d1e181823af01cd43a9f71bbcf5227fd416e9cb0aec4f4eb3571201665dea3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03167",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03167.json",
+      "sha256": "3a39708d53c9773cab72bd02a24a7f3abf69e35ea0f67ff9a42828d04f5578ce"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03301",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03301.json",
+      "sha256": "e83ff0a7ceb3a0f1675143878325bc4b0b35df2cc258a9c5f6c89d65ed57bc58"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03306",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03306.json",
+      "sha256": "1ba34ffc5500193e4d64fe9e9d184761286befa34ae39af2561e57d6b28f0ade"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "charades-timelens_03316",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/charades-timelens_03316.json",
+      "sha256": "ca8f9824f8f87f12f0674fb9a45ff604453590ac38e5b0b2ff309e272d2708c4"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00054",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00054.json",
+      "sha256": "62beeaed004db22fcb3035a60bb01174e7bd6a39efb8da4032efcdd06e776a3c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00205",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00205.json",
+      "sha256": "c5b7351ad93b0bc92fd7aed9d48f450d82d2c897e763d4fedb107183dcfd0ee9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00218",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00218.json",
+      "sha256": "18dc3ee94c666f04801b9dc1d7b5bec25213e1892ab4dab4a5e2566386199583"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00245",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00245.json",
+      "sha256": "fe8205b070bc425ebadd97de0c20b56df2df5acec95ce92dd3fd27a38a8ae37c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00261",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00261.json",
+      "sha256": "d72b1850e847aba12234f8da98fa987a3e19ed03fb619a3291f06fddceebd089"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00263",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00263.json",
+      "sha256": "1f3c6a8e1f5ae00f55830e9a75208ecdddc8d17467d168ef5c39b64f2005f959"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00356",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00356.json",
+      "sha256": "671906bf7489a669b9fffc7e7e04f365fc98be08f23ef702620905a1a83f8bb6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00376",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00376.json",
+      "sha256": "9e04f944f827bee2b5c59dd52a43d855720788bb70cb18837222ffd7c1ffa69b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00386",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00386.json",
+      "sha256": "f608560f355678e64421cb991e4a70857ab7dbd5742d1fd3459c76db913b85f1"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00459",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00459.json",
+      "sha256": "7f4282b85ef7c37f15f4652dac64a7f34553cdc943aaa1e9483f29b282b4278c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00543",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00543.json",
+      "sha256": "60ad2b3e35554a8fd49f35075d8d74664b2e833d3422c3bf8843c886e0368ef5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00570",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00570.json",
+      "sha256": "5d433a58a736376ab1447b6aa2cd6114f4ba76cb43967f5907536f15db112e9d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00585",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00585.json",
+      "sha256": "27b06e9cc3933467a985ead13aa2a77d19147718b1b1fba3ec216ad4da3bc97e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00646",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00646.json",
+      "sha256": "abbed7a7b33c2323783619e480cf7d2e616c5d07f3f05f443abd520382ac8c0d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00654",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00654.json",
+      "sha256": "2afa4697b187535f4538d0b3721e40eb00a308379bce6456f67f4651c7bd43ab"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00713",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00713.json",
+      "sha256": "e564be1e07c399ae9cac1ef0558a6e794999699cd59ecdea32846efe45406bc6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00745",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00745.json",
+      "sha256": "ebe95f21e9ffd38b7086cd7ce43cdd9ad65621b2d8b3ccbdbc73f34ee293b0d7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00760",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00760.json",
+      "sha256": "a798508a9e4bad9f3b5b3d0c0c6608c0e2968da354d5ee146cff71b00745ad40"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00768",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00768.json",
+      "sha256": "bf84dbe908028e34e7d1c432398a62606578ea64c212770381410a58dd252675"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00793",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00793.json",
+      "sha256": "11a65e0261db459dc2241cdd2dbe93d9a328cf9735ab9e942c95e1b774646671"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00828",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00828.json",
+      "sha256": "c585fcb306915f7b062384bfbce7b072f7664be7b89565b447b3075f7df14f2a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00838",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00838.json",
+      "sha256": "0e9259a2cc54601aee2db0f1cdc6b844e0ebc1826257549b1bd26c0553f06c60"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00840",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00840.json",
+      "sha256": "aafd4f8dc87c866813504132fd1357d1ce1800d730f72c2fc049dc0ea3b45342"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_00913",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_00913.json",
+      "sha256": "98e9fa7c28d4a7b2639a2e01d573e7bb5a9a59d3f70d5c2725d74f0d5741de24"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01023",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01023.json",
+      "sha256": "d3a3dd58f6047b11080deedfbc49b7ab275b5dfc6ae0fc0cb0458035965aa1cf"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01134",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01134.json",
+      "sha256": "48d076c6d96490d44979e2c48d591a79ae4bda76c0104b57e41ff22cb2c2a981"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01144",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01144.json",
+      "sha256": "a9cd6596cb677ecbecc05146b308cf4c8c908efcb56f17408e856c9563196061"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01171",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01171.json",
+      "sha256": "5fa7b67ec5eb0da5c7369cbef839f259733e063006151b13c2e8dedd233b5f10"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01274",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01274.json",
+      "sha256": "ebb9cca02fa093eaaafb30a5e2024838620c2e576250af91afb2826ca83703c5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01308",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01308.json",
+      "sha256": "ef488aa529a731daaef2de2cb047850ebb86c46d207f1d862778f259b1d2ef8a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01333",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01333.json",
+      "sha256": "63c59d142ad8f6b7ccb624b4133544c0cbfab0f98eede52603cbd6fbfcf781b0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01339",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01339.json",
+      "sha256": "2d28e29e9fde92c601680d48cfc788371c81bfd216f6d597cc716fec244d076c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01402",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01402.json",
+      "sha256": "c2cb6ad309dcfee952505e4d886451881a2d7ea8e720073f64b39888b5dd4bd0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01576",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01576.json",
+      "sha256": "72cd330b65966399700716b9f182d28a91f5874bf4299b250da474f11ef7cd61"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01629",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01629.json",
+      "sha256": "bfdf451625386d24a1e76643789c0ccd9fa5d4423b5a7b979e8a8cc7fba3e216"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01717",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01717.json",
+      "sha256": "74dc51854c2d2bc54afdfd1b3fe9453482cf03d5e9d54cb4f205f154be71a06b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01729",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01729.json",
+      "sha256": "96a104345716a17f389e5fa1dc21d1f998444f5e5147c167ddb57495900c5275"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01742",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01742.json",
+      "sha256": "464c7a8f5ad4ba04d3da81c87566a58a45a25035acd536af5249698a7d06a783"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01764",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01764.json",
+      "sha256": "b5fa0f3605c59b7eb817e94fc578f898fca9da8a16c970b2a5f52a3763188e83"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01792",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01792.json",
+      "sha256": "f65c54c49217190e545b66003c56613e1dde904110cc8a384a2fe747b121037b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01797",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01797.json",
+      "sha256": "93a53e8dac867fc4ce6ce530d9e651be30ee867f3e8163b6be09b9309031bf31"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01800",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01800.json",
+      "sha256": "28bf257f74ee6aa45de4ccd15dd2ec7f838725726bd0bc24e3e6034ad2a529bc"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01806",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01806.json",
+      "sha256": "e3eb9b9a98a6a871360d912688b69415ba6fdbe8fb18bb04c84a4da590c79a41"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01829",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01829.json",
+      "sha256": "e69e859cc26766e1621e51d6c8cfe12a3d6082dadd72e0cecf0b92eac4de6c81"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01867",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01867.json",
+      "sha256": "3b68d2f101b887dd1b6c45b2b6fab8387bea8b898553219595fdc457b110bb7d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01877",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01877.json",
+      "sha256": "03147a4816e5c483064f975d1a7eb790b183bb63b055031551b9f7483d21dca3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01906",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01906.json",
+      "sha256": "62babf1351cfcbb4300c3ef4ecb411637a1434d0b5167908ba82f4311d8cd1d9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_01908",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_01908.json",
+      "sha256": "ca0a2d189b0c3c549ed9e4c1a7418b719773cd51ddfe9e2931860fe12c886a81"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02006",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02006.json",
+      "sha256": "ba611f5577b03f7a9d90ffed1a37447cc90fdc1b85d5064791844b5aa28bcb5f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02007",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02007.json",
+      "sha256": "8e95cf5fd612bf283dd6014c90b2fcd540dab31390e8b7e17e52b79a6ab39450"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02021",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02021.json",
+      "sha256": "285751c9581d7b1e87fd5fab702e0826f14c9045a7b7a138025d5a8f966f7502"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02153",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02153.json",
+      "sha256": "a50af05dff7251b84caf024c7bf8181782323ebb0354a376fe0a6700341203de"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02167",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02167.json",
+      "sha256": "db2e52a46c9727b13f06b2159681daa7d8ec20a2957fefb4db1ac9623b0beecc"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02170",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02170.json",
+      "sha256": "59c4ce1b1851d2f5e35972481d3ffff8e4c26a0471ad1a60cc5881184cb1bce2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02188",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02188.json",
+      "sha256": "8e8c907fcb6c7a674d685fa6eb2f471ebf0a4709433847a1555c36072a7030f9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02194",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02194.json",
+      "sha256": "c823a022971a6aafb27325ed00a2ed45b2744f7701319beba0a60fc6f92cf06b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02212",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02212.json",
+      "sha256": "091f0a2f6d96f5dcb7b0b03b15f49061b5d0da86df4dc10b7464ba88c3093d37"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02254",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02254.json",
+      "sha256": "846d25af04076fd0c7052824e1bc6cabbc11d7c04b428cf15355064186fb29e5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02277",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02277.json",
+      "sha256": "cd5a7b6f66b82fae6551948ef3975366f6b424fe2b65e599a13a74646dbfda14"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02278",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02278.json",
+      "sha256": "71534fcfc9f0671cb8cbec5034056685931c7487f8108bdca3c5dae55d622308"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02279",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02279.json",
+      "sha256": "1b56455cb6f42bdf12e7df8419ff22f177f216d1e59fae8170d71e0289544bf0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02371",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02371.json",
+      "sha256": "3ee0f8b5da63730daf57741ec484edd729101f5c7f30956e0b8e49fcf0fd0bc8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02402",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02402.json",
+      "sha256": "7c5d4484fa1e28c9006dcce5ca72d59fe89a38c8fec6ddc161b6818535eed7e9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02578",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02578.json",
+      "sha256": "8e65c77ecf425308a4962a3fcb909fc0cd0608c0a48f516623b9d6cbb4e3fe3d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02585",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02585.json",
+      "sha256": "9c8a2db6393e07a5301a99d0541333ae980b19c0e44d2a1dc0da0c373331d7ab"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02657",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02657.json",
+      "sha256": "527124cf8e6a7e15aeec2a31e0a4770fbb34dc7aa4734464cdf9a49822281d6d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02758",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02758.json",
+      "sha256": "2c42af24b3751b043080ff1adb28378a9e0245a84b108b9ab8000990e8a464de"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02788",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02788.json",
+      "sha256": "096484dcf6d828b396d92e1a52dc12834a96719de0b8ec1b0c57e657069f8e02"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02818",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02818.json",
+      "sha256": "407c6d463b4228818cde23ec04c2edc97289768fdb7607aea29972ff6e54ddd6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02911",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02911.json",
+      "sha256": "c97a75be49682f2fafe1f6a1f3c03f7b738fd4c15064d40639ebe00332138dba"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02941",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02941.json",
+      "sha256": "063648ee062f2483b0b64f845809d5edd0436fdcb07e9c405e1e989a0e26a775"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02963",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02963.json",
+      "sha256": "4e08048ea60c3fd8a0018ce1cd439708324947ea3f0b16d7c0851a195038169a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02966",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02966.json",
+      "sha256": "65ae90b3ab34523971b32e02028f93ecbb96280f17d926aea64cc61e32e1e0a0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_02989",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_02989.json",
+      "sha256": "c1d1cb378f56839ffb144a0f9f68e79678e0494774f624418dbaa883f8d95c43"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03033",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03033.json",
+      "sha256": "02f7efaa4272bc5ee1d00c88dd0fbcee7cc5e5a622ff2852a85d999216c95753"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03101",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03101.json",
+      "sha256": "25de189c6641a65fad0c372b795b34684eb96fb95463acb8c37f41ca8d12e115"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03109",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03109.json",
+      "sha256": "d68d129bf54f14e6dc980d3b1421d2eb819847b44dd340f82279cb8e0b3735ad"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03113",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03113.json",
+      "sha256": "3cfd435f8e4c87d3ecef8188cd44c866e176a8adbb7271b2cd975f49775b8dfa"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03114",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03114.json",
+      "sha256": "9dd367d445f13fce0d520fb5a02f42fb95480e80fb083b9240a38dbda1142f87"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03242",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03242.json",
+      "sha256": "d7bb000b7932e8ee29cd01c3933b6c011db8aeab48ee99491f94df79dd44bc89"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03272",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03272.json",
+      "sha256": "308066e2d865091fd539a9efa7840d2cdf87dbdb7f1ec4a11470e3256716265e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03287",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03287.json",
+      "sha256": "ff9bed484e5a59374489fb78d258ab7ecea6fb5358fdf2d1f4d6c00efc37a86a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03437",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03437.json",
+      "sha256": "a0c3828b439005eade57663df4cf87bcc6a2c48e4a8ea15fab6572d7843c4d60"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03457",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03457.json",
+      "sha256": "7c9eef12620b388a573b3c4096db2ee75180cb6fee20cc82e5080c35d6365f5b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03463",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03463.json",
+      "sha256": "85e95945c3f94443f824a478cd23395c4e57d4519b2da874153473c101a6406f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03510",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03510.json",
+      "sha256": "b212522d6d18410858fc1959d3202c7e2648f3e05dba0e604b1f9bb541d67408"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03680",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03680.json",
+      "sha256": "067c54537d1a19dd6b828ed6353d7ed9b5421883bb9e0a9ee45191c8102ab730"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03715",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03715.json",
+      "sha256": "a0dff738ed8502b44d0a633054666ddca731304f6fc8eb1481cde80cf4487437"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03759",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03759.json",
+      "sha256": "cedc8f8547418391a7a3bd02c8b2d345fdcc7bbb71f1e3ce1f91910701ff42cd"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03764",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03764.json",
+      "sha256": "c5b995dc9fdc37ba43485d8c7780731036047b552175ab680316ddca313e0198"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_03787",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_03787.json",
+      "sha256": "ee96d0fff5a6c914475ea32861b4293f4911c5a657e29b61841ae1131f64e124"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04043",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04043.json",
+      "sha256": "53702bf171925d3015f8ac19dbb363c265efb400a6a1b0ace70b93c9071ebbe9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04090",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04090.json",
+      "sha256": "676d97e394b11c4c4ac1e6d9b57bb21bac19aeac6126ec2417eb43f8c5ac88c7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04140",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04140.json",
+      "sha256": "ab8ae75604ae640d6f17c03f9b5ec747f998bfdcdc14cb814072de8e88317b49"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04175",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04175.json",
+      "sha256": "ad88ecf7d31409e3427e8c258f40fac4e372fa3610968c901650657946c48eb7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04376",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04376.json",
+      "sha256": "5523fb499e7020bee79bfc46f876246382e2c558dee1ae118163de6fcfadf0fb"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04393",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04393.json",
+      "sha256": "954ed9d3d413a6ba3393709190f0d6766b699447c6196efded8bccb20e7cf601"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04416",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04416.json",
+      "sha256": "40ecaf9a3c79b688bfa42373e687f38cd873525c1a1e0d4ea6d73840acd6f7f8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04465",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04465.json",
+      "sha256": "4605f1e4a7fa487bc7e294891cb3992dbc76622d12132a085098aa2d0be361f7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "activitynet-timelens_04468",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/activitynet-timelens_04468.json",
+      "sha256": "ef317888b8318be38a84a86602e16ff3599b412d7300875502e78c0c8cfc2c13"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00014",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00014.json",
+      "sha256": "58c43bba00389f3f5082e5611744bded3aebd7dd9204723a2c275ec1a9c86279"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00052",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00052.json",
+      "sha256": "4d8adf267c511048c30f080233cb74937d0e846d7272c6781bb37d63b80f0355"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00055",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00055.json",
+      "sha256": "e5952f5962c1c6c61f22930b1e0dadeece013957333c06bb01dc6deec3bf00e9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00062",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00062.json",
+      "sha256": "151103ecc709aee5453c5b9e1c05800c7947bae1dafa2bb020bd4f34d1ba17af"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00066",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00066.json",
+      "sha256": "75bd9ac44825bf18152ed16c1c3485d65da2d18c137ea16f509a5a9ccd2661f2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00089",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00089.json",
+      "sha256": "f25737f17b35c4088bf900f995d627409e005d9c0253447c7b3b76be160d7806"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00094",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00094.json",
+      "sha256": "42c04901d1bda71ea2e0aa66e43cc0326ba2feb204389cdddce6be57b0f4637d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00115",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00115.json",
+      "sha256": "89a2b4843ec2cd53f366e7ec5faf06399e32b74bdb018fc42b55a793cc90e352"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00143",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00143.json",
+      "sha256": "e456473f77dabddb3389b9876f2e2b7ae803bcde83c2edabe2b1a272e1a0f2a1"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00147",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00147.json",
+      "sha256": "6f12f6085e7eb4cd2f12d6d8b9aa534e0ea099343f30e7e30246b16916ae3afd"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00162",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00162.json",
+      "sha256": "07324deabc7eb01e1d0a3260c52088252480ff6ae81bb59cfdaa1693851ae116"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00164",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00164.json",
+      "sha256": "8ac14724306184e5cbb264afc1fee902fbdc545af2ccbd83eef7e0682fb5fc4f"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00179",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00179.json",
+      "sha256": "1a0053d270e8a1c9874f02553c8e70b06244926fdd188da217296d75d9d2c5ba"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00190",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00190.json",
+      "sha256": "6fdcb14f494d87958afbccf17df262a171e60e5c8068fb5786033a98f2615cb7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00192",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00192.json",
+      "sha256": "ebcb5d3aa5952ac8858ea22cbee6e7c30fd47defbbf88f80ea64cbab0aa704e3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00199",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00199.json",
+      "sha256": "47fbdd8fbc73b742d89ef32b94ccd5af1ac1ed7db0039d02a69ca27b0a42b7b8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00207",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00207.json",
+      "sha256": "ea54794bf1a62e79f28a4a434351242819f75c8daa1e74b1705023d2fe974f78"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00210",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00210.json",
+      "sha256": "eb210f9365c99d07e376f64361f0d8e74c84cf0725b5167ac09dfbeb4478626e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00229",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00229.json",
+      "sha256": "44c1901fe441d7a57843aaa5c73470d94496197caf1e5d023308f2a928e4c68c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00256",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00256.json",
+      "sha256": "33292ddd1dbc037ab597b98856878c90d597f40646609cd8f6f962286beff4cc"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00286",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00286.json",
+      "sha256": "194cf8cabb25248fe2610aafcf6af0f952f911064b1576eabe5ad64f5b8bfede"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00319",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00319.json",
+      "sha256": "90286ee7a0fbdde10a5a1ab42243f2be94267929966fa1a28a5ab52bf1065c09"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00327",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00327.json",
+      "sha256": "f03086a0a1ecb10987c70bee9e3731a7d15751b8c05820866338d1f36a36669b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00334",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00334.json",
+      "sha256": "f23b285826fcee014425773a699c6bea1848b2c0d33c3b7ada0859e2f3655eb7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00335",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00335.json",
+      "sha256": "d8224ce72cbc21505efde43c2c24b2051ad2bae07d248a22ca67fc4dfaf8bbcb"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00351",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00351.json",
+      "sha256": "60c752a1bd26cc03c01f43f757229843df808da5e7108627cd217f44c4fca258"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00394",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00394.json",
+      "sha256": "3d5ed0bf406025a7c082fb837373e32f5837ba2e75d0ba5185571275af1e0131"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00408",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00408.json",
+      "sha256": "4819b934871889cf4c8b23281c6ef03fe4067a29691628577a9c27f573764bf2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00430",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00430.json",
+      "sha256": "4825ddede96b52b8cb20086bafd9995e9f53f5522b90655173d24a118d955220"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00441",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00441.json",
+      "sha256": "ec617a377a7681fadc4b653f185bfa61d00840e89e839f8d169d8b07bc368bc4"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00448",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00448.json",
+      "sha256": "7c9cd8975992261b8e1945c0e4a30def7c1a875a64e7a45685295c5e235e93ae"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00450",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00450.json",
+      "sha256": "4d3c2b74e662ed912dad132a6eaa40c289e8aea44f85ffd3e492117980994e3c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00452",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00452.json",
+      "sha256": "49c22cf92a91fad69b451a8c5c36f10d7fa7c61bf956196866f9d26c5a6f6d76"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00458",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00458.json",
+      "sha256": "ea183e2f245d92e2c35c2fb59210b14faf465b2c71f67932e6d8770413f220e9"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00467",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00467.json",
+      "sha256": "beb37339213d7feaf53ab33a1f39cdf1e0777457722c444c087481fa3094a5c3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00477",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00477.json",
+      "sha256": "b4ba9cde9cbdfbb305eeb762dc19b11e3a1be43483521685448d9d2c2b3261c8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00502",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00502.json",
+      "sha256": "03b27d7acc6b4398cd7ddaba1e580b87eb8c1164b0051dff2d63944988de4cab"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00542",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00542.json",
+      "sha256": "1f3e5c396f2a05ce1a29fb662bcb41ba2f7078015498c53b39afc8195c7f64a3"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00547",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00547.json",
+      "sha256": "7a9f53ad5f7f941fe0f71799458a679132451a66f8bd8e5d2405ff9d4c9f9c67"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00553",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00553.json",
+      "sha256": "b425d7063debc99ee284a44c4d43520444ee6d1da00d25a8ffa14f869b41e629"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00564",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00564.json",
+      "sha256": "c416e8df1f925d2747485fcfb41594c3620da7881873b3c86f6054bb4ef59a64"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00570",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00570.json",
+      "sha256": "5e334d5aa513db022005bdbfe37e6022be02bbc82ad46138099a6c941b693756"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00593",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00593.json",
+      "sha256": "e7101e92d2ce323593a88fde576029d8e4ac8f67f1cfd596a528ecdcfb745735"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00601",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00601.json",
+      "sha256": "05c289f187f0c9529c1f99cfeaf6211e6440cd342f390490b6c26affd721641a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00665",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00665.json",
+      "sha256": "cc9306d1621da111a03affb79f542a20f6cb8c63b1a0af8579d75fba68aaa09d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00690",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00690.json",
+      "sha256": "9418404b85aacef03d7c39e400d4eb2db5d2e7acf7c32409ed34f6a3b135a30d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00697",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00697.json",
+      "sha256": "65bfb982c8445dc012852722b6145944581f285a9dbb5549599946eb69d1a4f6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00705",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00705.json",
+      "sha256": "4f90c04383a14f1e6b370fe534bc7750abf499523c8bbe41cd40680dc7a73eb0"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00728",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00728.json",
+      "sha256": "7f749ebd7be0db0c438f45920179360c11d4c3ce6128e73b695a022db4cdcde7"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00736",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00736.json",
+      "sha256": "1cc51d108eb4cc5b328a7b34df39062ad070a0352296ddc173a78a5b82bdcb0a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00741",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00741.json",
+      "sha256": "9c7a74b17a43a72d31aac38161f0a3096003ba4022c10ce22e01f8db877b9b71"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00748",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00748.json",
+      "sha256": "3dfb0cc59cb807bf6c8533a294973a18d4f93743580a49638b06e06fb9e967b5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00759",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00759.json",
+      "sha256": "9e683a383e10b1508a919d7bdc61f13b878ff0907da7e32250f9db0422469d22"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00776",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00776.json",
+      "sha256": "76e3492f7c36998ce0acdd9da8e561a38625c0bd00b5706ac44b516666232837"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00778",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00778.json",
+      "sha256": "dab5fa1f51123777220d8519dfb78933809bdc909425bad7c3285aadfb786b47"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00779",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00779.json",
+      "sha256": "f358a4fbdb4fa51710acfc271b6251bc1a84829bd490d0c5bcafea3c7a22bd9c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00860",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00860.json",
+      "sha256": "fc2628aecb8f84879de9969fcbf566c3c2aacf9be306586b5b53f1f0f5c3465a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00865",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00865.json",
+      "sha256": "2d7da1bc4a4f23b23e0a723e5016a7981079dfe426e8a2f07a33aa6b55bef06a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00866",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00866.json",
+      "sha256": "73bff348f5120cdb5f02276d028875483234b1ff3d380ab9e608c0ca173195f6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00920",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00920.json",
+      "sha256": "b64bbcc0147358727b0748b9e5811f337f88a4c444f7813b1f25388c20b45e3e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00929",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00929.json",
+      "sha256": "96cae24407bf5c649228d8927c797bc549817033c8832cc603d981813964caea"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00941",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00941.json",
+      "sha256": "1363623a2333a8d8127c763d35a909ee66826093a39b50180edab856cd8a954a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_00947",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_00947.json",
+      "sha256": "2080296833ced3e4d6666c284ab0142d59396f764ef3a22623c602c476949648"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01035",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01035.json",
+      "sha256": "96dee942a80f71b86ce5909fb4c3bd26a0cc191f523173c46fe567c322ec227a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01094",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01094.json",
+      "sha256": "0c5e35d2fea09b207d6bb61c96047b887ee043833ae89a2291aea5095b755724"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01099",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01099.json",
+      "sha256": "7f606506baad773a0131bc5795e2b62ffb26f119bc813b1edb6352b154003e3c"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01117",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01117.json",
+      "sha256": "381c42cdc2944ad28dc6eaac1981452c05cc0789a18589c71eea5cbe2505506d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01131",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01131.json",
+      "sha256": "2830d77b67be98890bc32e135ce5e9b599b5097752a244fc4236c863895f0eef"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01141",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01141.json",
+      "sha256": "459af60d0dbb462d78df3a30ca29223cd6d227b55c89e12e11b1e1f09399f018"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01150",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01150.json",
+      "sha256": "9b040b9e67b8a9dd542c7c3255338b8fcfb9e2b281a09fe1d6d88503baaab87d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01183",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01183.json",
+      "sha256": "ba0fc115569e001abe7cc51328a4bd75f0d529eb7f2d296cf61570c3a807ffc2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01207",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01207.json",
+      "sha256": "b398d108a823aa7758e6f517c1df9a56fbccf7b0212a419478a3a205c6e49cae"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01210",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01210.json",
+      "sha256": "893f5e8d878bec571bb01906648f3d2a846493d2842cff0e42f27ea4605d57c6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01233",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01233.json",
+      "sha256": "98ac02c69122c6cb41920fd87e2bbc37244fdf376e2269f65c2d5dcd7bfd7dd5"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01237",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01237.json",
+      "sha256": "b0f0925e6c9a3a84283274f4e302f47381da0a71dac03c9da24e9a308a7e48ec"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01248",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01248.json",
+      "sha256": "14c60b166f91269fe9de8a3c882bb051c78c412c310ec471593c6057c2ed6c68"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01267",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01267.json",
+      "sha256": "f529624ecb7d068444724b12b243eb1f81601afe49b302e2f1a50da2be4fd790"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01288",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01288.json",
+      "sha256": "abbfda169dad93222c2acef48d2abce58ae43674d64242f8fa4bd0b7174c1696"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01301",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01301.json",
+      "sha256": "2dc4746257e2246db8e00fb36797e3a257d98554485c6b8d39913f3c450b6318"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01302",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01302.json",
+      "sha256": "bb51c3c29884ef9565e3b91fd34b36d2484375e873778b881c40235abd494e6b"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01310",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01310.json",
+      "sha256": "6a122d24a41113405df9c22a37ead88ce6fa335e911e6cbd0fa0265914a3a066"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01311",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01311.json",
+      "sha256": "a13785e93dce8c7a05a253802398e763a80603cc3a53592c2db01b716e2bf603"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01328",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01328.json",
+      "sha256": "728a0d9116e9dcab4915a9cc29296cb6458313950311fe1a71b5cf42f9461811"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01331",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01331.json",
+      "sha256": "cd7f5da3777c2060b64cc2d38219c554015d89e88dfc2e6e7a23acccb76fa5ff"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01355",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01355.json",
+      "sha256": "c489d713463ae8b96d94a8b181bfeff91e9f8713324628c974d25cd13bfcc609"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01373",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01373.json",
+      "sha256": "267b3b56959378563b53050483e4188906c72d1b45bd6bc087454d3e62fbd495"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01386",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01386.json",
+      "sha256": "1ed0fb879c4bbade20e166a4c61c42970e777d9f9949a0fea9e38b5ea33cf9d4"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01400",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01400.json",
+      "sha256": "72d81cfe8ed7e7f481b96fb9d9f9c5ea32145d3d226669cd536df5157ab9501a"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01403",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01403.json",
+      "sha256": "a0dd5d99f35521f593982baaedfb2d6d3f3cbb16dda0f28a814483855e2ebb42"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01410",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01410.json",
+      "sha256": "44b5994c30f46db239b1c75a7134f1566ab3e4dabc2d81ca1329ceb6398957e8"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01430",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01430.json",
+      "sha256": "a1292c3ab1e55332f31041ca085108428771f7ca2ca4caf268ca190357df7991"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01437",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01437.json",
+      "sha256": "966da8c7f5e238df8171c35b833e29481be997ac1eb67a36edbabe607957946e"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01438",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01438.json",
+      "sha256": "fc74d4c69fa8f0e360e436ecce253a99be7567e2bc8aded24a7e6a1990bf03af"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01443",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01443.json",
+      "sha256": "349a0faeacc2ef4276f323461821af32250929f1e6a66d08dbcb3d675d8a33b6"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01467",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01467.json",
+      "sha256": "900ada0e1ce7ff52190c85be3d5f8ce79194d7c8c08952d5dd78f3f64c917506"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01494",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01494.json",
+      "sha256": "65daecce4ec2c9e575098ff95e06ad885a322ba0c41d65c12af5927422fc6ecc"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01495",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01495.json",
+      "sha256": "83849c35d20e3ffdfef058ab5df8f916954cc441b1b1280f889b9ff1bceec51d"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01509",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01509.json",
+      "sha256": "dc95ef1c3a81e794a015b89c89e0ad5342358448a0ac9f541500252c000804a2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01517",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01517.json",
+      "sha256": "33069c1ebd469093716ec4de7319c0192980a3818de47a493f080bac3bb93cf2"
+    },
+    {
+      "model": "qwen25",
+      "sample_key": "qvhighlights-timelens_01519",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen25/qvhighlights-timelens_01519.json",
+      "sha256": "9eb2c4f99348be1a360d595518310676b47783b966dd86f04973a71cde79e0d2"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00027",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00027.json",
+      "sha256": "30858a468d5f212bd55d4f6c4e9be877c9cf1b90bd2b0d567d774b17b98f2006"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00103",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00103.json",
+      "sha256": "e18b11a1e1f713fd667ff5cac0300e0b70d5cae78bf33a296b3b3506effe607a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00109",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00109.json",
+      "sha256": "9d5a7ff9aa90817fffdcf66cbdbad43c2ffa0ba2d83b0fe93f6ed59ed1106efa"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00123",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00123.json",
+      "sha256": "138d83ed51846524ef8955cb90f828696e8f6e889f96b651fc78ea1b28131dca"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00131",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00131.json",
+      "sha256": "fd41f33e57b756265d412815cd23ae7f74dde1567d94cd89865c6340defecd06"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00178",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00178.json",
+      "sha256": "a136e31977ec98e936ef323cddbda61d8ce383aef1847032fc9cd173253e86a1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00188",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00188.json",
+      "sha256": "681098635dfc4af90b2b1ca0542c9ea0fc9662c3585543b481be7198c1c08933"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00285",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00285.json",
+      "sha256": "a17ab7bbe03d277207c8b016514acc09fb3c9602b0312d21408e96f595168534"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00293",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00293.json",
+      "sha256": "9804acbac114ef5b12e4ddba9077e0149696e5e19b9b06f00104c36896d09b2a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00323",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00323.json",
+      "sha256": "a54d91c637ac9f5a1f071353b910aaa6310f1815fa3d001d904f38b7d20bbaab"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00327",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00327.json",
+      "sha256": "3186211fa68a7585cf857c50f4eceb08d5b6e390425208818a626864aca01ba0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00357",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00357.json",
+      "sha256": "233682cfd19f2d470dcd82a27f73ff5875f3ebf0de355493688308fe1f33c164"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00380",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00380.json",
+      "sha256": "e9d223ccbaafb7a4859dfaa156a7e21050934be8a251dd23195e605db96faf3e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00384",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00384.json",
+      "sha256": "2f182856cbf088552230c4f6cdd338bb415c4abbd23b5bddec2e948fcc4eab93"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00397",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00397.json",
+      "sha256": "5cea7bca6cf0f5964ef58ece06ebfe0b5c2962172888321fc4ab46abd6e68055"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00414",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00414.json",
+      "sha256": "9d9539b2d0c00b191870db52f5f70a459857bd956a027d42d4bc64cac665588f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00419",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00419.json",
+      "sha256": "d03dd868e0900b809dc955ebf2ac75b436ecad42a82a873c706800db6ea97022"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00420",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00420.json",
+      "sha256": "30005b98f60b9452a4f658ecedb9d9cb83c23f8a5f7bd22a52989ad8263d0d7e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00457",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00457.json",
+      "sha256": "0fae20a4b156b315f2934fe5f181fd7f1d7ede8e1ff63cf973115dfa1b086b5c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00512",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00512.json",
+      "sha256": "fb9eb5c0ab1d32d0a1bec4a4efce38016769e093eb66712c02502833eedfac59"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00572",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00572.json",
+      "sha256": "2155d08a63150f022bae14ba523583e42d65b8ec946cbab2b5e43d5e9b6db66a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00637",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00637.json",
+      "sha256": "79ae2ea59c45036704accc65ba0bc2477fb8a7c0796d258426d7e936a8aa5fe4"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00654",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00654.json",
+      "sha256": "cec4e1f411f09cce43ffc81591dd76facb44de4c7a5adbcf8985990909d28345"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00667",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00667.json",
+      "sha256": "e95b68b64d318bc98d20584191afaf2702b4bf41395b5b3ce18a7bee0ebd0966"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00701",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00701.json",
+      "sha256": "15fe4eb1cc9464d260535fa43e9d7c7b3c6e2b8ec8fc1bb19342b57998725e20"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00788",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00788.json",
+      "sha256": "a82d07f5ab14db1db4ca24a0866c18db610e28d84e01ef353a1df6127c23ddd9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00815",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00815.json",
+      "sha256": "f78ec941e2ae4bab6786725d316f321adf3bae1f20fd6064ed17aeb4be4ccf4c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00859",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00859.json",
+      "sha256": "e8b41c85576f1525bdebc4b829ad22a7fc18631c07be19ed80d048bcb71a1b75"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00882",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00882.json",
+      "sha256": "a38a33abf4a3b75b256e68118da7194ead90f823e0a32df538b5afa46a6a28c5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00896",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00896.json",
+      "sha256": "399c810308ae980e1eaa82cf02cb73ea38f5e44891b2c696ac66d6184b26aca0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00903",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00903.json",
+      "sha256": "661506baade76e712965791bffff1a88bb769583205f7115f488a4d410188c4d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00915",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00915.json",
+      "sha256": "d5d6804e5ccfa1322ea04da86b8a8c9e8bc32968b2298c38a58b5450f2a04de5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00934",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00934.json",
+      "sha256": "227b6fc810b82f134b782fbcc983777564fbcff0dff1d0380242c15dc8a6280c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00953",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00953.json",
+      "sha256": "0d8bd6f8888d2ea9d0ea674d14c3e257a2951a2d195133245e774414f617b66f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_00954",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_00954.json",
+      "sha256": "c389481a43d3eff14ec55d27a2ee05ae101940618004973a08bc17d5b3685f75"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01003",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01003.json",
+      "sha256": "a9e6278872eabc255881457eda82a8582e484570cc598eda456b99604c6d3b02"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01004",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01004.json",
+      "sha256": "1b5a6e5ed6e5e14d91a954a7a42765ff5271800b443bf3d6baa7f00597de153d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01084",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01084.json",
+      "sha256": "f9ab417987bc4e4c4bfe4e98b88f175b0b1381348fa2828ead9dfbad2bff4c15"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01094",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01094.json",
+      "sha256": "f206e559fd8876acdf008abd632824c060d1a5a786bed9383403704409da3778"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01127",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01127.json",
+      "sha256": "6e2bf2231d89c2dd00cc90e5cd3b5dd48aafdd1a0c4accd65b5337f790d43cf1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01139",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01139.json",
+      "sha256": "3a6c46e37ad85738dd3ded9d17068ebb934fa4a1cd2e5cc6b52cfb6ccdaa0615"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01140",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01140.json",
+      "sha256": "11055b15a375d4aea45f2d1fbe81617b2141e82dcb46d9207375084545c20aaa"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01186",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01186.json",
+      "sha256": "2e5a228e2290128ab1bc4e58f82c02d4918d6ee053efcf347280d9e6993f817b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01201",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01201.json",
+      "sha256": "84f000635e7a265a5b26fa9aeb2f3e4be58bf24305a7a7c3d092517ed4112599"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01379",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01379.json",
+      "sha256": "5deb8937575db436e2997541f540e3a77150eebe32b683b2fb7770ae5e0fe1a1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01394",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01394.json",
+      "sha256": "f19f7983b54e766cf281f2b967bf90a145b17184f8ad5ae2a0cf92e3ba0e8ed9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01409",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01409.json",
+      "sha256": "a5dd71afb69bd7362b8e64093e1fae312dfbb065ef22510e374f97d92081d134"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01456",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01456.json",
+      "sha256": "d4cd4552b50b17e65712c8b7db4e3915c55f0822d831c67f3e9a708cc3991a9b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01471",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01471.json",
+      "sha256": "0d370cdf04e58f26c6412dea3de837076bc39fdb7f55612ba727a8335cc04557"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01482",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01482.json",
+      "sha256": "2b92c317a2732d877fa60be75f7d13daabe3e98b7d1440a6f1ac3ca5f97125ca"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01495",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01495.json",
+      "sha256": "bbb1778258289d4816b60a91a626fd82ffa7b5a436b62020b1a8d9b9bbffe60b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01517",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01517.json",
+      "sha256": "a2563efe53cc634d697bb22371b052717f8601b14053610697db9fe981996eb2"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01551",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01551.json",
+      "sha256": "f242974a5b37b8f3954dfc1986f0821342d2bd6b5f2fd6eaf04f80a7c88ad1c0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01557",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01557.json",
+      "sha256": "433f39a1f5612797562fbcf1d4144710a970de70e2d620470d952c51692d8599"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01719",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01719.json",
+      "sha256": "0de7a00cf6cec1a580e7fbec9f6a31e3cf42fc4ca5216335f03f2148abc34a82"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01729",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01729.json",
+      "sha256": "379c1cf622769025ac6eb560d9d2fcef6650fc16117deac4a0aa8b80ceb374d1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01732",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01732.json",
+      "sha256": "4721a3f7ac3341059b414e7b83134947436b4d4a5221aad2c3f9d308086ed4bd"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01840",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01840.json",
+      "sha256": "4bb08e1e009413ae59aa17aca760804041b585017b18cb412d1adc9264e247ed"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01858",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01858.json",
+      "sha256": "3a54cfce38bf9a59fb82e24892e8b9db424792c70a71012464261863127d5c56"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_01882",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_01882.json",
+      "sha256": "144b9fd0359efc87f13ef9fffc822ee7896e197c8972383408d95b3f8192ae7e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02070",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02070.json",
+      "sha256": "72eb0191e6f2a49f45103b4e049bf4a590181631bdca90909ca229d56b4818b9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02188",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02188.json",
+      "sha256": "18dfb04d243ca90464f4e656ea43b0ddeb7a7ae41027fe26c2bda4027a45f7a1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02197",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02197.json",
+      "sha256": "a2e9fcfdb2c4a46713da0675dd21c6d03635b194d7dbd869eac63c9354caf533"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02233",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02233.json",
+      "sha256": "f29ea81480c7e68ec92df670fda3bec0a150641d9ed1de78a9929fdb0f6c5fe9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02234",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02234.json",
+      "sha256": "c6df4b722c8cd04a2a4e9fc99301f4228cd0d05041e7f7261f6632fc80e53fdd"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02262",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02262.json",
+      "sha256": "579254de0c377e32c8783ed441dc0dd533b2e341e8659a28d8ef78c82d89e4b2"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02299",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02299.json",
+      "sha256": "4e36b7db23872e12fb27a105f7df8ffa287b4ce5a6b5747a65fd86090870e423"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02365",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02365.json",
+      "sha256": "78cd9218eef40db569b2e3271be7ee6499eaca7f35aa3073d775d2ae5cd95088"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02414",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02414.json",
+      "sha256": "97f5563fc0a1980a9a1d5571f6989ac9e7c5a84b0c45323efc5a8ca23250426f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02419",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02419.json",
+      "sha256": "127e8e16f693731b5fe39b15146fd04690d4c0784aa50b43b285b7faa2abf577"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02466",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02466.json",
+      "sha256": "e7033d16b79bac66418ba0170368d1c0fcacdd82de1481381f1906b55fc48765"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02473",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02473.json",
+      "sha256": "640dcceabfb7ef1272f724463451633cadfa4aa74e3f9287034c097908433209"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02496",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02496.json",
+      "sha256": "44b75e35aa62c0263a0bb45927a328a839bc60b3f470ec24dc21a748ce70c83f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02534",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02534.json",
+      "sha256": "c05aaeb5a635e32accb2cb7af2ff6da3ad3b9f9c4b0f73a5f8767fe64221c37a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02575",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02575.json",
+      "sha256": "2f3ff44a9d8ad16e9bbd813fbbbfefbefdfbc5c4302877341370534a169c6d10"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02601",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02601.json",
+      "sha256": "9e77b44aef5b72c8eb3021b25b33b3e47e185a6b801fab782f00641ac1dd8d4e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02604",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02604.json",
+      "sha256": "bf59c55ae726a84c37b7bbea3ef082a8a6c45b2f5add6f5ccb0b3d93e14c3892"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02620",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02620.json",
+      "sha256": "d8ca4a832ccb8b3ead489ba780b3019fa5c0b854d8ed9e0cd2257100ca1c6d1e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02655",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02655.json",
+      "sha256": "718b88fbfd1e660437507083c6defefbe5134d374558d3be47111f344b3aab74"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02662",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02662.json",
+      "sha256": "3520f2caa4d10754d07d76dbb9ea95309bf0f568a3c4d2bda73864b7d303126a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02709",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02709.json",
+      "sha256": "675054ae428b70df82fbc179202c9f5f7f206077f7428e650eb6197fb0eec44c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02746",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02746.json",
+      "sha256": "5caa0531c4e5d5c0a2f189ecdae7db0ab1c85bbc20b655f4499ea0b086c263b0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02772",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02772.json",
+      "sha256": "bc0e77b014375e7a7678271d288a82f51d79360b49faa6b9f3dc7a9402553f92"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02800",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02800.json",
+      "sha256": "9c0a2eb56ddc1eb2a8c46b751687e1bcc7c6fe0a9d03de9e2d1a396d3c9eaa39"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02860",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02860.json",
+      "sha256": "e683f0ebf6554680da4e6075d6b36f5399cca6a46187284e6f774d7431c65e48"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02873",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02873.json",
+      "sha256": "bafbae72172e4cc811dd7080958c43a7a5fc99a322f385967e8822c4f39d4d5e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02875",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02875.json",
+      "sha256": "69170159b2805bfe3c0dfe244c5bf17dab39ef59109ac141a94ad19e34477cf1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02886",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02886.json",
+      "sha256": "82825bd9818c448cbdc96d7b60b7aae7413d899dedc252fc0b80fa762356c389"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02933",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02933.json",
+      "sha256": "8e2f34b5d05ca1325f1846df9ad1346cbcf7d820186014e15970d8c8c62b8634"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02987",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02987.json",
+      "sha256": "176fff90376d59793d24f19c9f18e565d24a18b0cd5cdc1ac06295f444a60bfc"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_02989",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_02989.json",
+      "sha256": "dd0c3ac55f1af6891bbaffa289766893f3aba1f6f0160c9309ea71ce7b3d3bfe"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03017",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03017.json",
+      "sha256": "7e2896299c94c912f0aaf7c403a8171bf597e69fa5e051fc3ef4ffd1b61fab76"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03034",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03034.json",
+      "sha256": "e0b0c774d9ded6b6e9bca6fe59bbb7dead463634a801a2232e6e1b67d1d6bc4b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03038",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03038.json",
+      "sha256": "0591d1a7f15415caf5519e6980bb483a16d91be6b966710dfd37c97b6c3f3dfc"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03109",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03109.json",
+      "sha256": "d4bba202ad2f892d05e38d90982695760ae6e60119237b54f0e7c2026ebc74f5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03128",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03128.json",
+      "sha256": "0613ea968f8a6ee1bb3e39d71c66b01dff6e6d09a863831f44710782b6f81346"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03167",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03167.json",
+      "sha256": "c668c670978eaacf9d003794a6cf988edd887833689a5dd3cf3dea58a12e5084"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03301",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03301.json",
+      "sha256": "ed6b7f7fc13a1f9fb6b14b3aff02539ee2ca6487af075c697f54f10b17de2e1c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03306",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03306.json",
+      "sha256": "3a3e0022b4cc187fa6f4e990287a045f31e6d7238a2210cf95064964b2e08087"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "charades-timelens_03316",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/charades-timelens_03316.json",
+      "sha256": "481e7fe8f56dc9a236b6cde6364897fc7285b3966b58395c5e2f96483b297232"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00054",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00054.json",
+      "sha256": "1bea5b917f48017472288230951e410e691a135d32d01a5240c83a019b5f7dd5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00205",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00205.json",
+      "sha256": "9bb6814ebe4ff938c6fb4a169c95a1b6536a6b0c2f479cc26e8a5bcd4df86911"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00218",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00218.json",
+      "sha256": "a65919eb869f2b73630d2bd06bbc92173d96bf1c8ee6ad4ab75c2074634cbdc9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00245",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00245.json",
+      "sha256": "4b864ae4350ae21f56012c6a2cdf2c8a4c1526a266ac2aef8954705db4883a77"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00261",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00261.json",
+      "sha256": "f264d98a911d820362e84c41729e294c9064d48823351ca6a8d3f8929160d1e9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00263",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00263.json",
+      "sha256": "60fa271e60a8039e87726c8ebcdfe686b32c5aaf15a326a79fa6c45cfbd93793"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00356",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00356.json",
+      "sha256": "7f1bafbf055c417e115ee2b9457da976d9458ef3ccf8b9da7d0b8ffeb8f69bf3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00376",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00376.json",
+      "sha256": "d5d3bc1a751fa1ba0e16a19331f5dde86ecb6c471aa1f4bb3fcf791dfba1fefd"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00386",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00386.json",
+      "sha256": "63cfc4f3c5a88ab947780071a2c62c3dabff58f170b3b88bfb9308d966f01180"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00459",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00459.json",
+      "sha256": "97d9d261eb74402ccb67c69e4dc670d2955a16b040bc7373b68204f82e2ebf3e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00543",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00543.json",
+      "sha256": "af9d5cb7ae6406d86ebba2e163d3f9701c77764d18e6db5eb9a1dc3e45a2a669"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00570",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00570.json",
+      "sha256": "8c63afff87bbe2f1d0efe7dabd300d9380035937775a11f3fb13e7e05fb325d5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00585",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00585.json",
+      "sha256": "e84e13735309be051e2cb5892a2b920f0ea4098407bb152f43f6613418f67eb0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00646",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00646.json",
+      "sha256": "28b5cf457f5a46872ad5966100d788cbf2b839061af32c9a4f0ae7e5069aa70f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00654",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00654.json",
+      "sha256": "70c102e60ab0d7fe9487814a4e16515cbde6648461306e12f8acbdc321f55ea8"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00713",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00713.json",
+      "sha256": "6c42571ae78482069166b53dac48b00b722db5f269eb6376943969ee26c49637"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00745",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00745.json",
+      "sha256": "e28cd90daa0c9a1ca774c5bf3461dc806ca6e413784926e85b07754407825cc4"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00760",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00760.json",
+      "sha256": "5b8e95cd67dfa6d259d7f908787d2d94d4c19c36f5ebb050795ac5fd7e4c0f18"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00768",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00768.json",
+      "sha256": "df8ba07d8a3d512bf9e8627d89e7d321ad9b1c4b3aa2d5bf243dd08f360d42d6"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00793",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00793.json",
+      "sha256": "0d32789db5840896424f60fdcabf923186a3846f3a078fb67d5502b289ecd25e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00828",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00828.json",
+      "sha256": "1927c20f3fe9a9c0fad22ccaa2cdd63c024ffc2cde769ce70e73664e2f4e06c3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00838",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00838.json",
+      "sha256": "18242cf2795d8cb7d989b52b1accede95c4e7c1ef48af1fb576d126c7ff350f1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00840",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00840.json",
+      "sha256": "c7c42842b90e34ea700d1f841c463eee7d27f219179db829ab8bc393d14262e3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_00913",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_00913.json",
+      "sha256": "23a8cc51b7a3a8b2b0d82e5f7e6fcbe4a67202d01335acea069f20d38cac9e30"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01023",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01023.json",
+      "sha256": "b7f187b775bd6b534570c7a46d753233c5e2abdcd35c5a603a32053961ff2d19"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01134",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01134.json",
+      "sha256": "4ec3a3ef8189405cc193ec09c45b1e772dd759118e16a4d53582c98184d01e5b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01144",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01144.json",
+      "sha256": "901bed1ffc9fc9c1aa08420b30bd3613a789a514f1abf935fbedd6c0fbd38014"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01171",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01171.json",
+      "sha256": "7da241b743d74ecb8b15eb94f1c61bbc38b49c8db2615a90a4d18a1dee5b7fa3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01274",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01274.json",
+      "sha256": "24e8747eb59067a5ce39537f59f69d7cbe3026e30438077ccc4deb738aac4959"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01308",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01308.json",
+      "sha256": "995cf9233fd3f1522310da04125a8daf57a9d8d3b4b5f9d3bd0ab7e2fb6c3c39"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01333",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01333.json",
+      "sha256": "71fe4c9414035e4424e24643996d4b082306895f838a9ab2cef4c9d0a69e7add"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01339",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01339.json",
+      "sha256": "5712e3ffe97f05396ef04ad137422605a7c929d53684d379218c6ace70f3b960"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01402",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01402.json",
+      "sha256": "a9e892a7a78017038293e7b0475a3f90737550395b7a5a0c6d909a73f0b796a9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01576",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01576.json",
+      "sha256": "ac043a172b7410ef03e7c546d725b95245aa6a6a3ad37d619fe415b01a67a60e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01629",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01629.json",
+      "sha256": "96101c80f2bb9d291c934c116ade4702a0189b9666c4717ac749077671944842"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01717",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01717.json",
+      "sha256": "217870c0d3229ed812428d1f61ac06ca786a14b847ca76aa08762194bc69bb16"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01729",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01729.json",
+      "sha256": "aa7587beb58f1614021bdeabe5592c3fdae52fc99151959d55d0075fdd34552c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01742",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01742.json",
+      "sha256": "09a2b4e76b7abd02d27176b85a50889e24d351153d75bc27de7df069c14eb6f5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01764",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01764.json",
+      "sha256": "7e7e3b73fce7e45fb86ea553b5bb47e6bdcaa9af0ee0330fbeaae25ed3f6ca92"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01792",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01792.json",
+      "sha256": "a14f3b37f1098a157bb93fef915f0fda98484b7a37687821da41ac64fc128f7c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01797",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01797.json",
+      "sha256": "bdd075b5c8bc4a6750f97f709f943a8b5848c20405e08d57024ba5781bb8ad63"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01800",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01800.json",
+      "sha256": "b37fb919380687f641e9782b1c14c182888e060ed7dcb85393c37535bfebb12f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01806",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01806.json",
+      "sha256": "bbbc62a89c965c8c973a5d3b45d732d56eaef1fe3f13472fb0e00879c9566697"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01829",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01829.json",
+      "sha256": "aaf0684bac39c48c14a6ccd8ec174a925f521982c77f1688e765886cb4895cec"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01867",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01867.json",
+      "sha256": "b9c3f9b690dcb5ef84a63b0df88699cc17e3c59dd930acd7d698bf643a4b5ccf"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01877",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01877.json",
+      "sha256": "8fc25b9361a6f06cfc6f4924185f4fc169b055dfe3f7d32b0028f9a302c92405"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01906",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01906.json",
+      "sha256": "c8045203dc85f3dc1fae3a63b6a34a9d4207d4e6703ca4ca66c0e2e25a46dae2"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_01908",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_01908.json",
+      "sha256": "d2a06bb4adae44d801ead36c9a3d0b38bf51e1b77fd5d1e8a1b72c4ae5dc1209"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02006",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02006.json",
+      "sha256": "a726286893bd91a38183c9b57bdb38cbbea143cf265484401e22f4e1eb3b596a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02007",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02007.json",
+      "sha256": "a8155f3dd249ddaa5ef7782e49794a4396a9ef594f9902b76dfa24809d8432e0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02021",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02021.json",
+      "sha256": "66c827eda8553b9f340e0be1ffe4fa5445a88f6d8efb7674d3e80bd81705b8a1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02153",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02153.json",
+      "sha256": "0a5c761f691280e7f2c629355bd9b2ef4ae767c6ebd9ec955e8957a2cd798af5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02167",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02167.json",
+      "sha256": "0d34f942441c77fa73c875838ee471244d589e60102663508497d9007050227b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02170",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02170.json",
+      "sha256": "ed7c4281cdf3d4f618d16ff5b340a790131b1582adaa2468b7a84c1992888f3e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02188",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02188.json",
+      "sha256": "be4888aa3ddd1a3dfe49ddb5e2dfdd40302f787d5318df038e2261752aa0eceb"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02194",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02194.json",
+      "sha256": "fb35f30ccb0ccb4019767f180d08fac5f9cae325bfd13a9a855549c275a4a31e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02212",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02212.json",
+      "sha256": "a22b20c22c5bfaa5ba7678c9c08101c2e685dd7de055b2f400b68e827f1cde88"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02254",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02254.json",
+      "sha256": "92029389ea37ff162c28b7de74dee21c0433a78be05b407ebb6011db03dd3b7d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02277",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02277.json",
+      "sha256": "fe2e0910f4843b6222cbeea613c87b9a9c93301606e271a02bef703482608bbe"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02278",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02278.json",
+      "sha256": "71b7f9801e7c5b28c518bea93a9f7966c55e97c8ecc19b522fab9c8502cc5215"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02279",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02279.json",
+      "sha256": "5bb99eabf93a911e5d47764671f06bf07f641f59ff552db31a1f7f684dc544d5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02371",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02371.json",
+      "sha256": "a14de1955b9179c76754c41f756253c6c5c4e1206b41d6595eade5d835a07fac"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02402",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02402.json",
+      "sha256": "18d7c927cf3d22d653c580fd11eaa6ae257f6ce59af017a02742a93861e0a094"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02578",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02578.json",
+      "sha256": "da56bd022f6a4840469700a5701c536717cb017ed5efb22ec0a76402186a783a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02585",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02585.json",
+      "sha256": "38d169659118cef50623d6e599cc052dfa4713d23f2ac25e7196079f0a4013e3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02657",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02657.json",
+      "sha256": "03ffe8f82a2e32e8dd546bc62c4d95116b8da29e53c28f6d89be755b3a03a702"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02758",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02758.json",
+      "sha256": "f7d456334119dbda6b4ffe948ee2f36c7715fda0e5e89c6cbd285040e65d632e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02788",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02788.json",
+      "sha256": "8eb1080133c6059d1df0510a09196d30b252d2048e6cd4e8bf64b433a14d3446"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02818",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02818.json",
+      "sha256": "828d8615609eb1b2bcb4a50fb169f569e8f81eb40308d8858dbb11065b107345"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02911",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02911.json",
+      "sha256": "d1cecc5ca9349509ff5a41c784d7a68787568234b3dfbae5bdba4bcdeacb6b9b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02941",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02941.json",
+      "sha256": "58e55e0509b53b648ef040e91a52fc2449616448b9abb26077ac47ae029e3d70"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02963",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02963.json",
+      "sha256": "cfa96d4e70ad5ff3c40a795b7b6ebd5d4ad70549b7f9bf0ed1ab00dff794d119"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02966",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02966.json",
+      "sha256": "de4d260fd4192215c3bdf385035aeea90166e1f768615b7e718d2c3af0ca5fe8"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_02989",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_02989.json",
+      "sha256": "1f680b4f57cd661f05790f2b56dd806db41e61f9e2565b5a2d3f22220112ba87"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03033",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03033.json",
+      "sha256": "65bb0bd81cba220e308f7ae7b1a2d440a47bc9e1df2e7f0fd17aba39e33370e6"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03101",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03101.json",
+      "sha256": "609f9f09a4add6dce9a9ac2689980072ace46a28048f34bb4e3112f693b7180d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03109",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03109.json",
+      "sha256": "cfc92271da7278cb09606c5b98cd19fe82bf36ea16f415d90e2eb0541bea5906"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03113",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03113.json",
+      "sha256": "908be67446083abd0b2fedbe9887d7e5200b0b527e7b819b6dfe0bd134e8ae17"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03114",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03114.json",
+      "sha256": "04b24518fb00040cbf89d1a845760b63e5bc49fd1a355b8cd669eab53557d1d4"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03242",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03242.json",
+      "sha256": "7b7b0ef19921360307ca976dbe9d15c5fb01c00127597825ea29b7d54bee3403"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03272",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03272.json",
+      "sha256": "3d2f8ed1b60757325a8ec5fbf26f12f39e193e7d3a5b337558b09c8808d59bab"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03287",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03287.json",
+      "sha256": "c8d78e657e7b2474dca5a0840598923ad3d9cbd74d68dbcb561984cba6f3d445"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03437",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03437.json",
+      "sha256": "6a6c12def82b7dfbd65037986e2bace6e5782d02868f15fd533a8fd7b6960d75"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03457",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03457.json",
+      "sha256": "574fe98c979d725158ce774ca6dbf560109c23b019f16dfd7584d34aa7b4f958"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03463",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03463.json",
+      "sha256": "1fd5b5e1da2c0bf5af98f9ed2049d937c66652371b6a90089869e2f17a7942e3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03510",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03510.json",
+      "sha256": "3ae0e11d2ce9a2d7cfdba95540933084f52c06cdfea45c62ba2c83206599757d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03680",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03680.json",
+      "sha256": "b25eda32deac5a5868f6b26319eff4543848bb3b4dfee2829379f6a232141f81"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03715",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03715.json",
+      "sha256": "8e220bae501908b6a78e051a981a84bb9955da33a19d666825ce47bdc7f4945a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03759",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03759.json",
+      "sha256": "b0cf58e2795ce0bb59dda112eeac01b4f2f54aecd3583480381b4f0c84067ed8"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03764",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03764.json",
+      "sha256": "7fafd31539eaec4d071886487de7cdb9eb0361530d7da408ba512b5c5d6e88b4"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_03787",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_03787.json",
+      "sha256": "b4cf78c9fba305b9fc987044eb6c2dc3d50aa2390e38101d74b6b951ba10ead6"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04043",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04043.json",
+      "sha256": "9efb00d57e69229e654cb833b747b3f7be7ba13b012fd807742e3cc6a2ff0a74"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04090",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04090.json",
+      "sha256": "3e1a95679de28bcf81d99de7732714bd699a1238d117c8e533589fad61eb0850"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04140",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04140.json",
+      "sha256": "d482076623616892287a4c0560a7402333a79de2546287953ea53333bb2f22db"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04175",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04175.json",
+      "sha256": "6414530d888be710f23750c964065320446375f851bf00ed24bc58c96c09bc6d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04376",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04376.json",
+      "sha256": "398dd844a5483ae98c7c27cfa023162f9bfbfef965bac603e0f62d6f97b15deb"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04393",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04393.json",
+      "sha256": "63d39f54d7f6994ff2077b3ca2acdfd840b6ccffbf8742d956e070206628c365"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04416",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04416.json",
+      "sha256": "47a9c11f79dbf1158c46d983205cbde3b1e4816f632e2c04ca7d2838d59d1a6c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04465",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04465.json",
+      "sha256": "538ab140a06ef4ef5f48807d8e509ce18d2ed247f7c7b9d6f8573f0738beea1b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "activitynet-timelens_04468",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/activitynet-timelens_04468.json",
+      "sha256": "098beb3170681f992d64bc9dd9ac26edde6d25e3f857dbb8b0ec4b0a8aa13a6b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00014",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00014.json",
+      "sha256": "15cb3a85c69f144685c0f3be526218ad7ee34e43d47b10eec785185eb54dc652"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00052",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00052.json",
+      "sha256": "b61dedc65e2218f0f7d92b0c102932906dd91a214c1dff348f2005bccde2ccbd"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00055",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00055.json",
+      "sha256": "b4c4a391bfb2e33820f691133a95c634e56a94679252e7108fbb2dbd528b555d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00062",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00062.json",
+      "sha256": "f0a2d9347c9f90ec55a4638b93dd0b324e609cf84266dc17a1cae3f3fc8237e3"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00066",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00066.json",
+      "sha256": "beaca4535ad59fb8b4bf296e9b752288834c248f58df7fe0ee8a149222982d78"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00089",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00089.json",
+      "sha256": "6a2b6b254a1980309954883019dbca1f99dacd9bf2989308432dfb50831f1cb6"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00094",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00094.json",
+      "sha256": "b0e86aea507f860297d5d6e6abc7a8be3bc2288cc93159e418ecb5074b8a8502"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00115",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00115.json",
+      "sha256": "84c6f37a35fc41a7b0cd5a6eaba24665347ab6d20e93e9c9205fed5a22a2d939"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00143",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00143.json",
+      "sha256": "9dcc9f769a4b54bf3569d4ab373863aae2c4241a1b21d23a79a3b3315a811a78"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00147",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00147.json",
+      "sha256": "5c70e6d1ecdb5a9729df1c64e1cbcda48a9d2b27ae6e0239d730ec7cb867f9c5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00162",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00162.json",
+      "sha256": "2dda424c0697be82ed45084f0fce1af3f017e283685a40d75cf2b58e0f12f958"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00164",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00164.json",
+      "sha256": "c6ce0aae28bb92dca7d307d4f86cfe96406c2c05f0e2f5677c5d83e4359e7d7f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00179",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00179.json",
+      "sha256": "a5050c4efd78548a73965bde55ffc82146d5933191a4d327f3ee538d39c2f8fa"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00190",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00190.json",
+      "sha256": "ea0ac25a21ec13e198b9b1bc71f79044a5fcbed0a04fd4172f181ee6731f2b13"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00192",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00192.json",
+      "sha256": "376cd8f38cfeab919d033de65c388bdd1c3f9a474004d3e7b9af949b43f59498"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00199",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00199.json",
+      "sha256": "f7393c7a9beee8b8db77f61aa762847b2780b9c8167dd02060f57ae767667cc5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00207",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00207.json",
+      "sha256": "91d0c7db69503840b4c57fd65203be6dacdd0d02391e70f523a8abca77bd7a7c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00210",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00210.json",
+      "sha256": "e95f33a7cc594fda2d6b23db7b2993ac1d24d16a28e1290aa8f621d4b2a68e66"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00229",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00229.json",
+      "sha256": "2d06b180afaacd20cbc19c0eddade4f7d32bd108f6bd9e11fd113ac398805bf8"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00256",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00256.json",
+      "sha256": "7b0c465ec03d9d65b84c389f2a2abfd7f58437ba5fefdc48bf31940d31c6ad62"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00286",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00286.json",
+      "sha256": "77cc7cef6f8cac3aaee4f4e1919cbf4382bad7a176978d5e57d8fdff86eaa8fb"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00319",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00319.json",
+      "sha256": "191a3b765612c5ffb18b8ecd8641a68ce22261e9823b918c93be2620ddd57cb9"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00327",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00327.json",
+      "sha256": "5c9be49ca9821dc7df22631685d3394c0fbad026d841f4bd3e95a9dab5be1385"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00334",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00334.json",
+      "sha256": "153546386790990763e08dc5fba51643cf46c1ef4458ca3b25fe87a94fd48b71"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00335",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00335.json",
+      "sha256": "b7d1343f71b232b8098693252abd37cd1953b93d7779da71405121dcb3820217"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00351",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00351.json",
+      "sha256": "70f44834852634620e730c19919bf5a7883be1d396f0732b35af8da19bfc0a97"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00394",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00394.json",
+      "sha256": "03280e1e3ddb40498982790dc76f5540dc7fa119d0b65e3e1098e0e475d8b579"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00408",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00408.json",
+      "sha256": "afb2add8c989636a5d9b7ecee726be04600e4b310161d55a979ad970fefdf015"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00430",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00430.json",
+      "sha256": "4f2566a3c27f88ad8950b6d2caee644aee18167847bdab714045b512470d1418"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00441",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00441.json",
+      "sha256": "888587954e221de5183b9328897640ff0d94576ea4fcc6223a199ddf4fb85a03"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00448",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00448.json",
+      "sha256": "f74839a69d1dc2a059da83ae357f42502814dc68c32d60ef7bfa7348eeb29d68"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00450",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00450.json",
+      "sha256": "1e43acebf817d1192e45c1f89fe83f6cc430661a8d733eda2d54cd5389c65ee0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00452",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00452.json",
+      "sha256": "46e848118330f289336578215ea4fe8d8a942248068bdcd296a6a36c1c037f22"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00458",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00458.json",
+      "sha256": "f1203e87dfaddfc94348d047ffe913e0693d3dc911a1d577d3ffccd775ec221b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00467",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00467.json",
+      "sha256": "74f3c9dfd3d2b6db5cf9a0869c4d40fa84ea14a68d68735aa1184f53efa4ca4d"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00477",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00477.json",
+      "sha256": "ba4ae2f44960ad1cc3db1448cc1e32ac0a3204daaa2d69106a4af83480c03a45"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00502",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00502.json",
+      "sha256": "c15565817dac781a0844660a8ddc305407b5509fee845b74af95a2f3f9b3c3c0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00542",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00542.json",
+      "sha256": "73597464ee600248afbed9435615bd6d7e3bede14c9d31ba8733ab15d73d78bf"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00547",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00547.json",
+      "sha256": "f090b332f18a98478a61a9711f47a3937cadb92d6de8dc639d52e94d89aea6b6"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00553",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00553.json",
+      "sha256": "2a228e0819121b60a53bb908fe971fb7b561e026b08eb8b3f072953b355bb04a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00564",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00564.json",
+      "sha256": "1feddf5db76256039ba4c68ef87ebb695c8c0c5364996f2e39c76e1f31b1164b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00570",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00570.json",
+      "sha256": "866868fb51fdb35eacc144711f17853bff5ab2fb39b88e73041f23a2f6160119"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00593",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00593.json",
+      "sha256": "4571d2ecc12e7fd3b60746f8389785c921b23cb74dd5e154028bb1562c83c173"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00601",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00601.json",
+      "sha256": "d6fdfd214829bb458661178e9baf8bc71922866260ee70349d2a8b1045fcebc5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00665",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00665.json",
+      "sha256": "ada51b350f9c3803ebbff35125c86045a5bd36e13b9d38ccb073bfbb945ffab5"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00690",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00690.json",
+      "sha256": "01340ac8ce4e4e760714751a0683a701e1d7d5af0ae2f48d5af979d5f825d05a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00697",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00697.json",
+      "sha256": "4120a9905be857a457950fec05056dcf34bbe2eb3f7992aafafca79c158701c0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00705",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00705.json",
+      "sha256": "98347c93ece1d3efae0bc551d8dcaab8a3ae9a5466bb9427acd78e0d7276d009"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00728",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00728.json",
+      "sha256": "96c554f765454f1fa3b1694dbeb3dca010d50534d95e1f4e78641a77901d0b4f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00736",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00736.json",
+      "sha256": "cfd155b5b2bd45f62240da01246803361527a0fb94e1a8dc739e5ab40ea41105"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00741",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00741.json",
+      "sha256": "7eb3d9fd93ba6aee6ac0956ccadd97c114e0b212182145e03bb888cc43feebfc"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00748",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00748.json",
+      "sha256": "e788c5a718c4b9dc56fc2597fba11354c2494b11e23ea24a54fad33d4fdb3905"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00759",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00759.json",
+      "sha256": "544bb94699de5b2f11f9f225f329d948455a3fe893656c040b8a2023df0db6af"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00776",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00776.json",
+      "sha256": "17153d9fcae3b0167d907e02f06653f391f6da03e49efc403a323632e5c28a87"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00778",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00778.json",
+      "sha256": "8b3eeffdd5f84cad15a9f3a40e0d397e695469669baf4f6370520fced351882b"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00779",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00779.json",
+      "sha256": "f3672b9cb3a967f167c91de5ca330db8331590ca2bec741496dce9dfcc655715"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00860",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00860.json",
+      "sha256": "64202796e8583ee4b50872f1a70ab66242c6199de94cf87c506012e25cd563f8"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00865",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00865.json",
+      "sha256": "5907fd081d8310c83867a7e9981152e017026a2fbe3192be721077be81d01b4a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00866",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00866.json",
+      "sha256": "850280420d0cfb8c66a6018d035491a76421f3aa3f4051ac86d1d39f2e32b657"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00920",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00920.json",
+      "sha256": "63942f41cf2de601bdb687c7d07595eb6b636477d0293dd2227a5d000c21fb38"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00929",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00929.json",
+      "sha256": "a608cee50d831f4a7ad18261ffedad659ce7be49abd2ae5c888612d8c051699c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00941",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00941.json",
+      "sha256": "eac269b6e2dd893d8affb139c68a06c1a374b865e88f6ab628020ab39d4970d0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_00947",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_00947.json",
+      "sha256": "fdecd0372d11e6e1f273c157790d3d1764c35da8826e6a33ade1c471fd664602"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01035",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01035.json",
+      "sha256": "d6bca2d6ce22a250da7281737efa946c573d9dc419e20e45a3250d202cec5371"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01094",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01094.json",
+      "sha256": "e0b235c00311d2bb2e31ebb43ca894e2eb224ad53322849877a7fc589e73b3e7"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01099",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01099.json",
+      "sha256": "1e857c2ca365154a20e5b1659e53ee9efe774849b114191457e2828b3475960e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01117",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01117.json",
+      "sha256": "a8e2fce89e35e75513a2cf4a8b82b29151ce9d6a75b5ee64bf34fc74431c78e0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01131",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01131.json",
+      "sha256": "1a54c2caf1ea15e4f59d91473045855e68d86c969f235335f78213c0be4a7817"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01141",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01141.json",
+      "sha256": "09f25342d7c6b49ef9bf65671bcb0346678203f03463b18de0472c98bd7f4882"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01150",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01150.json",
+      "sha256": "f021dcef1f1c16513661b4441852b1648ed7584d34af4a2ad89d2a8fd15c43fd"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01183",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01183.json",
+      "sha256": "a793407fa7b2ed1cc683cdbd46c207863eb6a4fb7e05f541f6bb54a31a2dc576"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01207",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01207.json",
+      "sha256": "f661bc1fbe0f15e66a8c29d00eb345e02e122441d86b4e09025392dbfa7a96d4"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01210",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01210.json",
+      "sha256": "dc05568ebd96e8e5ec6a1c16f62c74b9a157ea2fb93894a14ad1c34391cb105e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01233",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01233.json",
+      "sha256": "0e7aaabef76b468099f445f265711426952f3001200f244b5bd6f43c4343482c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01237",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01237.json",
+      "sha256": "0a9e4689a5f00d77d4a3610e3683204a55b11cb1cf6cf995d684a81cab4c620e"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01248",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01248.json",
+      "sha256": "0d814be86d5301474d4c8c0d8564f4fef8d716ef7b55e1064e3a3164021ddab4"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01267",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01267.json",
+      "sha256": "1d3213a7191227adb30d07f0a519b1bc474659745ad75afbaf3757c0c3faa799"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01288",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01288.json",
+      "sha256": "dd49a4438741166b984ae45575472448a430944b31dcf4bcf56f10858b06e911"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01301",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01301.json",
+      "sha256": "f6c621f1e4d1809b586679df9782277d2d48e6756f1c6c467d74921d1725b129"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01302",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01302.json",
+      "sha256": "e2b2fafc8d8bf2861ff1a3821331ec08aa5cfdc44215339e2be94bfeed62ffbb"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01310",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01310.json",
+      "sha256": "488936d0fc74b94a7f77fd9417c19b6d5c7ee0f80f916a976edc545e4739ac0a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01311",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01311.json",
+      "sha256": "7ee8d8550f32232fb486c6b60cde0b950b5615bb376035e191c1bba0f27e1c67"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01328",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01328.json",
+      "sha256": "993e5254a566179c59ada47410fb1dfcc81c43b8dcd367396272e127ca1e15e0"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01331",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01331.json",
+      "sha256": "d5ac51375cab27d2c997ae3b97354848d939ee07e14d6be26e8d1f0f838f18f1"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01355",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01355.json",
+      "sha256": "14bac3e402b5490f8500e0b1a5a00cf76a0b297af4139e03d76e15ccec70a1b8"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01373",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01373.json",
+      "sha256": "bd06953ed469880d51ac992e2c34aa6e57ad27d02f24400a05ad77f11a94c450"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01386",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01386.json",
+      "sha256": "a95e5aef34c7730a0a1ef21c76b5e9f7bb62ac76a4efd31587b94a5835125444"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01400",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01400.json",
+      "sha256": "eabf9f1a5b0164d4404f7a09acd593df2fd8705a2ea5977a36030696172b8532"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01403",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01403.json",
+      "sha256": "e7b1a52d099549080216602b198622027bedc2c9beebe4dc6a1b07c28afa7e2c"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01410",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01410.json",
+      "sha256": "68f802e401ddecafbc73c53173002089f151e2ce9d5bb854553151cfd8f6a285"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01430",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01430.json",
+      "sha256": "fb2353d2c253abae808346254c50be17a44d466a772936f055e22fde22fe27c2"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01437",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01437.json",
+      "sha256": "4fca281708004698615866b537443bff6d1caa35b1365b1cef1b6264914d7d07"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01438",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01438.json",
+      "sha256": "50f6e213ac7b3f4f7b41729e34522af7440b9e30998a107c642b87d77596250f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01443",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01443.json",
+      "sha256": "534927f34b7862b74d530e52c9febb08ebbf1be8c990c2d2a67e34ff2bfef01f"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01467",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01467.json",
+      "sha256": "2c88dcf204c19643da4de4a88a621974d956117b2b4af4316fc6a9f9be40ab90"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01494",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01494.json",
+      "sha256": "6607135dd6684093eb6a95165ff6bd8439e3adb7d9a22745f887ed665e378e38"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01495",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01495.json",
+      "sha256": "c89dcda79237428b0a55d40bcbd0ee5eee00350970bbdf85b37c3951dfa3a08a"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01509",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01509.json",
+      "sha256": "1d9e7b51634050830b145f40fa9a51707d4b28f9f5c5893959cdfe5e0efd63b7"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01517",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01517.json",
+      "sha256": "f9b08d6ad39bfdedca997f5c43f5243131d149607f1cb13ca8ebfbf51abb2ab6"
+    },
+    {
+      "model": "qwen3",
+      "sample_key": "qvhighlights-timelens_01519",
+      "path": "artifacts/runs/uncertainty/token_analysis/pilot/300/samples/qwen3/qvhighlights-timelens_01519.json",
+      "sha256": "73bfb4e3db4912cfa01b70acbad0b636368b2198c6aa67e6882b792ac4e11b0e"
+    }
+  ],
+  "producer": "timelens_top30_renormalized.py",
+  "producer_sha256": "c43180fbaaaa1b2b21addbf5909501e201930d24f40b3f145c11d6756d39ba4d"
+}

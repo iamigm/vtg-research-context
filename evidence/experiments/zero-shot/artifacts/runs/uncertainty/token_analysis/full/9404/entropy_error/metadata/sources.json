@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "digit_steps": {
+      "path": "artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv",
+      "sha256": "7fc36095fe805ef52f93e12ff22d76b85d00a8f14ba1e59543d6c7186827e701"
+    },
+    "all_steps": {
+      "path": "artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_step.csv.gz",
+      "sha256": "dd6b51e2de1b19d955346ae2afc13839f03b37389a1075da1f575b193b2b74b2"
+    },
+    "paths": {
+      "path": "artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/within_path/metrics/per_path.json",
+      "sha256": "7cda8a047401ebf4b080916998d55b6538c7048330b10cfa729344ad3445c1bb"
+    },
+    "catalog": {
+      "path": "artifacts/runs/uncertainty/token_analysis/full/9404/metrics/viewer_catalog.json",
+      "sha256": "1194dc4a221819382eabd8b979fde9743a1af9686e5a71cf79c694b296aaa723"
+    },
+    "manifest": {
+      "path": "artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/web/manifest.js",
+      "sha256": "75bbee7fc8873b7725127c3e7031ad503be1acb642d9c3c37ffdd5a2da5e5994"
+    }
+  },
+  "generator_sha256": "13974ca4aba87f3f63999e4857ed0fc15a282e096d8c725d03a49b30a5f2ae81",
+  "evidence_design_sha256": "0a9fe8657189d7c5f3098edf7208dba719f52fd96d2abe39118e1e899a1a67b1",
+  "scope": "full/9404",
+  "saved_decoding_links_sha256": "42c0df301b03bfa70ae58b62bfe08ee710018c882bc2dcf7f1076995f73eb58e"
+}

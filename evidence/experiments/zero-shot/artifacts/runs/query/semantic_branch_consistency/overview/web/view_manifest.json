@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "title": "Semantic branch consistency",
+  "project": "zero-shot",
+  "family": "query/semantic_branch_consistency",
+  "default": "pilot/30/detail.html",
+  "entries": [
+    {
+      "id": "pilot/30/detail.html",
+      "href": "pilot/30/detail.html",
+      "title": "Semantic branch consistency · pilot30",
+      "kind": "html",
+      "scope_key": "pilot/30",
+      "scope": "pilot · 30 queries",
+      "queries": 30,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/30/REPORT.md"
+    },
+    {
+      "id": "pilot/30/APPENDIX.md",
+      "href": "pilot/30/APPENDIX.md",
+      "title": "Appendix · Semantic branch consistency · pilot30",
+      "kind": "md",
+      "scope_key": "pilot/30",
+      "scope": "pilot · 30 queries",
+      "queries": 30,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/30/REPORT.md"
+    },
+    {
+      "id": "pilot/30/REPORT.md",
+      "href": "pilot/30/REPORT.md",
+      "title": "Semantic branch consistency · pilot30",
+      "kind": "md",
+      "scope_key": "pilot/30",
+      "scope": "pilot · 30 queries",
+      "queries": 30,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/30/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · query/semantic_branch_consistency/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Semantic branch consistency",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/30",
+            "label": "pilot · 30 queries",
+            "queries": 30,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/30::",
+                "path": [],
+                "label": "Semantic branch consistency",
+                "entries": [
+                  "pilot/30/detail.html",
+                  "pilot/30/APPENDIX.md",
+                  "pilot/30/REPORT.md"
+                ],
+                "result": "pilot/30/detail.html",
+                "report": "pilot/30/REPORT.md",
+                "documents": [
+                  "pilot/30/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Semantic branch consistency",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

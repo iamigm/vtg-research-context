@@ -1,0 +1,66 @@
+{
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.57.6",
+    "qwen-vl-utils": "0.0.14",
+    "huggingface-hub": "0.36.2",
+    "decord": "0.6.0",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.9"
+  },
+  "models": [
+    {
+      "name": "Qwen3-VL-8B-Instruct",
+      "repo_id": "Qwen/Qwen3-VL-8B-Instruct",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "path": "/home/irteam/backbones/models/Qwen3-VL-8B-Instruct",
+      "previous_path": "/home/irteam/experiments/mtla_query_prefill_temporal_attention/model",
+      "action": "moved; compatibility symlink at old path",
+      "resolved_path": "/home1/irteam/backbones/models/Qwen3-VL-8B-Instruct",
+      "is_symlink": false,
+      "weight_files": 4,
+      "missing_weight_files": [],
+      "weight_bytes_present": 17534339512,
+      "complete_shard_set": true,
+      "metadata_sha256": {
+        "config.json": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+        "generation_config.json": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44",
+        "chat_template.json": "5c72a170d2a4a1a3bc5adad2e689ae28138a9700e5b8c96c0266331e86c0acce",
+        "model.safetensors.index.json": "520b2e05079402e9468a8701d03d1154d14b2599593afb6effa7fb60c1bff070",
+        "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "tokenizer.json": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+        "tokenizer_config.json": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+        "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    {
+      "name": "Qwen2.5-VL-7B-Instruct",
+      "repo_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "path": "/home/irteam/backbones/models/Qwen2.5-VL-7B-Instruct",
+      "action": "downloaded pinned revision to central storage",
+      "resolved_path": "/home1/irteam/backbones/models/Qwen2.5-VL-7B-Instruct",
+      "is_symlink": false,
+      "weight_files": 5,
+      "missing_weight_files": [],
+      "weight_bytes_present": 16584414560,
+      "complete_shard_set": true,
+      "metadata_sha256": {
+        "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+        "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+        "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+        "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+        "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+        "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      }
+    }
+  ],
+  "timing_and_scheduling": {
+    "qwen3_initial_run": "serial CPU preprocessing in main process; elapsed_seconds includes preprocessing",
+    "qwen25_initial_run": "DataLoader with 2 CPU workers, ordered output, same upstream preprocessing; elapsed_seconds excludes preprocessing wait",
+    "note": "Not a throughput benchmark; timing fields are not directly comparable."
+  }
+}

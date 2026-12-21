@@ -1,7 +1,7 @@
 {
-  "manifest_observed_at": "2026-12-03T15:00:00.004361+09:00",
-  "verified_at": "2026-12-21T08:42:43+00:00",
-  "scope": "Lossless CSV supplement. Original manifest provided paths and sizes only. SHA-256 computed on supplied files. Rows exclude header and blank lines.",
+  "manifest_observed_at": "2026-12-21T20:32:19.354200+09:00",
+  "verified_at": "2026-12-21T11:32:48+00:00",
+  "scope": "Lossless VTG result tables. Retained files are historical only. Rows exclude header and blank lines.",
   "previous_manifest_sha256": "57ae1d6a989035e6784222431b7253f62f136a0fee30faa85bc14d63fac0d8c9",
   "previous_manifest": {
     "manifest_observed_at": "2026-12-03T15:00:00.004361+09:00",
@@ -169,9 +169,11 @@
       }
     ]
   },
-  "file_count": 32,
-  "bytes": 182483223,
-  "gzip_bytes": 27029749,
+  "file_count": 38,
+  "current_count": 38,
+  "retained_count": 0,
+  "bytes": 220717993,
+  "gzip_bytes": 31455483,
   "files": [
     {
       "path": "experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv",
@@ -492,6 +494,67 @@
       "archive": "supplement/server-tables/experiments/attention/artifacts/runs/token_attention/mtla/pilot/300/hidden/metrics/metrics.csv.gz",
       "gzip_bytes": 876642,
       "gzip_sha256": "752885a51bad58b3ec7807837df7d43a84b907f81363062c4d661422825a354a"
+    },
+    {
+      "path": "experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.csv",
+      "bytes": 3009391,
+      "sha256": "606bb8b103cab43a325f65325a4a1a216a7013bfe2700397de64925fe09940b7",
+      "rows": 18808,
+      "columns": 13,
+      "archive": "supplement/server-tables/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.csv.gz",
+      "gzip_bytes": 555249,
+      "gzip_sha256": "e4a8ad50606ad092a62c2bfd697d581ab4f91c02aa0428c6405deab3f5ca3dfe"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/compute_cost/statistics/query_costs.csv",
+      "bytes": 7508816,
+      "sha256": "2ed87f7064cc184d92073fa1b5688f87b2da20ce2c4a3acd33f30abff9dc5961",
+      "rows": 76500,
+      "columns": 7,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/compute_cost/statistics/query_costs.csv.gz",
+      "gzip_bytes": 785658,
+      "gzip_sha256": "55a17acf806c8350bd249475d885b71ef3c933474519e22904a6426064991ed2"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/compute_cost/statistics/query_costs.csv",
+      "bytes": 22525473,
+      "sha256": "1887682d6d65d2ff311aafbf0f453885f43eba5afe268aad731427ecaca00a5e",
+      "rows": 229500,
+      "columns": 7,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/compute_cost/statistics/query_costs.csv.gz",
+      "gzip_bytes": 2385559,
+      "gzip_sha256": "2d1dbb7be7b9cdf94033b33378c483c43d798c4379bd1eae1a61697f53ae62b5"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv",
+      "bytes": 1408183,
+      "sha256": "60c193fa3b5d79978b1cbdf04b68699662204f40951a764837c07ccf466b4686",
+      "rows": 5905,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv.gz",
+      "gzip_bytes": 161130,
+      "gzip_sha256": "2b793643c87a92f4a0bcfef9fd1ded1dd8123a4465b3ee2086b9cd3c827568b9"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/endpoint_gt_entropy/per_step.csv",
+      "bytes": 1251913,
+      "sha256": "1a63450aacd468fbb35494e18903533ccdb1afa158d5390218d1f23710f9087c",
+      "rows": 5905,
+      "columns": 20,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/endpoint_gt_entropy/per_step.csv.gz",
+      "gzip_bytes": 169837,
+      "gzip_sha256": "28977feae9657615bf9e5125538541d1a6a2d60cc84301215d8ebeaf37237787"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv",
+      "bytes": 2530994,
+      "sha256": "4c957d5b07e592e6bd82ebe8b7b5cf983de12dc98cdf2521fb4394a769faeadf",
+      "rows": 10659,
+      "columns": 20,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv.gz",
+      "gzip_bytes": 368301,
+      "gzip_sha256": "0ee9f0ac9665be1dc8bb125a86641968d32bfe4b00d38c5a849ccf78abd72746"
     }
-  ]
+  ],
+  "pending": []
 }

@@ -1,0 +1,655 @@
+{
+  "schema_version": 1,
+  "title": "Token uncertainty & digit errors",
+  "project": "zero-shot",
+  "family": "uncertainty/token_analysis",
+  "default": "full/9404/report.html",
+  "entries": [
+    {
+      "id": "full/9404/report.html",
+      "href": "full/9404/report.html",
+      "title": "Token uncertainty · within-path sample viewer",
+      "kind": "html",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    },
+    {
+      "id": "full/9404/APPENDIX.md",
+      "href": "full/9404/APPENDIX.md",
+      "title": "Token uncertainty appendix · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Token uncertainty appendix · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/REPORT.md",
+      "href": "full/9404/REPORT.md",
+      "title": "Token uncertainty · within-path 비교 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Token uncertainty · within-path 비교 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/digit_correctness/REPORT.md",
+      "href": "full/9404/digit_correctness/REPORT.md",
+      "title": "반올림 기준 자릿수별 불확실성 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "반올림 기준 자릿수별 불확실성 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/entropy_error/REPORT.md",
+      "href": "full/9404/entropy_error/REPORT.md",
+      "title": "Entropy 상승과 최초 오류 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Entropy 상승과 최초 오류 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/top30_renormalized/REPORT.md",
+      "href": "full/9404/top30_renormalized/REPORT.md",
+      "title": "Top-30 renormalized entropy · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Top-30 renormalized entropy · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/digit_correctness/blue_analysis/APPENDIX.md",
+      "href": "full/9404/digit_correctness/blue_analysis/APPENDIX.md",
+      "title": "Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/digit_correctness/blue_analysis/REPORT.md",
+      "href": "full/9404/digit_correctness/blue_analysis/REPORT.md",
+      "title": "정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/digit_correctness/first_error_distance/REPORT.md",
+      "href": "full/9404/digit_correctness/first_error_distance/REPORT.md",
+      "title": "최초 오류의 entropy와 GT 거리 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "최초 오류의 entropy와 GT 거리 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/digit_correctness/within_path/APPENDIX.md",
+      "href": "full/9404/digit_correctness/within_path/APPENDIX.md",
+      "title": "Within-path 상세 결과 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Within-path 상세 결과 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/digit_correctness/within_path/REPORT.md",
+      "href": "full/9404/digit_correctness/within_path/REPORT.md",
+      "title": "Within-path entropy 비교 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Within-path entropy 비교 · full · 9,404 queries"
+    },
+    {
+      "id": "pilot/300/report.html",
+      "href": "pilot/300/report.html",
+      "title": "Token uncertainty · within-path sample viewer",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Token uncertainty appendix · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Token uncertainty appendix · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "Token uncertainty · within-path 비교 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Token uncertainty · within-path 비교 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/TOKEN_DISTRIBUTION.md",
+      "href": "pilot/300/TOKEN_DISTRIBUTION.md",
+      "title": "TimeLens pilot: full-head autoregressive top-30 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "TimeLens pilot: full-head autoregressive top-30 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/digit_correctness/REPORT.md",
+      "href": "pilot/300/digit_correctness/REPORT.md",
+      "title": "반올림 기준 자릿수별 불확실성 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "반올림 기준 자릿수별 불확실성 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/entropy_error/REPORT.md",
+      "href": "pilot/300/entropy_error/REPORT.md",
+      "title": "Entropy 상승과 최초 오류 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Entropy 상승과 최초 오류 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/entropy_iou/REPORT.md",
+      "href": "pilot/300/entropy_iou/REPORT.md",
+      "title": "Zero-shot entropy와 IoU의 관계 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Zero-shot entropy와 IoU의 관계 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/integrated/REPORT.md",
+      "href": "pilot/300/integrated/REPORT.md",
+      "title": "세 entropy 분석 통합: 읽기 쉬운 순서 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "세 entropy 분석 통합: 읽기 쉬운 순서 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/numeric_uncertainty/REPORT.md",
+      "href": "pilot/300/numeric_uncertainty/REPORT.md",
+      "title": "숫자 생성과 나머지 토큰의 불확실성 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "숫자 생성과 나머지 토큰의 불확실성 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/prefix_entropy/REPORT.md",
+      "href": "pilot/300/prefix_entropy/REPORT.md",
+      "title": "정답 가능성을 처음 잃는 생성 단계의 entropy · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "정답 가능성을 처음 잃는 생성 단계의 entropy · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/top30_renormalized/REPORT.md",
+      "href": "pilot/300/top30_renormalized/REPORT.md",
+      "title": "Top-30 renormalized entropy · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Top-30 renormalized entropy · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/digit_correctness/blue_analysis/APPENDIX.md",
+      "href": "pilot/300/digit_correctness/blue_analysis/APPENDIX.md",
+      "title": "Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/digit_correctness/blue_analysis/REPORT.md",
+      "href": "pilot/300/digit_correctness/blue_analysis/REPORT.md",
+      "title": "정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/digit_correctness/within_path/APPENDIX.md",
+      "href": "pilot/300/digit_correctness/within_path/APPENDIX.md",
+      "title": "Within-path 상세 결과 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Within-path 상세 결과 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/digit_correctness/within_path/REPORT.md",
+      "href": "pilot/300/digit_correctness/within_path/REPORT.md",
+      "title": "Within-path entropy 비교 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "Within-path entropy 비교 · pilot · 300 queries"
+    },
+    {
+      "id": "pilot/300/integrated/digit_role_entropy/REPORT.md",
+      "href": "pilot/300/integrated/digit_role_entropy/REPORT.md",
+      "title": "자릿수·토큰 역할별 entropy: 반대쪽 시각 GT 고정",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "자릿수·토큰 역할별 entropy: 반대쪽 시각 GT 고정"
+    },
+    {
+      "id": "pilot/300/integrated/endpoint_gt_entropy/REPORT.md",
+      "href": "pilot/300/integrated/endpoint_gt_entropy/REPORT.md",
+      "title": "반대쪽 시각을 GT로 고정한 endpoint별 entropy",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md",
+      "reference_label": "반대쪽 시각을 GT로 고정한 endpoint별 entropy"
+    },
+    {
+      "id": "pilot/600/report.html",
+      "href": "pilot/600/report.html",
+      "title": "Token uncertainty · within-path sample viewer",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/APPENDIX.md",
+      "href": "pilot/600/APPENDIX.md",
+      "title": "Token uncertainty appendix · pilot · 600 queries",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md",
+      "reference_label": "Token uncertainty appendix · pilot · 600 queries"
+    },
+    {
+      "id": "pilot/600/REPORT.md",
+      "href": "pilot/600/REPORT.md",
+      "title": "Token uncertainty · decoding 경로별 비교 · pilot · 600 queries",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md",
+      "reference_label": "Token uncertainty · decoding 경로별 비교 · pilot · 600 queries"
+    },
+    {
+      "id": "pilot/900/report.html",
+      "href": "pilot/900/report.html",
+      "title": "Token uncertainty · within-path sample viewer",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX.md",
+      "href": "pilot/900/APPENDIX.md",
+      "title": "Token uncertainty appendix · pilot · 900 queries",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md",
+      "reference_label": "Token uncertainty appendix · pilot · 900 queries"
+    },
+    {
+      "id": "pilot/900/REPORT.md",
+      "href": "pilot/900/REPORT.md",
+      "title": "Token uncertainty · decoding 경로별 비교 · pilot · 900 queries",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md",
+      "reference_label": "Token uncertainty · decoding 경로별 비교 · pilot · 900 queries"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · uncertainty/token_analysis/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Token uncertainty & digit errors",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "full",
+        "label": "full",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "full/9404",
+            "label": "full · 9,404 queries",
+            "queries": 9404,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "full/9404::",
+                "path": [],
+                "label": "Token uncertainty & digit errors",
+                "entries": [
+                  "full/9404/report.html",
+                  "full/9404/APPENDIX.md",
+                  "full/9404/REPORT.md",
+                  "full/9404/digit_correctness/REPORT.md",
+                  "full/9404/entropy_error/REPORT.md",
+                  "full/9404/top30_renormalized/REPORT.md",
+                  "full/9404/digit_correctness/blue_analysis/APPENDIX.md",
+                  "full/9404/digit_correctness/blue_analysis/REPORT.md",
+                  "full/9404/digit_correctness/first_error_distance/REPORT.md",
+                  "full/9404/digit_correctness/within_path/APPENDIX.md",
+                  "full/9404/digit_correctness/within_path/REPORT.md"
+                ],
+                "result": "full/9404/report.html",
+                "report": "full/9404/REPORT.md",
+                "documents": [
+                  "full/9404/APPENDIX.md",
+                  "full/9404/digit_correctness/REPORT.md",
+                  "full/9404/entropy_error/REPORT.md",
+                  "full/9404/top30_renormalized/REPORT.md",
+                  "full/9404/digit_correctness/blue_analysis/APPENDIX.md",
+                  "full/9404/digit_correctness/blue_analysis/REPORT.md",
+                  "full/9404/digit_correctness/first_error_distance/REPORT.md",
+                  "full/9404/digit_correctness/within_path/APPENDIX.md",
+                  "full/9404/digit_correctness/within_path/REPORT.md"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "Token uncertainty & digit errors",
+                "entries": [
+                  "pilot/300/report.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/TOKEN_DISTRIBUTION.md",
+                  "pilot/300/digit_correctness/REPORT.md",
+                  "pilot/300/entropy_error/REPORT.md",
+                  "pilot/300/entropy_iou/REPORT.md",
+                  "pilot/300/integrated/REPORT.md",
+                  "pilot/300/numeric_uncertainty/REPORT.md",
+                  "pilot/300/prefix_entropy/REPORT.md",
+                  "pilot/300/top30_renormalized/REPORT.md",
+                  "pilot/300/digit_correctness/blue_analysis/APPENDIX.md",
+                  "pilot/300/digit_correctness/blue_analysis/REPORT.md",
+                  "pilot/300/digit_correctness/within_path/APPENDIX.md",
+                  "pilot/300/digit_correctness/within_path/REPORT.md",
+                  "pilot/300/integrated/digit_role_entropy/REPORT.md",
+                  "pilot/300/integrated/endpoint_gt_entropy/REPORT.md"
+                ],
+                "result": "pilot/300/report.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/TOKEN_DISTRIBUTION.md",
+                  "pilot/300/digit_correctness/REPORT.md",
+                  "pilot/300/entropy_error/REPORT.md",
+                  "pilot/300/entropy_iou/REPORT.md",
+                  "pilot/300/integrated/REPORT.md",
+                  "pilot/300/numeric_uncertainty/REPORT.md",
+                  "pilot/300/prefix_entropy/REPORT.md",
+                  "pilot/300/top30_renormalized/REPORT.md",
+                  "pilot/300/digit_correctness/blue_analysis/APPENDIX.md",
+                  "pilot/300/digit_correctness/blue_analysis/REPORT.md",
+                  "pilot/300/digit_correctness/within_path/APPENDIX.md",
+                  "pilot/300/digit_correctness/within_path/REPORT.md",
+                  "pilot/300/integrated/digit_role_entropy/REPORT.md",
+                  "pilot/300/integrated/endpoint_gt_entropy/REPORT.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/600",
+            "label": "pilot · 600 queries",
+            "queries": 600,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/600::",
+                "path": [],
+                "label": "Token uncertainty & digit errors",
+                "entries": [
+                  "pilot/600/report.html",
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/REPORT.md"
+                ],
+                "result": "pilot/600/report.html",
+                "report": "pilot/600/REPORT.md",
+                "documents": [
+                  "pilot/600/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "Token uncertainty & digit errors",
+                "entries": [
+                  "pilot/900/report.html",
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/REPORT.md"
+                ],
+                "result": "pilot/900/report.html",
+                "report": "pilot/900/REPORT.md",
+                "documents": [
+                  "pilot/900/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Token uncertainty & digit errors",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {
+    "pilot/300/digit_correctness/report.html": "pilot/300/report.html",
+    "pilot/300/digit_correctness/blue_analysis/report.html": "pilot/300/report.html",
+    "pilot/300/digit_correctness/within_path/report.html": "pilot/300/report.html",
+    "pilot/300/integrated/report.html": "pilot/300/report.html",
+    "full/9404/digit_correctness/report.html": "full/9404/report.html",
+    "full/9404/digit_correctness/blue_analysis/report.html": "full/9404/report.html",
+    "full/9404/digit_correctness/within_path/report.html": "full/9404/report.html",
+    "full/9404/integrated/report.html": "full/9404/report.html"
+  }
+}

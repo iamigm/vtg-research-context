@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "samples": 300,
+  "records": 600,
+  "zero_gt": [],
+  "cohort_sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf",
+  "checks": [
+    "fixed cohort 100 per dataset",
+    "600 complete score arrays",
+    "identical timestamps across backbones",
+    "embedding unit norms",
+    "cosine independently recomputed from embeddings",
+    "AP independently integrated at score thresholds",
+    "first GT rank independently sorted",
+    "softmax normalization, GT mass, uniform baseline and lift",
+    "macro group averages",
+    "hand cases: ties, uniform scores, confidently wrong top, no positives"
+  ]
+}

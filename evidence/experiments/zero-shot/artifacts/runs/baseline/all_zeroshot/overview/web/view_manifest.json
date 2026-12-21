@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "title": "Zero-shot evaluation",
+  "project": "zero-shot",
+  "family": "baseline/all_zeroshot",
+  "default": "overview/REPORT.md",
+  "entries": [
+    {
+      "id": "overview/APPENDIX.md",
+      "href": "overview/APPENDIX.md",
+      "title": "Appendix · 기존 zero-shot 전체 집계 · 전체 full9404 · pilot300 (질문 수)",
+      "kind": "md",
+      "scope_key": "overview",
+      "scope": "family overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "overview/REPORT.md"
+    },
+    {
+      "id": "overview/REPORT.md",
+      "href": "overview/REPORT.md",
+      "title": "기존 zero-shot 전체 집계 · 전체 full9404 · pilot300 (질문 수)",
+      "kind": "md",
+      "scope_key": "overview",
+      "scope": "family overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Zero-shot evaluation",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "overview",
+        "label": "overview",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "overview",
+            "label": "family overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "overview::",
+                "path": [],
+                "label": "Zero-shot evaluation",
+                "entries": [
+                  "overview/APPENDIX.md",
+                  "overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "overview/REPORT.md",
+                "documents": [
+                  "overview/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

@@ -1,0 +1,2504 @@
+[
+  {
+    "sample_key": "charades-timelens_00027",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/KOVTR.mp4",
+    "duration": 35.29765484064943,
+    "gt_ratio": 0.14165247018739352,
+    "baseline_iou": 0.5,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          25.0,
+          35.0
+        ],
+        "iou": 0.5,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 0.6666666666666666,
+        "A": 0.8333333333333334,
+        "selected": "baseline",
+        "selected_span": [
+          25.0,
+          35.0
+        ],
+        "iou": 0.5,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          25.0,
+          35.0
+        ],
+        "iou": 0.5,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 213,
+      "input_tokens": 33237,
+      "model_wall_seconds": 7.620724685490131,
+      "wall_seconds": 11.050225526094437,
+      "new_calls_this_resume": 3,
+      "reused_calls_this_resume": 6
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00103",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XMYXI.mp4",
+    "duration": 40.266666666666666,
+    "gt_ratio": 0.024834437086092717,
+    "baseline_iou": 0.09090909090909091,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          28.0,
+          39.0
+        ],
+        "iou": 0.09090909090909091,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.9734513274336283,
+        "selected": "baseline",
+        "selected_span": [
+          28.0,
+          39.0
+        ],
+        "iou": 0.09090909090909091,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          28.0,
+          39.0
+        ],
+        "iou": 0.09090909090909091,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 163,
+      "input_tokens": 30889,
+      "model_wall_seconds": 5.207543157041073,
+      "wall_seconds": 8.207113567739725,
+      "new_calls_this_resume": 1,
+      "reused_calls_this_resume": 6
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00109",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XE19C.mp4",
+    "duration": 30.35976996121439,
+    "gt_ratio": 0.06587665198237885,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          4.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          4.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          4.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 154,
+      "input_tokens": 22459,
+      "model_wall_seconds": 4.553678788244724,
+      "wall_seconds": 6.927348978817463,
+      "new_calls_this_resume": 2,
+      "reused_calls_this_resume": 5
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00123",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/B82GJ.mp4",
+    "duration": 24.533333333333335,
+    "gt_ratio": 0.04076086956521739,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          20.7,
+          24.3
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.9166666666666665,
+        "selected": "baseline",
+        "selected_span": [
+          20.7,
+          24.3
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          20.7,
+          24.3
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 157,
+      "input_tokens": 18264,
+      "model_wall_seconds": 4.479591179639101,
+      "wall_seconds": 6.4148810133337975,
+      "new_calls_this_resume": 1,
+      "reused_calls_this_resume": 6
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00131",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/6ZWSU.mp4",
+    "duration": 30.60405378286173,
+    "gt_ratio": 0.06535081967213115,
+    "baseline_iou": 0.4,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          5.0
+        ],
+        "iou": 0.4,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 1.0,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          5.0
+        ],
+        "iou": 0.4,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          5.0
+        ],
+        "iou": 0.4,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 188,
+      "input_tokens": 28719,
+      "model_wall_seconds": 5.616722170263529,
+      "wall_seconds": 8.561867587268353,
+      "new_calls_this_resume": 3,
+      "reused_calls_this_resume": 6
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00178",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/GHC5X.mp4",
+    "duration": 27.026999999999997,
+    "gt_ratio": 0.07400007400007401,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          3.7
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          3.7
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid_filtered",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 2
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          3.7
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 182,
+      "input_tokens": 20373,
+      "model_wall_seconds": 5.105542089790106,
+      "wall_seconds": 7.3437460996210575,
+      "new_calls_this_resume": 2,
+      "reused_calls_this_resume": 5
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00188",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TEV5K.mp4",
+    "duration": 30.754130541469,
+    "gt_ratio": 0.7478670212765958,
+    "baseline_iou": 0.7540983606557377,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          30.5
+        ],
+        "iou": 0.7540983606557377,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          30.5
+        ],
+        "iou": 0.7540983606557377,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          30.5
+        ],
+        "iou": 0.7540983606557377,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 143,
+      "input_tokens": 23525,
+      "model_wall_seconds": 4.301665302366018,
+      "wall_seconds": 6.703058909624815,
+      "new_calls_this_resume": 3,
+      "reused_calls_this_resume": 4
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00285",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/N0ZPI.mp4",
+    "duration": 30.096733333333333,
+    "gt_ratio": 0.09967859191805976,
+    "baseline_iou": 0.6976744186046511,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          15.7,
+          20.0
+        ],
+        "iou": 0.6976744186046511,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.9302325581395348,
+        "selected": "baseline",
+        "selected_span": [
+          15.7,
+          20.0
+        ],
+        "iou": 0.6976744186046511,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          15.7,
+          20.0
+        ],
+        "iou": 0.6976744186046511,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 152,
+      "input_tokens": 22447,
+      "model_wall_seconds": 4.595411244779825,
+      "wall_seconds": 7.000965848565102,
+      "new_calls_this_resume": 1,
+      "reused_calls_this_resume": 6
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00293",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/8SDK5.mp4",
+    "duration": 21.7,
+    "gt_ratio": 0.2304147465437788,
+    "baseline_iou": 0.5818181818181817,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          17.8,
+          21.5
+        ],
+        "iou": 0.5818181818181817,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 0.9473684210526315,
+        "A": 0.964438122332859,
+        "selected": "branch_0",
+        "selected_span": [
+          17.7,
+          21.5
+        ],
+        "iou": 0.6000000000000001,
+        "baseline_retained": false,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          17.8,
+          21.5
+        ],
+        "iou": 0.5818181818181817,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 206,
+      "input_tokens": 20630,
+      "model_wall_seconds": 5.7411551885306835,
+      "wall_seconds": 8.075119610875845,
+      "new_calls_this_resume": 4,
+      "reused_calls_this_resume": 5
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "charades-timelens_00323",
+    "dataset": "charades-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TJZ0P.mp4",
+    "duration": 17.733333333333334,
+    "gt_ratio": 0.9586466165413533,
+    "baseline_iou": 0.9714285714285714,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          17.5
+        ],
+        "iou": 0.9714285714285714,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 1.0,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          17.5
+        ],
+        "iou": 0.9714285714285714,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          17.5
+        ],
+        "iou": 0.9714285714285714,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 204,
+      "input_tokens": 17035,
+      "model_wall_seconds": 5.737699545919895,
+      "wall_seconds": 7.945532247424126,
+      "new_calls_this_resume": 4,
+      "reused_calls_this_resume": 5
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00054",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Fky1ioAUt38.mp4",
+    "duration": 54.0,
+    "gt_ratio": 0.9814814814814815,
+    "baseline_iou": 0.9906542056074766,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          53.5
+        ],
+        "iou": 0.9906542056074766,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 2,
+        "n_valid": 2,
+        "n_invalid": 0,
+        "C": 1.0,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          53.5
+        ],
+        "iou": 0.9906542056074766,
+        "baseline_retained": true,
+        "generated_queries": 2,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          53.5
+        ],
+        "iou": 0.9906542056074766,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 8,
+      "generated_tokens": 197,
+      "input_tokens": 44035,
+      "model_wall_seconds": 6.418588116765022,
+      "wall_seconds": 10.341990757733583,
+      "new_calls_this_resume": 3,
+      "reused_calls_this_resume": 5
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00205",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_lCX7y_KAihU.mp4",
+    "duration": 58.68,
+    "gt_ratio": 0.017041581458759374,
+    "baseline_iou": 0.25,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          9.0,
+          13.0
+        ],
+        "iou": 0.25,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 1.0,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          9.0,
+          13.0
+        ],
+        "iou": 0.25,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          9.0,
+          13.0
+        ],
+        "iou": 0.25,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 202,
+      "input_tokens": 53945,
+      "model_wall_seconds": 6.831233028322458,
+      "wall_seconds": 11.441256951540709,
+      "new_calls_this_resume": 5,
+      "reused_calls_this_resume": 4
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00218",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_n2wq_9TeNYM.mp4",
+    "duration": 41.08,
+    "gt_ratio": 0.9737098344693281,
+    "baseline_iou": 0.0,
+    "baseline_valid": false,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 0,
+        "n_invalid": 1,
+        "C": null,
+        "A": null,
+        "selected": null,
+        "selected_span": null,
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 0,
+        "n_invalid": 1,
+        "C": null,
+        "A": null,
+        "selected": null,
+        "selected_span": null,
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 0,
+        "n_invalid": 1,
+        "C": null,
+        "A": null,
+        "selected": null,
+        "selected_span": null,
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 163,
+      "input_tokens": 32492,
+      "model_wall_seconds": 5.072236001491547,
+      "wall_seconds": 5.996172908693552,
+      "new_calls_this_resume": 2,
+      "reused_calls_this_resume": 5
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00245",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_0PmrImNqA2w.mp4",
+    "duration": 54.220000000000006,
+    "gt_ratio": 0.055330136481003316,
+    "baseline_iou": 1.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          43.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 1.0,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          43.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          43.0,
+          46.0
+        ],
+        "iou": 1.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 216,
+      "input_tokens": 50355,
+      "model_wall_seconds": 7.006794098764658,
+      "wall_seconds": 11.347025915980339,
+      "new_calls_this_resume": 9,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00261",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_kWtY5wkkAMY.mp4",
+    "duration": 56.68996666666667,
+    "gt_ratio": 0.05291941725137722,
+    "baseline_iou": 0.8108108108108102,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          52.8,
+          56.5
+        ],
+        "iou": 0.8108108108108102,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 0.8738738738738734,
+        "A": 0.9369369369369367,
+        "selected": "baseline",
+        "selected_span": [
+          52.8,
+          56.5
+        ],
+        "iou": 0.8108108108108102,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          52.8,
+          56.5
+        ],
+        "iou": 0.8108108108108102,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 223,
+      "input_tokens": 52166,
+      "model_wall_seconds": 7.367673829197884,
+      "wall_seconds": 12.043914292007685,
+      "new_calls_this_resume": 9,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00263",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_x8cuLOUppmU.mp4",
+    "duration": 45.1451,
+    "gt_ratio": 0.5316191568963188,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          2.0,
+          10.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          2.0,
+          10.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          2.0,
+          10.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 158,
+      "input_tokens": 35551,
+      "model_wall_seconds": 5.713201653212309,
+      "wall_seconds": 8.980633784085512,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00356",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_MkKUQ4MMHd8.mp4",
+    "duration": 37.44,
+    "gt_ratio": 0.9882478632478633,
+    "baseline_iou": 0.9919571045576409,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          37.3
+        ],
+        "iou": 0.9919571045576409,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          37.3
+        ],
+        "iou": 0.9919571045576409,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          37.3
+        ],
+        "iou": 0.9919571045576409,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 161,
+      "input_tokens": 27354,
+      "model_wall_seconds": 4.958992473781109,
+      "wall_seconds": 7.7182876765728,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00376",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Lf3oTCD4d08.mp4",
+    "duration": 39.28033333333334,
+    "gt_ratio": 0.1272901621676666,
+    "baseline_iou": 0.625,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.5714285714285714,
+        "selected": "baseline",
+        "selected_span": [
+          5.0,
+          13.0
+        ],
+        "iou": 0.625,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 2,
+        "n_valid": 2,
+        "n_invalid": 0,
+        "C": 0.5714285714285714,
+        "A": 0.7857142857142857,
+        "selected": "baseline",
+        "selected_span": [
+          5.0,
+          13.0
+        ],
+        "iou": 0.625,
+        "baseline_retained": true,
+        "generated_queries": 2,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.5714285714285714,
+        "selected": "baseline",
+        "selected_span": [
+          5.0,
+          13.0
+        ],
+        "iou": 0.625,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 8,
+      "generated_tokens": 182,
+      "input_tokens": 35360,
+      "model_wall_seconds": 5.649635221809149,
+      "wall_seconds": 8.844858229160309,
+      "new_calls_this_resume": 8,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00386",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Qci4EFEIZuo.mp4",
+    "duration": 57.03333333333333,
+    "gt_ratio": 0.1402688486265342,
+    "baseline_iou": 0.1,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          37.0,
+          40.0
+        ],
+        "iou": 0.1,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          37.0,
+          40.0
+        ],
+        "iou": 0.1,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          37.0,
+          40.0
+        ],
+        "iou": 0.1,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 169,
+      "input_tokens": 44612,
+      "model_wall_seconds": 5.854985427111387,
+      "wall_seconds": 9.598991595208645,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "activitynet-timelens_00459",
+    "dataset": "activitynet-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_gUR1wXosHMo.mp4",
+    "duration": 50.3,
+    "gt_ratio": 0.019880715705765408,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          18.7,
+          22.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.0,
+        "selected": "baseline",
+        "selected_span": [
+          18.7,
+          22.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          18.7,
+          22.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 161,
+      "input_tokens": 36462,
+      "model_wall_seconds": 5.216673910617828,
+      "wall_seconds": 8.495627716183662,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00014",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/RoripwjYFp8_210.0_360.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.16666666666666666,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          28.7,
+          31.5
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 0.6412776412776414,
+        "A": 0.7048426725846081,
+        "selected": "branch_2",
+        "selected_span": [
+          28.7,
+          31.8
+        ],
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.04531722054380666,
+        "selected": "baseline",
+        "selected_span": [
+          28.7,
+          31.5
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 227,
+      "input_tokens": 137229,
+      "model_wall_seconds": 12.126153748482466,
+      "wall_seconds": 22.16408620774746,
+      "new_calls_this_resume": 9,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00052",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/IdpHJK90VDw_360.0_510.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.24,
+    "baseline_iou": 0.6333333333333333,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          22.8
+        ],
+        "iou": 0.6333333333333333,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          22.8
+        ],
+        "iou": 0.6333333333333333,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          0.0,
+          22.8
+        ],
+        "iou": 0.6333333333333333,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 164,
+      "input_tokens": 106838,
+      "model_wall_seconds": 8.968946162611246,
+      "wall_seconds": 16.911212638020515,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00055",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/IdpHJK90VDw_510.0_660.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.03333333333333333,
+    "baseline_iou": 0.0,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          143.0,
+          146.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.6666666666666666,
+        "selected": "baseline",
+        "selected_span": [
+          143.0,
+          146.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          143.0,
+          146.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 194,
+      "input_tokens": 106866,
+      "model_wall_seconds": 9.770031854510307,
+      "wall_seconds": 17.791081082075834,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00062",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/wUgPzvcKK5c_60.0_210.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.26666666666666666,
+    "baseline_iou": 0.37735849056603776,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          90.0,
+          123.0
+        ],
+        "iou": 0.37735849056603776,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          90.0,
+          123.0
+        ],
+        "iou": 0.37735849056603776,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          90.0,
+          123.0
+        ],
+        "iou": 0.37735849056603776,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 166,
+      "input_tokens": 106836,
+      "model_wall_seconds": 9.03367805108428,
+      "wall_seconds": 17.051176134496927,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00066",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/8yHwJ3f7Fi4_510.0_660.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.6133333333333333,
+    "baseline_iou": 0.08695652173913043,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          15.0,
+          23.0
+        ],
+        "iou": 0.08695652173913043,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 0.08602150537634409,
+        "selected": "baseline",
+        "selected_span": [
+          15.0,
+          23.0
+        ],
+        "iou": 0.08695652173913043,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          15.0,
+          23.0
+        ],
+        "iou": 0.08695652173913043,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 155,
+      "input_tokens": 106818,
+      "model_wall_seconds": 8.737491596490145,
+      "wall_seconds": 16.73703309893608,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00089",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/PS5rtWdxn3A_60.0_210.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.04,
+    "baseline_iou": 0.298507462686567,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          33.3,
+          36.0
+        ],
+        "iou": 0.298507462686567,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 1,
+        "n_invalid": 2,
+        "C": null,
+        "A": 0.9259259259259249,
+        "selected": "baseline",
+        "selected_span": [
+          33.3,
+          36.0
+        ],
+        "iou": 0.298507462686567,
+        "baseline_retained": true,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          33.3,
+          36.0
+        ],
+        "iou": 0.298507462686567,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 217,
+      "input_tokens": 137211,
+      "model_wall_seconds": 11.743460349738598,
+      "wall_seconds": 21.789303231984377,
+      "new_calls_this_resume": 9,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00094",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/izeyQalOwGg_210.0_360.0.mp4",
+    "duration": 128.0,
+    "gt_ratio": 0.1796875,
+    "baseline_iou": 0.2777777777777778,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          79.0,
+          102.0
+        ],
+        "iou": 0.2777777777777778,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 3,
+        "n_valid": 3,
+        "n_invalid": 0,
+        "C": 1.0,
+        "A": 0.0,
+        "selected": "branch_0",
+        "selected_span": [
+          1.0,
+          10.0
+        ],
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 3,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          79.0,
+          102.0
+        ],
+        "iou": 0.2777777777777778,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 9,
+      "generated_tokens": 221,
+      "input_tokens": 116314,
+      "model_wall_seconds": 10.59972071275115,
+      "wall_seconds": 19.373699095100164,
+      "new_calls_this_resume": 9,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00115",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/6Mzo1y19iTU_360.0_510.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.13333333333333333,
+    "baseline_iou": 0.91743119266055,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          124.0,
+          145.8
+        ],
+        "iou": 0.91743119266055,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          124.0,
+          145.8
+        ],
+        "iou": 0.91743119266055,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          124.0,
+          145.8
+        ],
+        "iou": 0.91743119266055,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 183,
+      "input_tokens": 106160,
+      "model_wall_seconds": 10.328700430691242,
+      "wall_seconds": 19.01226645708084,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00143",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/h6QKDqomIPk_210.0_360.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.06,
+    "baseline_iou": 0.9,
+    "baseline_valid": true,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          110.0,
+          120.0
+        ],
+        "iou": 0.9,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          110.0,
+          120.0
+        ],
+        "iou": 0.9,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 1,
+        "n_invalid": 0,
+        "C": null,
+        "A": 1.0,
+        "selected": "baseline",
+        "selected_span": [
+          110.0,
+          120.0
+        ],
+        "iou": 0.9,
+        "baseline_retained": true,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 161,
+      "input_tokens": 106817,
+      "model_wall_seconds": 8.922320157289505,
+      "wall_seconds": 17.005569592118263,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  },
+  {
+    "sample_key": "qvhighlights-timelens_00147",
+    "dataset": "qvhighlights-timelens",
+    "video": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Gwdizqh16JY_360.0_510.0.mp4",
+    "duration": 150.0,
+    "gt_ratio": 0.013333333333333334,
+    "baseline_iou": 0.0,
+    "baseline_valid": false,
+    "arms": {
+      "conditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 0,
+        "n_invalid": 1,
+        "C": null,
+        "A": null,
+        "selected": null,
+        "selected_span": null,
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "conditioned_paraphrases": {
+        "n_generated": 1,
+        "n_valid": 0,
+        "n_invalid": 1,
+        "C": null,
+        "A": null,
+        "selected": null,
+        "selected_span": null,
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      },
+      "unconditioned_branches": {
+        "n_generated": 1,
+        "n_valid": 0,
+        "n_invalid": 1,
+        "C": null,
+        "A": null,
+        "selected": null,
+        "selected_span": null,
+        "iou": 0.0,
+        "baseline_retained": false,
+        "generated_queries": 1,
+        "generator_status": "valid",
+        "ambiguous_selfreport": false,
+        "truncated_groundings": 0,
+        "generator_truncated": false,
+        "rejected_queries": 0,
+        "duplicate_queries": 0
+      }
+    },
+    "cost": {
+      "calls": 7,
+      "generated_tokens": 161,
+      "input_tokens": 106829,
+      "model_wall_seconds": 8.948193080723286,
+      "wall_seconds": 16.852072913199663,
+      "new_calls_this_resume": 7,
+      "reused_calls_this_resume": 0
+    },
+    "matched": null
+  }
+]

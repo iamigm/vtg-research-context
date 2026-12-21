@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "title": "MTLA attention",
+  "project": "attention",
+  "family": "token_attention/mtla",
+  "default": "pilot/300/report.html",
+  "entries": [
+    {
+      "id": "pilot/300/report.html",
+      "href": "pilot/300/report.html",
+      "title": "MTLA attention 통합 실험",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "MTLA attention 통합 실험 결과",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/dynamics/report.html",
+      "href": "pilot/300/dynamics/report.html",
+      "title": "답변 생성 토큰별 attention",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "dynamics",
+      "analysis_path": [
+        "dynamics"
+      ],
+      "report": "pilot/300/dynamics/FINDINGS.md"
+    },
+    {
+      "id": "pilot/300/generation/report.html",
+      "href": "pilot/300/generation/report.html",
+      "title": "Query vs generated answer attention",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "generation",
+      "analysis_path": [
+        "generation"
+      ],
+      "report": "pilot/300/generation/FINDINGS.md"
+    },
+    {
+      "id": "pilot/300/hidden/report.html",
+      "href": "pilot/300/hidden/report.html",
+      "title": "Hidden similarity vs attention",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "hidden",
+      "analysis_path": [
+        "hidden"
+      ],
+      "report": null
+    },
+    {
+      "id": "pilot/300/query/report.html",
+      "href": "pilot/300/query/report.html",
+      "title": "MTLA attention · 300 samples",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "query",
+      "analysis_path": [
+        "query"
+      ],
+      "report": "pilot/300/query/FINDINGS.md"
+    },
+    {
+      "id": "pilot/300/spatial/report.html",
+      "href": "pilot/300/spatial/report.html",
+      "title": "프레임별 spatial attention",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "spatial",
+      "analysis_path": [
+        "spatial"
+      ],
+      "report": null
+    },
+    {
+      "id": "pilot/300/dynamics/FINDINGS.md",
+      "href": "pilot/300/dynamics/FINDINGS.md",
+      "title": "실제 답변 생성의 토큰별 attention 변화",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "dynamics",
+      "analysis_path": [
+        "dynamics"
+      ],
+      "report": "pilot/300/dynamics/FINDINGS.md"
+    },
+    {
+      "id": "pilot/300/generation/FINDINGS.md",
+      "href": "pilot/300/generation/FINDINGS.md",
+      "title": "같은 100개 샘플: 입력 query와 실제 생성 답변 attention 비교",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "generation",
+      "analysis_path": [
+        "generation"
+      ],
+      "report": "pilot/300/generation/FINDINGS.md"
+    },
+    {
+      "id": "pilot/300/query/FINDINGS.md",
+      "href": "pilot/300/query/FINDINGS.md",
+      "title": "데이터셋별 100개 attention–GT 분석",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "query",
+      "analysis_path": [
+        "query"
+      ],
+      "report": "pilot/300/query/FINDINGS.md"
+    },
+    {
+      "id": "pilot/300/generation/head_analysis/report.html",
+      "href": "pilot/300/generation/head_analysis/report.html",
+      "title": "Head별 attention",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "generation / head_analysis",
+      "analysis_path": [
+        "generation",
+        "head_analysis"
+      ],
+      "report": "pilot/300/generation/head_analysis/REPORT.md"
+    },
+    {
+      "id": "pilot/300/generation/distribution_analysis/REPORT.md",
+      "href": "pilot/300/generation/distribution_analysis/REPORT.md",
+      "title": "Query–generated answer attention 분포 비교",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "generation / distribution_analysis",
+      "analysis_path": [
+        "generation",
+        "distribution_analysis"
+      ],
+      "report": "pilot/300/generation/distribution_analysis/REPORT.md"
+    },
+    {
+      "id": "pilot/300/generation/head_analysis/APPENDIX.md",
+      "href": "pilot/300/generation/head_analysis/APPENDIX.md",
+      "title": "Appendix · 레이어·head별 영상 초반 편향",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "generation / head_analysis",
+      "analysis_path": [
+        "generation",
+        "head_analysis"
+      ],
+      "report": "pilot/300/generation/head_analysis/REPORT.md"
+    },
+    {
+      "id": "pilot/300/generation/head_analysis/REPORT.md",
+      "href": "pilot/300/generation/head_analysis/REPORT.md",
+      "title": "레이어·head별 영상 초반 편향",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "generation / head_analysis",
+      "analysis_path": [
+        "generation",
+        "head_analysis"
+      ],
+      "report": "pilot/300/generation/head_analysis/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · token_attention/mtla",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "MTLA attention",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "MTLA attention",
+                "entries": [
+                  "pilot/300/report.html",
+                  "pilot/300/REPORT.md"
+                ],
+                "result": "pilot/300/report.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::dynamics",
+                    "path": [
+                      "dynamics"
+                    ],
+                    "label": "토큰별 attention",
+                    "entries": [
+                      "pilot/300/dynamics/report.html",
+                      "pilot/300/dynamics/FINDINGS.md"
+                    ],
+                    "result": "pilot/300/dynamics/report.html",
+                    "report": "pilot/300/dynamics/FINDINGS.md",
+                    "documents": [],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::generation",
+                    "path": [
+                      "generation"
+                    ],
+                    "label": "Query·답변 attention",
+                    "entries": [
+                      "pilot/300/generation/report.html",
+                      "pilot/300/generation/FINDINGS.md"
+                    ],
+                    "result": "pilot/300/generation/report.html",
+                    "report": "pilot/300/generation/FINDINGS.md",
+                    "documents": [],
+                    "children": [
+                      {
+                        "kind": "analysis",
+                        "id": "pilot/300::generation/head_analysis",
+                        "path": [
+                          "generation",
+                          "head_analysis"
+                        ],
+                        "label": "Layer·head attention",
+                        "entries": [
+                          "pilot/300/generation/head_analysis/report.html",
+                          "pilot/300/generation/head_analysis/APPENDIX.md",
+                          "pilot/300/generation/head_analysis/REPORT.md"
+                        ],
+                        "result": "pilot/300/generation/head_analysis/report.html",
+                        "report": "pilot/300/generation/head_analysis/REPORT.md",
+                        "documents": [
+                          "pilot/300/generation/head_analysis/APPENDIX.md"
+                        ],
+                        "children": []
+                      },
+                      {
+                        "kind": "analysis",
+                        "id": "pilot/300::generation/distribution_analysis",
+                        "path": [
+                          "generation",
+                          "distribution_analysis"
+                        ],
+                        "label": "Attention 분포",
+                        "entries": [
+                          "pilot/300/generation/distribution_analysis/REPORT.md"
+                        ],
+                        "result": null,
+                        "report": "pilot/300/generation/distribution_analysis/REPORT.md",
+                        "documents": [],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::hidden",
+                    "path": [
+                      "hidden"
+                    ],
+                    "label": "Hidden state similarity",
+                    "entries": [
+                      "pilot/300/hidden/report.html"
+                    ],
+                    "result": "pilot/300/hidden/report.html",
+                    "report": null,
+                    "documents": [],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::query",
+                    "path": [
+                      "query"
+                    ],
+                    "label": "Query attention",
+                    "entries": [
+                      "pilot/300/query/report.html",
+                      "pilot/300/query/FINDINGS.md"
+                    ],
+                    "result": "pilot/300/query/report.html",
+                    "report": "pilot/300/query/FINDINGS.md",
+                    "documents": [],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::spatial",
+                    "path": [
+                      "spatial"
+                    ],
+                    "label": "Spatial attention",
+                    "entries": [
+                      "pilot/300/spatial/report.html"
+                    ],
+                    "result": "pilot/300/spatial/report.html",
+                    "report": null,
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "MTLA attention",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

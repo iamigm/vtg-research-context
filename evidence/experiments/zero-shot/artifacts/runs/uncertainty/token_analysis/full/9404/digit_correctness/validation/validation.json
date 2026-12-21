@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "synthetic_fixtures": 17,
+  "exhaustive_small_domain_cases": 12431,
+  "absorbing_error": true,
+  "optional_zero_decimal": true,
+  "top30_entropy_recomputed": true,
+  "endpoint_matches_evaluator_rounding": true,
+  "red_equals_first_feasibility_loss": true
+}

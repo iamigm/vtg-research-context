@@ -1,0 +1,890 @@
+{
+  "schema_version": 1,
+  "title": "Deterministic rollout",
+  "project": "zero-shot",
+  "family": "rollout/deterministic",
+  "default": "pilot/900/viewer.html",
+  "entries": [
+    {
+      "id": "pilot/300/viewer.html",
+      "href": "pilot/300/viewer.html",
+      "title": "Rollout 사례 비교 · Pilot 300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Appendix · deterministic rollout: 고정 pilot300 성능과 계산량",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/END_DECIMAL_CASES.md",
+      "href": "pilot/300/END_DECIMAL_CASES.md",
+      "title": "종료 시각의 소수점 분기 사례",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "deterministic rollout: 고정 pilot300 성능과 계산량",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/SPEC.md",
+      "href": "pilot/300/SPEC.md",
+      "title": "Deterministic rollout · pilot300 · Methods",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/STRATA.md",
+      "href": "pilot/300/STRATA.md",
+      "title": "고정 코호트 길이·GT비율별 성능",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/reconsideration/viewer.html",
+      "href": "pilot/300/reconsideration/viewer.html",
+      "title": "Reconsideration 프로세스 · pilot 300",
+      "kind": "html",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/300/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/300/oracle_diversity/APPENDIX.md",
+      "href": "pilot/300/oracle_diversity/APPENDIX.md",
+      "title": "Appendix · Oracle interval overlap · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/300/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/300/oracle_diversity/REPORT.md",
+      "href": "pilot/300/oracle_diversity/REPORT.md",
+      "title": "Oracle interval overlap · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/300/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/300/oracle_diversity/STRATA.md",
+      "href": "pilot/300/oracle_diversity/STRATA.md",
+      "title": "Stratified oracle interval overlap · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/300/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/300/reconsideration/APPENDIX.md",
+      "href": "pilot/300/reconsideration/APPENDIX.md",
+      "title": "Appendix · Rollout reconsideration · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/300/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/300/reconsideration/REPORT.md",
+      "href": "pilot/300/reconsideration/REPORT.md",
+      "title": "Rollout reconsideration · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/300/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/300/reconsideration/STRATA.md",
+      "href": "pilot/300/reconsideration/STRATA.md",
+      "title": "Stratified results · pilot300",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/300/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/600/viewer.html",
+      "href": "pilot/600/viewer.html",
+      "title": "Rollout 사례 비교 · Pilot 600",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/APPENDIX.md",
+      "href": "pilot/600/APPENDIX.md",
+      "title": "Appendix · deterministic rollout: 고정 중첩 pilot600 성능과 계산량",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/END_DECIMAL_CASES.md",
+      "href": "pilot/600/END_DECIMAL_CASES.md",
+      "title": "종료 시각의 소수점 분기 사례",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/REPORT.md",
+      "href": "pilot/600/REPORT.md",
+      "title": "deterministic rollout: 고정 중첩 pilot600 성능과 계산량",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/STRATA.md",
+      "href": "pilot/600/STRATA.md",
+      "title": "고정 코호트 길이·GT비율별 성능",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/600/REPORT.md"
+    },
+    {
+      "id": "pilot/600/reconsideration/viewer.html",
+      "href": "pilot/600/reconsideration/viewer.html",
+      "title": "Reconsideration 프로세스 · pilot 600",
+      "kind": "html",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/600/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/600/oracle_diversity/APPENDIX.md",
+      "href": "pilot/600/oracle_diversity/APPENDIX.md",
+      "title": "Appendix · Oracle interval overlap · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/600/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/600/oracle_diversity/REPORT.md",
+      "href": "pilot/600/oracle_diversity/REPORT.md",
+      "title": "Oracle interval overlap · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/600/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/600/oracle_diversity/STRATA.md",
+      "href": "pilot/600/oracle_diversity/STRATA.md",
+      "title": "Stratified oracle interval overlap · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/600/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/600/reconsideration/APPENDIX.md",
+      "href": "pilot/600/reconsideration/APPENDIX.md",
+      "title": "Appendix · Rollout reconsideration · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/600/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/600/reconsideration/REPORT.md",
+      "href": "pilot/600/reconsideration/REPORT.md",
+      "title": "Rollout reconsideration · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/600/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/600/reconsideration/SPEC.md",
+      "href": "pilot/600/reconsideration/SPEC.md",
+      "title": "Rollout reconsideration · pilot600 · Methods",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/600/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/600/reconsideration/STRATA.md",
+      "href": "pilot/600/reconsideration/STRATA.md",
+      "title": "Stratified results · pilot600",
+      "kind": "md",
+      "scope_key": "pilot/600",
+      "scope": "pilot · 600 queries",
+      "queries": 600,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/600/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/900/viewer.html",
+      "href": "pilot/900/viewer.html",
+      "title": "Rollout 사례 비교 · Pilot 900",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX.md",
+      "href": "pilot/900/APPENDIX.md",
+      "title": "Appendix · deterministic rollout: 고정 중첩 pilot900 성능과 계산량",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/APPENDIX_ENTROPY.md",
+      "href": "pilot/900/APPENDIX_ENTROPY.md",
+      "title": "저장된 다른 decoding 경로의 entropy와 오류 · pilot · 900 queries",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/END_DECIMAL_CASES.md",
+      "href": "pilot/900/END_DECIMAL_CASES.md",
+      "title": "종료 시각의 소수점 분기 사례",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/REPORT.md",
+      "href": "pilot/900/REPORT.md",
+      "title": "deterministic rollout: 고정 중첩 pilot900 성능과 계산량",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/STRATA.md",
+      "href": "pilot/900/STRATA.md",
+      "title": "고정 코호트 길이·GT비율별 성능",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md"
+    },
+    {
+      "id": "pilot/900/reconsideration/viewer.html",
+      "href": "pilot/900/reconsideration/viewer.html",
+      "title": "Reconsideration 프로세스 · pilot 900",
+      "kind": "html",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/900/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/900/oracle_diversity/APPENDIX.md",
+      "href": "pilot/900/oracle_diversity/APPENDIX.md",
+      "title": "Appendix · Oracle interval overlap · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/900/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/900/oracle_diversity/REPORT.md",
+      "href": "pilot/900/oracle_diversity/REPORT.md",
+      "title": "Oracle interval overlap · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/900/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/900/oracle_diversity/STRATA.md",
+      "href": "pilot/900/oracle_diversity/STRATA.md",
+      "title": "Stratified oracle interval overlap · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "report": "pilot/900/oracle_diversity/REPORT.md"
+    },
+    {
+      "id": "pilot/900/reconsideration/APPENDIX.md",
+      "href": "pilot/900/reconsideration/APPENDIX.md",
+      "title": "Appendix · Rollout reconsideration · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/900/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/900/reconsideration/REPORT.md",
+      "href": "pilot/900/reconsideration/REPORT.md",
+      "title": "Rollout reconsideration · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/900/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/900/reconsideration/SPEC.md",
+      "href": "pilot/900/reconsideration/SPEC.md",
+      "title": "Rollout reconsideration · pilot900 · Methods",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/900/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/900/reconsideration/STRATA.md",
+      "href": "pilot/900/reconsideration/STRATA.md",
+      "title": "Stratified results · pilot900",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/900/reconsideration/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · rollout/deterministic/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/reconsideration/REPORT.md",
+      "href": "pilot/overview/reconsideration/REPORT.md",
+      "title": "Reconsideration · pilot overview",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": "pilot/overview/reconsideration/REPORT.md"
+    },
+    {
+      "id": "shared/reconsideration/NEXT_EXPERIMENT.md",
+      "href": "shared/reconsideration/NEXT_EXPERIMENT.md",
+      "title": "Branch feedback · pilot600 후속 실험 설계",
+      "kind": "md",
+      "scope_key": "shared",
+      "scope": "shared resources",
+      "queries": 0,
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "report": null
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Deterministic rollout",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "Deterministic rollout",
+                "entries": [
+                  "pilot/300/viewer.html",
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/END_DECIMAL_CASES.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/SPEC.md",
+                  "pilot/300/STRATA.md"
+                ],
+                "result": "pilot/300/viewer.html",
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/END_DECIMAL_CASES.md",
+                  "pilot/300/SPEC.md",
+                  "pilot/300/STRATA.md"
+                ],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "label": "Reconsideration",
+                    "entries": [
+                      "pilot/300/reconsideration/viewer.html",
+                      "pilot/300/reconsideration/APPENDIX.md",
+                      "pilot/300/reconsideration/REPORT.md",
+                      "pilot/300/reconsideration/STRATA.md"
+                    ],
+                    "result": "pilot/300/reconsideration/viewer.html",
+                    "report": "pilot/300/reconsideration/REPORT.md",
+                    "documents": [
+                      "pilot/300/reconsideration/APPENDIX.md",
+                      "pilot/300/reconsideration/STRATA.md"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/300::oracle_diversity",
+                    "path": [
+                      "oracle_diversity"
+                    ],
+                    "label": "Oracle diversity",
+                    "entries": [
+                      "pilot/300/oracle_diversity/APPENDIX.md",
+                      "pilot/300/oracle_diversity/REPORT.md",
+                      "pilot/300/oracle_diversity/STRATA.md"
+                    ],
+                    "result": null,
+                    "report": "pilot/300/oracle_diversity/REPORT.md",
+                    "documents": [
+                      "pilot/300/oracle_diversity/APPENDIX.md",
+                      "pilot/300/oracle_diversity/STRATA.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/600",
+            "label": "pilot · 600 queries",
+            "queries": 600,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/600::",
+                "path": [],
+                "label": "Deterministic rollout",
+                "entries": [
+                  "pilot/600/viewer.html",
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/END_DECIMAL_CASES.md",
+                  "pilot/600/REPORT.md",
+                  "pilot/600/STRATA.md"
+                ],
+                "result": "pilot/600/viewer.html",
+                "report": "pilot/600/REPORT.md",
+                "documents": [
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/END_DECIMAL_CASES.md",
+                  "pilot/600/STRATA.md"
+                ],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/600::reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "label": "Reconsideration",
+                    "entries": [
+                      "pilot/600/reconsideration/viewer.html",
+                      "pilot/600/reconsideration/APPENDIX.md",
+                      "pilot/600/reconsideration/REPORT.md",
+                      "pilot/600/reconsideration/SPEC.md",
+                      "pilot/600/reconsideration/STRATA.md"
+                    ],
+                    "result": "pilot/600/reconsideration/viewer.html",
+                    "report": "pilot/600/reconsideration/REPORT.md",
+                    "documents": [
+                      "pilot/600/reconsideration/APPENDIX.md",
+                      "pilot/600/reconsideration/SPEC.md",
+                      "pilot/600/reconsideration/STRATA.md"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/600::oracle_diversity",
+                    "path": [
+                      "oracle_diversity"
+                    ],
+                    "label": "Oracle diversity",
+                    "entries": [
+                      "pilot/600/oracle_diversity/APPENDIX.md",
+                      "pilot/600/oracle_diversity/REPORT.md",
+                      "pilot/600/oracle_diversity/STRATA.md"
+                    ],
+                    "result": null,
+                    "report": "pilot/600/oracle_diversity/REPORT.md",
+                    "documents": [
+                      "pilot/600/oracle_diversity/APPENDIX.md",
+                      "pilot/600/oracle_diversity/STRATA.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/900",
+            "label": "pilot · 900 queries",
+            "queries": 900,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/900::",
+                "path": [],
+                "label": "Deterministic rollout",
+                "entries": [
+                  "pilot/900/viewer.html",
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_ENTROPY.md",
+                  "pilot/900/END_DECIMAL_CASES.md",
+                  "pilot/900/REPORT.md",
+                  "pilot/900/STRATA.md"
+                ],
+                "result": "pilot/900/viewer.html",
+                "report": "pilot/900/REPORT.md",
+                "documents": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_ENTROPY.md",
+                  "pilot/900/END_DECIMAL_CASES.md",
+                  "pilot/900/STRATA.md"
+                ],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/900::reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "label": "Reconsideration",
+                    "entries": [
+                      "pilot/900/reconsideration/viewer.html",
+                      "pilot/900/reconsideration/APPENDIX.md",
+                      "pilot/900/reconsideration/REPORT.md",
+                      "pilot/900/reconsideration/SPEC.md",
+                      "pilot/900/reconsideration/STRATA.md"
+                    ],
+                    "result": "pilot/900/reconsideration/viewer.html",
+                    "report": "pilot/900/reconsideration/REPORT.md",
+                    "documents": [
+                      "pilot/900/reconsideration/APPENDIX.md",
+                      "pilot/900/reconsideration/SPEC.md",
+                      "pilot/900/reconsideration/STRATA.md"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/900::oracle_diversity",
+                    "path": [
+                      "oracle_diversity"
+                    ],
+                    "label": "Oracle diversity",
+                    "entries": [
+                      "pilot/900/oracle_diversity/APPENDIX.md",
+                      "pilot/900/oracle_diversity/REPORT.md",
+                      "pilot/900/oracle_diversity/STRATA.md"
+                    ],
+                    "result": null,
+                    "report": "pilot/900/oracle_diversity/REPORT.md",
+                    "documents": [
+                      "pilot/900/oracle_diversity/APPENDIX.md",
+                      "pilot/900/oracle_diversity/STRATA.md"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Deterministic rollout",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "pilot/overview::reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "label": "Reconsideration",
+                    "entries": [
+                      "pilot/overview/reconsideration/REPORT.md"
+                    ],
+                    "result": null,
+                    "report": "pilot/overview/reconsideration/REPORT.md",
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "mode",
+        "id": "shared",
+        "label": "shared",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "shared",
+            "label": "shared resources",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "shared::",
+                "path": [],
+                "label": "Deterministic rollout",
+                "entries": [],
+                "result": null,
+                "report": null,
+                "documents": [],
+                "children": [
+                  {
+                    "kind": "analysis",
+                    "id": "shared::reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "label": "Reconsideration",
+                    "entries": [
+                      "shared/reconsideration/NEXT_EXPERIMENT.md"
+                    ],
+                    "result": null,
+                    "report": "shared/reconsideration/NEXT_EXPERIMENT.md",
+                    "documents": [],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

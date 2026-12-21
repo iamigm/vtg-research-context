@@ -1,0 +1,18 @@
+{
+  "samples": 300,
+  "layers": 36,
+  "heads_per_layer": 32,
+  "scopes": [
+    "query",
+    "answer"
+  ],
+  "normalized_profile_sums": true,
+  "first10_rebin_matches_direct": true,
+  "aggregate_matches_previous_curves": true,
+  "script_sha256": "7ea7823ed56686ba2826e33d6375c329427026aa2f00edd321877c82400bf7e0",
+  "pdf_pages": 36,
+  "validated_pngs": 45,
+  "per_sample_files": 300,
+  "browser_validation_passed": true,
+  "metric_bounds_and_raw_mass_identity": true
+}

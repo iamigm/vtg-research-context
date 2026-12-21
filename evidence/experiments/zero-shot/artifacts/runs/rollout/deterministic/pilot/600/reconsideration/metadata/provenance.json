@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-11-04T11:47:28.426917+09:00",
+  "cohort_sha256": "d7fb4b7cc1c28842be0fa81e9b277c688ccfddf862371a3253a1000db25e4752",
+  "parent_store": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900",
+  "model_manifest_sha256": "b46e05a76269102d42ba5ba1ce20f1447a456e660c4b16eb0328b030ce7fdfb7",
+  "cpu_max": "1200000 100000",
+  "memory_max": "171798691840",
+  "cpuset": "0-127",
+  "workers": 2,
+  "torch_threads_per_worker": 2,
+  "ground_truth_excluded_from_generation": true
+}

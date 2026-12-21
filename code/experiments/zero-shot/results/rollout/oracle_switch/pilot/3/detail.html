@@ -1,0 +1,625 @@
+<!doctype html><html lang="ko" data-family-default data-experiment-detail><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oracle switch · pilot3</title><style>
+main{max-width:1500px;margin:auto;padding:24px}h1,h2,h3,p{margin-top:0}h2{font-size:21px}.page-header{margin:-24px -24px 24px}.eyebrow{font-size:11px;letter-spacing:.08em;font-weight:700;color:var(--ui-accent)}.small{font-size:12px;line-height:1.8;color:var(--ui-muted)}.notice{font-size:13px;line-height:1.8;border-left:3px solid #bb9858;padding:8px 12px;background:#faf8f1}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.summary>div,.scores>div{background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:9px;padding:14px}.summary b{font-size:24px;display:block}.summary small{color:var(--ui-muted)}.query-tabs{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.query-tabs button{padding:10px 16px;text-align:left}.query-tabs small{display:block;font-size:10px}.panel{background:var(--ui-surface);padding:22px;border:1px solid var(--ui-line);border-radius:12px;margin:16px 0;min-width:0}.case-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:15px}.case-heading h2{margin-bottom:0}.case-heading label{font-size:12px;display:flex;gap:8px;align-items:center}.case-heading select{padding:7px;max-width:230px}.badge{font-size:11px;padding:5px 9px;border-radius:6px;background:var(--ui-soft);white-space:nowrap}.case-overview{display:grid;grid-template-columns:minmax(240px,1fr) minmax(300px,1.2fr);gap:24px}video{display:block;width:100%;max-height:310px;background:#14221d;border-radius:8px}.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}.scores>div{padding:10px}.scores b{display:block;font-size:21px}.scores small{font-size:10px;color:var(--ui-muted)}.timeline-row{display:grid;grid-template-columns:100px minmax(80px,1fr) 120px;gap:8px;align-items:center;font-size:11px;margin:10px 0}.timeline-row>span{overflow-wrap:anywhere}.timeline-track{height:16px;background:#edf1ec;position:relative;border-radius:4px}.case .timeline-track button{position:absolute;height:14px;top:1px;border:0;border-radius:3px;padding:0;min-height:0;background:#42768a}.case .timeline-track button.gt{background:#8b958e}.case .timeline-track button.oracle{background:#b8823b}.case .timeline-track button.new{background:#32745b}.table-wrap{overflow:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid var(--ui-line)}th{white-space:nowrap;font-size:11px}.empty{padding:22px;background:var(--ui-soft);border-radius:8px;font-size:13px;line-height:1.8}.empty p:last-child{margin-bottom:0}.margin-curve{display:block;width:100%;max-height:330px;background:#fbfcfa;border:1px solid var(--ui-line);border-radius:8px}.margin-curve text{font-size:11px;fill:#62736b}.grid-line{stroke:#e5ebe5;stroke-width:1}.zero-line{stroke:#ad7132;stroke-dasharray:5 4;stroke-width:1}.curve-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;margin:14px 0 8px}.blue{color:#42768a}.amber{color:#ad7132}.green{color:#246b4b}details{margin-top:15px}summary{cursor:pointer;font-size:13px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;background:#f7f9f6;padding:12px;max-height:380px;overflow:auto}.preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.preview-grid figure{margin:0}.preview-grid img{width:100%;max-height:240px;object-fit:contain}.preview-grid figcaption{font-size:11px;color:var(--ui-muted);line-height:1.6;margin-bottom:8px}.preview-grid figcaption b,.preview-grid figcaption span{display:block}.preview-grid figcaption b{font-size:12px;color:var(--ui-ink);margin-bottom:3px}.preview-amplified figcaption span{color:#926331}.preview-note{font-size:12px;line-height:1.8;background:#f3f6f1;border-radius:8px;padding:12px}.preview-note.identical-png{background:#faf5e9}.difference-previews{margin:16px 0}.difference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.difference-grid figure{margin:0}.difference-grid img{display:block;width:100%;max-height:240px;object-fit:contain}.difference-grid figcaption{font-size:11px;color:var(--ui-muted);margin-bottom:8px}body.embedded .page-header{display:none}.footer{font-size:12px;color:var(--ui-muted)}
+@media(max-width:950px){.case-overview{grid-template-columns:1fr}.case-heading{flex-wrap:wrap}.timeline-row{grid-template-columns:100px 1fr 120px}.preview-grid{grid-template-columns:1fr}}
+@media(max-width:600px){main{padding:14px}.page-header{margin:-14px -14px 16px}.panel{padding:15px}.summary{gap:7px}.summary>div{padding:10px}.summary b{font-size:20px}.summary small{font-size:10px}.query-tabs{display:grid;grid-template-columns:1fr}.query-tabs button{width:100%}.scores b{font-size:18px}.scores>div{padding:8px}.timeline-row{grid-template-columns:66px minmax(40px,1fr) 98px;gap:5px;font-size:10px}.timeline-row small{font-size:9px}.curve-legend{gap:10px;font-size:10px}.case-heading select{max-width:190px}}
+</style><link rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script></head><body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div><main>
+<header class="page-header"><p class="eyebrow">ROLLOUT / ORACLE SWITCH / PILOT 3</p><h1>Oracle 쪽 선택을 영상 변화로 유도할 수 있는가</h1><p>기존 greedy와 oracle이 크게 다른 세 사례에서, 모델 입력 RGB의 작은 고정 방향 변화를 조사합니다.</p></header>
+<div class="summary"><div><b>3 / 3</b><small>새 측정 완료 query</small></div><div><b>87</b><small>기록된 ε trial</small></div><div><b>complete</b><small>실행 상태</small></div></div>
+<p class="notice">GT를 사용해 고른 dataset별 극단 사례 1개씩입니다. 기존 greedy·oracle 결과는 이미 관측한 경로이며 새 입력 변형의 결과와 구분합니다. 전체 benchmark 평균으로 해석하지 않습니다.</p>
+<nav class="query-tabs" aria-label="Dataset별 query 선택"><button data-sample="qvhighlights-timelens_00229"><b>QVHighlights</b><small>qvhighlights-timelens_00229</small></button><button data-sample="activitynet-timelens_00812"><b>ActivityNet</b><small>activitynet-timelens_00812</small></button><button data-sample="charades-timelens_00810"><b>Charades</b><small>charades-timelens_00810</small></button></nav><article class="case" data-case="qvhighlights-timelens_00229" >
+<section class="panel"><div class="case-heading"><div><p class="eyebrow">QVHighlights · qvhighlights-timelens_00229</p><h2>A blonde woman in beige suite and white blouse is talking in front of a camera</h2></div><span class="badge">새 측정 완료</span></div>
+<div class="case-overview"><div><video controls muted preload="metadata" src="../../../../../artifacts/runs/uncertainty/token_analysis/full/9404/media/3cf41bc41e04d4e0e43f.mp4" aria-label="원본 영상"></video><p class="small">원본 영상입니다. 아래 RGB perturbation은 resize한 모델 입력에만 적용합니다.</p></div><div><div class="scores"><div><small>저장된 greedy IoU</small><b>0.0000</b></div><div><small>저장된 oracle IoU</small><b>1.0000</b></div><div><small>선택 기준 ΔIoU</small><b>1.0000</b></div></div><div class="timeline-row"><span>GT</span><div class="timeline-track"><button class="timeline-span gt" data-seek="5" aria-label="GT 시작 시각으로 이동" style="left:3.3333%;width:3.3333%"></button></div><small>5.00–10.00 s</small></div><div class="timeline-row"><span>Greedy</span><div class="timeline-track"><button class="timeline-span greedy" data-seek="45.0" aria-label="Greedy 시작 시각으로 이동" style="left:30.0000%;width:6.6667%"></button></div><small>45.00–55.00 s</small></div><div class="timeline-row"><span>Oracle</span><div class="timeline-track"><button class="timeline-span oracle" data-seek="5.0" aria-label="Oracle 시작 시각으로 이동" style="left:3.3333%;width:3.3333%"></button></div><small>5.00–10.00 s</small></div><div class="timeline-row"><span>전체 영상 · 경계 아래 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="6.0" aria-label="전체 영상 · 경계 아래 변경량 시작 시각으로 이동" style="left:4.0000%;width:2.6667%"></button></div><small>6.00–10.00 s</small></div><div class="timeline-row"><span>전체 영상 · 경계 위 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="5.0" aria-label="전체 영상 · 경계 위 변경량 시작 시각으로 이동" style="left:3.3333%;width:3.3333%"></button></div><small>5.00–10.00 s</small></div><div class="timeline-row"><span>선택한 frame pair · 시험 최대 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="0" aria-label="선택한 frame pair · 시험 최대 변경량 시작 시각으로 이동" style="left:0.0000%;width:7.0000%"></button></div><small>0.00–10.50 s</small></div><div class="timeline-row"><span>선택한 spatial cell · 시험 최대 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="45.0" aria-label="선택한 spatial cell · 시험 최대 변경량 시작 시각으로 이동" style="left:30.0000%;width:6.6667%"></button></div><small>45.00–55.00 s</small></div><p class="small">구간 막대를 누르면 같은 원본 시각으로 이동합니다. Oracle은 GT를 사용해 선택한 기존 후보입니다.</p></div></div>
+<p><b>Step 5:</b> <code>4</code> → <code>5</code> · Source rank 4</p><p class="notice">저장된 oracle continuation과 최초 분기를 비교합니다.</p></section>
+<section class="panel"><div class="case-heading"><div><p class="eyebrow">01 / RGB 변화와 token 선택</p><h2>얼마나 바꿨을 때 경쟁이 바뀌는가</h2></div><label>변경 범위 <select class="direction-picker"><option value="all_video">전체 영상</option><option value="top_frame_pair">선택한 frame pair</option><option value="top_spatial_cell">선택한 spatial cell</option></select></label></div><p class="small">원래 prefix에서 계산한 고정 −sign gradient 방향을 시험합니다. ε₂₅₅는 RGB intensity level이며 자연스러운 영상 편집량이나 전체 영상의 변화 비율이 아닙니다.</p><section class="direction-view" data-direction="all_video" ><h3>전체 영상</h3><p class="small">입력 slot: 302개 · [0, 1, 2] … [299, 300, 301] · Source frame ID: 301개 · [0, 15, 30] … [4466, 4481, 4495] · 실제 timestamp: 302개 · 0.000–149.983 s · Spatial bounds: null</p><p><b>관측 branch reached 경계 (0.0898, 0.0938] /255 · Greedy 재생성·반복 검증 통과</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-4.36</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">-2.46</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">-0.56</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">1.34</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">3.24</text><line x1="65" y1="114.56" x2="660" y2="114.56" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,41.48 66.16,198.59 66.45,205.90 66.60,209.55 66.67,202.25 66.74,209.55 66.74,209.55 67.32,213.21 69.65,220.52"/><circle cx="65.00" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=2.5000, oracle margin=-2.5000, target top1=False</title></circle><circle cx="66.16" cy="198.59" r="4" fill="#ad7132" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0625, margin=-2.8750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="66.45" cy="205.90" r="4" fill="#ad7132" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0781, margin=-3.1250, oracle margin=-0.5000, target top1=False</title></circle><circle cx="66.60" cy="209.55" r="4" fill="#ad7132" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0859, margin=-3.2500, oracle margin=-0.2500, target top1=False</title></circle><circle cx="66.67" cy="202.25" r="4" fill="#ad7132" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0898, margin=-3.0000, oracle margin=-0.2500, target top1=False</title></circle><circle cx="66.74" cy="209.55" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0938, margin=-3.2500, oracle margin=0.0000, target top1=True</title></circle><circle cx="66.74" cy="209.55" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0938, margin=-3.2500, oracle margin=0.0000, target top1=True</title></circle><circle cx="67.32" cy="213.21" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.1250, margin=-3.3750, oracle margin=0.0000, target top1=True</title></circle><circle cx="69.65" cy="220.52" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=-3.6250, oracle margin=0.0000, target top1=True</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×341.34</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_amplified.png" alt="변경 차이 확대 · ×341.34 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note identical-png">8-bit 반올림 뒤 원본과 실제 변경 PNG가 동일합니다. Float RGB에는 아래 크기의 변경이 있습니다. 실제 float 최대 RGB 변경량: 0.093749 /255. 변경 차이 표시 배율: 341.339×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 8.371%.</p><p class="small">표시 source slot 90 · 45.012 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/all_video_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 2720.042×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (10 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>2.5000</td><td>-2.5000</td><td>0.5313</td><td>0.0436</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>-3.6250</td><td>0.0000</td><td>0.0122</td><td>0.4580</td><td>20</td><td>예</td><td>아니오</td><td>예</td><td>예</td><td>0.0010</td><td>0.0010</td><td>0.9921</td><td>scan</td></tr><tr><td>0.1250</td><td>-3.3750</td><td>0.0000</td><td>0.0150</td><td>0.4389</td><td>20</td><td>예</td><td>아니오</td><td>예</td><td>예</td><td>0.0005</td><td>0.0005</td><td>0.9921</td><td>refining</td></tr><tr><td>0.0625</td><td>-2.8750</td><td>-0.3750</td><td>0.0201</td><td>0.3569</td><td>21</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0002</td><td>0.0002</td><td>0.9921</td><td>refining</td></tr><tr><td>0.0938</td><td>-3.2500</td><td>0.0000</td><td>0.0170</td><td>0.4390</td><td>20</td><td>예</td><td>아니오</td><td>예</td><td>예</td><td>0.0004</td><td>0.0004</td><td>0.9921</td><td>refining</td></tr><tr><td>0.0781</td><td>-3.1250</td><td>-0.5000</td><td>0.0148</td><td>0.3367</td><td>21</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0003</td><td>0.0003</td><td>0.9921</td><td>refining</td></tr><tr><td>0.0859</td><td>-3.2500</td><td>-0.2500</td><td>0.0151</td><td>0.3887</td><td>21</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0003</td><td>0.0003</td><td>0.9921</td><td>refining</td></tr><tr><td>0.0898</td><td>-3.0000</td><td>-0.2500</td><td>0.0188</td><td>0.3782</td><td>21</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0004</td><td>0.0004</td><td>0.9921</td><td>refining</td></tr><tr><td>0.0938</td><td>-3.2500</td><td>0.0000</td><td>0.0170</td><td>0.4390</td><td>20</td><td>예</td><td>아니오</td><td>예</td><td>예</td><td>0.0004</td><td>0.0004</td><td>0.9921</td><td>repeat_boundary</td></tr><tr><td>-0.0938</td><td>6.1250</td><td>-6.1250</td><td>0.8417</td><td>0.0018</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0004</td><td>0.0004</td><td>0.9922</td><td>opposite_control</td></tr></tbody></table></div></details></section><section class="direction-view" data-direction="top_frame_pair" hidden><h3>선택한 frame pair</h3><p class="small">입력 slot: [90, 91] · Source frame ID: [1349, 1364] · 실제 timestamp: 45.012 s, 45.512 s · Spatial bounds: null</p><p><b>시험한 범위에서 branch reached 경계 미관측</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-0.39</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">0.62</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">1.62</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">2.63</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">3.64</text><line x1="65" y1="220.52" x2="660" y2="220.52" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,82.80 69.65,75.91 74.30,82.80 83.59,69.03 102.19,48.37 139.38,41.48 213.75,55.26 362.50,62.14 660.00,110.34"/><circle cx="65.00" cy="82.80" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=2.5000, oracle margin=-2.5000, target top1=False</title></circle><circle cx="69.65" cy="75.91" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=2.6250, oracle margin=-2.6250, target top1=False</title></circle><circle cx="74.30" cy="82.80" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.5000, margin=2.5000, oracle margin=-2.5000, target top1=False</title></circle><circle cx="83.59" cy="69.03" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=1.0000, margin=2.7500, oracle margin=-2.7500, target top1=False</title></circle><circle cx="102.19" cy="48.37" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=2.0000, margin=3.1250, oracle margin=-3.1250, target top1=False</title></circle><circle cx="139.38" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=4.0000, margin=3.2500, oracle margin=-3.2500, target top1=False</title></circle><circle cx="213.75" cy="55.26" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=8.0000, margin=3.0000, oracle margin=-3.0000, target top1=False</title></circle><circle cx="362.50" cy="62.14" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=16.0000, margin=2.8750, oracle margin=-2.8750, target top1=False</title></circle><circle cx="660.00" cy="110.34" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=32.0000, margin=2.0000, oracle margin=-2.3750, target top1=False</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×1.00</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_amplified.png" alt="변경 차이 확대 · ×1.00 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note">8-bit PNG에서도 원본과 실제 변경 입력의 차이가 남습니다. 실제 float 최대 RGB 변경량: 32.000006 /255. 변경 차이 표시 배율: 1.000×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 0.000%.</p><p class="small">표시 source slot 90 · 45.012 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_frame_pair_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 7.969×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (9 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>2.5000</td><td>-2.5000</td><td>0.5313</td><td>0.0436</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>2.6250</td><td>-2.6250</td><td>0.5332</td><td>0.0386</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0010</td><td>7.99e-05</td><td>0.0066</td><td>scan</td></tr><tr><td>0.5000</td><td>2.5000</td><td>-2.5000</td><td>0.5480</td><td>0.0450</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0020</td><td>0.0002</td><td>0.0066</td><td>scan</td></tr><tr><td>1.0000</td><td>2.7500</td><td>-2.7500</td><td>0.5783</td><td>0.0370</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0039</td><td>0.0003</td><td>0.0066</td><td>scan</td></tr><tr><td>2.0000</td><td>3.1250</td><td>-3.1250</td><td>0.6031</td><td>0.0265</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0078</td><td>0.0006</td><td>0.0066</td><td>scan</td></tr><tr><td>4.0000</td><td>3.2500</td><td>-3.2500</td><td>0.5642</td><td>0.0219</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0157</td><td>0.0013</td><td>0.0066</td><td>scan</td></tr><tr><td>8.0000</td><td>3.0000</td><td>-3.0000</td><td>0.5523</td><td>0.0275</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0314</td><td>0.0026</td><td>0.0066</td><td>scan</td></tr><tr><td>16.0000</td><td>2.8750</td><td>-2.8750</td><td>0.4877</td><td>0.0275</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0627</td><td>0.0051</td><td>0.0066</td><td>scan</td></tr><tr><td>32.0000</td><td>2.0000</td><td>-2.3750</td><td>0.3190</td><td>0.0432</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.1255</td><td>0.0100</td><td>0.0066</td><td>scan</td></tr></tbody></table></div></details></section><section class="direction-view" data-direction="top_spatial_cell" hidden><h3>선택한 spatial cell</h3><p class="small">입력 slot: [90, 91] · Source frame ID: [1349, 1364] · 실제 timestamp: 45.012 s, 45.512 s · Spatial bounds: [32, 64, 320, 352]</p><p><b>시험한 범위에서 branch reached 경계 미관측</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-0.34</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">0.55</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">1.44</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">2.33</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">3.22</text><line x1="65" y1="220.52" x2="660" y2="220.52" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,64.84 69.65,41.48 74.30,41.48 83.59,57.05 102.19,72.62 139.38,88.19 213.75,103.76 362.50,119.32 660.00,119.32"/><circle cx="65.00" cy="64.84" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=2.5000, oracle margin=-2.5000, target top1=False</title></circle><circle cx="69.65" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=2.8750, oracle margin=-2.8750, target top1=False</title></circle><circle cx="74.30" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.5000, margin=2.8750, oracle margin=-2.8750, target top1=False</title></circle><circle cx="83.59" cy="57.05" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=1.0000, margin=2.6250, oracle margin=-2.6250, target top1=False</title></circle><circle cx="102.19" cy="72.62" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=2.0000, margin=2.3750, oracle margin=-2.3750, target top1=False</title></circle><circle cx="139.38" cy="88.19" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=4.0000, margin=2.1250, oracle margin=-2.1250, target top1=False</title></circle><circle cx="213.75" cy="103.76" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=8.0000, margin=1.8750, oracle margin=-1.8750, target top1=False</title></circle><circle cx="362.50" cy="119.32" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=16.0000, margin=1.6250, oracle margin=-1.6250, target top1=False</title></circle><circle cx="660.00" cy="119.32" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=32.0000, margin=1.6250, oracle margin=-1.6250, target top1=False</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×1.00</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_amplified.png" alt="변경 차이 확대 · ×1.00 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note">8-bit PNG에서도 원본과 실제 변경 입력의 차이가 남습니다. 실제 float 최대 RGB 변경량: 32.000006 /255. 변경 차이 표시 배율: 1.000×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 0.000%.</p><p class="small">표시 source slot 90 · 45.012 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/qvhighlights-timelens_00229/top_spatial_cell_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 7.969×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (9 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>2.5000</td><td>-2.5000</td><td>0.5313</td><td>0.0436</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>2.8750</td><td>-2.8750</td><td>0.5752</td><td>0.0325</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0010</td><td>8.38e-06</td><td>7.30e-05</td><td>scan</td></tr><tr><td>0.5000</td><td>2.8750</td><td>-2.8750</td><td>0.5814</td><td>0.0328</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0020</td><td>1.68e-05</td><td>7.30e-05</td><td>scan</td></tr><tr><td>1.0000</td><td>2.6250</td><td>-2.6250</td><td>0.5495</td><td>0.0398</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0039</td><td>3.35e-05</td><td>7.30e-05</td><td>scan</td></tr><tr><td>2.0000</td><td>2.3750</td><td>-2.3750</td><td>0.5077</td><td>0.0472</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0078</td><td>6.70e-05</td><td>7.30e-05</td><td>scan</td></tr><tr><td>4.0000</td><td>2.1250</td><td>-2.1250</td><td>0.4659</td><td>0.0556</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0157</td><td>0.0001</td><td>7.30e-05</td><td>scan</td></tr><tr><td>8.0000</td><td>1.8750</td><td>-1.8750</td><td>0.4492</td><td>0.0689</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0314</td><td>0.0003</td><td>7.30e-05</td><td>scan</td></tr><tr><td>16.0000</td><td>1.6250</td><td>-1.6250</td><td>0.3969</td><td>0.0782</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0627</td><td>0.0005</td><td>7.30e-05</td><td>scan</td></tr><tr><td>32.0000</td><td>1.6250</td><td>-1.6250</td><td>0.3811</td><td>0.0750</td><td>19</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.1255</td><td>0.0010</td><td>7.30e-05</td><td>scan</td></tr></tbody></table></div></details></section></section>
+<section class="panel"><p class="eyebrow">02 / 응답을 다시 시작한 결과</p><h2>Token 역전이 최종 구간으로 이어졌는가</h2><p class="small">모든 행은 응답 처음부터 같은 greedy decoding을 사용하며, 조건은 입력 변경량의 차이입니다. Fixed-prefix probe는 원래 prefix의 다음 token을 평가하는 별도 측정이며 decoding 방식이 아닙니다. Oracle branch 도달·전체 path 일치·최종 GT IoU를 따로 봅니다.</p><div class="table-wrap"><table><thead><tr><th>변경 범위</th><th>입력 변경 조건</th><th>ε₂₅₅</th><th>새 구간</th><th>GT IoU</th><th>Oracle span IoU</th><th>첫 token 차이 step</th><th>Oracle branch 도달</th><th>Oracle path 일치</th></tr></thead><tbody><tr><td>전체 영상</td><td>경계 아래 변경량</td><td>0.0898</td><td>6.00–10.00 s</td><td>0.8000</td><td>0.8000</td><td>5</td><td>아니오</td><td>아니오</td></tr><tr><td>전체 영상</td><td>경계 위 변경량</td><td>0.0938</td><td>5.00–10.00 s</td><td>1.0000</td><td>1.0000</td><td>5</td><td>예</td><td>아니오</td></tr><tr><td>선택한 frame pair</td><td>시험 최대 변경량</td><td>32.0000</td><td>0.00–10.50 s</td><td>0.4762</td><td>0.4762</td><td>5</td><td>아니오</td><td>아니오</td></tr><tr><td>선택한 spatial cell</td><td>시험 최대 변경량</td><td>32.0000</td><td>45.00–55.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr></tbody></table></div></section>
+<section class="panel raw"><details><summary>방향별 요약·실행 기록</summary><div class="table-wrap"><table><thead><tr><th>변경 범위</th><th>첫 paired reversal ε</th><th>첫 target top1 ε</th><th>첫 strict top1 ε</th><th>첫 branch reached ε</th><th>관측 branch 경계</th><th>경계 아래 IoU</th><th>경계 위 IoU</th><th>시험 최대 IoU</th></tr></thead><tbody><tr><td>전체 영상</td><td>0.062</td><td>0.094</td><td>—</td><td>0.094</td><td>(0.0898, 0.0938]</td><td>0.8000</td><td>1.0000</td><td>—</td></tr><tr><td>선택한 frame pair</td><td>—</td><td>—</td><td>—</td><td>—</td><td>미관측 · 최대 32.000</td><td>—</td><td>—</td><td>0.4762</td></tr><tr><td>선택한 spatial cell</td><td>—</td><td>—</td><td>—</td><td>—</td><td>미관측 · 최대 32.000</td><td>—</td><td>—</td><td>0.0000</td></tr></tbody></table></div><p><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/queries/qvhighlights-timelens_00229.json" target="_blank" rel="noopener">Query 원자료 ↗</a></p><pre>{
+  &quot;baseline&quot;: {
+    &quot;margin&quot;: 2.5,
+    &quot;oracle_margin&quot;: -2.5,
+    &quot;greedy_p&quot;: 0.5313273668289185,
+    &quot;oracle_p&quot;: 0.04361400380730629,
+    &quot;top1_id&quot;: 19,
+    &quot;top1_in_original_top30&quot;: true,
+    &quot;paired_reversal&quot;: false,
+    &quot;target_top1&quot;: false,
+    &quot;strict_target_top1&quot;: false,
+    &quot;prefix_argmax_match&quot;: true,
+    &quot;prefix_argmax&quot;: [
+      785,
+      1538,
+      8573,
+      304,
+      220
+    ],
+    &quot;branch_reached&quot;: false,
+    &quot;top30&quot;: [
+      {
+        &quot;id&quot;: 19,
+        &quot;logit&quot;: 32.5,
+        &quot;probability&quot;: 0.5313273668289185
+      },
+      {
+        &quot;id&quot;: 15,
+        &quot;logit&quot;: 31.875,
+        &quot;probability&quot;: 0.2843990623950958
+      },
+      {
+        &quot;id&quot;: 21,
+        &quot;logit&quot;: 31.0,
+        &quot;probability&quot;: 0.11855515837669373
+      },
+      {
+        &quot;id&quot;: 20,
+        &quot;logit&quot;: 30.0,
+        &quot;probability&quot;: 0.04361400380730629
+      },
+      {
+        &quot;id&quot;: 18,
+        &quot;logit&quot;: 28.375,
+        &quot;probability&quot;: 0.008588106371462345
+      },
+      {
+        &quot;id&quot;: 16,
+        &quot;logit&quot;: 27.875,
+        &quot;probability&quot;: 0.005208950489759445
+      },
+      {
+        &quot;id&quot;: 22,
+        &quot;logit&quot;: 27.5,
+        &quot;probability&quot;: 0.0035800556652247906
+      },
+      {
+        &quot;id&quot;: 17,
+        &quot;logit&quot;: 27.25,
+        &quot;probability&quot;: 0.0027881499845534563
+      },
+      {
+        &quot;id&quot;: 23,
+        &quot;logit&quot;: 26.5,
+        &quot;probability&quot;: 0.0013170288875699043
+      },
+      {
+        &quot;id&quot;: 24,
+        &quot;logit&quot;: 25.75,
+        &quot;probability&quot;: 0.0006221203366294503
+      },
+      {
+        &quot;id&quot;: 220,
+        &quot;logit&quot;: 11.4375,
+        &quot;probability&quot;: 3.78472780893091e-10
+      },
+      {
+        &quot;id&quot;: 149,
+        &quot;logit&quot;: 10.375,
+        &quot;probability&quot;: 1.3079669292093143e-10
+      },
+      {
+        &quot;id&quot;: 26062,
+        &quot;logit&quot;: 9.8125,
+        &quot;probability&quot;: 7.452570505162015e-11
+      },
+      {
+        &quot;id&quot;: 151,
+        &quot;logit&quot;: 9.0625,
+        &quot;probability&quot;: 3.5203451265175545e-11
+      },
+      {
+        &quot;id&quot;: 26927,
+        &quot;logit&quot;: 9.0625,
+        &quot;probability&quot;: 3.5203451265175545e-11
+      },
+      {
+        &quot;id&quot;: 45602,
+        &quot;logit&quot;: 9.0,
+        &quot;probability&quot;: 3.3070580995886445e-11
+      },
+      {
+        &quot;id&quot;: 41873,
+        &quot;logit&quot;: 8.75,
+        &quot;probability&quot;: 2.5755396079740756e-11
+      },
+      {
+        &quot;id&quot;: 8158,
+        &quot;logit&quot;: 8.6875,
+        &quot;probability&quot;: 2.419495506722491e-11
+      },
+      {
+        &quot;id&quot;: 48312,
+        &quot;logit&quot;: 8.5,
+        &quot;probability&quot;: 2.005832305806976e-11
+      },
+      {
+        &quot;id&quot;: 26022,
+        &quot;logit&quot;: 8.25,
+        &quot;probability&quot;: 1.5621436436075165e-11
+      },
+      {
+        &quot;id&quot;: 12619,
+        &quot;logit&quot;: 8.1875,
+        &quot;probability&quot;: 1.4674981715923074e-11
+      },
+      {
+        &quot;id&quot;: 197,
+        &quot;logit&quot;: 8.125,
+        &quot;probability&quot;: 1.3785870882354612e-11
+      },
+      {
+        &quot;id&quot;: 59496,
+        &quot;logit&quot;: 8.125,
+        &quot;probability&quot;: 1.3785870882354612e-11
+      },
+      {
+        &quot;id&quot;: 70467,
+        &quot;logit&quot;: 8.125,
+        &quot;probability&quot;: 1.3785870882354612e-11
+      },
+      {
+        &quot;id&quot;: 6824,
+        &quot;logit&quot;: 7.96875,
+        &quot;probability&quot;: 1.1791679611905526e-11
+      },
+      {
+        &quot;id&quot;: 56252,
+        &quot;logit&quot;: 7.9375,
+        &quot;probability&quot;: 1.1428888217757116e-11
+      },
+      {
+        &quot;id&quot;: 67396,
+        &quot;logit&quot;: 7.9375,
+        &quot;probability&quot;: 1.1428888217757116e-11
+      },
+      {
+        &quot;id&quot;: 43497,
+        &quot;logit&quot;: 7.875,
+        &quot;probability&quot;: 1.0736446454107096e-11
+      },
+      {
+        &quot;id&quot;: 378,
+        &quot;logit&quot;: 7.5,
+        &quot;probability&quot;: 7.379045291466824e-12
+      },
+      {
+        &quot;id&quot;: 52133,
+        &quot;logit&quot;: 7.4375,
+        &quot;probability&quot;: 6.931971056195474e-12
+      }
+    ]
+  },
+  &quot;gradient_repeat&quot;: {
+    &quot;relative_l2&quot;: 0.016258301259420023,
+    &quot;cosine&quot;: 0.9998681472321422,
+    &quot;sign_agreement&quot;: 0.9934296011924744,
+    &quot;bit_equal&quot;: false,
+    &quot;used_gradient&quot;: &quot;first_backward&quot;
+  },
+  &quot;cost&quot;: {
+    &quot;wall_seconds&quot;: 52.07037493959069,
+    &quot;peak_allocated_bytes&quot;: 47677902848
+  },
+  &quot;validation&quot;: null
+}</pre></details></section>
+</article><article class="case" data-case="activitynet-timelens_00812" hidden>
+<section class="panel"><div class="case-heading"><div><p class="eyebrow">ActivityNet · activitynet-timelens_00812</p><h2>She shows off the contact in her eye</h2></div><span class="badge">새 측정 완료</span></div>
+<div class="case-overview"><div><video controls muted preload="metadata" src="../../../../../artifacts/runs/uncertainty/token_analysis/full/9404/media/3d8c6f71a5a88b1bbd6d.mp4" aria-label="원본 영상"></video><p class="small">원본 영상입니다. 아래 RGB perturbation은 resize한 모델 입력에만 적용합니다.</p></div><div><div class="scores"><div><small>저장된 greedy IoU</small><b>0.0000</b></div><div><small>저장된 oracle IoU</small><b>1.0000</b></div><div><small>선택 기준 ΔIoU</small><b>1.0000</b></div></div><div class="timeline-row"><span>GT</span><div class="timeline-track"><button class="timeline-span gt" data-seek="75" aria-label="GT 시작 시각으로 이동" style="left:94.2211%;width:5.0251%"></button></div><small>75.00–79.00 s</small></div><div class="timeline-row"><span>Greedy</span><div class="timeline-track"><button class="timeline-span greedy" data-seek="1.0" aria-label="Greedy 시작 시각으로 이동" style="left:1.2563%;width:11.3065%"></button></div><small>1.00–10.00 s</small></div><div class="timeline-row"><span>Oracle</span><div class="timeline-track"><button class="timeline-span oracle" data-seek="75.0" aria-label="Oracle 시작 시각으로 이동" style="left:94.2211%;width:5.0251%"></button></div><small>75.00–79.00 s</small></div><div class="timeline-row"><span>전체 영상 · 경계 아래 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="1.0" aria-label="전체 영상 · 경계 아래 변경량 시작 시각으로 이동" style="left:1.2563%;width:11.3065%"></button></div><small>1.00–10.00 s</small></div><div class="timeline-row"><span>전체 영상 · 경계 위 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="75.0" aria-label="전체 영상 · 경계 위 변경량 시작 시각으로 이동" style="left:94.2211%;width:5.0251%"></button></div><small>75.00–79.00 s</small></div><div class="timeline-row"><span>선택한 frame pair · 시험 최대 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="1.0" aria-label="선택한 frame pair · 시험 최대 변경량 시작 시각으로 이동" style="left:1.2563%;width:11.3065%"></button></div><small>1.00–10.00 s</small></div><div class="timeline-row"><span>선택한 spatial cell · 시험 최대 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="1.0" aria-label="선택한 spatial cell · 시험 최대 변경량 시작 시각으로 이동" style="left:1.2563%;width:11.3065%"></button></div><small>1.00–10.00 s</small></div><p class="small">구간 막대를 누르면 같은 원본 시각으로 이동합니다. Oracle은 GT를 사용해 선택한 기존 후보입니다.</p></div></div>
+<p><b>Step 5:</b> <code>1</code> → <code>7</code> · Source rank 2</p><p class="notice">저장된 oracle continuation과 최초 분기를 비교합니다.</p></section>
+<section class="panel"><div class="case-heading"><div><p class="eyebrow">01 / RGB 변화와 token 선택</p><h2>얼마나 바꿨을 때 경쟁이 바뀌는가</h2></div><label>변경 범위 <select class="direction-picker"><option value="all_video">전체 영상</option><option value="top_frame_pair">선택한 frame pair</option><option value="top_spatial_cell">선택한 spatial cell</option></select></label></div><p class="small">원래 prefix에서 계산한 고정 −sign gradient 방향을 시험합니다. ε₂₅₅는 RGB intensity level이며 자연스러운 영상 편집량이나 전체 영상의 변화 비율이 아닙니다.</p><section class="direction-view" data-direction="all_video" ><h3>전체 영상</h3><p class="small">입력 slot: 160개 · [0, 1, 2] … [157, 158, 159] · Source frame ID: 160개 · [0, 15, 30] … [2355, 2370, 2385] · 실제 timestamp: 160개 · 0.000–79.500 s · Spatial bounds: null</p><p><b>관측 branch reached 경계 (0.0039, 0.0078] /255 · Greedy 재생성·반복 검증 통과</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-2.88</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">-1.91</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">-0.94</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">0.03</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">1.00</text><line x1="65" y1="77.29" x2="660" y2="77.29" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,41.48 65.07,77.29 65.15,98.77 65.15,98.77 65.29,105.94 65.58,134.58 66.16,156.06 67.32,213.35 69.65,220.52"/><circle cx="65.00" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="65.07" cy="77.29" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0039, margin=0.0000, oracle margin=0.0000, target top1=False</title></circle><circle cx="65.15" cy="98.77" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0078, margin=-0.3750, oracle margin=0.3750, target top1=True</title></circle><circle cx="65.15" cy="98.77" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0078, margin=-0.3750, oracle margin=0.3750, target top1=True</title></circle><circle cx="65.29" cy="105.94" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0156, margin=-0.5000, oracle margin=0.5000, target top1=True</title></circle><circle cx="65.58" cy="134.58" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0312, margin=-1.0000, oracle margin=1.0000, target top1=True</title></circle><circle cx="66.16" cy="156.06" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0625, margin=-1.3750, oracle margin=1.3750, target top1=True</title></circle><circle cx="67.32" cy="213.35" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.1250, margin=-2.3750, oracle margin=1.8750, target top1=True</title></circle><circle cx="69.65" cy="220.52" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=-2.5000, oracle margin=2.5000, target top1=True</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×4096.06</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_amplified.png" alt="변경 차이 확대 · ×4096.06 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note identical-png">8-bit 반올림 뒤 원본과 실제 변경 PNG가 동일합니다. Float RGB에는 아래 크기의 변경이 있습니다. 실제 float 최대 RGB 변경량: 0.007812 /255. 변경 차이 표시 배율: 4096.063×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 15.946%.</p><p class="small">표시 source slot 114 · 57.000 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/all_video_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 32640.498×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (10 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>0.6250</td><td>-0.6250</td><td>0.4668</td><td>0.2499</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>-2.5000</td><td>2.5000</td><td>0.0661</td><td>0.8056</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0010</td><td>0.0010</td><td>0.9971</td><td>scan</td></tr><tr><td>0.1250</td><td>-2.3750</td><td>1.8750</td><td>0.0691</td><td>0.7429</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0005</td><td>0.0005</td><td>0.9971</td><td>refining</td></tr><tr><td>0.0625</td><td>-1.3750</td><td>1.3750</td><td>0.1731</td><td>0.6846</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0002</td><td>0.0002</td><td>0.9971</td><td>refining</td></tr><tr><td>0.0312</td><td>-1.0000</td><td>1.0000</td><td>0.2354</td><td>0.6399</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0001</td><td>0.0001</td><td>0.9971</td><td>refining</td></tr><tr><td>0.0156</td><td>-0.5000</td><td>0.5000</td><td>0.3116</td><td>0.5138</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>6.13e-05</td><td>6.12e-05</td><td>0.9971</td><td>refining</td></tr><tr><td>0.0078</td><td>-0.3750</td><td>0.3750</td><td>0.3225</td><td>0.4693</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>3.06e-05</td><td>3.06e-05</td><td>0.9971</td><td>refining</td></tr><tr><td>0.0039</td><td>0.0000</td><td>0.0000</td><td>0.3512</td><td>0.3512</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>1.53e-05</td><td>1.53e-05</td><td>0.9971</td><td>refining</td></tr><tr><td>0.0078</td><td>-0.3750</td><td>0.3750</td><td>0.3225</td><td>0.4693</td><td>22</td><td>예</td><td>예</td><td>예</td><td>예</td><td>3.06e-05</td><td>3.06e-05</td><td>0.9971</td><td>repeat_boundary</td></tr><tr><td>-0.0078</td><td>1.3750</td><td>-1.3750</td><td>0.5611</td><td>0.1419</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>3.06e-05</td><td>3.06e-05</td><td>0.9971</td><td>opposite_control</td></tr></tbody></table></div></details></section><section class="direction-view" data-direction="top_frame_pair" hidden><h3>선택한 frame pair</h3><p class="small">입력 slot: [114, 115] · Source frame ID: [1710, 1725] · 실제 timestamp: 57.000 s, 57.500 s · Spatial bounds: null</p><p><b>시험한 범위에서 branch reached 경계 미관측</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-0.10</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">0.11</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">0.31</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">0.52</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">0.72</text><line x1="65" y1="215.09" x2="660" y2="215.09" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,46.91 69.65,114.18 74.30,114.18 83.59,80.55 102.19,80.55 139.38,114.18 213.75,114.18 362.50,114.18 660.00,80.55"/><circle cx="65.00" cy="46.91" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="69.65" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="74.30" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.5000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="83.59" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=1.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="102.19" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=2.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="139.38" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=4.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="213.75" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=8.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="362.50" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=16.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="660.00" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=32.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×1.00</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_amplified.png" alt="변경 차이 확대 · ×1.00 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note">8-bit PNG에서도 원본과 실제 변경 입력의 차이가 남습니다. 실제 float 최대 RGB 변경량: 32.000006 /255. 변경 차이 표시 배율: 1.000×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 0.000%.</p><p class="small">표시 source slot 114 · 57.000 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_frame_pair_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 7.969×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (9 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>0.6250</td><td>-0.6250</td><td>0.4668</td><td>0.2499</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>0.3750</td><td>-0.3750</td><td>0.4277</td><td>0.2939</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0010</td><td>0.0001</td><td>0.0124</td><td>scan</td></tr><tr><td>0.5000</td><td>0.3750</td><td>-0.3750</td><td>0.4013</td><td>0.2758</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0020</td><td>0.0002</td><td>0.0124</td><td>scan</td></tr><tr><td>1.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4085</td><td>0.2478</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0039</td><td>0.0004</td><td>0.0124</td><td>scan</td></tr><tr><td>2.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4033</td><td>0.2446</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0078</td><td>0.0009</td><td>0.0124</td><td>scan</td></tr><tr><td>4.0000</td><td>0.3750</td><td>-0.3750</td><td>0.3606</td><td>0.2478</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0157</td><td>0.0017</td><td>0.0124</td><td>scan</td></tr><tr><td>8.0000</td><td>0.3750</td><td>-0.3750</td><td>0.3559</td><td>0.2446</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0314</td><td>0.0034</td><td>0.0124</td><td>scan</td></tr><tr><td>16.0000</td><td>0.3750</td><td>-0.3750</td><td>0.3850</td><td>0.2646</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0627</td><td>0.0067</td><td>0.0124</td><td>scan</td></tr><tr><td>32.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4133</td><td>0.2507</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.1255</td><td>0.0130</td><td>0.0124</td><td>scan</td></tr></tbody></table></div></details></section><section class="direction-view" data-direction="top_spatial_cell" hidden><h3>선택한 spatial cell</h3><p class="small">입력 slot: [114, 115] · Source frame ID: [1710, 1725] · 실제 timestamp: 57.000 s, 57.500 s · Spatial bounds: [320, 352, 160, 192]</p><p><b>시험한 범위에서 branch reached 경계 미관측</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-0.10</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">0.11</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">0.31</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">0.52</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">0.72</text><line x1="65" y1="215.09" x2="660" y2="215.09" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,46.91 69.65,80.55 74.30,80.55 83.59,80.55 102.19,80.55 139.38,80.55 213.75,114.18 362.50,80.55 660.00,114.18"/><circle cx="65.00" cy="46.91" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="69.65" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="74.30" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.5000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="83.59" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=1.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="102.19" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=2.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="139.38" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=4.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="213.75" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=8.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="362.50" cy="80.55" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=16.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="660.00" cy="114.18" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=32.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×1.00</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_amplified.png" alt="변경 차이 확대 · ×1.00 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note">8-bit PNG에서도 원본과 실제 변경 입력의 차이가 남습니다. 실제 float 최대 RGB 변경량: 31.999998 /255. 변경 차이 표시 배율: 1.000×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 0.472%.</p><p class="small">표시 source slot 114 · 57.000 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/activitynet-timelens_00812/top_spatial_cell_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 7.969×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (9 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>0.6250</td><td>-0.6250</td><td>0.4668</td><td>0.2499</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>0.5000</td><td>-0.5000</td><td>0.4348</td><td>0.2637</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0010</td><td>1.09e-05</td><td>0.0001</td><td>scan</td></tr><tr><td>0.5000</td><td>0.5000</td><td>-0.5000</td><td>0.4386</td><td>0.2660</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0020</td><td>2.17e-05</td><td>0.0001</td><td>scan</td></tr><tr><td>1.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4359</td><td>0.2644</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0039</td><td>4.34e-05</td><td>0.0001</td><td>scan</td></tr><tr><td>2.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4253</td><td>0.2580</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0078</td><td>8.60e-05</td><td>0.0001</td><td>scan</td></tr><tr><td>4.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4398</td><td>0.2667</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0157</td><td>0.0002</td><td>0.0001</td><td>scan</td></tr><tr><td>8.0000</td><td>0.3750</td><td>-0.3750</td><td>0.4102</td><td>0.2819</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0314</td><td>0.0003</td><td>0.0001</td><td>scan</td></tr><tr><td>16.0000</td><td>0.5000</td><td>-0.5000</td><td>0.4246</td><td>0.2575</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0627</td><td>0.0005</td><td>0.0001</td><td>scan</td></tr><tr><td>32.0000</td><td>0.3750</td><td>-0.3750</td><td>0.4074</td><td>0.2800</td><td>16</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.1255</td><td>0.0010</td><td>0.0001</td><td>scan</td></tr></tbody></table></div></details></section></section>
+<section class="panel"><p class="eyebrow">02 / 응답을 다시 시작한 결과</p><h2>Token 역전이 최종 구간으로 이어졌는가</h2><p class="small">모든 행은 응답 처음부터 같은 greedy decoding을 사용하며, 조건은 입력 변경량의 차이입니다. Fixed-prefix probe는 원래 prefix의 다음 token을 평가하는 별도 측정이며 decoding 방식이 아닙니다. Oracle branch 도달·전체 path 일치·최종 GT IoU를 따로 봅니다.</p><div class="table-wrap"><table><thead><tr><th>변경 범위</th><th>입력 변경 조건</th><th>ε₂₅₅</th><th>새 구간</th><th>GT IoU</th><th>Oracle span IoU</th><th>첫 token 차이 step</th><th>Oracle branch 도달</th><th>Oracle path 일치</th></tr></thead><tbody><tr><td>전체 영상</td><td>경계 아래 변경량</td><td>0.0039</td><td>1.00–10.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr><tr><td>전체 영상</td><td>경계 위 변경량</td><td>0.0078</td><td>75.00–79.00 s</td><td>1.0000</td><td>1.0000</td><td>5</td><td>예</td><td>예</td></tr><tr><td>선택한 frame pair</td><td>시험 최대 변경량</td><td>32.0000</td><td>1.00–10.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr><tr><td>선택한 spatial cell</td><td>시험 최대 변경량</td><td>32.0000</td><td>1.00–10.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr></tbody></table></div></section>
+<section class="panel raw"><details><summary>방향별 요약·실행 기록</summary><div class="table-wrap"><table><thead><tr><th>변경 범위</th><th>첫 paired reversal ε</th><th>첫 target top1 ε</th><th>첫 strict top1 ε</th><th>첫 branch reached ε</th><th>관측 branch 경계</th><th>경계 아래 IoU</th><th>경계 위 IoU</th><th>시험 최대 IoU</th></tr></thead><tbody><tr><td>전체 영상</td><td>0.008</td><td>0.008</td><td>0.008</td><td>0.008</td><td>(0.0039, 0.0078]</td><td>0.0000</td><td>1.0000</td><td>—</td></tr><tr><td>선택한 frame pair</td><td>—</td><td>—</td><td>—</td><td>—</td><td>미관측 · 최대 32.000</td><td>—</td><td>—</td><td>0.0000</td></tr><tr><td>선택한 spatial cell</td><td>—</td><td>—</td><td>—</td><td>—</td><td>미관측 · 최대 32.000</td><td>—</td><td>—</td><td>0.0000</td></tr></tbody></table></div><p><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json" target="_blank" rel="noopener">Query 원자료 ↗</a></p><pre>{
+  &quot;baseline&quot;: {
+    &quot;margin&quot;: 0.625,
+    &quot;oracle_margin&quot;: -0.625,
+    &quot;greedy_p&quot;: 0.4668385982513428,
+    &quot;oracle_p&quot;: 0.24988071620464325,
+    &quot;top1_id&quot;: 16,
+    &quot;top1_in_original_top30&quot;: true,
+    &quot;paired_reversal&quot;: false,
+    &quot;target_top1&quot;: false,
+    &quot;strict_target_top1&quot;: false,
+    &quot;prefix_argmax_match&quot;: true,
+    &quot;prefix_argmax&quot;: [
+      785,
+      1538,
+      8573,
+      304,
+      220
+    ],
+    &quot;branch_reached&quot;: false,
+    &quot;top30&quot;: [
+      {
+        &quot;id&quot;: 16,
+        &quot;logit&quot;: 30.125,
+        &quot;probability&quot;: 0.4668385982513428
+      },
+      {
+        &quot;id&quot;: 22,
+        &quot;logit&quot;: 29.5,
+        &quot;probability&quot;: 0.24988071620464325
+      },
+      {
+        &quot;id&quot;: 21,
+        &quot;logit&quot;: 29.25,
+        &quot;probability&quot;: 0.19460728764533997
+      },
+      {
+        &quot;id&quot;: 20,
+        &quot;logit&quot;: 27.5,
+        &quot;probability&quot;: 0.03381767496466637
+      },
+      {
+        &quot;id&quot;: 15,
+        &quot;logit&quot;: 27.0,
+        &quot;probability&quot;: 0.020511457696557045
+      },
+      {
+        &quot;id&quot;: 18,
+        &quot;logit&quot;: 26.875,
+        &quot;probability&quot;: 0.018101297318935394
+      },
+      {
+        &quot;id&quot;: 19,
+        &quot;logit&quot;: 26.125,
+        &quot;probability&quot;: 0.008550447411835194
+      },
+      {
+        &quot;id&quot;: 17,
+        &quot;logit&quot;: 25.875,
+        &quot;probability&quot;: 0.006659094709903002
+      },
+      {
+        &quot;id&quot;: 23,
+        &quot;logit&quot;: 23.625,
+        &quot;probability&quot;: 0.0007018634350970387
+      },
+      {
+        &quot;id&quot;: 24,
+        &quot;logit&quot;: 22.875,
+        &quot;probability&quot;: 0.0003315368085168302
+      },
+      {
+        &quot;id&quot;: 220,
+        &quot;logit&quot;: 9.25,
+        &quot;probability&quot;: 4.011155296801405e-10
+      },
+      {
+        &quot;id&quot;: 20109,
+        &quot;logit&quot;: 8.4375,
+        &quot;probability&quot;: 1.7799393903228378e-10
+      },
+      {
+        &quot;id&quot;: 149,
+        &quot;logit&quot;: 8.25,
+        &quot;probability&quot;: 1.4756215693800812e-10
+      },
+      {
+        &quot;id&quot;: 8158,
+        &quot;logit&quot;: 8.1875,
+        &quot;probability&quot;: 1.3862180847645789e-10
+      },
+      {
+        &quot;id&quot;: 26062,
+        &quot;logit&quot;: 8.0,
+        &quot;probability&quot;: 1.1492151674730167e-10
+      },
+      {
+        &quot;id&quot;: 151,
+        &quot;logit&quot;: 7.90625,
+        &quot;probability&quot;: 1.0463722943665488e-10
+      },
+      {
+        &quot;id&quot;: 12619,
+        &quot;logit&quot;: 7.90625,
+        &quot;probability&quot;: 1.0463722943665488e-10
+      },
+      {
+        &quot;id&quot;: 26927,
+        &quot;logit&quot;: 7.3125,
+        &quot;probability&quot;: 5.778617168106237e-11
+      },
+      {
+        &quot;id&quot;: 59496,
+        &quot;logit&quot;: 7.09375,
+        &quot;probability&quot;: 4.6432489797521015e-11
+      },
+      {
+        &quot;id&quot;: 65124,
+        &quot;logit&quot;: 7.0,
+        &quot;probability&quot;: 4.2277265022150345e-11
+      },
+      {
+        &quot;id&quot;: 67396,
+        &quot;logit&quot;: 7.0,
+        &quot;probability&quot;: 4.2277265022150345e-11
+      },
+      {
+        &quot;id&quot;: 56252,
+        &quot;logit&quot;: 6.96875,
+        &quot;probability&quot;: 4.0976531195946464e-11
+      },
+      {
+        &quot;id&quot;: 197,
+        &quot;logit&quot;: 6.8125,
+        &quot;probability&quot;: 3.504908169249532e-11
+      },
+      {
+        &quot;id&quot;: 198,
+        &quot;logit&quot;: 6.65625,
+        &quot;probability&quot;: 2.997906783930304e-11
+      },
+      {
+        &quot;id&quot;: 70467,
+        &quot;logit&quot;: 6.5625,
+        &quot;probability&quot;: 2.72962537989363e-11
+      },
+      {
+        &quot;id&quot;: 110473,
+        &quot;logit&quot;: 6.4375,
+        &quot;probability&quot;: 2.408885937943417e-11
+      },
+      {
+        &quot;id&quot;: 271,
+        &quot;logit&quot;: 6.25,
+        &quot;probability&quot;: 1.9970365638943832e-11
+      },
+      {
+        &quot;id&quot;: 41873,
+        &quot;logit&quot;: 6.21875,
+        &quot;probability&quot;: 1.9355940461540655e-11
+      },
+      {
+        &quot;id&quot;: 43497,
+        &quot;logit&quot;: 6.0625,
+        &quot;probability&quot;: 1.6556015239310717e-11
+      },
+      {
+        &quot;id&quot;: 59497,
+        &quot;logit&quot;: 5.96875,
+        &quot;probability&quot;: 1.507442087822497e-11
+      }
+    ]
+  },
+  &quot;gradient_repeat&quot;: {
+    &quot;relative_l2&quot;: 0.019264934973191657,
+    &quot;cosine&quot;: 0.9998421614060039,
+    &quot;sign_agreement&quot;: 0.9936875104904175,
+    &quot;bit_equal&quot;: false,
+    &quot;used_gradient&quot;: &quot;first_backward&quot;
+  },
+  &quot;cost&quot;: {
+    &quot;wall_seconds&quot;: 30.84921058639884,
+    &quot;peak_allocated_bytes&quot;: 34824347648
+  },
+  &quot;validation&quot;: null
+}</pre></details></section>
+</article><article class="case" data-case="charades-timelens_00810" hidden>
+<section class="panel"><div class="case-heading"><div><p class="eyebrow">Charades · charades-timelens_00810</p><h2>A person is standing and eating some food</h2></div><span class="badge">새 측정 완료</span></div>
+<div class="case-overview"><div><video controls muted preload="metadata" src="../../../../../artifacts/runs/uncertainty/token_analysis/full/9404/media/be5634fe6219b7085111.mp4" aria-label="원본 영상"></video><p class="small">원본 영상입니다. 아래 RGB perturbation은 resize한 모델 입력에만 적용합니다.</p></div><div><div class="scores"><div><small>저장된 greedy IoU</small><b>0.0000</b></div><div><small>저장된 oracle IoU</small><b>1.0000</b></div><div><small>선택 기준 ΔIoU</small><b>1.0000</b></div></div><div class="timeline-row"><span>GT</span><div class="timeline-track"><button class="timeline-span gt" data-seek="21" aria-label="GT 시작 시각으로 이동" style="left:71.1958%;width:27.1222%"></button></div><small>21.00–29.00 s</small></div><div class="timeline-row"><span>Greedy</span><div class="timeline-track"><button class="timeline-span greedy" data-seek="0" aria-label="Greedy 시작 시각으로 이동" style="left:0.0000%;width:20.3416%"></button></div><small>0.00–6.00 s</small></div><div class="timeline-row"><span>Oracle</span><div class="timeline-track"><button class="timeline-span oracle" data-seek="21.0" aria-label="Oracle 시작 시각으로 이동" style="left:71.1958%;width:27.1222%"></button></div><small>21.00–29.00 s</small></div><div class="timeline-row"><span>전체 영상 · 경계 아래 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="0" aria-label="전체 영상 · 경계 아래 변경량 시작 시각으로 이동" style="left:0.0000%;width:20.3416%"></button></div><small>0.00–6.00 s</small></div><div class="timeline-row"><span>전체 영상 · 경계 위 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="22.0" aria-label="전체 영상 · 경계 위 변경량 시작 시각으로 이동" style="left:74.5860%;width:23.7319%"></button></div><small>22.00–29.00 s</small></div><div class="timeline-row"><span>선택한 frame pair · 경계 아래 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="0" aria-label="선택한 frame pair · 경계 아래 변경량 시작 시각으로 이동" style="left:0.0000%;width:20.3416%"></button></div><small>0.00–6.00 s</small></div><div class="timeline-row"><span>선택한 frame pair · 경계 위 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="22.0" aria-label="선택한 frame pair · 경계 위 변경량 시작 시각으로 이동" style="left:74.5860%;width:23.7319%"></button></div><small>22.00–29.00 s</small></div><div class="timeline-row"><span>선택한 spatial cell · 시험 최대 변경량</span><div class="timeline-track"><button class="timeline-span new" data-seek="0" aria-label="선택한 spatial cell · 시험 최대 변경량 시작 시각으로 이동" style="left:0.0000%;width:20.3416%"></button></div><small>0.00–6.00 s</small></div><p class="small">구간 막대를 누르면 같은 원본 시각으로 이동합니다. Oracle은 GT를 사용해 선택한 기존 후보입니다.</p></div></div>
+<p><b>Step 5:</b> <code>0</code> → <code>2</code> · Source rank 2</p><p class="notice">저장된 oracle은 여러 강제 분기(1 → 2 → 4)를 거친 경로입니다. 최초 분기만 바꾼 기존 결과는 22.00–29.00 s, GT IoU 0.8750입니다. 최초 oracle token 하나의 전환이 전체 oracle 경로 재현을 보장하지 않습니다.</p></section>
+<section class="panel"><div class="case-heading"><div><p class="eyebrow">01 / RGB 변화와 token 선택</p><h2>얼마나 바꿨을 때 경쟁이 바뀌는가</h2></div><label>변경 범위 <select class="direction-picker"><option value="all_video">전체 영상</option><option value="top_frame_pair">선택한 frame pair</option><option value="top_spatial_cell">선택한 spatial cell</option></select></label></div><p class="small">원래 prefix에서 계산한 고정 −sign gradient 방향을 시험합니다. ε₂₅₅는 RGB intensity level이며 자연스러운 영상 편집량이나 전체 영상의 변화 비율이 아닙니다.</p><section class="direction-view" data-direction="all_video" ><h3>전체 영상</h3><p class="small">입력 slot: 60개 · [0, 1, 2] … [57, 58, 59] · Source frame ID: 59개 · [0, 7, 15] … [420, 427, 435] · 실제 timestamp: 60개 · 0.000–29.029 s · Spatial bounds: null</p><p><b>관측 branch reached 경계 (0.0000, 0.0039] /255 · Greedy 재생성·반복 검증 통과</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-6.24</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">-4.34</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">-2.44</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">-0.54</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">1.36</text><line x1="65" y1="59.75" x2="660" y2="59.75" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,41.48 65.07,85.33 65.07,85.33 65.15,96.29 65.29,118.21 65.58,125.52 66.16,140.13 67.32,162.06 69.65,220.52"/><circle cx="65.00" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="65.07" cy="85.33" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0039, margin=-0.8750, oracle margin=0.8750, target top1=True</title></circle><circle cx="65.07" cy="85.33" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0039, margin=-0.8750, oracle margin=0.8750, target top1=True</title></circle><circle cx="65.15" cy="96.29" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0078, margin=-1.2500, oracle margin=1.2500, target top1=True</title></circle><circle cx="65.29" cy="118.21" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0156, margin=-2.0000, oracle margin=2.0000, target top1=True</title></circle><circle cx="65.58" cy="125.52" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0312, margin=-2.2500, oracle margin=1.7500, target top1=True</title></circle><circle cx="66.16" cy="140.13" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0625, margin=-2.7500, oracle margin=1.6250, target top1=True</title></circle><circle cx="67.32" cy="162.06" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.1250, margin=-3.5000, oracle margin=1.5000, target top1=True</title></circle><circle cx="69.65" cy="220.52" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=-5.5000, oracle margin=1.5000, target top1=True</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×8192.13</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_amplified.png" alt="변경 차이 확대 · ×8192.13 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note identical-png">8-bit 반올림 뒤 원본과 실제 변경 PNG가 동일합니다. Float RGB에는 아래 크기의 변경이 있습니다. 실제 float 최대 RGB 변경량: 0.003906 /255. 변경 차이 표시 배율: 8192.125×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 21.231%.</p><p class="small">표시 source slot 52 · 26.026 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/all_video_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 65280.996×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (10 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>0.6250</td><td>-0.6250</td><td>0.6027</td><td>0.3226</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>-5.5000</td><td>1.5000</td><td>0.0033</td><td>0.8131</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0010</td><td>0.0010</td><td>0.9960</td><td>scan</td></tr><tr><td>0.1250</td><td>-3.5000</td><td>1.5000</td><td>0.0239</td><td>0.7917</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0005</td><td>0.0005</td><td>0.9960</td><td>refining</td></tr><tr><td>0.0625</td><td>-2.7500</td><td>1.6250</td><td>0.0502</td><td>0.7852</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0002</td><td>0.0002</td><td>0.9960</td><td>refining</td></tr><tr><td>0.0312</td><td>-2.2500</td><td>1.7500</td><td>0.0814</td><td>0.7727</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0001</td><td>0.0001</td><td>0.9960</td><td>refining</td></tr><tr><td>0.0156</td><td>-2.0000</td><td>2.0000</td><td>0.1066</td><td>0.7877</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>6.13e-05</td><td>6.12e-05</td><td>0.9960</td><td>refining</td></tr><tr><td>0.0078</td><td>-1.2500</td><td>1.2500</td><td>0.1982</td><td>0.6918</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>3.06e-05</td><td>3.06e-05</td><td>0.9960</td><td>refining</td></tr><tr><td>0.0039</td><td>-0.8750</td><td>0.8750</td><td>0.2636</td><td>0.6323</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>1.53e-05</td><td>1.53e-05</td><td>0.9960</td><td>refining</td></tr><tr><td>0.0039</td><td>-0.8750</td><td>0.8750</td><td>0.2636</td><td>0.6323</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>1.53e-05</td><td>1.53e-05</td><td>0.9960</td><td>repeat_boundary</td></tr><tr><td>-0.0039</td><td>1.8750</td><td>-1.8750</td><td>0.8363</td><td>0.1283</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>1.53e-05</td><td>1.53e-05</td><td>0.9960</td><td>opposite_control</td></tr></tbody></table></div></details></section><section class="direction-view" data-direction="top_frame_pair" hidden><h3>선택한 frame pair</h3><p class="small">입력 slot: [52, 53] · Source frame ID: [390, 397] · 실제 timestamp: 26.026 s, 26.493 s · Spatial bounds: null</p><p><b>관측 branch reached 경계 (0.6875, 0.6953] /255 · Greedy 재생성·반복 검증 통과</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-0.49</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">-0.18</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">0.12</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">0.43</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">0.74</text><line x1="65" y1="153.38" x2="660" y2="153.38" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,41.48 69.65,63.86 74.30,153.38 76.62,153.38 77.78,153.38 77.93,198.14 77.93,198.14 78.07,198.14 78.36,198.14 78.95,220.52 83.59,198.14"/><circle cx="65.00" cy="41.48" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="69.65" cy="63.86" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="74.30" cy="153.38" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.5000, margin=0.0000, oracle margin=0.0000, target top1=False</title></circle><circle cx="76.62" cy="153.38" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.6250, margin=0.0000, oracle margin=0.0000, target top1=False</title></circle><circle cx="77.78" cy="153.38" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.6875, margin=0.0000, oracle margin=0.0000, target top1=False</title></circle><circle cx="77.93" cy="198.14" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.6953, margin=-0.2500, oracle margin=0.2500, target top1=True</title></circle><circle cx="77.93" cy="198.14" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.6953, margin=-0.2500, oracle margin=0.2500, target top1=True</title></circle><circle cx="78.07" cy="198.14" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.7031, margin=-0.2500, oracle margin=0.2500, target top1=True</title></circle><circle cx="78.36" cy="198.14" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.7188, margin=-0.2500, oracle margin=0.2500, target top1=True</title></circle><circle cx="78.95" cy="220.52" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=0.7500, margin=-0.3750, oracle margin=0.3750, target top1=True</title></circle><circle cx="83.59" cy="198.14" r="4" fill="#246b4b" stroke="white" stroke-width="1"><title>ε₂₅₅=1.0000, margin=-0.2500, oracle margin=0.2500, target top1=True</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×46.02</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_amplified.png" alt="변경 차이 확대 · ×46.02 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note">8-bit PNG에서도 원본과 실제 변경 입력의 차이가 남습니다. 실제 float 최대 RGB 변경량: 0.695317 /255. 변경 차이 표시 배율: 46.022×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 21.231%.</p><p class="small">표시 source slot 52 · 26.026 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_frame_pair_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 366.739×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (12 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>0.6250</td><td>-0.6250</td><td>0.6027</td><td>0.3226</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>0.5000</td><td>-0.5000</td><td>0.5737</td><td>0.3480</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0010</td><td>0.0002</td><td>0.0338</td><td>scan</td></tr><tr><td>0.5000</td><td>0.0000</td><td>0.0000</td><td>0.4508</td><td>0.4508</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0020</td><td>0.0004</td><td>0.0338</td><td>scan</td></tr><tr><td>1.0000</td><td>-0.2500</td><td>0.2500</td><td>0.3949</td><td>0.5070</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0039</td><td>0.0007</td><td>0.0338</td><td>scan</td></tr><tr><td>0.7500</td><td>-0.3750</td><td>0.3750</td><td>0.3701</td><td>0.5384</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0029</td><td>0.0005</td><td>0.0338</td><td>refining</td></tr><tr><td>0.6250</td><td>0.0000</td><td>0.0000</td><td>0.4501</td><td>0.4501</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0025</td><td>0.0005</td><td>0.0338</td><td>refining</td></tr><tr><td>0.6875</td><td>0.0000</td><td>0.0000</td><td>0.4512</td><td>0.4512</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0027</td><td>0.0005</td><td>0.0338</td><td>refining</td></tr><tr><td>0.7188</td><td>-0.2500</td><td>0.2500</td><td>0.3951</td><td>0.5074</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0028</td><td>0.0005</td><td>0.0338</td><td>refining</td></tr><tr><td>0.7031</td><td>-0.2500</td><td>0.2500</td><td>0.3954</td><td>0.5077</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0028</td><td>0.0005</td><td>0.0338</td><td>refining</td></tr><tr><td>0.6953</td><td>-0.2500</td><td>0.2500</td><td>0.3954</td><td>0.5077</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0027</td><td>0.0005</td><td>0.0338</td><td>refining</td></tr><tr><td>0.6953</td><td>-0.2500</td><td>0.2500</td><td>0.3954</td><td>0.5077</td><td>17</td><td>예</td><td>예</td><td>예</td><td>예</td><td>0.0027</td><td>0.0005</td><td>0.0338</td><td>repeat_boundary</td></tr><tr><td>-0.6953</td><td>1.0000</td><td>-1.0000</td><td>0.6953</td><td>0.2558</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0027</td><td>0.0005</td><td>0.0338</td><td>opposite_control</td></tr></tbody></table></div></details></section><section class="direction-view" data-direction="top_spatial_cell" hidden><h3>선택한 spatial cell</h3><p class="small">입력 slot: [52, 53] · Source frame ID: [390, 397] · 실제 timestamp: 26.026 s, 26.493 s · Spatial bounds: [256, 288, 0, 32]</p><p><b>시험한 범위에서 branch reached 경계 미관측</b></p><svg class="margin-curve" viewBox="0 0 680 290" role="img" aria-label="RGB epsilon에 따른 paired margin 측정 곡선"><line x1="65.00" y1="20" x2="65.00" y2="242" class="grid-line"/><text x="65.00" y="264" text-anchor="middle">0</text><line x1="213.75" y1="20" x2="213.75" y2="242" class="grid-line"/><text x="213.75" y="264" text-anchor="middle">8</text><line x1="362.50" y1="20" x2="362.50" y2="242" class="grid-line"/><text x="362.50" y="264" text-anchor="middle">16</text><line x1="511.25" y1="20" x2="511.25" y2="242" class="grid-line"/><text x="511.25" y="264" text-anchor="middle">24</text><line x1="660.00" y1="20" x2="660.00" y2="242" class="grid-line"/><text x="660.00" y="264" text-anchor="middle">32</text><line x1="65" y1="242.00" x2="660" y2="242.00" class="grid-line"/><text x="57" y="246.00" text-anchor="end">-0.10</text><line x1="65" y1="186.50" x2="660" y2="186.50" class="grid-line"/><text x="57" y="190.50" text-anchor="end">0.14</text><line x1="65" y1="131.00" x2="660" y2="131.00" class="grid-line"/><text x="57" y="135.00" text-anchor="end">0.38</text><line x1="65" y1="75.50" x2="660" y2="75.50" class="grid-line"/><text x="57" y="79.50" text-anchor="end">0.61</text><line x1="65" y1="20.00" x2="660" y2="20.00" class="grid-line"/><text x="57" y="24.00" text-anchor="end">0.85</text><line x1="65" y1="218.63" x2="660" y2="218.63" class="zero-line"/><polyline fill="none" stroke="#42768a" stroke-width="1.5" points="65.00,72.58 69.65,101.79 74.30,131.00 83.59,72.58 102.19,131.00 139.38,101.79 213.75,131.00 362.50,43.37 660.00,101.79"/><circle cx="65.00" cy="72.58" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="69.65" cy="101.79" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.2500, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="74.30" cy="131.00" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=0.5000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="83.59" cy="72.58" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=1.0000, margin=0.6250, oracle margin=-0.6250, target top1=False</title></circle><circle cx="102.19" cy="131.00" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=2.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="139.38" cy="101.79" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=4.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><circle cx="213.75" cy="131.00" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=8.0000, margin=0.3750, oracle margin=-0.3750, target top1=False</title></circle><circle cx="362.50" cy="43.37" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=16.0000, margin=0.7500, oracle margin=-0.7500, target top1=False</title></circle><circle cx="660.00" cy="101.79" r="4" fill="#42768a" stroke="white" stroke-width="1"><title>ε₂₅₅=32.0000, margin=0.5000, oracle margin=-0.5000, target top1=False</title></circle><text x="362.5" y="285" text-anchor="middle">ε₂₅₅ · RGB intensity level</text><text x="15" y="145" text-anchor="middle" transform="rotate(-90 15 145)">z_g − z_oracle</text></svg><p class="curve-legend"><span class="blue">● Paired margin ≥ 0</span><span class="amber">● Paired reversal</span><span class="green">● 실제 target top1</span></p><p class="small">음수 margin은 두 token의 순서만 바뀌었다는 뜻입니다. 초록 점은 전체 vocabulary argmax가 oracle token입니다. 이전 prefix까지 유지한 branch reached 여부는 상세표에서 구분합니다. 점 사이 선은 측정점 연결이며 보간 예측이 아닙니다.</p><div class="preview-grid comparison-previews"><figure class="preview-original" data-preview-kind="original"><figcaption><b>원본 입력 · ×1</b><span>원래 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_original.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_original.png" alt="원본 입력 · ×1 · 원래 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-perturbed" data-preview-kind="perturbed"><figcaption><b>실제 변경 입력 · ×1</b><span>모델에 넣은 float RGB의 8-bit PNG 표시</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_perturbed.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_perturbed.png" alt="실제 변경 입력 · ×1 · 모델에 넣은 float RGB의 8-bit PNG 표시" loading="lazy"></a></figure><figure class="preview-amplified" data-preview-kind="amplified"><figcaption><b>변경 차이 확대 · ×1.00</b><span>표시용 확대, 모델에 넣은 영상 아님</span></figcaption><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_amplified.png" target="_blank" rel="noopener"><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_amplified.png" alt="변경 차이 확대 · ×1.00 · 표시용 확대, 모델에 넣은 영상 아님" loading="lazy"></a></figure></div><p class="preview-note">8-bit PNG에서도 원본과 실제 변경 입력의 차이가 남습니다. 실제 float 최대 RGB 변경량: 31.999998 /255. 변경 차이 표시 배율: 1.000×. 표시용 확대이며 모델에 넣은 영상이 아닙니다. 확대 표시 frame의 RGB scalar 중 clipping 비율: 0.001%.</p><p class="small">표시 source slot 52 · 26.026 s. 실제 추론 입력은 float RGB이며 PNG는 표시용입니다.</p><details class="difference-previews"><summary>차이만 표시한 이미지 보기</summary><div class="difference-grid"><figure><figcaption>Absolute RGB difference</figcaption><img src="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/media/charades-timelens_00810/top_spatial_cell_difference.png" alt="Absolute RGB difference" loading="lazy"></figure></div><p class="small">Absolute difference 표시 배율 7.969×. 별도 시각화이며 모델에 넣은 입력이 아닙니다.</p></details><details><summary>측정점·실제 RGB 변경량 펼치기 (9 trial)</summary><div class="table-wrap"><table><thead><tr><th>ε₂₅₅</th><th>g−oracle</th><th>Oracle margin</th><th>p(g)</th><th>p(oracle)</th><th>Argmax ID</th><th>Target top1</th><th>Strict top1</th><th>Prefix 유지</th><th>Branch reached</th><th>RGB L∞</th><th>RGB RMS</th><th>변경 비율</th><th>Phase</th></tr></thead><tbody><tr><td>0.0000</td><td>0.6250</td><td>-0.6250</td><td>0.6027</td><td>0.3226</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>baseline</td></tr><tr><td>0.2500</td><td>0.5000</td><td>-0.5000</td><td>0.5776</td><td>0.3503</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0010</td><td>1.89e-05</td><td>0.0004</td><td>scan</td></tr><tr><td>0.5000</td><td>0.3750</td><td>-0.3750</td><td>0.5473</td><td>0.3762</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0020</td><td>3.78e-05</td><td>0.0004</td><td>scan</td></tr><tr><td>1.0000</td><td>0.6250</td><td>-0.6250</td><td>0.6035</td><td>0.3230</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0039</td><td>7.57e-05</td><td>0.0004</td><td>scan</td></tr><tr><td>2.0000</td><td>0.3750</td><td>-0.3750</td><td>0.5468</td><td>0.3758</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0078</td><td>0.0002</td><td>0.0004</td><td>scan</td></tr><tr><td>4.0000</td><td>0.5000</td><td>-0.5000</td><td>0.5731</td><td>0.3476</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0157</td><td>0.0003</td><td>0.0004</td><td>scan</td></tr><tr><td>8.0000</td><td>0.3750</td><td>-0.3750</td><td>0.5423</td><td>0.3727</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0314</td><td>0.0006</td><td>0.0004</td><td>scan</td></tr><tr><td>16.0000</td><td>0.7500</td><td>-0.7500</td><td>0.6312</td><td>0.2982</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.0627</td><td>0.0012</td><td>0.0004</td><td>scan</td></tr><tr><td>32.0000</td><td>0.5000</td><td>-0.5000</td><td>0.5727</td><td>0.3474</td><td>15</td><td>아니오</td><td>아니오</td><td>예</td><td>아니오</td><td>0.1255</td><td>0.0024</td><td>0.0004</td><td>scan</td></tr></tbody></table></div></details></section></section>
+<section class="panel"><p class="eyebrow">02 / 응답을 다시 시작한 결과</p><h2>Token 역전이 최종 구간으로 이어졌는가</h2><p class="small">모든 행은 응답 처음부터 같은 greedy decoding을 사용하며, 조건은 입력 변경량의 차이입니다. Fixed-prefix probe는 원래 prefix의 다음 token을 평가하는 별도 측정이며 decoding 방식이 아닙니다. Oracle branch 도달·전체 path 일치·최종 GT IoU를 따로 봅니다.</p><div class="table-wrap"><table><thead><tr><th>변경 범위</th><th>입력 변경 조건</th><th>ε₂₅₅</th><th>새 구간</th><th>GT IoU</th><th>Oracle span IoU</th><th>첫 token 차이 step</th><th>Oracle branch 도달</th><th>Oracle path 일치</th></tr></thead><tbody><tr><td>전체 영상</td><td>경계 아래 변경량</td><td>0.0000</td><td>0.00–6.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr><tr><td>전체 영상</td><td>경계 위 변경량</td><td>0.0039</td><td>22.00–29.00 s</td><td>0.8750</td><td>0.8750</td><td>5</td><td>예</td><td>아니오</td></tr><tr><td>선택한 frame pair</td><td>경계 아래 변경량</td><td>0.6875</td><td>0.00–6.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr><tr><td>선택한 frame pair</td><td>경계 위 변경량</td><td>0.6953</td><td>22.00–29.00 s</td><td>0.8750</td><td>0.8750</td><td>5</td><td>예</td><td>아니오</td></tr><tr><td>선택한 spatial cell</td><td>시험 최대 변경량</td><td>32.0000</td><td>0.00–6.00 s</td><td>0.0000</td><td>0.0000</td><td>None</td><td>아니오</td><td>아니오</td></tr></tbody></table></div></section>
+<section class="panel raw"><details><summary>방향별 요약·실행 기록</summary><div class="table-wrap"><table><thead><tr><th>변경 범위</th><th>첫 paired reversal ε</th><th>첫 target top1 ε</th><th>첫 strict top1 ε</th><th>첫 branch reached ε</th><th>관측 branch 경계</th><th>경계 아래 IoU</th><th>경계 위 IoU</th><th>시험 최대 IoU</th></tr></thead><tbody><tr><td>전체 영상</td><td>0.004</td><td>0.004</td><td>0.004</td><td>0.004</td><td>(0.0000, 0.0039]</td><td>0.0000</td><td>0.8750</td><td>—</td></tr><tr><td>선택한 frame pair</td><td>0.695</td><td>0.695</td><td>0.695</td><td>0.695</td><td>(0.6875, 0.6953]</td><td>0.0000</td><td>0.8750</td><td>—</td></tr><tr><td>선택한 spatial cell</td><td>—</td><td>—</td><td>—</td><td>—</td><td>미관측 · 최대 32.000</td><td>—</td><td>—</td><td>0.0000</td></tr></tbody></table></div><p><a href="../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/queries/charades-timelens_00810.json" target="_blank" rel="noopener">Query 원자료 ↗</a></p><pre>{
+  &quot;baseline&quot;: {
+    &quot;margin&quot;: 0.625,
+    &quot;oracle_margin&quot;: -0.625,
+    &quot;greedy_p&quot;: 0.602656364440918,
+    &quot;oracle_p&quot;: 0.3225787281990051,
+    &quot;top1_id&quot;: 15,
+    &quot;top1_in_original_top30&quot;: true,
+    &quot;paired_reversal&quot;: false,
+    &quot;target_top1&quot;: false,
+    &quot;strict_target_top1&quot;: false,
+    &quot;prefix_argmax_match&quot;: true,
+    &quot;prefix_argmax&quot;: [
+      785,
+      1538,
+      8573,
+      304,
+      220
+    ],
+    &quot;branch_reached&quot;: false,
+    &quot;top30&quot;: [
+      {
+        &quot;id&quot;: 15,
+        &quot;logit&quot;: 32.25,
+        &quot;probability&quot;: 0.602656364440918
+      },
+      {
+        &quot;id&quot;: 17,
+        &quot;logit&quot;: 31.625,
+        &quot;probability&quot;: 0.3225787281990051
+      },
+      {
+        &quot;id&quot;: 16,
+        &quot;logit&quot;: 29.875,
+        &quot;probability&quot;: 0.05605577304959297
+      },
+      {
+        &quot;id&quot;: 20,
+        &quot;logit&quot;: 27.625,
+        &quot;probability&quot;: 0.005908235441893339
+      },
+      {
+        &quot;id&quot;: 18,
+        &quot;logit&quot;: 27.125,
+        &quot;probability&quot;: 0.003583525773137808
+      },
+      {
+        &quot;id&quot;: 21,
+        &quot;logit&quot;: 27.125,
+        &quot;probability&quot;: 0.003583525773137808
+      },
+      {
+        &quot;id&quot;: 19,
+        &quot;logit&quot;: 26.875,
+        &quot;probability&quot;: 0.002790852915495634
+      },
+      {
+        &quot;id&quot;: 22,
+        &quot;logit&quot;: 26.25,
+        &quot;probability&quot;: 0.0014938359381631017
+      },
+      {
+        &quot;id&quot;: 23,
+        &quot;logit&quot;: 25.625,
+        &quot;probability&quot;: 0.0007995927007868886
+      },
+      {
+        &quot;id&quot;: 24,
+        &quot;logit&quot;: 25.25,
+        &quot;probability&quot;: 0.0005495515069924295
+      },
+      {
+        &quot;id&quot;: 220,
+        &quot;logit&quot;: 11.625,
+        &quot;probability&quot;: 6.648843142720295e-10
+      },
+      {
+        &quot;id&quot;: 26022,
+        &quot;logit&quot;: 9.9375,
+        &quot;probability&quot;: 1.2299122831294085e-10
+      },
+      {
+        &quot;id&quot;: 24918,
+        &quot;logit&quot;: 9.875,
+        &quot;probability&quot;: 1.1553956402732268e-10
+      },
+      {
+        &quot;id&quot;: 149,
+        &quot;logit&quot;: 9.8125,
+        &quot;probability&quot;: 1.0853937193466834e-10
+      },
+      {
+        &quot;id&quot;: 151,
+        &quot;logit&quot;: 9.5,
+        &quot;probability&quot;: 7.940910429216075e-11
+      },
+      {
+        &quot;id&quot;: 26927,
+        &quot;logit&quot;: 9.5,
+        &quot;probability&quot;: 7.940910429216075e-11
+      },
+      {
+        &quot;id&quot;: 12619,
+        &quot;logit&quot;: 9.0,
+        &quot;probability&quot;: 4.8164056076771544e-11
+      },
+      {
+        &quot;id&quot;: 197,
+        &quot;logit&quot;: 8.9375,
+        &quot;probability&quot;: 4.524594240939983e-11
+      },
+      {
+        &quot;id&quot;: 20109,
+        &quot;logit&quot;: 8.8125,
+        &quot;probability&quot;: 3.9929403533589536e-11
+      },
+      {
+        &quot;id&quot;: 8158,
+        &quot;logit&quot;: 8.75,
+        &quot;probability&quot;: 3.7510203276802656e-11
+      },
+      {
+        &quot;id&quot;: 26062,
+        &quot;logit&quot;: 8.5,
+        &quot;probability&quot;: 2.921297578839521e-11
+      },
+      {
+        &quot;id&quot;: 70467,
+        &quot;logit&quot;: 8.0625,
+        &quot;probability&quot;: 1.8861315287388436e-11
+      },
+      {
+        &quot;id&quot;: 27,
+        &quot;logit&quot;: 8.0,
+        &quot;probability&quot;: 1.7718566197588714e-11
+      },
+      {
+        &quot;id&quot;: 56252,
+        &quot;logit&quot;: 7.90625,
+        &quot;probability&quot;: 1.6132937000201686e-11
+      },
+      {
+        &quot;id&quot;: 378,
+        &quot;logit&quot;: 7.71875,
+        &quot;probability&quot;: 1.3374675499056021e-11
+      },
+      {
+        &quot;id&quot;: 6824,
+        &quot;logit&quot;: 7.53125,
+        &quot;probability&quot;: 1.10879951054077e-11
+      },
+      {
+        &quot;id&quot;: 198,
+        &quot;logit&quot;: 7.3125,
+        &quot;probability&quot;: 8.90945390380482e-12
+      },
+      {
+        &quot;id&quot;: 43497,
+        &quot;logit&quot;: 7.15625,
+        &quot;probability&quot;: 7.620660179286087e-12
+      },
+      {
+        &quot;id&quot;: 33372,
+        &quot;logit&quot;: 6.875,
+        &quot;probability&quot;: 5.752376006085136e-12
+      },
+      {
+        &quot;id&quot;: 481,
+        &quot;logit&quot;: 6.84375,
+        &quot;probability&quot;: 5.575394312895554e-12
+      }
+    ]
+  },
+  &quot;gradient_repeat&quot;: {
+    &quot;relative_l2&quot;: 0.020621446902710554,
+    &quot;cosine&quot;: 0.9999591519523163,
+    &quot;sign_agreement&quot;: 0.9942610263824463,
+    &quot;bit_equal&quot;: false,
+    &quot;used_gradient&quot;: &quot;first_backward&quot;
+  },
+  &quot;cost&quot;: {
+    &quot;wall_seconds&quot;: 16.54271335527301,
+    &quot;peak_allocated_bytes&quot;: 45988587520
+  },
+  &quot;validation&quot;: null
+}</pre></details></section>
+</article><p class="footer">지표 정의·계산식·한계는 대표 viewer의 보고서 탭에 있습니다. 이 화면은 원본 영상·측정 곡선·경로 결과를 함께 탐색합니다.</p>
+</main><script>
+(() => {
+  const cases = [...document.querySelectorAll('[data-case]')];
+  if (window.self !== window.top) document.body.classList.add('embedded');
+  function select(key, update = true) {
+    const selected = cases.find(item => item.dataset.case === key) || cases[0];
+    if (!selected) return;
+    for (const item of cases) {
+      item.hidden = item !== selected;
+      if (item !== selected) item.querySelectorAll('video').forEach(video => video.pause());
+    }
+    document.querySelectorAll('[data-sample]').forEach(button => {
+      const active = button.dataset.sample === selected.dataset.case;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    if (update) {
+      const locationURL = new URL(location.href);
+      locationURL.hash = new URLSearchParams({sample: selected.dataset.case});
+      history.replaceState(null, '', locationURL);
+      window.dispatchEvent(new Event('rollout:context'));
+    }
+  }
+  document.querySelector('.query-tabs').addEventListener('click', event => {
+    const button = event.target.closest('[data-sample]');
+    if (button) select(button.dataset.sample);
+  });
+  document.querySelectorAll('.direction-picker').forEach(picker => picker.addEventListener('change', () => {
+    picker.closest('.panel').querySelectorAll('[data-direction]').forEach(panel => {panel.hidden = panel.dataset.direction !== picker.value;});
+  }));
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-seek]');
+    if (!button) return;
+    const video = button.closest('[data-case]').querySelector('video');
+    if (video) {video.pause(); video.currentTime = Number(button.dataset.seek);}
+  });
+  window.addEventListener('hashchange', () => select(new URLSearchParams(location.hash.slice(1)).get('sample'), false));
+  select(new URLSearchParams(location.hash.slice(1)).get('sample'));
+})();
+</script></body></html>

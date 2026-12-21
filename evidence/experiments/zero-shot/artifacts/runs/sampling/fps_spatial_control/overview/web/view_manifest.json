@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "title": "FPS spatial control",
+  "project": "zero-shot",
+  "family": "sampling/fps_spatial_control",
+  "default": "pilot/300/REPORT.md",
+  "entries": [
+    {
+      "id": "pilot/300/APPENDIX.md",
+      "href": "pilot/300/APPENDIX.md",
+      "title": "Appendix · spatial resolution 통제 zero-shot FPS sweep · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/AXES.md",
+      "href": "pilot/300/AXES.md",
+      "title": "FPS sweep: 영상 길이·GT 비율별 비교 · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/REPORT.md",
+      "href": "pilot/300/REPORT.md",
+      "title": "spatial resolution 통제 zero-shot FPS sweep · pilot · 300 queries",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/SPATIAL_AUDIT.md",
+      "href": "pilot/300/SPATIAL_AUDIT.md",
+      "title": "폐기한 2fps→8fps 실험의 실제 spatial resolution 감사",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/300/SPEC.md",
+      "href": "pilot/300/SPEC.md",
+      "title": "spatial resolution 통제 zero-shot FPS sweep",
+      "kind": "md",
+      "scope_key": "pilot/300",
+      "scope": "pilot · 300 queries",
+      "queries": 300,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/300/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · sampling/fps_spatial_control/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "FPS spatial control",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/300",
+            "label": "pilot · 300 queries",
+            "queries": 300,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/300::",
+                "path": [],
+                "label": "FPS spatial control",
+                "entries": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/AXES.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/SPATIAL_AUDIT.md",
+                  "pilot/300/SPEC.md"
+                ],
+                "result": null,
+                "report": "pilot/300/REPORT.md",
+                "documents": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/AXES.md",
+                  "pilot/300/SPATIAL_AUDIT.md",
+                  "pilot/300/SPEC.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "FPS spatial control",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

@@ -1,0 +1,26 @@
+{
+  "early_peak": {
+    "tv": 0.2692812308200457,
+    "spearman": 0.7062520683877207,
+    "peak_same": 0.64,
+    "top20_overlap": 0.5428205128205127,
+    "n_video": 25,
+    "n_pairs": 50
+  },
+  "early_other": {
+    "tv": 0.29690509967780065,
+    "spearman": 0.6714698777230658,
+    "peak_same": 0.48,
+    "top20_overlap": 0.5352307692307692,
+    "n_video": 25,
+    "n_pairs": 50
+  },
+  "GT_peak": {
+    "tv": 0.3641388698995412,
+    "spearman": 0.7125564999326802,
+    "peak_same": 0.32,
+    "top20_overlap": 0.5518205128205128,
+    "n_video": 25,
+    "n_pairs": 50
+  }
+}

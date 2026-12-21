@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko" data-experiment-detail>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시작 시각 분기 · Charades-TimeLens pilot 96 query</title>
+
+<link rel="stylesheet" href="../../../../../artifacts/runs/grounding/start_branch/pilot/96/web/style.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script>
+<script defer src="../../../../../artifacts/runs/grounding/start_branch/pilot/96/web/detail.js"></script>
+</head>
+<body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div>
+<main id="viewer" data-sources="../../../../../artifacts/runs/grounding/start_branch/pilot/96/web/sources.json">
+  <div class="page-top">
+    <div><div class="kicker">CHARADES-TIMELENS &nbsp; / &nbsp; PILOT 96 QUERY</div>
+    <h1>시작 시각 선택과 종료 예측</h1></div>
+    <div class="pair"><span>비교 기준</span>
+      <strong>Branch-RFT − Branch-SFT</strong><small>ΔIoU · %p</small></div>
+  </div>
+  <div id="status" role="status">평가 기록을 불러오는 중입니다.</div>
+  <div class="layout" id="layout" hidden>
+    <aside id="browse">
+      <div class="tools">
+        <label for="search" class="browse-title"><b>Query 탐색</b><span id="total"></span></label>
+        <input id="search" type="search" placeholder="영상 ID 또는 query 검색" autocomplete="off">
+        <select id="filter" aria-label="비교 결과와 진단 필터"></select>
+        <select id="picker" aria-label="Query 이동"></select>
+      </div>
+      <div id="samples" aria-label="Query 목록"></div>
+    </aside>
+    <div id="empty" class="surface" hidden><h2>조건에 맞는 query가 없습니다.</h2>
+      <button id="reset">검색 조건 지우기</button></div>
+    <div id="detail" hidden>
+      <div class="surface">
+        <div class="title-row"><div id="identity"></div>
+          <div class="steps"><button id="prev" aria-label="이전 query">← 이전</button>
+          <span id="at"></span><button id="next" aria-label="다음 query">다음 →</button></div>
+        </div>
+        <h2 id="query" lang="en"></h2>
+        <div class="comparison">
+          <div class="screen">
+            <video id="video" aria-label="원본 영상, 음성 제외" muted playsinline controls preload="metadata"></video>
+            <div class="caption"><span>원본 영상 · 음성 제외</span><output id="clock"></output></div>
+            <div id="videoError" role="alert" hidden>영상을 재생하지 못했습니다. 구간과 수치는 아래에서 확인할 수 있습니다.</div>
+          </div>
+          <div id="timing">
+            <div class="score-row"><b>자유 생성</b><span id="delta"></span></div>
+            <div id="lanes"></div>
+            <div class="caption"><span>구간을 누르면 해당 시각부터 재생합니다.</span>
+              <span id="quality"></span></div>
+          </div>
+        </div>
+        <details id="raw"><summary>모델별 원문과 생성 상태</summary><div id="answers"></div></details>
+      </div>
+      <div class="surface diagnostic">
+        <nav class="tabs" aria-label="선택 query 진단">
+          <button data-tab="branch" aria-controls="panel">분기 선택</button>
+          <button data-tab="forced" aria-controls="panel">시작 고정</button>
+          <button data-tab="mechanism" aria-controls="panel">영상 개입</button>
+        </nav>
+        <div id="panel"></div>
+      </div>
+      <div class="foot">GT는 평가용 정답 구간입니다. IoU는 예측과 GT의 교집합 길이를 합집합 길이로 나눈 값입니다.
+        수치가 클수록 일치도가 높습니다. Δ는 반올림하기 전 두 IoU의 차이입니다.</div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

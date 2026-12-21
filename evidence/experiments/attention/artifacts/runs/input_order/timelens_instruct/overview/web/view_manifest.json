@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "title": "TimeLens Instruct attention",
+  "project": "attention",
+  "family": "input_order/timelens_instruct",
+  "default": "full/9404/report.html",
+  "entries": [
+    {
+      "id": "full/9404/report.html",
+      "href": "full/9404/report.html",
+      "title": "TimeLens input order",
+      "kind": "html",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/final_report.md"
+    },
+    {
+      "id": "full/9404/final_report.md",
+      "href": "full/9404/final_report.md",
+      "title": "TimeLens answer → video attention",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/final_report.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "TimeLens Instruct attention",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "full",
+        "label": "full",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "full/9404",
+            "label": "full · 9,404 queries",
+            "queries": 9404,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "full/9404::",
+                "path": [],
+                "label": "TimeLens Instruct attention",
+                "entries": [
+                  "full/9404/report.html",
+                  "full/9404/final_report.md"
+                ],
+                "result": "full/9404/report.html",
+                "report": "full/9404/final_report.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

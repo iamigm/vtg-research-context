@@ -1,0 +1,5239 @@
+[
+  {
+    "index": 0,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/KOVTR.mp4",
+    "sample_keys": [
+      "charades-timelens_00027"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/0/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 1,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XMYXI.mp4",
+    "sample_keys": [
+      "charades-timelens_00103"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/1/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 2,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XE19C.mp4",
+    "sample_keys": [
+      "charades-timelens_00109"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/2/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 3,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/B82GJ.mp4",
+    "sample_keys": [
+      "charades-timelens_00123"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/3/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 4,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/6ZWSU.mp4",
+    "sample_keys": [
+      "charades-timelens_00131"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/4/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 5,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/GHC5X.mp4",
+    "sample_keys": [
+      "charades-timelens_00178"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/5/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 6,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TEV5K.mp4",
+    "sample_keys": [
+      "charades-timelens_00188"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/6/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 7,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/N0ZPI.mp4",
+    "sample_keys": [
+      "charades-timelens_00285"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/7/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 8,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/8SDK5.mp4",
+    "sample_keys": [
+      "charades-timelens_00293"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/8/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 9,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TJZ0P.mp4",
+    "sample_keys": [
+      "charades-timelens_00323"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/9/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 10,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/759MY.mp4",
+    "sample_keys": [
+      "charades-timelens_00327"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/10/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 11,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/4H64T.mp4",
+    "sample_keys": [
+      "charades-timelens_00357"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/11/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 12,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/YQT32.mp4",
+    "sample_keys": [
+      "charades-timelens_00380"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/12/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 13,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/2Z8G8.mp4",
+    "sample_keys": [
+      "charades-timelens_00384"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/13/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 14,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/C0CMQ.mp4",
+    "sample_keys": [
+      "charades-timelens_00397"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/14/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 15,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/T9Y1N.mp4",
+    "sample_keys": [
+      "charades-timelens_00414"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/15/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 16,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/AX46Z.mp4",
+    "sample_keys": [
+      "charades-timelens_00419",
+      "charades-timelens_00420"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/16/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 17,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/LSFJG.mp4",
+    "sample_keys": [
+      "charades-timelens_00457"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/17/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 18,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/HHNTA.mp4",
+    "sample_keys": [
+      "charades-timelens_00512"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/18/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 19,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/ATIAW.mp4",
+    "sample_keys": [
+      "charades-timelens_00572"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/19/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 20,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/W8CWW.mp4",
+    "sample_keys": [
+      "charades-timelens_00637"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/20/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 21,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/DSZYT.mp4",
+    "sample_keys": [
+      "charades-timelens_00654"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/21/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 22,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/M9NAG.mp4",
+    "sample_keys": [
+      "charades-timelens_00667"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/22/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 23,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TJJKK.mp4",
+    "sample_keys": [
+      "charades-timelens_00701"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/23/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 24,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/VJ0LT.mp4",
+    "sample_keys": [
+      "charades-timelens_00788"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/24/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 25,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/CUSTU.mp4",
+    "sample_keys": [
+      "charades-timelens_00815"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/25/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 26,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/KZS5M.mp4",
+    "sample_keys": [
+      "charades-timelens_00859"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/26/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 27,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/5R7VN.mp4",
+    "sample_keys": [
+      "charades-timelens_00882"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/27/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 28,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/W7EDM.mp4",
+    "sample_keys": [
+      "charades-timelens_00896"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/28/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 29,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/B6XQZ.mp4",
+    "sample_keys": [
+      "charades-timelens_00903"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/29/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 30,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/V8IGX.mp4",
+    "sample_keys": [
+      "charades-timelens_00915"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/30/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 31,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/LXEPT.mp4",
+    "sample_keys": [
+      "charades-timelens_00934"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/31/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 32,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/VNMNF.mp4",
+    "sample_keys": [
+      "charades-timelens_00953"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/32/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 33,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/9U82D.mp4",
+    "sample_keys": [
+      "charades-timelens_00954"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/33/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 34,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/XJA7Z.mp4",
+    "sample_keys": [
+      "charades-timelens_01003",
+      "charades-timelens_01004"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/34/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 35,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/Y0MCG.mp4",
+    "sample_keys": [
+      "charades-timelens_01084"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/35/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 36,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/PC7H2.mp4",
+    "sample_keys": [
+      "charades-timelens_01094"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/36/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 37,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/YIIFF.mp4",
+    "sample_keys": [
+      "charades-timelens_01127"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/37/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 38,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/DLOS7.mp4",
+    "sample_keys": [
+      "charades-timelens_01139",
+      "charades-timelens_01140"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/38/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 39,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/D7W4E.mp4",
+    "sample_keys": [
+      "charades-timelens_01186"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/39/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 40,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/2KGV3.mp4",
+    "sample_keys": [
+      "charades-timelens_01201"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/40/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 41,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/HXUI5.mp4",
+    "sample_keys": [
+      "charades-timelens_01379"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/41/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 42,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/FK143.mp4",
+    "sample_keys": [
+      "charades-timelens_01394"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/42/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 43,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/E5ZF5.mp4",
+    "sample_keys": [
+      "charades-timelens_01409"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/43/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 44,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/2ZICJ.mp4",
+    "sample_keys": [
+      "charades-timelens_01456"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/44/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 45,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/9ZE0J.mp4",
+    "sample_keys": [
+      "charades-timelens_01471"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/45/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 46,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/QMKZV.mp4",
+    "sample_keys": [
+      "charades-timelens_01482"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/46/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 47,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/AZPOX.mp4",
+    "sample_keys": [
+      "charades-timelens_01495"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/47/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 48,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/N6FZ7.mp4",
+    "sample_keys": [
+      "charades-timelens_01517"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/48/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 49,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/FNBYE.mp4",
+    "sample_keys": [
+      "charades-timelens_01551"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/49/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 50,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/HNPX7.mp4",
+    "sample_keys": [
+      "charades-timelens_01557"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/50/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 51,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/ZL3QP.mp4",
+    "sample_keys": [
+      "charades-timelens_01719"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/51/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 52,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/OTUV7.mp4",
+    "sample_keys": [
+      "charades-timelens_01729"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/52/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 53,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/2OHTZ.mp4",
+    "sample_keys": [
+      "charades-timelens_01732"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/53/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 54,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/1L5D3.mp4",
+    "sample_keys": [
+      "charades-timelens_01840"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/54/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 55,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/1XOQ8.mp4",
+    "sample_keys": [
+      "charades-timelens_01858"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/55/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 56,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/PXY5Q.mp4",
+    "sample_keys": [
+      "charades-timelens_01882"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/56/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 57,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/RBQ9Y.mp4",
+    "sample_keys": [
+      "charades-timelens_02070"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/57/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 58,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/DR7K0.mp4",
+    "sample_keys": [
+      "charades-timelens_02188"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/58/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 59,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/AHBE8.mp4",
+    "sample_keys": [
+      "charades-timelens_02197"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/59/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 60,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/28BVI.mp4",
+    "sample_keys": [
+      "charades-timelens_02233",
+      "charades-timelens_02234"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/60/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 61,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/6XB10.mp4",
+    "sample_keys": [
+      "charades-timelens_02262"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/61/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 62,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/WK9HE.mp4",
+    "sample_keys": [
+      "charades-timelens_02299"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/62/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 63,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/SS3IL.mp4",
+    "sample_keys": [
+      "charades-timelens_02365"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/63/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 64,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/OKHVL.mp4",
+    "sample_keys": [
+      "charades-timelens_02414"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/64/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 65,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/J2XFQ.mp4",
+    "sample_keys": [
+      "charades-timelens_02419"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/65/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 66,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/02SKC.mp4",
+    "sample_keys": [
+      "charades-timelens_02466"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/66/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 67,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/JQRMQ.mp4",
+    "sample_keys": [
+      "charades-timelens_02473"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/67/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 68,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/4BEZX.mp4",
+    "sample_keys": [
+      "charades-timelens_02496"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/68/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 69,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/ME4YL.mp4",
+    "sample_keys": [
+      "charades-timelens_02534"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/69/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 70,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/4A28I.mp4",
+    "sample_keys": [
+      "charades-timelens_02575"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/70/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 71,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/BEJVY.mp4",
+    "sample_keys": [
+      "charades-timelens_02601"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/71/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 72,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/SLAH4.mp4",
+    "sample_keys": [
+      "charades-timelens_02604"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/72/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 73,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/0TKKR.mp4",
+    "sample_keys": [
+      "charades-timelens_02620"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/73/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 74,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/ZJRCS.mp4",
+    "sample_keys": [
+      "charades-timelens_02655"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/74/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 75,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/FQOGZ.mp4",
+    "sample_keys": [
+      "charades-timelens_02662"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/75/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 76,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/610PZ.mp4",
+    "sample_keys": [
+      "charades-timelens_02709"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/76/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 77,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/TU9K1.mp4",
+    "sample_keys": [
+      "charades-timelens_02746"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/77/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 78,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/C6INR.mp4",
+    "sample_keys": [
+      "charades-timelens_02772"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/78/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 79,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/FAO7J.mp4",
+    "sample_keys": [
+      "charades-timelens_02800"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/79/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 80,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/AFUBX.mp4",
+    "sample_keys": [
+      "charades-timelens_02860"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/80/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 81,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/DOYQE.mp4",
+    "sample_keys": [
+      "charades-timelens_02873"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/81/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 82,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/ZPRJH.mp4",
+    "sample_keys": [
+      "charades-timelens_02875"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/82/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 83,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/44PFW.mp4",
+    "sample_keys": [
+      "charades-timelens_02886"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/83/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 84,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/0F7LW.mp4",
+    "sample_keys": [
+      "charades-timelens_02933"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/84/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 85,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/9VF2C.mp4",
+    "sample_keys": [
+      "charades-timelens_02987"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/85/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 86,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/32K2C.mp4",
+    "sample_keys": [
+      "charades-timelens_02989"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/86/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 87,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/OQ54Y.mp4",
+    "sample_keys": [
+      "charades-timelens_03017"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/87/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 88,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/OGLCO.mp4",
+    "sample_keys": [
+      "charades-timelens_03034"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/88/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 89,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/DAA3F.mp4",
+    "sample_keys": [
+      "charades-timelens_03038"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/89/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 90,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/UETQS.mp4",
+    "sample_keys": [
+      "charades-timelens_03109"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/90/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 91,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/ZNQVC.mp4",
+    "sample_keys": [
+      "charades-timelens_03128"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/91/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 92,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/D04GX.mp4",
+    "sample_keys": [
+      "charades-timelens_03167"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/92/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 93,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/GL7E6.mp4",
+    "sample_keys": [
+      "charades-timelens_03301"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/93/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 94,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/WC5QK.mp4",
+    "sample_keys": [
+      "charades-timelens_03306"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/94/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 95,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/charades/120YL.mp4",
+    "sample_keys": [
+      "charades-timelens_03316"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/95/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 96,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Fky1ioAUt38.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00054"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/96/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 97,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_lCX7y_KAihU.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00205"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/97/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/97/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_lCX7y_KAihU.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      1339
+    ],
+    "compared_sampled_frames": 116
+  },
+  {
+    "index": 98,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_n2wq_9TeNYM.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00218"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/98/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/98/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_n2wq_9TeNYM.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 82
+  },
+  {
+    "index": 99,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_0PmrImNqA2w.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00245"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/99/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/99/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_0PmrImNqA2w.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 108
+  },
+  {
+    "index": 100,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_kWtY5wkkAMY.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00261"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/100/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 101,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_x8cuLOUppmU.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00263"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/101/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 102,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_MkKUQ4MMHd8.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00356"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/102/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 103,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Lf3oTCD4d08.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00376"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/103/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/103/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Lf3oTCD4d08.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      76,
+      84
+    ],
+    "compared_sampled_frames": 78
+  },
+  {
+    "index": 104,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Qci4EFEIZuo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00386"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/104/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 105,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_gUR1wXosHMo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00459"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/105/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 106,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_KbEoaYhMZ6c.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00543"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/106/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/106/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_KbEoaYhMZ6c.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 88
+  },
+  {
+    "index": 107,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_tCQiu-qY9XA.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00570"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/107/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/107/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_tCQiu-qY9XA.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 142
+  },
+  {
+    "index": 108,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_dDN37ufNu84.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00585"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/108/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/108/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_dDN37ufNu84.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 170
+  },
+  {
+    "index": 109,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_jmSrbVNKF6U.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00646"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/109/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 110,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aOTtBZynDOQ.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00654"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/110/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/110/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aOTtBZynDOQ.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 158
+  },
+  {
+    "index": 111,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_bfBTnUiGVUo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00713"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/111/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 112,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_57buK1yvKPk.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00745"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/112/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 113,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_IjULOynkK5I.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00760"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/113/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 114,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_-_gDSRlC1kg.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00768"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/114/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/114/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_-_gDSRlC1kg.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 130
+  },
+  {
+    "index": 115,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_ETHVjrG7S4k.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00793"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/115/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 116,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Vncj0EkAGio.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00828"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/116/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 117,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_w9CC0wf27zs.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00838"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/117/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 118,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Px08sPeSsG0.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00840"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/118/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 119,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_VFqkLp5mzBM.mp4",
+    "sample_keys": [
+      "activitynet-timelens_00913"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/119/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/119/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_VFqkLp5mzBM.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 158
+  },
+  {
+    "index": 120,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aS0wGPhD48o.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01023"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/120/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/120/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aS0wGPhD48o.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 158
+  },
+  {
+    "index": 121,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_mFDC1CLt6B4.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01134"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 3,
+      "stderr_log": "artifacts/data/videos/121/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/121/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_mFDC1CLt6B4.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      395,
+      1069,
+      1476,
+      1744
+    ],
+    "compared_sampled_frames": 148
+  },
+  {
+    "index": 122,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_dcsQy55tjw4.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01144"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/122/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 123,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_BfLrltipDDU.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01171"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/123/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/123/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_BfLrltipDDU.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 228
+  },
+  {
+    "index": 124,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_yPA6klGWEsc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01274"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/124/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/124/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_yPA6klGWEsc.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 208
+  },
+  {
+    "index": 125,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_cFzo-Zgxk1M.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01308"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/125/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 126,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aDWrPrNFdR0.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01333"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 6,
+      "stderr_log": "artifacts/data/videos/126/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/126/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aDWrPrNFdR0.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 222
+  },
+  {
+    "index": 127,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_EI_6eT-0-X4.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01339"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/127/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 128,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_PZ1FVhgTRWU.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01402"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/128/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 129,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_rMZtiiLAqoY.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01576"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/129/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 130,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_UNbC2c1C824.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01629"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/130/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 131,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_5PgDTLR7wFQ.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01717"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/131/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 132,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_cfaBPxE-A5k.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01729"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/132/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 133,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_5ptxyeHlcwM.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01742"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/133/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 134,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_yFPxSn69pcc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01764"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 3,
+      "stderr_log": "artifacts/data/videos/134/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/134/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_yFPxSn69pcc.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 186
+  },
+  {
+    "index": 135,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_9VWoQpg9wqE.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01792"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/135/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 136,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_O3HFalRZVts.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01797"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/136/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 137,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_J4rzLO4u_pI.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01800"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/137/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 138,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_U_ia-tINzpw.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01806"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 7,
+      "stderr_log": "artifacts/data/videos/138/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/138/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_U_ia-tINzpw.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 258
+  },
+  {
+    "index": 139,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_gmnwqOPcOo0.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01829"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/139/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 140,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_mHVmDOxtVt0.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01867"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/140/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/140/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_mHVmDOxtVt0.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 252
+  },
+  {
+    "index": 141,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_U0d68z5HTwE.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01877"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/141/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/141/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_U0d68z5HTwE.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 254
+  },
+  {
+    "index": 142,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_U36rsW_WhUA.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01906"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/142/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/142/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_U36rsW_WhUA.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 266
+  },
+  {
+    "index": 143,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_vy91mJTl7rQ.mp4",
+    "sample_keys": [
+      "activitynet-timelens_01908"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/143/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/143/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_vy91mJTl7rQ.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 274
+  },
+  {
+    "index": 144,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_LIJBolW8k5o.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02006",
+      "activitynet-timelens_02007"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/144/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/144/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_LIJBolW8k5o.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 262
+  },
+  {
+    "index": 145,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_XyQSmMYbP6o.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02021"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/145/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/145/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_XyQSmMYbP6o.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 248
+  },
+  {
+    "index": 146,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_s5y4xXcphcc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02153"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 7,
+      "stderr_log": "artifacts/data/videos/146/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/146/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_s5y4xXcphcc.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      117,
+      299,
+      305,
+      310,
+      316,
+      322,
+      328,
+      334,
+      340,
+      346,
+      351,
+      357
+    ],
+    "compared_sampled_frames": 262
+  },
+  {
+    "index": 147,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v__vUE7PhDBcA.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02167"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/147/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 148,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Cu-p0FZOqi8.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02170"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/148/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/148/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_Cu-p0FZOqi8.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 272
+  },
+  {
+    "index": 149,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_eyBSKNXo6Vo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02188"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/149/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 150,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_P_zz379qSuo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02194"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/150/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/150/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_P_zz379qSuo.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 246
+  },
+  {
+    "index": 151,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_VwmYoF9Rh_8.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02212"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/151/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/151/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_VwmYoF9Rh_8.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 264
+  },
+  {
+    "index": 152,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_rQZIJBinOsw.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02254"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 3,
+      "stderr_log": "artifacts/data/videos/152/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/152/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_rQZIJBinOsw.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 256
+  },
+  {
+    "index": 153,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_4SecbKo1iGE.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02277",
+      "activitynet-timelens_02278",
+      "activitynet-timelens_02279"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/153/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 154,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aNE5ZWD5E34.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02371"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 7,
+      "stderr_log": "artifacts/data/videos/154/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/154/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_aNE5ZWD5E34.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 280
+  },
+  {
+    "index": 155,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_kbe4iowYMqM.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02402"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 3,
+      "stderr_log": "artifacts/data/videos/155/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/155/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_kbe4iowYMqM.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 278
+  },
+  {
+    "index": 156,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_uwLM5n-rYmA.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02578"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/156/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 157,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_yDH9iAn82Q8.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02585"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/157/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/157/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_yDH9iAn82Q8.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 356
+  },
+  {
+    "index": 158,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_GnLUmMkyvCo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02657"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/158/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 159,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_l7gWFOa7FnI.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02758"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 3,
+      "stderr_log": "artifacts/data/videos/159/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/159/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_l7gWFOa7FnI.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 336
+  },
+  {
+    "index": 160,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_9qVcdqGeAzE.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02788"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/160/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/160/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_9qVcdqGeAzE.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 310
+  },
+  {
+    "index": 161,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v__QTQEw1b_-U.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02818"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/161/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/161/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v__QTQEw1b_-U.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 314
+  },
+  {
+    "index": 162,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_WPVb8fYLFUM.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02911"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/162/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/162/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_WPVb8fYLFUM.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      1069
+    ],
+    "compared_sampled_frames": 354
+  },
+  {
+    "index": 163,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_3TxZTZEEg44.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02941"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 1,
+      "stderr_log": "artifacts/data/videos/163/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/163/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_3TxZTZEEg44.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 312
+  },
+  {
+    "index": 164,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_VLjfzOpn-AQ.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02963"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 6,
+      "stderr_log": "artifacts/data/videos/164/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/164/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_VLjfzOpn-AQ.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 334
+  },
+  {
+    "index": 165,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_IjwOh2YmT9U.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02966"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/165/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/165/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_IjwOh2YmT9U.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      5279
+    ],
+    "compared_sampled_frames": 352
+  },
+  {
+    "index": 166,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_vbHLA5l_BRc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_02989"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/166/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 167,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_K0MzjnMzbj4.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03033"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/167/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/167/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_K0MzjnMzbj4.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 350
+  },
+  {
+    "index": 168,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_UuLBAMSmwgc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03101"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/168/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 169,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_7-_Nur_xiV4.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03109"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/169/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/169/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_7-_Nur_xiV4.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 370
+  },
+  {
+    "index": 170,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_ByIIq3jFOKo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03113"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/170/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 171,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_GI8tylrKKlA.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03114"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 5,
+      "stderr_log": "artifacts/data/videos/171/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/171/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_GI8tylrKKlA.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      63,
+      70,
+      139,
+      145,
+      436,
+      442,
+      449,
+      455,
+      461,
+      468,
+      474,
+      480,
+      487,
+      493,
+      664,
+      670,
+      1036,
+      1043,
+      1049,
+      1055,
+      1062,
+      1068,
+      1074,
+      1081,
+      1087,
+      1093,
+      1100,
+      1264,
+      1270,
+      1713,
+      1719,
+      2237,
+      2244,
+      2313,
+      2319,
+      2389,
+      2395,
+      2509
+    ],
+    "compared_sampled_frames": 398
+  },
+  {
+    "index": 172,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_immCYvN8pwQ.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03242"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/172/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/172/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_immCYvN8pwQ.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 396
+  },
+  {
+    "index": 173,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_wLKePf07V14.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03272"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/173/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/173/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_wLKePf07V14.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 394
+  },
+  {
+    "index": 174,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_5_M10vevgJg.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03287"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/174/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/174/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_5_M10vevgJg.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 412
+  },
+  {
+    "index": 175,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_3j2d27w3x5Q.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03437"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/175/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/175/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_3j2d27w3x5Q.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 388
+  },
+  {
+    "index": 176,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_No5ZwqHdEQU.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03457"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/176/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/176/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_No5ZwqHdEQU.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 360
+  },
+  {
+    "index": 177,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_iRwRwpVLE_Y.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03463"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/177/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 178,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_9PP5_HGpu4c.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03510"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 4,
+      "stderr_log": "artifacts/data/videos/178/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/178/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_9PP5_HGpu4c.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      5549,
+      5564,
+      5579
+    ],
+    "compared_sampled_frames": 372
+  },
+  {
+    "index": 179,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_SrKGO2Xu670.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03680"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/179/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 180,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_rzIaKwWJDZI.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03715"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 6,
+      "stderr_log": "artifacts/data/videos/180/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/180/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_rzIaKwWJDZI.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 402
+  },
+  {
+    "index": 181,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_dRAn_gsx9Wc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03759"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/181/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/181/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_dRAn_gsx9Wc.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 384
+  },
+  {
+    "index": 182,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_45gAK3x_0ds.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03764"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/182/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/182/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_45gAK3x_0ds.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 376
+  },
+  {
+    "index": 183,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_otq24Pdm3sc.mp4",
+    "sample_keys": [
+      "activitynet-timelens_03787"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/183/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 184,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_xbQQhK7wQZQ.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04043"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 8,
+      "stderr_log": "artifacts/data/videos/184/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/184/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_xbQQhK7wQZQ.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 434
+  },
+  {
+    "index": 185,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_JWN0cMm-8ug.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04090"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/185/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 186,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_p8MvTi8hJdE.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04140"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/186/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 187,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_g-rw2Kyh9xo.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04175"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/187/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 188,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_AimG8xzchfI.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04376"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 9,
+      "stderr_log": "artifacts/data/videos/188/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/188/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_AimG8xzchfI.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [
+      125,
+      1880,
+      3634,
+      4850
+    ],
+    "compared_sampled_frames": 454
+  },
+  {
+    "index": 189,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_QQBmydn6--I.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04393"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/189/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 190,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_HEw5wIWVpWE.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04416"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 6,
+      "stderr_log": "artifacts/data/videos/190/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/190/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_HEw5wIWVpWE.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 470
+  },
+  {
+    "index": 191,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_qY7LG7r_IA8.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04465"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 2,
+      "stderr_log": "artifacts/data/videos/191/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/191/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_qY7LG7r_IA8.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 456
+  },
+  {
+    "index": 192,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_6EWzgWd72Cs.mp4",
+    "sample_keys": [
+      "activitynet-timelens_04468"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 13,
+      "stderr_log": "artifacts/data/videos/192/sparse.stderr.log"
+    },
+    "sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/192/sequential.stderr.log"
+    },
+    "ffmpeg_sequential": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "command": [
+        "/home1/irteam/envs/dit/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-loglevel",
+        "warning",
+        "-threads",
+        "1",
+        "-i",
+        "/data/video/MR/TimeLens/TimeLens-Bench/videos/activitynet/v_6EWzgWd72Cs.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-threads",
+        "1",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    "sampled_frame_hash_mismatches": [],
+    "compared_sampled_frames": 474
+  },
+  {
+    "index": 193,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/RoripwjYFp8_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00014"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/193/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 194,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/IdpHJK90VDw_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00052"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/194/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 195,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/IdpHJK90VDw_510.0_660.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00055"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/195/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 196,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/wUgPzvcKK5c_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00062"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/196/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 197,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/8yHwJ3f7Fi4_510.0_660.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00066"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/197/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 198,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/PS5rtWdxn3A_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00089"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/198/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 199,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/izeyQalOwGg_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00094"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/199/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 200,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/6Mzo1y19iTU_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00115"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/200/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 201,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/h6QKDqomIPk_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00143"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/201/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 202,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Gwdizqh16JY_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00147"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/202/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 203,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/O5RKn-qeIVI_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00162"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/203/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 204,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/E6yFTWlChmE_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00164"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/204/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 205,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/_i9qWLsZToY_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00179"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/205/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 206,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/XpVt6Z1Gjjo_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00190"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/206/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 207,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/XpVt6Z1Gjjo_510.0_660.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00192"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/207/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 208,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/qBe1PUrRHUo_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00199"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/208/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 209,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Z-L9RjWBTHg_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00207"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/209/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 210,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/74jtgDnsEBU_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00210"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/210/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 211,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/tlQPRLVDyH4_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00229"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/211/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 212,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/6OV8g7JkMvg_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00256"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/212/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 213,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/GOzEeIvLZO4_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00286"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/213/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 214,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/xb-GHGr3s6k_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00319"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/214/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 215,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/B1RpWUrs06U_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00327"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/215/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 216,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/g614xfyWKoE_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00334",
+      "qvhighlights-timelens_00335"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/216/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 217,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/W4FSEuEgG-E_660.0_810.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00351"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/217/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 218,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/t83PFfp4TFA_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00394"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/218/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 219,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Z8MR9i08l6g_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00408"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/219/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 220,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/NM0rYteX0DU_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00430"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/220/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 221,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/SD3Rg6hTEzw_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00441"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/221/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 222,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/ebCzdax-fjA_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00448"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/222/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 223,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/ebCzdax-fjA_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00450"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/223/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 224,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/0zDV_cVzPiI_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00452"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/224/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 225,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/iJmrusvmEns_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00458"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/225/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 226,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/gcrsfhqTmmk_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00467"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/226/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 227,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/hYGAJNV6eYY_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00477"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/227/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 228,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/hpcc5pGNKZk_660.0_810.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00502"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/228/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 229,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/PWdPLZvdO_I_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00542"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/229/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 230,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/iH1-Z6eB2cY_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00547"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/230/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 231,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Upou7XP_KoM_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00553"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/231/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 232,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/xqe9FSBJDx0_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00564"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/232/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 233,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/k4cmv7wjjt0_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00570"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/233/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 234,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/_RiI6qVZ1Hk_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00593"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/234/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 235,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/H3fhZxUC5M8_660.0_810.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00601"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/235/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 236,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/pmGyw055pQg_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00665"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/236/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 237,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/3fESWnyZC0o_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00690"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/237/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 238,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/DTh3uCDtres_510.0_660.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00697"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/238/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 239,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/AW6IgzeMjpE_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00705"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/239/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 240,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/msAkt_9q6H0_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00728"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/240/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 241,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/7sf0ZL5KNZ8_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00736"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/241/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 242,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/BanSEQnGfFg_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00741"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/242/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 243,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/3Bk5MJEo2EA_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00748"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/243/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 244,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/7PKEbzSNwts_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00759"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/244/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 245,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/bowYAwxuG-c_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00776"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/245/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 246,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/bowYAwxuG-c_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00778"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/246/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 247,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/3UPP_WRL86c_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00779"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/247/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 248,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/ocLUzCNodj4_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00860"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/248/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 249,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/2I9-kvemtSU_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00865"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/249/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 250,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/2I9-kvemtSU_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00866"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/250/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 251,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/UPwSDYkpzlk_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00920"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/251/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 252,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/13U4xVzZFQ8_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00929"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/252/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 253,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/koupdIrQ4Xg_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00941"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/253/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 254,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/9Xzrtwiint4_660.0_810.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_00947"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/254/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 255,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/m_-A8xoc1Oo_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01035"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/255/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 256,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/gDgMQI6q448_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01094"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/256/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 257,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/NzyjaMWxNrU_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01099"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/257/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 258,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/A5PIgmXGIdI_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01117"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/258/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 259,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Iu7nF2VLF3c_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01131"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/259/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 260,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/R_ZGwbK0aXE_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01141"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/260/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 261,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/Z2hmY5JrQmo_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01150"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/261/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 262,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/71Fa81Wr-dE_660.0_810.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01183"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/262/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 263,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/w1UC0rFTPcM_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01207"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/263/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 264,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/L8IkH3DPsVo_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01210"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/264/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 265,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/xRClGm0DmzU_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01233"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/265/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 266,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/xRClGm0DmzU_510.0_660.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01237"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/266/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 267,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/-l-ZfQfRs3I_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01248"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/267/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 268,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/EriqfBlZe5Y_660.0_810.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01267"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/268/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 269,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/A0JmK8Dwv3Q_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01288"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/269/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 270,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/OtMUZzca89Q_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01301"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/270/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 271,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/OtMUZzca89Q_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01302"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/271/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 272,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/8s9fLWEi4So_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01310"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/272/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 273,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/8s9fLWEi4So_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01311"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/273/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 274,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/1rguOCdMIY8_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01328"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/274/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 275,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/m8tif6c-u8w_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01331"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/275/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 276,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/RH9FHjHgiJI_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01355"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/276/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 277,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/4HeSJ7tMo48_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01373"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/277/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 278,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/bEmdM0Peb_o_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01386"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/278/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 279,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/OIbtyKaPsCI_510.0_660.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01400"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/279/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 280,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/rsNuM2HcRh8_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01403"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/280/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 281,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/rRpUM9ZoNkU_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01410"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/281/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 282,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/TSi_JjS_nmk_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01430"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/282/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 283,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/KDpsbJHx1RI_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01437"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/283/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 284,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/KDpsbJHx1RI_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01438"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/284/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 285,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/mbdj8xfSIKo_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01443"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/285/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 286,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/VUV77-5ERxA_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01467"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/286/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 287,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/xDaZ261SHZA_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01494"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/287/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 288,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/iB1iaveR00c_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01495"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/288/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 289,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/_OiTj9QUt_g_360.0_510.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01509"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/289/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 290,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/4IYQN95j6ok_60.0_210.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01517"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/290/sparse.stderr.log"
+    }
+  },
+  {
+    "index": 291,
+    "video_path": "/data/video/MR/TimeLens/TimeLens-Bench/videos/qvhighlights/4IYQN95j6ok_210.0_360.0.mp4",
+    "sample_keys": [
+      "qvhighlights-timelens_01519"
+    ],
+    "sparse": {
+      "returncode": 0,
+      "mmco_messages": 0,
+      "stderr_log": "artifacts/data/videos/291/sparse.stderr.log"
+    }
+  }
+]

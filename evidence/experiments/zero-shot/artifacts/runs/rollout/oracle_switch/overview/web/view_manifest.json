@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "title": "oracle switch",
+  "project": "zero-shot",
+  "family": "rollout/oracle_switch",
+  "default": "pilot/3/detail.html",
+  "entries": [
+    {
+      "id": "pilot/3/detail.html",
+      "href": "pilot/3/detail.html",
+      "title": "Oracle switch · pilot3",
+      "kind": "html",
+      "scope_key": "pilot/3",
+      "scope": "pilot · 3 queries",
+      "queries": 3,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/3/REPORT.md"
+    },
+    {
+      "id": "pilot/3/REPORT.md",
+      "href": "pilot/3/REPORT.md",
+      "title": "Oracle switch · pilot3",
+      "kind": "md",
+      "scope_key": "pilot/3",
+      "scope": "pilot · 3 queries",
+      "queries": 3,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/3/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · rollout/oracle_switch/pilot",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "oracle switch",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/3",
+            "label": "pilot · 3 queries",
+            "queries": 3,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/3::",
+                "path": [],
+                "label": "oracle switch",
+                "entries": [
+                  "pilot/3/detail.html",
+                  "pilot/3/REPORT.md"
+                ],
+                "result": "pilot/3/detail.html",
+                "report": "pilot/3/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "oracle switch",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

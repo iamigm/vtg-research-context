@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "title": "Input settings",
+  "project": "analysis/failure_mode_timestamp/failure_cases",
+  "family": "failure_modes/input_settings",
+  "default": "pilot/200/report.html",
+  "entries": [
+    {
+      "id": "pilot/200/report.html",
+      "href": "pilot/200/report.html",
+      "title": "Three-setting failure analysis",
+      "kind": "html",
+      "scope_key": "pilot/200",
+      "scope": "pilot · 200 queries",
+      "queries": 200,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/200/REPORT.md"
+    },
+    {
+      "id": "pilot/200/APPENDIX.md",
+      "href": "pilot/200/APPENDIX.md",
+      "title": "Appendix · 세 세팅의 zero-shot failure 분석",
+      "kind": "md",
+      "scope_key": "pilot/200",
+      "scope": "pilot · 200 queries",
+      "queries": 200,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/200/REPORT.md"
+    },
+    {
+      "id": "pilot/200/REPORT.md",
+      "href": "pilot/200/REPORT.md",
+      "title": "세 세팅의 zero-shot failure 분석",
+      "kind": "md",
+      "scope_key": "pilot/200",
+      "scope": "pilot · 200 queries",
+      "queries": 200,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/200/REPORT.md"
+    },
+    {
+      "id": "pilot/overview/REPORT.md",
+      "href": "pilot/overview/REPORT.md",
+      "title": "Pilot overview · failure_modes/input_settings",
+      "kind": "md",
+      "scope_key": "pilot/overview",
+      "scope": "pilot overview",
+      "queries": 0,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/overview/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Input settings",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "pilot",
+        "label": "pilot",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "pilot/200",
+            "label": "pilot · 200 queries",
+            "queries": 200,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/200::",
+                "path": [],
+                "label": "Input settings",
+                "entries": [
+                  "pilot/200/report.html",
+                  "pilot/200/APPENDIX.md",
+                  "pilot/200/REPORT.md"
+                ],
+                "result": "pilot/200/report.html",
+                "report": "pilot/200/REPORT.md",
+                "documents": [
+                  "pilot/200/APPENDIX.md"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "scope",
+            "id": "pilot/overview",
+            "label": "pilot overview",
+            "queries": 0,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "pilot/overview::",
+                "path": [],
+                "label": "Input settings",
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "result": null,
+                "report": "pilot/overview/REPORT.md",
+                "documents": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

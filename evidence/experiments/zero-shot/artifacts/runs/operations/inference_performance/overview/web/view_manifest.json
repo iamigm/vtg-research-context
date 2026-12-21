@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "title": "Inference performance",
+  "project": "zero-shot",
+  "family": "operations/inference_performance",
+  "default": "full/9404/REPORT.md",
+  "entries": [
+    {
+      "id": "full/9404/CACHE_REPORT.md",
+      "href": "full/9404/CACHE_REPORT.md",
+      "title": "영상 전처리 캐시와 입력 공급 개선 · 전체 full9404 추론 진단",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    },
+    {
+      "id": "full/9404/PIPELINE_REVIEW.md",
+      "href": "full/9404/PIPELINE_REVIEW.md",
+      "title": "worker 증설 이후 GPU 사용률 하락 원인과 개선안 · 전체 full9404 추론 진단",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    },
+    {
+      "id": "full/9404/REPORT.md",
+      "href": "full/9404/REPORT.md",
+      "title": "전체 벤치마크 추론 병목 조사 · 전체 full9404 추론 진단",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md"
+    }
+  ],
+  "navigation": {
+    "kind": "family",
+    "id": "family",
+    "label": "Inference performance",
+    "children": [
+      {
+        "kind": "mode",
+        "id": "full",
+        "label": "full",
+        "children": [
+          {
+            "kind": "scope",
+            "id": "full/9404",
+            "label": "full · 9,404 queries",
+            "queries": 9404,
+            "children": [
+              {
+                "kind": "analysis",
+                "id": "full/9404::",
+                "path": [],
+                "label": "Inference performance",
+                "entries": [
+                  "full/9404/CACHE_REPORT.md",
+                  "full/9404/PIPELINE_REVIEW.md",
+                  "full/9404/REPORT.md"
+                ],
+                "result": null,
+                "report": "full/9404/REPORT.md",
+                "documents": [
+                  "full/9404/CACHE_REPORT.md",
+                  "full/9404/PIPELINE_REVIEW.md"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aliases": {}
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "responses": 600,
+  "analyzed_responses": 594,
+  "endpoints": 1188,
+  "role_steps": 5905,
+  "top30_entropy_labels_exact": true
+}

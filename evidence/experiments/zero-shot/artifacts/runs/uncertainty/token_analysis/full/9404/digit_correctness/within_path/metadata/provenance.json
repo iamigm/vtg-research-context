@@ -1,0 +1,18 @@
+{
+  "source": "artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv",
+  "source_sha256": "7fc36095fe805ef52f93e12ff22d76b85d00a8f14ba1e59543d6c7186827e701",
+  "producer": "timelens_within_path.py",
+  "producer_sha256": "d96604f3da5d6597a6755f7f28ed21f8ed627f14043d0f4489b6ec0b142a7b26",
+  "explanation_producer": "within_path_explanation.py",
+  "explanation_sha256": "22327086c49abda53e19912dc69f1cb86b4a8099ab233ab3ec7806e87d358a61",
+  "viewer_sources": {
+    "_lib/token_viewer/report.html": "e4b7d3dc77a2d9a3d320edcabba2c37fd7aedacb1c0514f1ff9321d084d1e0c7",
+    "_lib/token_viewer/viewer.js": "f23248948972288cfb03e7a6c570bd42967ba420ff884880bed2a16aac8f99b1",
+    "_lib/token_viewer/style.css": "60786d91922764b878228c7511bebfdae83c824dd44772eb3c5eccdbcb868cd6",
+    "_lib/publish_token_viewer.py": "8b7fecfb81bc032eccbbdda80dbcc0c369643577042ce0098b5d0149f4e1c72d"
+  },
+  "entropy_basis": "top30_renormalized",
+  "bootstrap_seed": 42,
+  "bootstrap_repeats": 2000,
+  "queries": 9404
+}

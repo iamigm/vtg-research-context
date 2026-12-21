@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "samples": 9404,
+  "records": 18808,
+  "zero_gt": [],
+  "cohort_sha256": "79b43362e537d63d2453d23d215ae216c5cb1f7a5cacccd266662b6e04a947b5",
+  "checks": [
+    "exact full manifest membership",
+    "18808 complete score arrays",
+    "identical timestamps across backbones",
+    "embedding unit norms",
+    "cosine independently recomputed from embeddings",
+    "AP independently integrated at score thresholds",
+    "first GT rank independently sorted",
+    "softmax normalization, GT mass, uniform baseline and lift",
+    "macro group averages",
+    "hand cases: ties, uniform scores, confidently wrong top, no positives"
+  ]
+}

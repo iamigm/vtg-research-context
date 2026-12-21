@@ -1,7 +1,42 @@
 {
-  "observed_at": "2026-12-21T18:00:00.000456+09:00",
+  "observed_at": "2026-12-21T20:32:19.354200+09:00",
   "scope": "experiment evidence only",
   "files": [
+    {
+      "path": "evidence/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metadata/status.json",
+      "source_modified_at": "2026-10-16T09:25:16.844421+09:00",
+      "sha256": "469418e5c1e8791e89e70d53944d323a446a32f7d439a7269c897b04c67fceda"
+    },
+    {
+      "path": "evidence/experiments/attention/artifacts/runs/input_order/timelens_thinking/pilot/300/metadata/status.json",
+      "source_modified_at": "2026-10-25T19:54:21.084663+09:00",
+      "sha256": "c36ebf5e817e5177e9eee38aede1a36f07dd6b9ec97c9761c909c4c57401f293"
+    },
+    {
+      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/clip/status.json",
+      "source_modified_at": "2026-10-30T10:19:04.617675+09:00",
+      "sha256": "75a21a157782e9792565b5b08a7f81e4c12c79df4da3d48f383b67465888a957"
+    },
+    {
+      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/qwen/status.json",
+      "source_modified_at": "2026-10-30T10:20:20.177309+09:00",
+      "sha256": "d8504f4bcc710637746fd24956d860f8333ed8e63903781062a598fbf6a3a54e"
+    },
+    {
+      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/clip/status.json",
+      "source_modified_at": "2026-10-29T19:26:26.721902+09:00",
+      "sha256": "a3cb32a2de42b3da855f68d929fedac4869dacb30fecc158efe05541ebbcfdeb"
+    },
+    {
+      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/qwen/status.json",
+      "source_modified_at": "2026-10-29T19:37:41.297150+09:00",
+      "sha256": "216939bb5dfc3fcc0d33a59b0d51cf20e07e7bfcdbca0fc0e7a153e22af7d4a9"
+    },
+    {
+      "path": "evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metadata/status.json",
+      "source_modified_at": "2026-12-21T19:11:31.062042+09:00",
+      "sha256": "76e3b869da2dcd7d5e23ccf758b6bff998d321b9ad1db8bd167f001694248184"
+    },
     {
       "path": "evidence/experiments/zero-shot/artifacts/common/status.json",
       "source_modified_at": "2026-10-23T23:59:51.497443+09:00",
@@ -226,36 +261,6 @@
       "path": "evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metadata/status.json",
       "source_modified_at": "2026-11-16T21:19:33.100362+09:00",
       "sha256": "b059bafc217fb64eaac9b9f9714c1fc1c3efd7ac032739234bc677f650565299"
-    },
-    {
-      "path": "evidence/experiments/attention/artifacts/runs/input_order/timelens_instruct/full/9404/metadata/status.json",
-      "source_modified_at": "2026-10-16T09:25:16.844421+09:00",
-      "sha256": "469418e5c1e8791e89e70d53944d323a446a32f7d439a7269c897b04c67fceda"
-    },
-    {
-      "path": "evidence/experiments/attention/artifacts/runs/input_order/timelens_thinking/pilot/300/metadata/status.json",
-      "source_modified_at": "2026-10-25T19:54:21.084663+09:00",
-      "sha256": "c36ebf5e817e5177e9eee38aede1a36f07dd6b9ec97c9761c909c4c57401f293"
-    },
-    {
-      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/clip/status.json",
-      "source_modified_at": "2026-10-30T10:19:04.617675+09:00",
-      "sha256": "75a21a157782e9792565b5b08a7f81e4c12c79df4da3d48f383b67465888a957"
-    },
-    {
-      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/qwen/status.json",
-      "source_modified_at": "2026-10-30T10:20:20.177309+09:00",
-      "sha256": "d8504f4bcc710637746fd24956d860f8333ed8e63903781062a598fbf6a3a54e"
-    },
-    {
-      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/clip/status.json",
-      "source_modified_at": "2026-10-29T19:26:26.721902+09:00",
-      "sha256": "a3cb32a2de42b3da855f68d929fedac4869dacb30fecc158efe05541ebbcfdeb"
-    },
-    {
-      "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/qwen/status.json",
-      "source_modified_at": "2026-10-29T19:37:41.297150+09:00",
-      "sha256": "216939bb5dfc3fcc0d33a59b0d51cf20e07e7bfcdbca0fc0e7a153e22af7d4a9"
     }
   ]
 }

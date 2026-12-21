@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "models": {
+    "qwen25": {
+      "complete": true,
+      "count": 200,
+      "missing": 0,
+      "max_upstream_iou_difference": 0.0,
+      "parse_failures_included": 0,
+      "metadata_and_parser_verified": true
+    }
+  }
+}

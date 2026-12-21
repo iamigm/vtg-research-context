@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "offline_file_protocol": true,
+  "raw_curves": 2,
+  "mass_curves": 2,
+  "temperature_switches": 6,
+  "sample_navigation": true,
+  "dataset_filter": true,
+  "search": true,
+  "sort": true,
+  "frame_preview": true,
+  "images_loaded": true,
+  "mobile_no_overflow": true,
+  "video_playback_all_datasets": true,
+  "measured_frame_markers": true,
+  "marker_timestamps_and_x_coordinates": true,
+  "adjacent_frame_cosine": true,
+  "gt_video_seek": true,
+  "graph_video_seek": true,
+  "thumbnail_video_seek": true,
+  "page_errors": []
+}

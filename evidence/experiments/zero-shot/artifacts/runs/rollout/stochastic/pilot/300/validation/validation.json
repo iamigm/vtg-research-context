@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "runs": 6000,
+  "steps": 107105,
+  "candidate_probabilities_valid": true,
+  "selected_token_in_candidates": true
+}

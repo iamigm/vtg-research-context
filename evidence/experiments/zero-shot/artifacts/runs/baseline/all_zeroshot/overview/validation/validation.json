@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "records_rescored": 39116,
+  "unique_run_model_sample_order": true,
+  "stored_iou_reproduced": true,
+  "gt_checked": true,
+  "expected_run_counts": {
+    "legacy_qwen3": 18808,
+    "legacy_qwen25_pilot": 300,
+    "full_benchmark_v1": 18808,
+    "thinking_pilot_2fps": 600,
+    "restricted_head_526": 600
+  },
+  "source_sha256_recorded": true,
+  "rollout_validation": "existing validated summary and counted 6000 files; not a fresh candidate-trace verification"
+}

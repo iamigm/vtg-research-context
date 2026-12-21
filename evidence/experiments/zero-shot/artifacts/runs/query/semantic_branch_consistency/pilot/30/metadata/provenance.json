@@ -1,0 +1,226 @@
+{
+  "timestamp": "2026-12-03T12:23:13.098348+09:00",
+  "files": [
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/semantic_branch_core.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_core.py",
+      "sha256": "6ec9207cc058b6666d1079ae5759485d8f7e7b3ad553832035454b57f1951c81"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/semantic_branch_runtime.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_runtime.py",
+      "sha256": "7181ace5f20a6465bdc469cafcbc865f0da2510828d688be96a6106f06e3af5b"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/semantic_branch_check.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/semantic_branch_check.py",
+      "sha256": "759dc9f72d4fb9a9d6f968c22c6b890efb607c08f6792bcd1f21969d0658a7dd"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/probability_budget_inputs.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/probability_budget_inputs.py",
+      "sha256": "496143653387df4fa25ac64307462b90a5a58eb54c8aff9fc28a90bf476986bc"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/probability_budget_core.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/probability_budget_core.py",
+      "sha256": "b2ef14618b4d70f8ac84eb3f789d2bbf608d4f4911805deda2f2b1b9c073ae9b"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/shared_selected_frames.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/shared_selected_frames.py",
+      "sha256": "22f12f824d0f53da0ace5c9cfd63aeb6b5f7fedc6291e0718fc005c0f4572ed5"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/adaptive_temporal_sampling.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/adaptive_temporal_sampling.py",
+      "sha256": "3210ca678e1d4ddb01aaf27b5efef189f244f483a2d0d89658bab324d8ab21d9"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/fps_spatial_control.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/fps_spatial_control.py",
+      "sha256": "85a0c326f46616f2caecfbc8b0849aecd09f4c53f663c4df454cb924552aef2d"
+    },
+    {
+      "path": "/home/irteam/experiments/zero-shot/_lib/result_layout.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/result_layout.py",
+      "sha256": "736d8717ea50e82d35b3c59e57fee16c56983b54b56a8101287b2a47da26ca1c"
+    },
+    {
+      "path": "/home/irteam/experiments/_shared/timelens/vendor/TimeLens/evaluation/utils.py",
+      "snapshot": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/code/timelens_evaluation_utils.py",
+      "sha256": "a7fa8759b4bdf32c8d83f06ee1f8ee60e789aa3c88b6de7d3d67e1a595bccea9"
+    }
+  ],
+  "source_inputs": [
+    {
+      "sample_key": "charades-timelens_00027",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00027.json",
+      "sha256": "34cd1552c1750a89ffce5c50e0adc94cac70d955745b449f901f13f17cc88a07"
+    },
+    {
+      "sample_key": "charades-timelens_00103",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00103.json",
+      "sha256": "c2c99c820deb33dba4cbd5e2abc413a8801f82f32269428e104bbcfd7308ac5b"
+    },
+    {
+      "sample_key": "charades-timelens_00109",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00109.json",
+      "sha256": "bc172ad81c184d07dbff4f648f941aaee44d3368e2c5fe71e827cc3b7c1b7b5c"
+    },
+    {
+      "sample_key": "charades-timelens_00123",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00123.json",
+      "sha256": "d8cc1f87942a15e62a4284a9c18a70123f739bba38963f4fadb81da147778742"
+    },
+    {
+      "sample_key": "charades-timelens_00131",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00131.json",
+      "sha256": "09f922eccdd688824a033b8849479fc5d2d3be725c8b0506f84a70dab143225b"
+    },
+    {
+      "sample_key": "charades-timelens_00178",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00178.json",
+      "sha256": "010fbaee3d3aae067e25917b70244a7cd7673dffc64c2ad6f5745955124742e6"
+    },
+    {
+      "sample_key": "charades-timelens_00188",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00188.json",
+      "sha256": "c6a58666494b8da2479ee69e7ef9ad5e8ed02685744c9ccd91aa82e1bd3fc658"
+    },
+    {
+      "sample_key": "charades-timelens_00285",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00285.json",
+      "sha256": "2c3187fa72daee3b0820e85e7eaa2f49741bf8fb2c4f0d722b2daaf66f057220"
+    },
+    {
+      "sample_key": "charades-timelens_00293",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00293.json",
+      "sha256": "39a45c9615527542ec11566b35d3a8913125d9f3e57a460a21b653eee89f99b5"
+    },
+    {
+      "sample_key": "charades-timelens_00323",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/charades-timelens_00323.json",
+      "sha256": "cfc57590464c4632cb27a0f27aa90e43a264b12ad3181bf3a537f58c1cd4fe74"
+    },
+    {
+      "sample_key": "activitynet-timelens_00054",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00054.json",
+      "sha256": "d1b073edf3d62760f73f83caebd508da1432d3105db0cec67f891e6c2cd1c4c1"
+    },
+    {
+      "sample_key": "activitynet-timelens_00205",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00205.json",
+      "sha256": "d19ce5869cef66ed06666aadbaeb0d20c2cc99da22a72401ef10063de17637ff"
+    },
+    {
+      "sample_key": "activitynet-timelens_00218",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00218.json",
+      "sha256": "04070a4945f53429304e8809b0905919b3333300f1cc7ae7c9af40e2c68fa0e6"
+    },
+    {
+      "sample_key": "activitynet-timelens_00245",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00245.json",
+      "sha256": "13db699b2edfdabdc6a1d5c2ba6a439f4fec731c1cedd31e40e71aebcbb28729"
+    },
+    {
+      "sample_key": "activitynet-timelens_00261",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00261.json",
+      "sha256": "aa92c438e081ffb9e2b381efaebc8ebc57446965c9fa46decb185d1e019251c7"
+    },
+    {
+      "sample_key": "activitynet-timelens_00263",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00263.json",
+      "sha256": "d1f182c8e4eedfd6eaab6f21b0576a9f1a2c9d6de5a7f155524a3387a896f492"
+    },
+    {
+      "sample_key": "activitynet-timelens_00356",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00356.json",
+      "sha256": "a55e34dd8b6f0e0e6c0c1213db12d226a90994c92bdd660a16b9bd9cbbc591c5"
+    },
+    {
+      "sample_key": "activitynet-timelens_00376",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00376.json",
+      "sha256": "8aea09d57a08e2ad47aa80a82c84ac9854fa01c9bbb53e417a0a4989d23037d8"
+    },
+    {
+      "sample_key": "activitynet-timelens_00386",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00386.json",
+      "sha256": "b830f6a155fe0a7753d94e85322f288b7af9bc6dd19addd91d4eaa9158d26b58"
+    },
+    {
+      "sample_key": "activitynet-timelens_00459",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/activitynet-timelens_00459.json",
+      "sha256": "e68bef0ae68390be035c12f4e5075299f30e415adcc38e005baaca3c6e054cd3"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00014",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00014.json",
+      "sha256": "be4715a5d77f08a041da3fe33a91329c5e0ca15d7f3e0688b5ae65c0bbb29a56"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00052",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00052.json",
+      "sha256": "d30e0a7ae9e4508c7187c3cf7d4ab35243ada70c6562af60cf509feab707cff5"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00055",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00055.json",
+      "sha256": "bef0f6b22ef99b3920e4e51e011fb9fc1090687907e981c7a11b3a5bcd04eb8f"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00062",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00062.json",
+      "sha256": "9f17bdb0b63f8db6bdb2ff09566b32550c63b9a13a93814073a5d27190e08da5"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00066",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00066.json",
+      "sha256": "404e8514657c398dfaee3606b5e0a38163bf326b27dd3a835a9d69a72e7bda99"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00089",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00089.json",
+      "sha256": "c89f36ec66510d2bd4f30cf5d29557b3622b1486bc70928097c9fe7d4ea14f68"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00094",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00094.json",
+      "sha256": "46cfd177590878527e6bf2bfeb0864bf559bf2e11bcc6cc9c588e98fdfcab244"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00115",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00115.json",
+      "sha256": "ee49822ebe04972f0481f3cc80a0a36d521ded077120da18b19bd9354ca8bead"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00143",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00143.json",
+      "sha256": "b92bb7a8e646cb39d2975d8d3c2fed99e5a6ab436fa2e4adbb91314283888393"
+    },
+    {
+      "sample_key": "qvhighlights-timelens_00147",
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/inputs/qvhighlights-timelens_00147.json",
+      "sha256": "d497aef312dfdc9e381b43d607050fad68ad42addf0b574cea1432a384137519"
+    }
+  ],
+  "config_hash": "3cab1c30373fa4c7962d452fc8889897bff5cde459b37d60baaee446692d70e2",
+  "cohort_sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf",
+  "selection_hash": "bee28a80f1867c670866e76086a61dbc198aeed59e56fef6d0ff1c58bef9c112",
+  "backbone_manifest": {
+    "path": "/home/irteam/backbones/manifests/qwen_small_models_download.json",
+    "sha256": "dd3fc74e11e1a425a96c8dbf314e6736e88d1a00c0d94fcc568bd31be95466a1"
+  },
+  "model_config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "tokenizer_sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+  "processor_sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+  "cpu_max": "1200000 100000",
+  "memory_max": "171798691840",
+  "cpuset": "0-127",
+  "amendments": [
+    {
+      "path": "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/query_normalization_amendment.json",
+      "purpose": "Lossless JSON serializer compatibility and resumable missing grounding completion; prompts, model, input, decoding, selection and CONFIG unchanged"
+    }
+  ]
+}
