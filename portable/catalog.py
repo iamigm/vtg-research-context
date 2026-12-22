@@ -65,3 +65,35 @@ def build(script, documents, paths, has_table):
     links = (before + body + after).replace("원본 서버 전용 자료", "원본 경로 미확인").replace(
         " (서버 전용)", " (원본 미연결)")
     return views, serve, links, routes
+
+
+def companion_links(script, routes, paths, asset_names):
+    """Keep the missing JSON explicit. Link to matching artifacts separately."""
+    choices = {}
+    for key, target in routes.items():
+        if target is not None or not key.endswith(".json"):
+            continue
+        stem = key[:-5]
+        if "/data/cases/" in stem and stem+".jpg" in asset_names:
+            choices[key] = ["같은 사례의 그림",quote(stem+".jpg")]
+        elif stem.endswith("/sample_metrics"):
+            for p in ("evidence/experiments/"+stem+".csv",
+                      "supplement/server-tables/experiments/"+stem+".csv.gz"):
+                if p in paths:
+                    choices[key] = ["같은 실험의 CSV","archive/files/"+quote(p)]
+                    break
+    if not choices:
+        return script, choices
+    insert = "if(route===null){"
+    if script.count(insert)!=1:
+        raise ValueError("Unexpected link handler")
+    index = json.dumps(choices).replace("<","\\u003c")
+    code = """
+     const alternatives=__CHOICES__;
+     if(Object.hasOwn(alternatives,path)){
+        const [label,url]=alternatives[path], a=document.createElement("a");
+        a.textContent=" ["+label+"]";a.dataset.archive="companion";
+        a.href=new URL(url,root).href;link.after(a);
+     }
+    """.replace("__CHOICES__",index)
+    return script.replace(insert,insert+code), choices

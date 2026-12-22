@@ -6,6 +6,7 @@
 - 형식별로는 JSON 102개 · HTML 6개 · JSONL 6개 · MD 2개 · PY 2개 · TXT 2개 · CSV.gz 2개 · CSV 1개 · JS 1개.
 - 용량 제한 기록이 있는 파일은 11개다. 나머지는 파일 크기와 원본 존재 여부를 확인해야 한다.
 - HTML 6개는 원본 화면 대신 해당 실험 보고서의 표를 검색·정렬할 수 있게 했다. 전체 원본 HTML과 118개 나머지 파일의 확보 여부는 별도다.
+- 아래 JSON 11개에는 원본 미연결 표시 옆에 참고 링크를 따로 붙였다. 실패 사례 9건은 같은 이름의 그림, 유사도 실험 2건은 같은 실행의 CSV다. 대체 자료를 JSON 원본으로 계산하지 않는다.
 - JSON에는 의미 일관성 실험의 개별 응답 30건, 실패 사례 9건, 실행 설정, 표본 목록, 검증 결과와 지표가 들어 있다. 개별 응답과 전체 데이터셋, 원시 추적 자료는 공개 범위를 구분한다.
 
 아래 경로는 서버 experiments/ 기준이다. 미확인은 파일이 삭제되었다는 뜻이 아니다.
@@ -15,15 +16,15 @@
 | 번호 | 대상 경로 | 크기(바이트) | 이번 반영 |
 | ---: | --- | ---: | --- |
 | 1 | `analysis/failure_mode_timestamp/failure_cases/artifacts/common/configs/removed_qwen3_variant.json` | 미확인 | 원본 미확인 |
-| 2 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__81VSN__0.json` | 미확인 | 원본 미확인 |
-| 3 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PRTAJ__3.json` | 미확인 | 원본 미확인 |
-| 4 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PZ0ND__0.json` | 미확인 | 원본 미확인 |
-| 5 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TCJWE__0.json` | 미확인 | 원본 미확인 |
-| 6 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TIWRY__0.json` | 미확인 | 원본 미확인 |
-| 7 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__71Fa81Wr-dE_360.0_510.0__0.json` | 미확인 | 원본 미확인 |
-| 8 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__A_MFAuOwK5k_360.0_510.0__0.json` | 미확인 | 원본 미확인 |
-| 9 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__hm4l6e_V-hQ_360.0_510.0__0.json` | 미확인 | 원본 미확인 |
-| 10 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__trcIoufeEgM_210.0_360.0__0.json` | 미확인 | 원본 미확인 |
+| 2 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__81VSN__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 3 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PRTAJ__3.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 4 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PZ0ND__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 5 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TCJWE__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 6 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TIWRY__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 7 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__71Fa81Wr-dE_360.0_510.0__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 8 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__A_MFAuOwK5k_360.0_510.0__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 9 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__hm4l6e_V-hQ_360.0_510.0__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
+| 10 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__trcIoufeEgM_210.0_360.0__0.json` | 미확인 | 그림 연결 · 원본 미확인 |
 | 11 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/report.html` | 미확인 | [대응 보고서](../report-site/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/REPORT.md) |
 | 12 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/metadata/sampling_analysis.json` | 미확인 | 원본 미확인 |
 | 13 | `analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/metadata/stratified_analysis.json` | 미확인 | 원본 미확인 |
@@ -74,8 +75,8 @@
 
 | 번호 | 대상 경로 | 크기(바이트) | 이번 반영 |
 | ---: | --- | ---: | --- |
-| 41 | `similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.json` | 미확인 | 원본 미확인 |
-| 42 | `similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/sample_metrics.json` | 미확인 | 원본 미확인 |
+| 41 | `similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.json` | 미확인 | CSV 연결 · 원본 미확인 |
+| 42 | `similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/sample_metrics.json` | 미확인 | CSV 연결 · 원본 미확인 |
 | 43 | `similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/samples.json` | 미확인 | 원본 미확인 |
 | 44 | `similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/report.html` | 47,380,752 | [대응 보고서](../report-site/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/REPORT.md) |
 | 45 | `similarity/results/frame_query/cosine_2fps/full/9404/report.html` | 198,674,965 | [대응 보고서](../report-site/similarity/results/frame_query/cosine_2fps/full/9404/REPORT.md) |

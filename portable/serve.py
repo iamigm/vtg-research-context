@@ -14,7 +14,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from catalog import build, TABLE
+from catalog import build, TABLE, companion_links
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -91,6 +91,13 @@ class Portable:
 
         views, extra, links, routes = build(self.data("archive/links.js").decode(),
                                             site["documents"], approved, has_table)
+        links, companions = companion_links(links,routes,approved,self.files)
+        extra.update(unquote(url[len("archive/files/"):]) for _,url in companions.values()
+                     if url.startswith("archive/files/"))
+        self.add("archive/companions.json",json.dumps(companions,ensure_ascii=False).encode())
+        for row in site["files"]:
+            if row["path"].startswith("archive/linked/") and row["path"].endswith((".csv",".csv.gz")):
+                approved["report-site/"+row["path"]] = (row["bytes"],row["sha256"])
         all_tables = sorted(k for k in approved if k.endswith((".csv",".csv.gz")))
         extra.update(all_tables)
         self.add("archive/tables.json",json.dumps(all_tables).encode())
@@ -133,7 +140,7 @@ class Portable:
                 raise ValueError("Unmapped internal link "+dest)
         for key in self.sources:
             self.data(key)
-        self.stats = dict(reports=self.count,views=len(views),pending=sum(v is None for v in routes.values()),
+        self.stats = dict(reports=self.count,views=len(views),companions=len(companions),pending=sum(v is None for v in routes.values()),
                           csv=len(all_tables), linked_csv=len({p for v in views.values() for p in v["csv"]}),
                           served=len(self.files),observed_at=manifest.get("observed_at"))
 
