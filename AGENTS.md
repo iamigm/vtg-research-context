@@ -10,7 +10,9 @@
 
 ## Integrated backup
 
-- Keep one public history on `iamigm/vtg-research-context` main. Preserve the curated README, docs, examples, research supplements, historical copies and licenses across collections.
+- Keep one public history on `iamigm/vtg-research-context` main. Preserve the curated README, docs, examples, research supplements, archived conversation snapshots and licenses across collections.
 - Register new VTG series under the existing experiment families, a named `vtg-*` project, or a project with a `.vtg-experiment` marker. Put results under `results/` and run artifacts under `artifacts/runs/`. Keep reports, code, small settings, metrics and result tables. Restore compressed CSVs with `python3 supplement/restore_csv.py DEST`. Verify both the table manifest and `supplement/SHA256SUMS`. Keep prior copies separate from current evidence.
 - See [the archive rules](docs/backup.md) for paths, transfer limits and validation. For new interactive pages provide at most two representative, rights-cleared examples per family. Test them offline, with no service or credentials. Never include full media collections or model weights. Mark missing or unapproved examples as pending.
 - Scrub access parameters before publication. Keep original and public digests distinct whenever bytes differ. Do not infer historical execution revisions from current code.
+
+- Rebuild managed experiment files and portable links from the verified current source set. Remove stale generated copies from the current tree only after confirmed source removal or verified replacement. Keep Git history. If access, integrity or source completeness is uncertain, preserve the last good version and flag the gap. Do not resurrect retired results from snapshots. Include every lightweight linked result and all required report figures. Use small working examples for large assets and distinguish summaries from native interactive pages.

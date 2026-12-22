@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VTG 실험 결과</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#17304a;background:#f4f6fa;font:15px/1.55 system-ui,sans-serif;word-break:keep-all}
+main{max-width:1450px;margin:auto;padding:32px 4vw}h1{font-size:clamp(21px,3vw,34px);line-height:1.35;margin:10px 0 18px}h2{font-size:18px;margin:0 0 12px}a{color:#075883;text-underline-offset:3px}
+nav,.tools,footer,#links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav a,#links a{padding:7px 13px;background:#dfedf7;border-radius:6px;font-weight:600;text-decoration:none}
+section{background:white;border:1px solid #dbe3ec;border-radius:12px;padding:20px;margin:20px 0}
+label{display:grid;flex:1;gap:4px;font-size:13px;color:#465974;min-width:min(100%,190px)}
+select,input,button{font:inherit;color:inherit;border:1px solid #b8c8d6;border-radius:6px;background:white;padding:9px 12px;min-width:0}
+button,select{cursor:pointer}button:disabled{opacity:.4;cursor:default}button:hover:enabled,nav a:hover,#links a:hover{background:#cce5f5}
+#status,p{color:#536680}p{overflow-wrap:anywhere}
+.scroll{overflow:auto;max-height:64vh;border:1px solid #dde6ed;border-radius:7px}
+table{width:100%;border-collapse:separate;border-spacing:0;font:14px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid #e0e7ed}
+th{background:#e7eff6;position:sticky;top:0;z-index:2;white-space:nowrap}th button{border:0;background:none;font-weight:650;text-align:left;width:100%}
+td{padding:10px 12px;max-width:400px;overflow-wrap:anywhere}td.metric{min-width:160px;background:#f4fafa}
+tr:hover td{background-color:#eef6fa}.axis{position:relative;margin-top:6px;height:6px;background:#dbe5eb}.axis i{position:absolute;height:100%;background:#138078}.axis b{position:absolute;width:1px;height:10px;top:-2px;background:#465974}
+footer{justify-content:space-between;margin-top:12px}#gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:15px}img{width:100%;object-fit:contain;max-height:420px}
+[hidden],section:has(>details[hidden]){display:none!important}details{margin-top:0}summary{cursor:pointer}#tables>div{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e0e7ed;padding:9px 0}#tables button{flex:none}details a{display:block;margin-top:6px;overflow-wrap:anywhere}#cases{display:grid;gap:9px}#cases a{display:block;padding:13px;border-bottom:1px solid #dbe3ec}
+@media(max-width:600px){main{padding:18px 12px}section{padding:12px}.tools{display:grid;grid-template-columns:minmax(0,1fr)}}
+</style></head>
+<body><main>
+<nav><a href="../index.html">실험 목록</a><a href="view.html">결과 탐색</a><a href="view.html?all=1">전체 CSV</a><a href="examples/index.html">재생과 히트맵</a><a href="examples/consistency.html">입력 순서 비교</a><a href="examples/attention.html">Attention</a></nav>
+<p id="path">VTG · 배포용 결과 탐색</p><h1 id="title">실험 결과 탐색</h1><nav id="links"></nav>
+<section id="list" hidden><h2>실험별 결과</h2><div id="cases"></div></section>
+<p id="feedback" role="status"></p><button id="reset" hidden>보고서 표로 돌아가기</button>
+<section id="panel" hidden><h2>결과표</h2>
+<div class="tools"><label>표 선택<select id="pick"></select></label><label>모든 열에서 검색<input id="q" type="search" placeholder="표본, 질의, 모델 등"></label><label>막대로 비교할 수치<select id="field"></select></label></div>
+<p id="status" role="status"></p><div class="scroll" tabindex="0" aria-label="실험 결과표"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
+<footer><span>열 제목으로 정렬합니다. 막대는 검색 결과 안에서 0을 기준으로 표시합니다.</span><div><button id="prev">이전</button> <span id="page"></span> <button id="next">다음</button></div></footer>
+</section><section><details><summary id="csv"></summary><label>파일명과 경로로 검색<input id="filename" type="search" placeholder="실험, 표본 ID, 파일명"></label><div id="tables"></div><button id="more" hidden>50개 더 보기</button></details></section>
+<section id="fig" hidden><h2>관련 그림</h2><div id="gallery"></div></section>
+<p id="notice">원본 보고서에 있는 표와 등록된 예시를 사용합니다. 모델 추론이나 전체 영상이 필요한 서버 기능은 포함하지 않습니다.</p>
+</main><script src="view.js"></script></body></html>

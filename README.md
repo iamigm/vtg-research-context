@@ -8,7 +8,7 @@
 
 **실험 화면 열기**　[저장소 ZIP](https://github.com/iamigm/vtg-research-context/archive/refs/heads/main.zip)을 풀고 `examples/index.html`을 브라우저에서 연다. 9,404건의 예측과 Attention 수치를 검색할 수 있다. 두 대표 사례에 실측 행렬 네 개와 시간별 분포를 보여 주는 MP4 두 편을 연결했다. 데이터셋 영상은 공개 사본에서 제외했다.
 
-**시작 시각 분기 실험**　[96개 질의 파일럿 보고서](reports/experiments/vtg-branch/results/grounding/start_branch/pilot/96/REPORT.md)와 [모델별 결과표](evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/)를 함께 볼 수 있다. `examples/branch.html`에서 Base, GT-SFT, Branch-SFT, Branch-RFT의 예측 구간을 같은 시간축에 표시한다.
+**결과 탐색**　Qwen Studio의 실험 목록에서 보고서 표를 검색·정렬하고, 관련 CSV와 그림, 재생 예시를 확인할 수 있다. [배포 방법](docs/backup.md) · [미연결 경로 조사](docs/linked-resources.md)
 
 ## 실험별 결과
 
