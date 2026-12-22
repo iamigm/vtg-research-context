@@ -18,11 +18,16 @@ ANALYSIS_LABELS={'reconsideration':'Reconsideration','dynamics':'토큰별 atten
 FAMILIES['event_tree_search']='Event proposal and tree search'
 TOPICS['query']='Query interpretation'
 TOPICS['grounding']='Video temporal grounding'
-FAMILIES['gt_sft']='Zero-shot · GT-SFT baseline'
+FAMILIES['gt_sft']='이전 분할 · Charades-STA 학습 · Zero-shot과 GT-SFT'
+# Keep immutable experiment paths and source project IDs. The two published
+# families share a navigation group, never a population or a metrics table.
+def catalog_project(project):
+ return 'fine-tuning' if project in ('timelens-vtg','vtg-baselines') else project
 # TimeLens publishes complete comparisons one at a time. A report produced
 # during an unfinished stage must not appear prematurely as a separate result.
 PROJECT_FAMILY_NAMES = {
- 'timelens-vtg': {'holdout':'Charades-TimeLens · 추가 관찰과 답변 검증'},
+ 'timelens-vtg': {'holdout':'Charades-TimeLens · Baseline과 Fine-tuning 비교',
+                  'voi':'Charades-TimeLens · Entropy RL과 Accuracy RL'},
  'vtg-timelens': {
   'gt_sft':'초기 2 FPS · Zero-shot과 GT-SFT',
   'confidence_observation':'초기 confidence와 추가 관찰',
@@ -150,11 +155,20 @@ def build_family_catalog(projects, *, write_catalog=True):
     if not marker.is_file():continue
    key=family.relative_to(ROOT).as_posix()
    entry=families.setdefault(key,dict(project=project,project_label=project_label,topic=topic,topic_title=TOPICS.get(topic,topic),family=family_id,title=names.get(family_id,FAMILIES.get(family_id,family_id.replace('_',' '))),root=family,entries=[]))
+   if catalog_project(project)!=project:entry['catalog_project']=catalog_project(project)
    scope_key,scope,queries=scope_info(rel)
    report=next((path.with_name(name) for name in ['FINAL_REPORT.md','REPORT.md','FINDINGS.md','final_report.md'] if path.with_name(name).exists()),None)
    parts=analysis_parts(rel)
    analysis=' / '.join(parts) or 'main results'
    entry['entries'].append(dict(id=rel.as_posix(),href=rel.as_posix(),title=title_for(path),kind='html' if path.suffix=='.html' else 'md',scope_key=scope_key,scope=scope,queries=queries,analysis=analysis,analysis_path=parts,report=report.relative_to(family).as_posix() if report else None))
+   if path.suffix=='.md':
+    assets=ROOT/project/'artifacts/runs'/path.parent.relative_to(result)/'web'
+    registry=assets/'downloads.json'
+    pdf=assets/path.with_suffix('.pdf').name
+    if registry.is_file() and pdf.is_file():
+     record=json.loads(registry.read_text()).get(path.name,{})
+     if record.get('md')==hashlib.sha256(path.read_bytes()).hexdigest() and record.get('pdf')==hashlib.sha256(pdf.read_bytes()).hexdigest():
+      entry['entries'][-1]['pdf']=os.path.relpath(pdf,family)+'?sha='+record['pdf'][:16]
    if path.suffix=='.html':
     original=path.read_text();updated=add_navigation(path,original)
     if updated!=original:write(path,updated)
@@ -188,5 +202,5 @@ def build_family_catalog(projects, *, write_catalog=True):
 <main id="family-app" class="layout sidebar-collapsed" data-manifest="{data}"><aside id="family-sidebar" data-catalog="{catalog}" data-home="{home}" data-current="{(family/"viewer.html").relative_to(ROOT).as_posix()}" hidden><div class="bookmarks-heading"><img src="{mark}" width="25" height="25" alt=""><h2>실험 목록</h2><span id="bookmark-count"></span><button id="close-bookmarks" type="button" aria-label="실험 목록 접기" title="실험 목록 접기">×</button></div><input id="bookmark-search" type="search" aria-label="전체 실험 검색" placeholder="프로젝트, 실험 검색"><nav id="experiment-nav" aria-label="전체 실험"><p class="bookmark-status">불러오는 중…</p></nav></aside><section id="view-panel" class="view" role="tabpanel"><span id="view-title" class="sr-only" role="status"></span><div id="message" role="status">결과 목록을 불러오는 중…</div><iframe id="detail-frame" class="detail-frame" title="선택한 인터랙티브 결과" hidden></iframe><article id="report" hidden></article></section></main><script src="{js}"></script></body></html>'''
   write(family/'viewer.html',shell)
   output.append({k:v for k,v in f.items() if k not in ['root','entries']}|dict(href=(family/'viewer.html').relative_to(ROOT).as_posix(),manifest=manifest.relative_to(ROOT).as_posix(),default=default['id'],entry_count=len(entries),html_count=len(html),scopes=list(dict.fromkeys(e['scope'] for e in entries)),search=' '.join(e['title']+' '+e['id']+' '+e['scope'] for e in entries)))
- if write_catalog:write(ROOT/'artifacts/maintenance/family_catalog.json',json.dumps(dict(schema_version=1,project_order=list(projects),families=output),ensure_ascii=False,indent=2)+'\n')
+ if write_catalog:write(ROOT/'artifacts/maintenance/family_catalog.json',json.dumps(dict(schema_version=1,project_order=list(dict.fromkeys(map(catalog_project,projects))),families=output),ensure_ascii=False,indent=2)+'\n')
  return output

@@ -7,6 +7,7 @@
   const $ = id => document.getElementById(id);
   const projects = [...document.querySelectorAll('details[data-project]')];
   const byId = new Map(projects.map(node => [node.dataset.project, node]));
+  const groupOf = id => byId.has('fine-tuning') && ['timelens-vtg','vtg-baselines'].includes(id) ? 'fine-tuning' : id;
   const defaults = projects.map(node => node.dataset.project);
   const key = 'experiment-project-layout';
   const pinned = $('pinned-projects'), other = $('other-projects');
@@ -18,8 +19,8 @@
       const data = JSON.parse(raw);
       if (data?.version === 1 && Array.isArray(data.order) && Array.isArray(data.pinned)) {
         return {
-          order: [...new Set([...data.order.filter(id => byId.has(id)), ...defaults])],
-          pinned: new Set(data.pinned.filter(id => byId.has(id))),
+          order: [...new Set([...data.order.map(groupOf).filter(id => byId.has(id)), ...defaults])],
+          pinned: new Set(data.pinned.map(groupOf).filter(id => byId.has(id))),
         };
       }
     } catch {}
@@ -181,16 +182,16 @@
   }
   try {
     const saved = JSON.parse(sessionStorage.getItem('experiment-filter'));
-    if (Array.isArray(saved) && saved.length === 2) [search.value, project.value] = saved;
+    if (Array.isArray(saved) && saved.length === 2) [search.value, project.value] = [saved[0], groupOf(saved[1])];
   } catch {}
   const savedCatalog = history.state?.catalog;
   if (savedCatalog) {
     search.value = savedCatalog.search;
-    project.value = savedCatalog.project;
+    project.value = groupOf(savedCatalog.project);
   }
   filter();
   if (savedCatalog) {
-    for (const row of projects) row.open = savedCatalog.expanded.includes(row.dataset.project);
+    for (const row of projects) row.open = savedCatalog.expanded.map(groupOf).includes(row.dataset.project);
   }
   function rememberCatalog() {
     if ($('catalog').hidden) return;

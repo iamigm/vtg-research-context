@@ -53,6 +53,7 @@
 - [_lib/remove_result_version_labels.py](../code/experiments/_lib/remove_result_version_labels.py)
 - [_lib/repair_grouped_consumers.py](../code/experiments/_lib/repair_grouped_consumers.py)
 - [_lib/report_appendices.py](../code/experiments/_lib/report_appendices.py)
+- [_lib/report_downloads.py](../code/experiments/_lib/report_downloads.py)
 - [_lib/result_layout.py](../code/experiments/_lib/result_layout.py)
 - [_lib/result_terms.py](../code/experiments/_lib/result_terms.py)
 - [_lib/serve_index.py](../code/experiments/_lib/serve_index.py)

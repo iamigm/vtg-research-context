@@ -5488,3 +5488,22 @@
 - code/experiments/zero-shot/results/uncertainty/token_analysis/pilot/900/report.html
 
 결과표 1307개 · 압축 CSV 39개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-22T15:00:00.001444+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1031개 코드·의존성 파일. 이전 commit: 7f8b1872bf5f21f6d192a6fa21434076b9cf4e86.
+
+추가 1 / 변경 9 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/_lib/report_downloads.py
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/family_bookmarks.js
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/family_view.css
+- code/experiments/_lib/family_view.js
+- code/experiments/_lib/index_catalog.js
+- code/experiments/vtg-baselines/_lib/baseline_publish.py
+- evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/overview/web/view_manifest.json
+- code/experiments/vtg-baselines/results/grounding/gt_sft/viewer.html
+
+결과표 1307개 · 압축 CSV 39개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

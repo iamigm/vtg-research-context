@@ -14,16 +14,18 @@
     let preferences = {};
     try { preferences = JSON.parse(localStorage.getItem('experiment-project-layout')) || {}; } catch {}
     if (preferences.version !== 1) preferences = {};
-    const defaults = catalog.project_order || [...new Set(catalog.families.map(family => family.project))];
-    const order = [...new Set([...(Array.isArray(preferences.order) ? preferences.order : []), ...defaults])];
-    const pinned = new Set(Array.isArray(preferences.pinned) ? preferences.pinned : []);
+    const aliases = new Map(catalog.families.map(f => [f.project, f.catalog_project || f.project]));
+    const groupOf = id => aliases.get(id) || id;
+    const defaults = catalog.project_order || [...new Set(catalog.families.map(family => groupOf(family.project)))];
+    const order = [...new Set([...(Array.isArray(preferences.order) ? preferences.order.map(groupOf) : []), ...defaults])];
+    const pinned = new Set(Array.isArray(preferences.pinned) ? preferences.pinned.map(groupOf) : []);
     order.sort((a, b) => Number(pinned.has(b)) - Number(pinned.has(a)));
     const query = search.value.trim().toLowerCase();
     const open = new Set([...nav.querySelectorAll('details[open]')].map(node => node.dataset.project));
     const fragment = document.createDocumentFragment();
     let visible = 0;
     for (const project of order) {
-      const families = catalog.families.filter(family => family.project === project &&
+      const families = catalog.families.filter(family => groupOf(family.project) === project &&
         (family.project_label + ' ' + family.topic_title + ' ' + family.title + ' ' + family.search).toLowerCase().includes(query));
       if (!families.length) continue;
       const group = document.createElement('details');

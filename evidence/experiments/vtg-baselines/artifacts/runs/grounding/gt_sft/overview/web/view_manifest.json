@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "title": "Zero-shot · GT-SFT baseline",
+  "title": "이전 분할 · Charades-STA 학습 · Zero-shot과 GT-SFT",
   "project": "vtg-baselines",
   "family": "grounding/gt_sft",
   "default": "pilot/96/detail.html",
@@ -27,7 +27,8 @@
       "queries": 96,
       "analysis": "main results",
       "analysis_path": [],
-      "report": "pilot/96/REPORT.md"
+      "report": "pilot/96/REPORT.md",
+      "pdf": "../../../artifacts/runs/grounding/gt_sft/pilot/96/web/APPENDIX.pdf?sha=eb5139a6000a998c"
     },
     {
       "id": "pilot/96/REPORT.md",
@@ -39,7 +40,8 @@
       "queries": 96,
       "analysis": "main results",
       "analysis_path": [],
-      "report": "pilot/96/REPORT.md"
+      "report": "pilot/96/REPORT.md",
+      "pdf": "../../../artifacts/runs/grounding/gt_sft/pilot/96/web/REPORT.pdf?sha=81249ed7a97247a3"
     },
     {
       "id": "pilot/96/SPECIFICATION.md",
@@ -51,13 +53,14 @@
       "queries": 96,
       "analysis": "main results",
       "analysis_path": [],
-      "report": "pilot/96/REPORT.md"
+      "report": "pilot/96/REPORT.md",
+      "pdf": "../../../artifacts/runs/grounding/gt_sft/pilot/96/web/SPECIFICATION.pdf?sha=22a6c14fa97f0360"
     }
   ],
   "navigation": {
     "kind": "family",
     "id": "family",
-    "label": "Zero-shot · GT-SFT baseline",
+    "label": "이전 분할 · Charades-STA 학습 · Zero-shot과 GT-SFT",
     "children": [
       {
         "kind": "mode",
@@ -74,7 +77,7 @@
                 "kind": "analysis",
                 "id": "pilot/96::",
                 "path": [],
-                "label": "Zero-shot · GT-SFT baseline",
+                "label": "이전 분할 · Charades-STA 학습 · Zero-shot과 GT-SFT",
                 "entries": [
                   "pilot/96/detail.html",
                   "pilot/96/APPENDIX.md",

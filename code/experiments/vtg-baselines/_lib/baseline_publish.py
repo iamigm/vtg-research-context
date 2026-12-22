@@ -68,7 +68,8 @@ def publish_catalog():
 
 def render():
     sources = view.generate()
-    publish_catalog()
+    from report_downloads import export
+    export(publish_catalog(), OUT)
     return sources
 
 

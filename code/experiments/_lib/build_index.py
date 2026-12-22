@@ -15,9 +15,9 @@ PROJECTS = {
     'similarity': 'Similarity',
     'analysis/failure_mode_timestamp/failure_cases': 'Failure analysis',
     'audio_caption_resources_20260930': 'Audio caption resources',
-    'vtg-baselines': 'VTG Baselines',
+    'vtg-baselines': 'Fine-tuning',
     'vtg-timelens': 'VTG TimeLens',
-    'timelens-vtg': 'TimeLens VTG',
+    'timelens-vtg': 'Fine-tuning',
 }
 
 # Research questions group related runs without changing their stable paths.
@@ -144,9 +144,10 @@ def _prepare_all():
 
 
 def _document(families, projects):
+    from family_catalog import catalog_project
     sections = []
     for project, label in projects.items():
-        values = [f for f in families if f['project'] == project]
+        values = [f for f in families if catalog_project(f['project']) == project]
         topics = {}
         for f in values:
             topics.setdefault(f['topic_title'], []).append(f)
@@ -154,7 +155,7 @@ def _document(families, projects):
         for topic, members in topics.items():
             rows = []
             for f in members:
-                search = (label + ' ' + topic + ' ' + f['title'] + ' ' + f['search']).lower()
+                search = (label + ' ' + f['project'] + ' ' + topic + ' ' + f['title'] + ' ' + f['search']).lower()
                 scopes = ' · '.join(f['scopes'])
                 target = ' target="_blank" rel="noopener"' if f.get("open_in_new_tab") else ''
                 rows.append(f'<article data-search="{escape(search, quote=True)}"><div class="family-name"><h3><a href="{f["href"]}"{target}>{escape(f["title"])}</a></h3><p>{escape(scopes)}</p><p class="run">{escape(f["topic"] + "/" + f["family"])}</p></div><a class="open" href="{f["href"]}" target="_blank" rel="noopener" title="새 탭에서 열기" aria-label="{escape(f["title"], quote=True)} 새 탭에서 열기">{catalog_icon("external")}</a><label class="compare-choice"><input type="checkbox" name="compare" value="{f["href"]}"> 비교</label></article>')
@@ -206,7 +207,8 @@ def _build_locked(project):
         raise ValueError('Duplicate experiment family links')
     # A configured project appears only after its first published family.
     active = {f['project'] for f in families}
-    projects = {k:v for k,v in projects.items() if k in active}
+    from family_catalog import catalog_project
+    projects = {catalog_project(k):v for k,v in projects.items() if k in active}
     document = _document(families, projects)
     if any(f'href="{f["href"]}"' not in document for f in families):
         raise ValueError('Published index is missing a family link')
