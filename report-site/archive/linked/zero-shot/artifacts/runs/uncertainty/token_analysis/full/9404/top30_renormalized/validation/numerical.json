@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "queries": 9404,
+  "responses": 18808,
+  "distributions": 669920,
+  "max_errors": {
+    "normalized_sum": 2.220446049250313e-16,
+    "entropy_identity": 8.881784197001252e-16,
+    "stored_mass": 1.9984014443252818e-15
+  },
+  "source_traces_read_only": true,
+  "entropy_bounds_nats": [
+    0,
+    3.4011973816621555
+  ]
+}

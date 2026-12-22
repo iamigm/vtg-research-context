@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "models": {
+    "qwen25": {
+      "n": 200,
+      "complete": true,
+      "same_visual_token_budget_all_rows": true,
+      "same_spatial_grid_all_rows": true,
+      "same_number_of_temporal_groups_all_rows": true,
+      "timestamp_frame_alignment_all_rows": true
+    }
+  }
+}

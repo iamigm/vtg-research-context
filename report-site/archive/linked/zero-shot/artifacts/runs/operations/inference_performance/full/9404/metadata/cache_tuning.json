@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-10-23T20:17:20+0900",
+  "supervisor_pid": 3579540,
+  "monitor_pid": 3579541,
+  "previous_execution": {
+    "supervisor_pid": 3499917,
+    "workers": [
+      {
+        "model": "qwen25",
+        "pid": 3499920
+      },
+      {
+        "model": "qwen3",
+        "pid": 3499921
+      }
+    ],
+    "reused_pilot": 600,
+    "full_samples": 9404,
+    "settings": "unchanged pilot greedy input and generation settings"
+  },
+  "preserved_counts": {
+    "qwen25": 5793,
+    "qwen3": 5469
+  },
+  "cache_limit_bytes": 8589934592,
+  "in_order": false,
+  "input_tensor_validation_cases": 6,
+  "generation_settings_changed": false
+}

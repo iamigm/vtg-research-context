@@ -1,0 +1,2827 @@
+{
+  "complete": true,
+  "groups": {
+    "qwen25/charades-timelens": {
+      "n": 100,
+      "no_native_frame_point": 0,
+      "no_selected_frame_point": 0,
+      "lost_all_frame_points": 0,
+      "regressions": 21,
+      "regressions_lost_all_frame_points": 0,
+      "regressions_with_selected_frame_inside_gt": 21
+    },
+    "qwen25/qvhighlights-timelens": {
+      "n": 100,
+      "no_native_frame_point": 0,
+      "no_selected_frame_point": 0,
+      "lost_all_frame_points": 0,
+      "regressions": 28,
+      "regressions_lost_all_frame_points": 0,
+      "regressions_with_selected_frame_inside_gt": 28
+    }
+  },
+  "definition": "Count decoded frame timestamps inside the closed GT interval, using original frame indices / FPS, before display rounding.",
+  "limitation": "A frame point inside GT does not establish that the relevant action or object is visually discernible. Motion loss and boundary sampling remain possible even with retained points.",
+  "cases": [
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FLLUJ/2",
+      "gt": [
+        0,
+        30
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 58,
+      "selected_frames_inside_gt": 29,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/0FM93/1",
+      "gt": [
+        0,
+        22
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 44,
+      "selected_frames_inside_gt": 22,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/L8RW8/0",
+      "gt": [
+        10,
+        16
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/X11CU/0",
+      "gt": [
+        4,
+        13
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 18,
+      "selected_frames_inside_gt": 9,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/T42IZ/0",
+      "gt": [
+        22,
+        25
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/OU3XH/1",
+      "gt": [
+        27,
+        31
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/XT9D4/2",
+      "gt": [
+        27,
+        29
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/12XD3/0",
+      "gt": [
+        11,
+        13
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FQGW4/0",
+      "gt": [
+        6,
+        8
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/4BIMI/0",
+      "gt": [
+        12,
+        16
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FFYL6/0",
+      "gt": [
+        0,
+        4
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/6ZWSU/3",
+      "gt": [
+        12,
+        17
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 9,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/YPRUL/2",
+      "gt": [
+        15,
+        23
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 16,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/VAV4C/3",
+      "gt": [
+        45,
+        47
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 5,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/IV1S7/1",
+      "gt": [
+        10,
+        11
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/SJ4QF/0",
+      "gt": [
+        6,
+        13
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 13,
+      "selected_frames_inside_gt": 7,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/YMD74/0",
+      "gt": [
+        2,
+        7
+      ],
+      "outcome": "recovered",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/2XXH8/0",
+      "gt": [
+        14,
+        19
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 9,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/T9Y1N/0",
+      "gt": [
+        23,
+        30
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 14,
+      "selected_frames_inside_gt": 7,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/YJ1KW/1",
+      "gt": [
+        0,
+        31
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 61,
+      "selected_frames_inside_gt": 31,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/2FPB3/2",
+      "gt": [
+        4,
+        8
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/120YL/7",
+      "gt": [
+        31,
+        36
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/U9NI5/5",
+      "gt": [
+        11,
+        14
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/6FJBD/1",
+      "gt": [
+        11,
+        14
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/W0YVE/2",
+      "gt": [
+        13,
+        15
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 3,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/9LWQ6/0",
+      "gt": [
+        2,
+        8
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/WT46G/2",
+      "gt": [
+        11,
+        30
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 37,
+      "selected_frames_inside_gt": 19,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/TKAUR/5",
+      "gt": [
+        16,
+        17
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FQOGZ/2",
+      "gt": [
+        5,
+        8
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/2Y8XQ/3",
+      "gt": [
+        16,
+        20
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/OHOFG/0",
+      "gt": [
+        7,
+        33
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 51,
+      "selected_frames_inside_gt": 26,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/21O5C/0",
+      "gt": [
+        5,
+        7
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/3OLX3/0",
+      "gt": [
+        1,
+        3
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/A9YQJ/0",
+      "gt": [
+        25,
+        33
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 16,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/GGN5G/0",
+      "gt": [
+        2,
+        5
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/JR6VG/1",
+      "gt": [
+        12,
+        14
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 3,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/EG0VZ/1",
+      "gt": [
+        7,
+        15
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 15,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/4RT06/5",
+      "gt": [
+        15,
+        18
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/61IVZ/1",
+      "gt": [
+        8,
+        10
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/APLZS/1",
+      "gt": [
+        20,
+        22
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/OT35M/5",
+      "gt": [
+        0,
+        1
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FAO7J/1",
+      "gt": [
+        37,
+        38
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/O76GM/0",
+      "gt": [
+        2,
+        13
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/QLEN3/0",
+      "gt": [
+        14,
+        18
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/0F7LW/2",
+      "gt": [
+        26,
+        27
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/P5YNX/1",
+      "gt": [
+        13,
+        29
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 30,
+      "selected_frames_inside_gt": 15,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/TK1VC/1",
+      "gt": [
+        2,
+        5
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/W8P6Q/1",
+      "gt": [
+        13,
+        18
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 9,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/W8CWW/1",
+      "gt": [
+        9,
+        30
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 41,
+      "selected_frames_inside_gt": 21,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/ZJ37U/3",
+      "gt": [
+        29,
+        31
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/0Z1PC/0",
+      "gt": [
+        21,
+        22
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/TIWRY/0",
+      "gt": [
+        0,
+        1
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/AIJ0M/1",
+      "gt": [
+        9,
+        10
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/0UPBN/2",
+      "gt": [
+        0,
+        17
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 34,
+      "selected_frames_inside_gt": 17,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/9O0NP/0",
+      "gt": [
+        7,
+        8
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/LFDQF/0",
+      "gt": [
+        2,
+        20
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 35,
+      "selected_frames_inside_gt": 18,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/3B97C/0",
+      "gt": [
+        7,
+        12
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 9,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FQGW4/3",
+      "gt": [
+        22,
+        25
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/WKVWF/3",
+      "gt": [
+        11,
+        13
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/93REJ/0",
+      "gt": [
+        11,
+        12
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FNBYE/0",
+      "gt": [
+        7,
+        18
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/8SXHK/2",
+      "gt": [
+        19,
+        20
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/Y44TV/0",
+      "gt": [
+        7,
+        23
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 31,
+      "selected_frames_inside_gt": 16,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/CUQYX/2",
+      "gt": [
+        22,
+        26
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/L0QNM/0",
+      "gt": [
+        0,
+        10
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 20,
+      "selected_frames_inside_gt": 10,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/PT4XS/2",
+      "gt": [
+        23,
+        31
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 16,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/ICQZX/0",
+      "gt": [
+        1,
+        4
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/4H935/4",
+      "gt": [
+        24,
+        32
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 16,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/OQ54Y/3",
+      "gt": [
+        8,
+        10
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/NW0KT/1",
+      "gt": [
+        12,
+        15
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/O1LMX/4",
+      "gt": [
+        7,
+        12
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/5NG6Q/0",
+      "gt": [
+        11,
+        19
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 15,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/PRTAJ/3",
+      "gt": [
+        15,
+        28
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 26,
+      "selected_frames_inside_gt": 13,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/MUE2B/4",
+      "gt": [
+        1,
+        3
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 3,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/TCJWE/0",
+      "gt": [
+        14,
+        19
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/T5SI3/1",
+      "gt": [
+        10,
+        13
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 5,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/OPMF7/1",
+      "gt": [
+        7,
+        11
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/RBQ9Y/7",
+      "gt": [
+        11,
+        13
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/81VSN/0",
+      "gt": [
+        19,
+        24
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 9,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/PZ0ND/0",
+      "gt": [
+        5,
+        11
+      ],
+      "outcome": "recovered",
+      "native_frames_inside_gt": 11,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/3YQE2/0",
+      "gt": [
+        24,
+        27
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/XPXWY/0",
+      "gt": [
+        0,
+        3
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FQ8FN/0",
+      "gt": [
+        15,
+        24
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 17,
+      "selected_frames_inside_gt": 9,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/9LWQ6/2",
+      "gt": [
+        19,
+        22
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 5,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/62AC0/0",
+      "gt": [
+        5,
+        6
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/RIZ7Y/0",
+      "gt": [
+        29,
+        31
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/MK16R/1",
+      "gt": [
+        27,
+        29
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 3,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/O0349/1",
+      "gt": [
+        24,
+        30
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 11,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/L8CC0/0",
+      "gt": [
+        30,
+        36
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/AYZS4/0",
+      "gt": [
+        7,
+        19
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 24,
+      "selected_frames_inside_gt": 12,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/KWZSA/1",
+      "gt": [
+        0,
+        15
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 30,
+      "selected_frames_inside_gt": 15,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/LSFJG/3",
+      "gt": [
+        20,
+        21
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/0PVKV/0",
+      "gt": [
+        0,
+        1
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/8LLI3/1",
+      "gt": [
+        6,
+        10
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 7,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/WD35N/3",
+      "gt": [
+        3,
+        5
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/GL7E6/0",
+      "gt": [
+        21,
+        24
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 5,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/S2S7I/1",
+      "gt": [
+        2,
+        3
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/OOKN5/0",
+      "gt": [
+        22,
+        25
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/FC2SK/0",
+      "gt": [
+        5,
+        8
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "charades-timelens",
+      "sample_id": "charades-timelens/2P7A9/1",
+      "gt": [
+        22,
+        31
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 18,
+      "selected_frames_inside_gt": 9,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/trcIoufeEgM_210.0_360.0/0",
+      "gt": [
+        75,
+        96
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 42,
+      "selected_frames_inside_gt": 21,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/71Fa81Wr-dE_360.0_510.0/0",
+      "gt": [
+        49,
+        53
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/idvZpkYWOMQ_510.0_660.0/0",
+      "gt": [
+        17,
+        21
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/m0cZFcXa5sc_210.0_360.0/0",
+      "gt": [
+        73,
+        84
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/hm4l6e_V-hQ_360.0_510.0/0",
+      "gt": [
+        0,
+        150
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 300,
+      "selected_frames_inside_gt": 150,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/h6sCcWcLU7A_660.0_810.0/0",
+      "gt": [
+        0,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 300,
+      "selected_frames_inside_gt": 150,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/6IO6lBl332U_510.0_660.0/0",
+      "gt": [
+        0,
+        143
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 286,
+      "selected_frames_inside_gt": 143,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/bP5KfdFJzC4_210.0_360.0/0",
+      "gt": [
+        44,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 212,
+      "selected_frames_inside_gt": 106,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/aG3duH53XDs_60.0_210.0/0",
+      "gt": [
+        0,
+        30
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 60,
+      "selected_frames_inside_gt": 30,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/4IYQN95j6ok_510.0_660.0/0",
+      "gt": [
+        121,
+        122
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/bX9rzBk4maI_60.0_210.0/0",
+      "gt": [
+        137,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 26,
+      "selected_frames_inside_gt": 13,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/ocLUzCNodj4_510.0_660.0/0",
+      "gt": [
+        87,
+        119
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 64,
+      "selected_frames_inside_gt": 32,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/L9cUEhaXnK4_660.0_810.0/0",
+      "gt": [
+        62,
+        69
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 14,
+      "selected_frames_inside_gt": 7,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/QHFy-nWNJYk_360.0_510.0/0",
+      "gt": [
+        85,
+        87
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/E6yFTWlChmE_510.0_660.0/0",
+      "gt": [
+        42,
+        53
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/eRqYUTA5JJo_360.0_510.0/0",
+      "gt": [
+        1,
+        7
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/v9bV5ERmcCk_60.0_210.0/0",
+      "gt": [
+        0,
+        49
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 98,
+      "selected_frames_inside_gt": 49,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/mpVKDcu6R5Y_360.0_510.0/0",
+      "gt": [
+        141,
+        146
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/lWO0pIpnmIw_360.0_510.0/0",
+      "gt": [
+        60,
+        62
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/hWr2e0vQaLA_60.0_210.0/0",
+      "gt": [
+        76,
+        77
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/PS5rtWdxn3A_510.0_660.0/0",
+      "gt": [
+        14,
+        18
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/23YBs2JxE-k_60.0_210.0/0",
+      "gt": [
+        8,
+        50
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 84,
+      "selected_frames_inside_gt": 42,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/kE-LxJdtTT0_60.0_210.0/0",
+      "gt": [
+        13,
+        16
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/UvgDldse9KU_60.0_210.0/0",
+      "gt": [
+        140,
+        150
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 20,
+      "selected_frames_inside_gt": 10,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/7cNySQnKFaE_60.0_210.0/0",
+      "gt": [
+        0,
+        150
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 300,
+      "selected_frames_inside_gt": 150,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Z3-IZ3HAmIA_60.0_210.0/0",
+      "gt": [
+        95,
+        98
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/iB1iaveR00c_210.0_360.0/0",
+      "gt": [
+        55,
+        61
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/BxujMCkwFLI_360.0_510.0/0",
+      "gt": [
+        6,
+        20
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 28,
+      "selected_frames_inside_gt": 14,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/X3B-d-QsWXY_360.0_510.0/0",
+      "gt": [
+        81,
+        88
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 14,
+      "selected_frames_inside_gt": 7,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/WEpnzfufxJQ_60.0_210.0/0",
+      "gt": [
+        0,
+        145
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 290,
+      "selected_frames_inside_gt": 145,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/A_MFAuOwK5k_360.0_510.0/0",
+      "gt": [
+        23,
+        36
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 26,
+      "selected_frames_inside_gt": 13,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/VRoXu96WlbM_60.0_210.0/0",
+      "gt": [
+        108,
+        123
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 30,
+      "selected_frames_inside_gt": 15,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/M0aeShHuNvg_360.0_510.0/0",
+      "gt": [
+        130,
+        142
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 24,
+      "selected_frames_inside_gt": 12,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/SyMt-tik9q0_210.0_360.0/0",
+      "gt": [
+        86,
+        120
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 68,
+      "selected_frames_inside_gt": 34,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/EE0NcEec_mo_210.0_360.0/0",
+      "gt": [
+        32,
+        38
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/NzyjaMWxNrU_60.0_210.0/0",
+      "gt": [
+        66,
+        89
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 46,
+      "selected_frames_inside_gt": 23,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/UdiR9BWQKew_60.0_210.0/0",
+      "gt": [
+        126,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 48,
+      "selected_frames_inside_gt": 24,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/VRoXu96WlbM_510.0_660.0/0",
+      "gt": [
+        38,
+        48
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 20,
+      "selected_frames_inside_gt": 10,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Y2GVVC_cD_E_210.0_360.0/0",
+      "gt": [
+        32,
+        56
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 48,
+      "selected_frames_inside_gt": 24,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/oQeSC0A1wuc_210.0_360.0/0",
+      "gt": [
+        16,
+        23
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 14,
+      "selected_frames_inside_gt": 7,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/-4Mlqc7PbZY_510.0_660.0/0",
+      "gt": [
+        123,
+        149
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 52,
+      "selected_frames_inside_gt": 26,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/A0JmK8Dwv3Q_660.0_810.0/0",
+      "gt": [
+        96,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 108,
+      "selected_frames_inside_gt": 54,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/kMuq1MNhP00_360.0_510.0/0",
+      "gt": [
+        28,
+        30
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/9A_pVLuhN4Q_60.0_210.0/0",
+      "gt": [
+        88,
+        92
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/4HeSJ7tMo48_60.0_210.0/0",
+      "gt": [
+        120,
+        123
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/iuMlh75-tzs_510.0_660.0/0",
+      "gt": [
+        0,
+        38
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 76,
+      "selected_frames_inside_gt": 38,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/DDiq5C34KL4_360.0_510.0/0",
+      "gt": [
+        7,
+        18
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/pmGyw055pQg_60.0_210.0/0",
+      "gt": [
+        0,
+        135
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 270,
+      "selected_frames_inside_gt": 135,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/DTInxNfWXVc_360.0_510.0/0",
+      "gt": [
+        0,
+        21
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 42,
+      "selected_frames_inside_gt": 21,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/c2iz3qqVRbg_60.0_210.0/0",
+      "gt": [
+        55,
+        59
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/bImK3gPEvc4_60.0_210.0/0",
+      "gt": [
+        79,
+        94
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 30,
+      "selected_frames_inside_gt": 15,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Ehpo8gXg27I_660.0_810.0/0",
+      "gt": [
+        108,
+        114
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/gpDpN44mky0_360.0_510.0/0",
+      "gt": [
+        133,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 34,
+      "selected_frames_inside_gt": 17,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/KDpsbJHx1RI_210.0_360.0/0",
+      "gt": [
+        72,
+        80
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 16,
+      "selected_frames_inside_gt": 8,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/xRClGm0DmzU_60.0_210.0/0",
+      "gt": [
+        95,
+        98
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/OR7oOU8S7Jc_360.0_510.0/0",
+      "gt": [
+        27,
+        38
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Z2hmY5JrQmo_210.0_360.0/0",
+      "gt": [
+        29,
+        39
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 20,
+      "selected_frames_inside_gt": 10,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/eGBKPpkSoM0_60.0_210.0/0",
+      "gt": [
+        98,
+        99
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/_t21xx94wZw_60.0_210.0/0",
+      "gt": [
+        21,
+        25
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/qBe1PUrRHUo_510.0_660.0/0",
+      "gt": [
+        37,
+        38
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/iWBU-K5dbhE_210.0_360.0/0",
+      "gt": [
+        8,
+        14
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 12,
+      "selected_frames_inside_gt": 6,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Ps1SNAGQTc0_360.0_510.0/0",
+      "gt": [
+        0,
+        46
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 92,
+      "selected_frames_inside_gt": 46,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/XzxRMH7G8Lk_60.0_210.0/0",
+      "gt": [
+        21,
+        25
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 8,
+      "selected_frames_inside_gt": 4,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/ngen9r1T-5w_210.0_360.0/0",
+      "gt": [
+        0,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 300,
+      "selected_frames_inside_gt": 150,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/pu5p_ojK6BI_210.0_360.0/0",
+      "gt": [
+        0,
+        24
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 48,
+      "selected_frames_inside_gt": 24,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/NM0rYteX0DU_60.0_210.0/0",
+      "gt": [
+        46,
+        70
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 48,
+      "selected_frames_inside_gt": 24,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/VUV77-5ERxA_60.0_210.0/0",
+      "gt": [
+        36,
+        63
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 54,
+      "selected_frames_inside_gt": 27,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Gwdizqh16JY_360.0_510.0/0",
+      "gt": [
+        131,
+        133
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/av5DZl8MvcQ_360.0_510.0/0",
+      "gt": [
+        65,
+        68
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Ehpo8gXg27I_60.0_210.0/0",
+      "gt": [
+        22,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 256,
+      "selected_frames_inside_gt": 128,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/x1m7B8s1sQ0_210.0_360.0/0",
+      "gt": [
+        88,
+        99
+      ],
+      "outcome": "both_success",
+      "native_frames_inside_gt": 22,
+      "selected_frames_inside_gt": 11,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/tb6Br2F4KQM_360.0_510.0/0",
+      "gt": [
+        72,
+        88
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 32,
+      "selected_frames_inside_gt": 16,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/pA6Z-qYhSNg_210.0_360.0/0",
+      "gt": [
+        2,
+        4
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/2vFzBa_WKNg_210.0_360.0/0",
+      "gt": [
+        0,
+        19
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 38,
+      "selected_frames_inside_gt": 19,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/x6IuCndPqkU_210.0_360.0/0",
+      "gt": [
+        74,
+        76
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/E6yFTWlChmE_210.0_360.0/0",
+      "gt": [
+        0,
+        36
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 72,
+      "selected_frames_inside_gt": 36,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/q4WEUoz2wHc_360.0_510.0/0",
+      "gt": [
+        102,
+        127
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 50,
+      "selected_frames_inside_gt": 25,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/MkdG8OXExIo_660.0_810.0/0",
+      "gt": [
+        112,
+        130
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 36,
+      "selected_frames_inside_gt": 18,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/B1RpWUrs06U_60.0_210.0/0",
+      "gt": [
+        79,
+        99
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 40,
+      "selected_frames_inside_gt": 20,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/pmGyw055pQg_360.0_510.0/0",
+      "gt": [
+        0,
+        10
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 20,
+      "selected_frames_inside_gt": 10,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/4IYQN95j6ok_210.0_360.0/0",
+      "gt": [
+        75,
+        80
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/zKs0TO6ZTBI_60.0_210.0/0",
+      "gt": [
+        54,
+        70
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 32,
+      "selected_frames_inside_gt": 16,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/T9ptpjvuIP8_210.0_360.0/0",
+      "gt": [
+        41,
+        56
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 30,
+      "selected_frames_inside_gt": 15,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/DHHHHFojz3E_510.0_660.0/0",
+      "gt": [
+        116,
+        132
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 32,
+      "selected_frames_inside_gt": 16,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/2iW3ei-5fpE_60.0_210.0/0",
+      "gt": [
+        24,
+        37
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 26,
+      "selected_frames_inside_gt": 13,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/eBFyZ-JI_1s_210.0_360.0/0",
+      "gt": [
+        28,
+        50
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 44,
+      "selected_frames_inside_gt": 22,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/Kuq50cVSFbw_360.0_510.0/0",
+      "gt": [
+        53,
+        91
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 76,
+      "selected_frames_inside_gt": 38,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/a2KIsaS9iJg_210.0_360.0/0",
+      "gt": [
+        24,
+        49
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 50,
+      "selected_frames_inside_gt": 25,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/M2MuFhHSfIU_360.0_510.0/0",
+      "gt": [
+        123,
+        150
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 54,
+      "selected_frames_inside_gt": 27,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/xUeRLu1o0v4_210.0_360.0/0",
+      "gt": [
+        121,
+        143
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 44,
+      "selected_frames_inside_gt": 22,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/av5DZl8MvcQ_60.0_210.0/0",
+      "gt": [
+        0,
+        19
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 38,
+      "selected_frames_inside_gt": 19,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/X6g8OD7TdcY_60.0_210.0/0",
+      "gt": [
+        47,
+        86
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 78,
+      "selected_frames_inside_gt": 39,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/g614xfyWKoE_210.0_360.0/1",
+      "gt": [
+        58,
+        61
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 6,
+      "selected_frames_inside_gt": 3,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/XzxRMH7G8Lk_510.0_660.0/0",
+      "gt": [
+        147,
+        148
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 2,
+      "selected_frames_inside_gt": 1,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/eeeYIo6nxcA_210.0_360.0/0",
+      "gt": [
+        0,
+        150
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 300,
+      "selected_frames_inside_gt": 150,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/DTh3uCDtres_360.0_510.0/0",
+      "gt": [
+        20,
+        77
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 114,
+      "selected_frames_inside_gt": 57,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/hoalP6K54Tk_360.0_510.0/0",
+      "gt": [
+        41,
+        58
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 34,
+      "selected_frames_inside_gt": 17,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/tlQPRLVDyH4_60.0_210.0/0",
+      "gt": [
+        5,
+        10
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 10,
+      "selected_frames_inside_gt": 5,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/MkdG8OXExIo_510.0_660.0/0",
+      "gt": [
+        0,
+        2
+      ],
+      "outcome": "regressed",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    },
+    {
+      "model_key": "qwen25",
+      "dataset": "qvhighlights-timelens",
+      "sample_id": "qvhighlights-timelens/T9ptpjvuIP8_360.0_510.0/0",
+      "gt": [
+        50,
+        52
+      ],
+      "outcome": "both_fail",
+      "native_frames_inside_gt": 4,
+      "selected_frames_inside_gt": 2,
+      "lost_all_frame_points": false,
+      "no_selected_frame_point": false
+    }
+  ]
+}

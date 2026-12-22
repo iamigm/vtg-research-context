@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_unchanged": true,
+  "step_entropy_checks": 5905,
+  "viewer_error_delta_agreement": true,
+  "post_error_excluded": true,
+  "first_error_unique": true,
+  "generated_tables_from_summary": true
+}

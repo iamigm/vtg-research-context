@@ -1,0 +1,182 @@
+[
+  {
+    "model": "qwen25",
+    "sample": "charades-timelens_00001",
+    "bitwise_equal": true,
+    "uncached_seconds": 7.487649202346802,
+    "miss": {
+      "seconds": 4.8892817273736,
+      "ready_at": 1792754121.977129,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": false,
+          "seconds": 3.446148134768009,
+          "key": "bbf3472e56d73f682ba6af9cec01a1eccf70f578e3c4035f19bbdc2fb21ec642"
+        }
+      ]
+    },
+    "hit": {
+      "seconds": 0.9387046545743942,
+      "ready_at": 1792754122.915864,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": true,
+          "seconds": 0.13427449762821198,
+          "key": "bbf3472e56d73f682ba6af9cec01a1eccf70f578e3c4035f19bbdc2fb21ec642"
+        }
+      ]
+    }
+  },
+  {
+    "model": "qwen25",
+    "sample": "activitynet-timelens_00001",
+    "bitwise_equal": true,
+    "uncached_seconds": 6.611283779144287,
+    "miss": {
+      "seconds": 6.5402259565889835,
+      "ready_at": 1792754136.1870914,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": false,
+          "seconds": 5.228734917938709,
+          "key": "a8d3ecaed75838d071662667b2387d64a2fc5c53b2d6eb693fc7a92b42b59711"
+        }
+      ]
+    },
+    "hit": {
+      "seconds": 0.8686268590390682,
+      "ready_at": 1792754137.0728106,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": true,
+          "seconds": 0.11337066069245338,
+          "key": "a8d3ecaed75838d071662667b2387d64a2fc5c53b2d6eb693fc7a92b42b59711"
+        }
+      ]
+    }
+  },
+  {
+    "model": "qwen25",
+    "sample": "qvhighlights-timelens_00001",
+    "bitwise_equal": true,
+    "uncached_seconds": 4.77195143699646,
+    "miss": {
+      "seconds": 5.273367144167423,
+      "ready_at": 1792754147.2531254,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": false,
+          "seconds": 3.8400420509278774,
+          "key": "5e6156a898242f1b3cdb031dbbd3f607963fe17f53512f97bcc0c41743bf8493"
+        }
+      ]
+    },
+    "hit": {
+      "seconds": 1.0149183496832848,
+      "ready_at": 1792754148.2764838,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": true,
+          "seconds": 0.1437869481742382,
+          "key": "5e6156a898242f1b3cdb031dbbd3f607963fe17f53512f97bcc0c41743bf8493"
+        }
+      ]
+    }
+  },
+  {
+    "model": "qwen3",
+    "sample": "charades-timelens_00001",
+    "bitwise_equal": true,
+    "uncached_seconds": 6.634290933609009,
+    "miss": {
+      "seconds": 6.379454828798771,
+      "ready_at": 1792754161.48335,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": false,
+          "seconds": 3.693336356431246,
+          "key": "ed7d295515b788fafd000b09a38cb1ba7aedc32cc73843d03cc1f370cb49061d"
+        }
+      ]
+    },
+    "hit": {
+      "seconds": 2.3480025343596935,
+      "ready_at": 1792754163.8474658,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": true,
+          "seconds": 0.14857735857367516,
+          "key": "ed7d295515b788fafd000b09a38cb1ba7aedc32cc73843d03cc1f370cb49061d"
+        }
+      ]
+    }
+  },
+  {
+    "model": "qwen3",
+    "sample": "activitynet-timelens_00001",
+    "bitwise_equal": true,
+    "uncached_seconds": 8.051648616790771,
+    "miss": {
+      "seconds": 8.400878295302391,
+      "ready_at": 1792754180.4728963,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": false,
+          "seconds": 5.731473356485367,
+          "key": "30227ce50e19f4fcd279c35013961a882478a63b33ed76ac48ce72033b53c95c"
+        }
+      ]
+    },
+    "hit": {
+      "seconds": 2.1627758517861366,
+      "ready_at": 1792754182.6573036,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": true,
+          "seconds": 0.1452370509505272,
+          "key": "30227ce50e19f4fcd279c35013961a882478a63b33ed76ac48ce72033b53c95c"
+        }
+      ]
+    }
+  },
+  {
+    "model": "qwen3",
+    "sample": "qvhighlights-timelens_00001",
+    "bitwise_equal": true,
+    "uncached_seconds": 6.122521638870239,
+    "miss": {
+      "seconds": 6.264685705304146,
+      "ready_at": 1792754195.2123861,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": false,
+          "seconds": 3.6280576921999454,
+          "key": "290806df0e55b0031a755ef34a8d3244e9a006ca25fb6b008d86b189df8f3f09"
+        }
+      ]
+    },
+    "hit": {
+      "seconds": 2.3353128731250763,
+      "ready_at": 1792754197.5607464,
+      "worker_pid": 3573943,
+      "cache": [
+        {
+          "hit": true,
+          "seconds": 0.15074893087148666,
+          "key": "290806df0e55b0031a755ef34a8d3244e9a006ca25fb6b008d86b189df8f3f09"
+        }
+      ]
+    }
+  }
+]

@@ -6115,3 +6115,29 @@
 - conversations/01a29e4c-9955-75f1-8930-fccfbe30e6ed.md
 
 결과표 1372개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-23T00:59:56.956253+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1081개 코드·의존성 파일. 이전 commit: 4178f47f0c02cd7f83b66dd4a4db5273016391b9.
+
+추가 15 / 변경 2 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/__init__.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/audit.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/campaign.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/core.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/engine.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/launch.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/policy.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/report.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/smoke.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/train.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.css
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.js
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view_smoke.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/vision.py
+- code/experiments/_lib/family_catalog.py
+- code/experiments/fine-tuning/_lib/publish.py
+
+결과표 1372개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

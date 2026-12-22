@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-10-23T19:43:38+0900",
+  "change": "DataLoader workers per model: 2 -> 4",
+  "generation_settings_unchanged": true,
+  "preprocessing_algorithm_unchanged": true,
+  "cpu_quota_cores": 12,
+  "pre_restart_completed": 10212,
+  "baseline_recent": {
+    "qwen25": {
+      "samples": 119,
+      "wall_seconds": 594.5,
+      "generation_seconds": 171.3
+    },
+    "qwen3": {
+      "samples": 119,
+      "wall_seconds": 773.0,
+      "generation_seconds": 198.2
+    }
+  },
+  "observed_gpu_mean_percent": 52.4888888889,
+  "observed_idle_samples": 19,
+  "observation_samples": 45,
+  "post_restart_validation": "measured",
+  "measured_models": [
+    "qwen25",
+    "qwen3"
+  ]
+}

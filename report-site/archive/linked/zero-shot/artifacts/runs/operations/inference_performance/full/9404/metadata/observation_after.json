@@ -1,0 +1,4682 @@
+[
+  {
+    "time": 1792753670.2887967,
+    "gpu": "0, 0, 121.36, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82844,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 158728,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145116,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159485,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 150893,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152020,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45875200
+      },
+      "3499983": {
+        "ticks": 155098,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066363581648",
+      "user_usec": "15477125250218",
+      "system_usec": "2589238331430",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605497",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132801\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077924\n"
+  },
+  {
+    "time": 1792753670.8163493,
+    "gpu": "0, 0, 121.24, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 158788,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145185,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 150946,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155158,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066367381241",
+      "user_usec": "15477128482883",
+      "system_usec": "2589238898357",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605502",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753671.3432775,
+    "gpu": "0, 0, 121.14, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 158842,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145242,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159643,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 150999,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155220,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066370539920",
+      "user_usec": "15477130854012",
+      "system_usec": "2589239685907",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605507",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753671.8703787,
+    "gpu": "0, 0, 121.05, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 158895,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145294,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159705,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151052,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155280,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066373459901",
+      "user_usec": "15477132637846",
+      "system_usec": "2589240822055",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605512",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753672.3988037,
+    "gpu": "0, 0, 120.97, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 158947,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145347,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159758,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151104,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155340,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066376324613",
+      "user_usec": "15477134539605",
+      "system_usec": "2589241785008",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605518",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753672.92631,
+    "gpu": "0, 0, 120.91, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159000,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145400,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159810,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151157,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155397,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066379160199",
+      "user_usec": "15477136299634",
+      "system_usec": "2589242860564",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605523",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753673.453926,
+    "gpu": "0, 0, 120.81, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66565,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159053,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145452,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159863,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151209,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155449,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066382378569",
+      "user_usec": "15477137853330",
+      "system_usec": "2589244525238",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605528",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753674.0497818,
+    "gpu": "0, 0, 120.76, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66573,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159113,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159923,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151269,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155508,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066385919823",
+      "user_usec": "15477138864570",
+      "system_usec": "2589247055253",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605534",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753674.5781338,
+    "gpu": "0, 0, 120.74, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66574,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159165,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 159975,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151321,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155561,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066388255245",
+      "user_usec": "15477139782212",
+      "system_usec": "2589248473032",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605539",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132804\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077928\n"
+  },
+  {
+    "time": 1792753675.10227,
+    "gpu": "0, 0, 120.66, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66574,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159218,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160027,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45867008
+      },
+      "3499968": {
+        "ticks": 151374,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155614,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066390494745",
+      "user_usec": "15477140826903",
+      "system_usec": "2589249667842",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605545",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132806\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077929\n"
+  },
+  {
+    "time": 1792753675.6272397,
+    "gpu": "99, 43, 225.74, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66615,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82856,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159270,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160080,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151462,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155666,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066393421906",
+      "user_usec": "15477142741079",
+      "system_usec": "2589250680827",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605550",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077938\n"
+  },
+  {
+    "time": 1792753676.1551056,
+    "gpu": "99, 27, 566.55, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66668,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82866,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159323,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151542,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155719,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066396099016",
+      "user_usec": "15477144399957",
+      "system_usec": "2589251699059",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605555",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077938\n"
+  },
+  {
+    "time": 1792753676.6824474,
+    "gpu": "50, 20, 500.22, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82866,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159376,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151614,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155772,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066398358904",
+      "user_usec": "15477145732764",
+      "system_usec": "2589252626140",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605560",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077938\n"
+  },
+  {
+    "time": 1792753677.2122452,
+    "gpu": "0, 0, 201.36, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82866,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159429,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151680,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155825,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066400128996",
+      "user_usec": "15477146811901",
+      "system_usec": "2589253317095",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605566",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077938\n"
+  },
+  {
+    "time": 1792753677.7409277,
+    "gpu": "0, 0, 121.22, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82867,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159481,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151732,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155878,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066401751289",
+      "user_usec": "15477147578783",
+      "system_usec": "2589254172506",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605571",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077938\n"
+  },
+  {
+    "time": 1792753678.2704363,
+    "gpu": "0, 0, 120.98, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82867,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159534,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45309952
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151786,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155930,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066403420339",
+      "user_usec": "15477148763732",
+      "system_usec": "2589254656606",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605576",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132815\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077938\n"
+  },
+  {
+    "time": 1792753678.7989223,
+    "gpu": "0, 0, 120.81, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82874,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159608,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151838,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 155983,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066405391389",
+      "user_usec": "15477150068078",
+      "system_usec": "2589255323311",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605582",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753679.3295105,
+    "gpu": "95, 50, 322.80, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82929,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159671,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151892,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156037,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066408186047",
+      "user_usec": "15477151935914",
+      "system_usec": "2589256250133",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605587",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753679.8625774,
+    "gpu": "98, 30, 626.32, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66712,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 82982,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159728,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160094,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 151960,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156090,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066410922070",
+      "user_usec": "15477153875395",
+      "system_usec": "2589257046674",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605592",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753680.3913758,
+    "gpu": "72, 29, 494.62, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83035,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159786,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160122,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152040,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156142,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066413768934",
+      "user_usec": "15477156509412",
+      "system_usec": "2589257259522",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605598",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753680.9217136,
+    "gpu": "98, 30, 527.70, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83089,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159852,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160200,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152119,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156195,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066417582806",
+      "user_usec": "15477159637555",
+      "system_usec": "2589257945250",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605603",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753681.4512558,
+    "gpu": "54, 19, 544.54, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83142,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159925,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160272,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152193,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 151943,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156249,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066420900807",
+      "user_usec": "15477162720792",
+      "system_usec": "2589258180014",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605608",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753681.9833324,
+    "gpu": "74, 24, 459.05, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83197,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 159991,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160344,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152263,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152005,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156302,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066424734306",
+      "user_usec": "15477166271863",
+      "system_usec": "2589258462442",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605613",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753682.5146108,
+    "gpu": "99, 30, 627.53, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83250,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160057,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160417,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152333,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152081,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152055,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156355,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066428684514",
+      "user_usec": "15477169911983",
+      "system_usec": "2589258772531",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605619",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753683.0431094,
+    "gpu": "55, 20, 446.49, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83303,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160120,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160486,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152390,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152154,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152061,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156407,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066432479957",
+      "user_usec": "15477172950676",
+      "system_usec": "2589259529280",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605624",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753683.573309,
+    "gpu": "98, 29, 479.60, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83357,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160177,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160548,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152443,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152224,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152142,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156460,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066436869728",
+      "user_usec": "15477176164619",
+      "system_usec": "2589260705109",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605629",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753684.101471,
+    "gpu": "65, 22, 586.36, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66719,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83410,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160236,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160601,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152496,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152296,
+        "state": "R",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152214,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156514,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 992620544
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066441073649",
+      "user_usec": "15477179313331",
+      "system_usec": "2589261760317",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605635",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132839\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077962\n"
+  },
+  {
+    "time": 1792753684.6301155,
+    "gpu": "0, 0, 326.01, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66729,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160294,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160654,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152548,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152365,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152288,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156587,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066445349669",
+      "user_usec": "15477182571665",
+      "system_usec": "2589262778004",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605640",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132841\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077965\n"
+  },
+  {
+    "time": 1792753685.1590633,
+    "gpu": "99, 41, 406.90, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66784,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160351,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160707,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152601,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152424,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152361,
+        "state": "R",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156663,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066449742617",
+      "user_usec": "15477186024142",
+      "system_usec": "2589263718475",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605645",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132841\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077965\n"
+  },
+  {
+    "time": 1792753685.6890795,
+    "gpu": "99, 28, 617.59, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66840,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160404,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155604,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 633036800
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160759,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152651,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152478,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152429,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156741,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066454119069",
+      "user_usec": "15477188709934",
+      "system_usec": "2589265409134",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605651",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132841\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077965\n"
+  },
+  {
+    "time": 1792753686.2183917,
+    "gpu": "99, 42, 511.23, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66899,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160457,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155650,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160813,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152651,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152530,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152496,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156816,
+        "state": "S",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066458777243",
+      "user_usec": "15477191897001",
+      "system_usec": "2589266880242",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605656",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132847\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077970\n"
+  },
+  {
+    "time": 1792753686.7479646,
+    "gpu": "99, 28, 614.55, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 66952,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160510,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155724,
+        "state": "S",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145496,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160866,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152651,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152583,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152550,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156884,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066463029283",
+      "user_usec": "15477194930656",
+      "system_usec": "2589268098627",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605661",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132847\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077970\n"
+  },
+  {
+    "time": 1792753687.2816343,
+    "gpu": "50, 20, 536.08, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67008,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160563,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155795,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145518,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160919,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152651,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152636,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152603,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 156949,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066467589457",
+      "user_usec": "15477198139785",
+      "system_usec": "2589269449672",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605666",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132847\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077970\n"
+  },
+  {
+    "time": 1792753687.8119059,
+    "gpu": "99, 29, 516.13, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67061,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83424,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160615,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155863,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145597,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 160972,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46030848
+      },
+      "3499968": {
+        "ticks": 152651,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152690,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152656,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 157003,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066472990610",
+      "user_usec": "15477201385289",
+      "system_usec": "2589271605321",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605672",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132847\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077970\n"
+  },
+  {
+    "time": 1792753688.3422475,
+    "gpu": "50, 20, 557.47, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67114,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83429,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160668,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155922,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145672,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 152651,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1512951808
+      },
+      "3499969": {
+        "ticks": 152743,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152709,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 157057,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066477523368",
+      "user_usec": "15477204511818",
+      "system_usec": "2589273011549",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605677",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132852\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077976\n"
+  },
+  {
+    "time": 1792753688.8722668,
+    "gpu": "99, 43, 502.82, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67169,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83435,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160722,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 155974,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145743,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 152711,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152795,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152762,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 157109,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066482296918",
+      "user_usec": "15477207756665",
+      "system_usec": "2589274540252",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605682",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132852\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077976\n"
+  },
+  {
+    "time": 1792753689.4011822,
+    "gpu": "99, 27, 624.02, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67222,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83436,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160775,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45494272
+      },
+      "3499951": {
+        "ticks": 156027,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145804,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 152779,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152848,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46088192
+      },
+      "3499982": {
+        "ticks": 152815,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 157162,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066486802929",
+      "user_usec": "15477210624601",
+      "system_usec": "2589276178328",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605688",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132852\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077976\n"
+  },
+  {
+    "time": 1792753689.9299028,
+    "gpu": "50, 19, 453.15, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67252,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83470,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160864,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156080,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145857,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 152855,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152868,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 157215,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066491628534",
+      "user_usec": "15477213486126",
+      "system_usec": "2589278142408",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605693",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132867\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077991\n"
+  },
+  {
+    "time": 1792753690.4583797,
+    "gpu": "98, 30, 493.08, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67259,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83525,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 160946,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156125,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145910,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 152928,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152921,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46039040
+      },
+      "3499983": {
+        "ticks": 157278,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066496149084",
+      "user_usec": "15477216651155",
+      "system_usec": "2589279497929",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605698",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132870\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6077994\n"
+  },
+  {
+    "time": 1792753690.9890833,
+    "gpu": "100, 36, 622.91, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67311,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83578,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161023,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156125,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 145963,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 152995,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152974,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157362,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066500650845",
+      "user_usec": "15477220145946",
+      "system_usec": "2589280504899",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605704",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753691.5194016,
+    "gpu": "100, 31, 593.14, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67364,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83641,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161090,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156125,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146016,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153064,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157434,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066504844910",
+      "user_usec": "15477223411537",
+      "system_usec": "2589281433373",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605709",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753692.0458765,
+    "gpu": "100, 24, 562.96, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67423,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83694,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161142,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156125,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146028,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161020,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153130,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157507,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066508565799",
+      "user_usec": "15477225994482",
+      "system_usec": "2589282571317",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605714",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753692.5750823,
+    "gpu": "99, 29, 447.77, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67476,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83747,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161195,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156125,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146028,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161084,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153191,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157570,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066512163701",
+      "user_usec": "15477229275095",
+      "system_usec": "2589282888606",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605719",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753693.1049805,
+    "gpu": "100, 27, 528.04, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67531,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83800,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161248,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156160,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146028,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161161,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153251,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157624,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066516099886",
+      "user_usec": "15477232612418",
+      "system_usec": "2589283487468",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605725",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753693.631286,
+    "gpu": "100, 35, 640.42, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67583,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83853,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161301,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156233,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146028,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161241,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153304,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157676,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066520506547",
+      "user_usec": "15477235929912",
+      "system_usec": "2589284576635",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605730",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753694.160111,
+    "gpu": "100, 27, 646.51, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67636,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83906,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161353,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156309,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146028,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161316,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153357,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157730,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066525301494",
+      "user_usec": "15477239614766",
+      "system_usec": "2589285686727",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605735",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753694.6869094,
+    "gpu": "99, 23, 462.83, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67689,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 83959,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161406,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156381,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146028,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161387,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153409,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152884,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157782,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066530421687",
+      "user_usec": "15477243239809",
+      "system_usec": "2589287181877",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605741",
+      "nr_throttled": "3737424",
+      "throttled_usec": "2354840750437",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753695.2174237,
+    "gpu": "100, 44, 418.68, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67754,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84011,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161458,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45662208
+      },
+      "3499951": {
+        "ticks": 156450,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146093,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161450,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153461,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 152958,
+        "state": "R",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157862,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066536783997",
+      "user_usec": "15477248490812",
+      "system_usec": "2589288293185",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605746",
+      "nr_throttled": "3737428",
+      "throttled_usec": "2354840934927",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132884\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078007\n"
+  },
+  {
+    "time": 1792753695.7472966,
+    "gpu": "100, 26, 633.84, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67807,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84076,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161547,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156519,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146168,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161503,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153514,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153031,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 157937,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066543037689",
+      "user_usec": "15477253359504",
+      "system_usec": "2589289678185",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605751",
+      "nr_throttled": "3737430",
+      "throttled_usec": "2354840993796",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753696.2770305,
+    "gpu": "100, 27, 648.98, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67860,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84129,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161623,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156586,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146242,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161556,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153566,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153111,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158011,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066548882086",
+      "user_usec": "15477258256500",
+      "system_usec": "2589290625585",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605756",
+      "nr_throttled": "3737430",
+      "throttled_usec": "2354840993796",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753696.811205,
+    "gpu": "99, 23, 564.35, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67921,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84182,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161702,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156650,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146313,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161610,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153582,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153185,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158085,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066554413162",
+      "user_usec": "15477263178987",
+      "system_usec": "2589291234175",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605762",
+      "nr_throttled": "3737430",
+      "throttled_usec": "2354840993796",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753697.3407965,
+    "gpu": "100, 37, 461.92, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 67976,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84235,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161775,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156709,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146386,
+        "state": "R",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161662,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153640,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153254,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158155,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066560478502",
+      "user_usec": "15477268511028",
+      "system_usec": "2589291967474",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605767",
+      "nr_throttled": "3737431",
+      "throttled_usec": "2354841057032",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753697.869231,
+    "gpu": "100, 27, 570.15, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68028,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84287,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161845,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156763,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146450,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161715,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153715,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153319,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 152987,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158220,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066566581672",
+      "user_usec": "15477273226867",
+      "system_usec": "2589293354804",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605772",
+      "nr_throttled": "3737433",
+      "throttled_usec": "2354841079630",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753698.4055622,
+    "gpu": "92, 24, 573.01, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68080,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84339,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161908,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156815,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146513,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161766,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153787,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153371,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153055,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158283,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066573076039",
+      "user_usec": "15477278268893",
+      "system_usec": "2589294807146",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605778",
+      "nr_throttled": "3737438",
+      "throttled_usec": "2354841388614",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753698.9337864,
+    "gpu": "100, 27, 565.20, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68132,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84392,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 161962,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156868,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146574,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161819,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153862,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153424,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153131,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158344,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066579098197",
+      "user_usec": "15477282923563",
+      "system_usec": "2589296174634",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605783",
+      "nr_throttled": "3737439",
+      "throttled_usec": "2354841392517",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753699.468682,
+    "gpu": "96, 21, 551.98, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68189,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84445,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 162014,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156921,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146632,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161872,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 153931,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153478,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153204,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158404,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066584976249",
+      "user_usec": "15477287671970",
+      "system_usec": "2589297304278",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605788",
+      "nr_throttled": "3737439",
+      "throttled_usec": "2354841392517",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753699.9975069,
+    "gpu": "100, 28, 525.91, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68241,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84498,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 162068,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 156974,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146686,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161925,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46198784
+      },
+      "3499968": {
+        "ticks": 154000,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153530,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153272,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158461,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066590766309",
+      "user_usec": "15477291707172",
+      "system_usec": "2589299059137",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605794",
+      "nr_throttled": "3737439",
+      "throttled_usec": "2354841392517",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132889\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078012\n"
+  },
+  {
+    "time": 1792753700.5268111,
+    "gpu": "100, 28, 569.32, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68294,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84562,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 162120,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 157028,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146739,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161944,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46370816
+      },
+      "3499968": {
+        "ticks": 154068,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153584,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153341,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158513,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066596161977",
+      "user_usec": "15477295533512",
+      "system_usec": "2589300628465",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605799",
+      "nr_throttled": "3737439",
+      "throttled_usec": "2354841392517",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132899\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078022\n"
+  },
+  {
+    "time": 1792753701.0562642,
+    "gpu": "100, 35, 473.30, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68357,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84617,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 162173,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 157049,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 646684672
+      },
+      "3499962": {
+        "ticks": 146791,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161944,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46370816
+      },
+      "3499968": {
+        "ticks": 154129,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153636,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153407,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158566,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066601124176",
+      "user_usec": "15477299081663",
+      "system_usec": "2589302042512",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605804",
+      "nr_throttled": "3737439",
+      "throttled_usec": "2354841392517",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132899\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078022\n"
+  },
+  {
+    "time": 1792753701.5850978,
+    "gpu": "100, 34, 552.34, 42099",
+    "processes": {
+      "3499920": {
+        "ticks": 68414,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1635778560
+      },
+      "3499921": {
+        "ticks": 84670,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 0
+      },
+      "3499949": {
+        "ticks": 162227,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 45826048
+      },
+      "3499951": {
+        "ticks": 157096,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 729714688
+      },
+      "3499962": {
+        "ticks": 146844,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 863125504
+      },
+      "3499963": {
+        "ticks": 161944,
+        "state": "S",
+        "wchan": "do_poll.constprop.0",
+        "read_bytes": 46370816
+      },
+      "3499968": {
+        "ticks": 154189,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 1537925120
+      },
+      "3499969": {
+        "ticks": 153690,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 46256128
+      },
+      "3499982": {
+        "ticks": 153469,
+        "state": "S",
+        "wchan": "futex_wait_queue",
+        "read_bytes": 46206976
+      },
+      "3499983": {
+        "ticks": 158618,
+        "state": "R",
+        "wchan": "0",
+        "read_bytes": 1013063680
+      }
+    },
+    "cpu": {
+      "usage_usec": "18066606453874",
+      "user_usec": "15477302880583",
+      "system_usec": "2589303573291",
+      "core_sched.force_idle_usec": "0",
+      "nr_periods": "62605810",
+      "nr_throttled": "3737439",
+      "throttled_usec": "2354841392517",
+      "nr_bursts": "0",
+      "burst_usec": "0"
+    },
+    "io_pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=6132907\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=6078030\n"
+  }
+]

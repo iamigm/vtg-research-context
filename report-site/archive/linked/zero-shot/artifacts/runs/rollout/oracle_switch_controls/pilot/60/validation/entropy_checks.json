@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "queries": 60,
+  "fixed_budget_pairs": 840,
+  "source_unchanged": true,
+  "fixed_support_ids": true,
+  "probability_logit_agreement": true,
+  "free_probe_epsilon_matched": true,
+  "baseline_match": true,
+  "random_repeats_within_query": true
+}

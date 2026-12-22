@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "sources_unchanged": true,
+  "counts": {
+    "unique_prefixes": 199189,
+    "candidates": 27460,
+    "queries": 900,
+    "greedy_candidates": 900,
+    "greedy_supported_candidates": 879,
+    "greedy_free_risk_occurrences": 4615,
+    "greedy_free_posterror_occurrences": 3995,
+    "alternative_free_candidates": 26560,
+    "alternative_free_supported_candidates": 26034,
+    "conditioning_risk_occurrences_excluded": 89737,
+    "conditioning_first_errors_excluded": 29933,
+    "alternative_free_free_posterror_occurrences": 78419,
+    "alternative_free_free_risk_occurrences": 37493,
+    "same_prechoice_distribution_pairs": 26560,
+    "unique_videos": 892,
+    "unique_risk_decisions": 42108
+  },
+  "same_prechoice_prefix_verified": true,
+  "forced_steps_excluded": true,
+  "shared_risk_steps_deduplicated": true,
+  "canonical_classifier_reused": true,
+  "independent_full_vocabulary_spotchecks": {
+    "passed": true,
+    "queries": 9,
+    "checks": [
+      {
+        "sample_key": "charades-timelens_00027",
+        "step": 13,
+        "entropy_nats": 3.3544242262892848e-12
+      },
+      {
+        "sample_key": "activitynet-timelens_00054",
+        "step": 14,
+        "entropy_nats": 1.1602107314673789e-07
+      },
+      {
+        "sample_key": "qvhighlights-timelens_00014",
+        "step": 15,
+        "entropy_nats": 1.3948898611331e-07
+      },
+      {
+        "sample_key": "activitynet-timelens_00181",
+        "step": 9,
+        "entropy_nats": 4.572920042751276e-05
+      },
+      {
+        "sample_key": "charades-timelens_02146",
+        "step": 13,
+        "entropy_nats": 3.8952064285527e-10
+      },
+      {
+        "sample_key": "qvhighlights-timelens_01284",
+        "step": 8,
+        "entropy_nats": 0.00011157309099592507
+      },
+      {
+        "sample_key": "activitynet-timelens_04030",
+        "step": 14,
+        "entropy_nats": 1.671987330675846
+      },
+      {
+        "sample_key": "charades-timelens_01135",
+        "step": 14,
+        "entropy_nats": 7.457764123872664e-07
+      },
+      {
+        "sample_key": "qvhighlights-timelens_00527",
+        "step": 11,
+        "entropy_nats": 0.5309362706676031
+      }
+    ]
+  }
+}

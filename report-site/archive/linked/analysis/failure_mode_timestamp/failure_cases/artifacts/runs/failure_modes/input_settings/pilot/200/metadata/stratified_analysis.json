@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "scope": "Exploratory paired subgroup results. GT fraction cutoffs are reused from the baseline analysis; no significance claim or causal attribution.",
+  "rows": [
+    {
+      "group": "qwen25/charades-timelens",
+      "bin": "GT <=10% of video",
+      "n": 40,
+      "baseline_R1_05": 7.5,
+      "timestamp_R1_05": 2.5,
+      "baseline_mIoU": 23.28896103896104,
+      "timestamp_mIoU": 11.986149267399266,
+      "recovered": 0,
+      "regressed": 2
+    },
+    {
+      "group": "qwen25/charades-timelens",
+      "bin": "GT 10-30% of video",
+      "n": 45,
+      "baseline_R1_05": 60.0,
+      "timestamp_R1_05": 22.22222222222222,
+      "baseline_mIoU": 52.68925518925519,
+      "timestamp_mIoU": 27.667224750558084,
+      "recovered": 1,
+      "regressed": 18
+    },
+    {
+      "group": "qwen25/charades-timelens",
+      "bin": "GT >30% of video",
+      "n": 15,
+      "baseline_R1_05": 60.0,
+      "timestamp_R1_05": 60.0,
+      "baseline_mIoU": 54.66655889234472,
+      "timestamp_mIoU": 58.35744517419841,
+      "recovered": 1,
+      "regressed": 1
+    },
+    {
+      "group": "qwen25/qvhighlights-timelens",
+      "bin": "GT <=10% of video",
+      "n": 55,
+      "baseline_R1_05": 50.90909090909091,
+      "timestamp_R1_05": 10.909090909090908,
+      "baseline_mIoU": 41.712116166661616,
+      "timestamp_mIoU": 17.14915966386555,
+      "recovered": 0,
+      "regressed": 22
+    },
+    {
+      "group": "qwen25/qvhighlights-timelens",
+      "bin": "GT 10-30% of video",
+      "n": 31,
+      "baseline_R1_05": 12.903225806451612,
+      "timestamp_R1_05": 6.451612903225806,
+      "baseline_mIoU": 30.70775882266419,
+      "timestamp_mIoU": 14.465853156587269,
+      "recovered": 0,
+      "regressed": 2
+    },
+    {
+      "group": "qwen25/qvhighlights-timelens",
+      "bin": "GT >30% of video",
+      "n": 14,
+      "baseline_R1_05": 28.57142857142857,
+      "timestamp_R1_05": 0.0,
+      "baseline_mIoU": 33.866335595855595,
+      "timestamp_mIoU": 6.446299112834267,
+      "recovered": 0,
+      "regressed": 4
+    }
+  ]
+}

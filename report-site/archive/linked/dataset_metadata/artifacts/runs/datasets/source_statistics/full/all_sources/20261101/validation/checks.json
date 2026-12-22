@@ -1,0 +1,20 @@
+{
+  "charades": {
+    "source_queries": 3363,
+    "manifest_queries": 3363,
+    "matching_after_text_normalization": true,
+    "missing_video_paths": []
+  },
+  "activitynet": {
+    "source_queries": 4500,
+    "manifest_queries": 4500,
+    "matching_after_text_normalization": true,
+    "missing_video_paths": []
+  },
+  "qvhighlights": {
+    "source_queries": 1541,
+    "manifest_queries": 1541,
+    "matching_after_text_normalization": true,
+    "missing_video_paths": []
+  }
+}

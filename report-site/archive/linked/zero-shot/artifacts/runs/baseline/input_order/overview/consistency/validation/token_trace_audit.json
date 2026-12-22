@@ -1,0 +1,32 @@
+{
+  "scope": "full_benchmark_v1 Qwen3 video_query token traces; snapshot during active run",
+  "counts": {
+    "activitynet-timelens": 3283,
+    "charades-timelens": 3363,
+    "qvhighlights-timelens": 100
+  },
+  "total": 6746,
+  "identical_to_legacy": 6725,
+  "different_from_legacy": 21,
+  "steps": 118633,
+  "step_distribution_fields": {
+    "raw": [
+      "top30",
+      "top30_mass",
+      "entropy_nats",
+      "span_alphabet_mass",
+      "eos_mass",
+      "probability_sum"
+    ],
+    "processed": [
+      "top30",
+      "top30_mass",
+      "entropy_nats",
+      "span_alphabet_mass",
+      "eos_mass",
+      "probability_sum"
+    ]
+  },
+  "query_video_traces_found": false,
+  "checked_at": "2026-10-23T12:38:10.848284+00:00"
+}

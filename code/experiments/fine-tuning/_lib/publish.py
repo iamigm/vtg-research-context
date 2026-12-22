@@ -124,8 +124,11 @@ def followups(run,scope,sample,check_input,register):
         run_cfg=read(folder/'metadata/run.json')
         require(all(run_cfg[k]==cfg[k] for k in ('split_sha256','model','revision')),'split or base model mismatch')
         require(run_cfg['run_id']==item['run_id'],'different training run')
-        if item.get('format')=='image_reasoning':
-            from image_reasoning.view import checked_projection
+        if item.get('format') in ('image_reasoning','frozen_reasoner'):
+            if item['format']=='frozen_reasoner':
+                from image_reasoning_frozen.view import checked_projection
+            else:
+                from image_reasoning.view import checked_projection
             path,values=checked_projection(item,scope,list(sample.values()),folder)
             register(item,path,values)
             continue
@@ -210,7 +213,7 @@ def _registry(run,location,scope,samples):
         source(source_id,path)
         methods[name]=dict(id=name,label=item['label'],source=source_id,group=group(name) if name in BASELINES else ("추가 대조군" if item.get("control") else "후속 실험"),
                            tag=item.get('tag'),condition=item.get('condition'),run_id=item['run_id'],primary=True,
-                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning') else None,
+                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner') else None,
                            family=Path(item['run']).parts[-3],control=item.get('control',False))
         if item.get('format')=='image_reasoning' and item.get('control'):
             methods[name]['group']='Zero-shot'

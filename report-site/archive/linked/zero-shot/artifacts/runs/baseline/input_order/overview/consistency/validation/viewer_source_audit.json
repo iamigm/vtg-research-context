@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "checked_pairs": 9404,
+  "checked_predictions": 18808,
+  "checks": [
+    "dataset sample identity",
+    "video metadata to media mapping",
+    "order labels",
+    "intervals equal original predictions",
+    "independent GT IoU recomputation",
+    "all samples retained in performance metrics"
+  ],
+  "datasets": {
+    "charades-timelens": {
+      "n": 3363,
+      "miou_vq": 0.48345970370093105,
+      "miou_qv": 0.46045653314939067,
+      "delta_pp": -2.3003170551540384,
+      "r05_vq": 0.535831103181683,
+      "r05_qv": 0.49687778768956287,
+      "qv_worse": 1285,
+      "qv_better": 1189,
+      "qv_equal": 889
+    },
+    "activitynet-timelens": {
+      "n": 4500,
+      "miou_vq": 0.46794714878617694,
+      "miou_qv": 0.3224303822303722,
+      "delta_pp": -14.551676655580476,
+      "r05_vq": 0.5126666666666667,
+      "r05_qv": 0.33755555555555555,
+      "qv_worse": 1961,
+      "qv_better": 944,
+      "qv_equal": 1595
+    },
+    "qvhighlights-timelens": {
+      "n": 1541,
+      "miou_vq": 0.5942038088687523,
+      "miou_qv": 0.3692582634546395,
+      "delta_pp": -22.494554541411283,
+      "r05_vq": 0.6437378325762492,
+      "r05_qv": 0.3926022063595068,
+      "qv_worse": 782,
+      "qv_better": 272,
+      "qv_equal": 487
+    },
+    "all": {
+      "n": 9404,
+      "miou_vq": 0.4941838815983384,
+      "miou_qv": 0.3794639541686171,
+      "delta_pp": -11.471992742972132,
+      "r05_vq": 0.5424287537218205,
+      "r05_qv": 0.4035516801361123,
+      "qv_worse": 4028,
+      "qv_better": 2405,
+      "qv_equal": 2971
+    }
+  },
+  "previous_default_first_page": {
+    "n": 40,
+    "miou_vq": 1.0,
+    "miou_qv": 0.0,
+    "delta_range": [
+      -1.0,
+      -1.0
+    ]
+  },
+  "ui_revision_checks": {
+    "default_sort_id": true,
+    "labels_vq_qv": true,
+    "full_performance_table": true,
+    "worst_case_warning": true,
+    "mobile_no_overflow": true,
+    "javascript_errors": []
+  }
+}

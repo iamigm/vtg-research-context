@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "responses": 6000,
+  "paired_samples": 300,
+  "fixed_spatial_grid": true,
+  "matched_pixels_and_timestamps_across_models_orders": true,
+  "gt_blind_input_schema": true,
+  "expected_count": 6000,
+  "stored_input_hashes_revalidated": true,
+  "metrics_independently_scored": true
+}

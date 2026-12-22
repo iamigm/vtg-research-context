@@ -4445,9 +4445,259 @@
       "sha256": "9e73ec57cd75fc5279a848b7683f01db900e0e54ab110e7b6629df37faf332c2"
     },
     {
-      "bytes": 72464,
+      "bytes": 3644,
+      "path": "archive/linked/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/report.html.txt",
+      "sha256": "55910661c4bb2fc74599e6d9eb0ba4eefe0c64e02718c9a258fbb547d75ecc40"
+    },
+    {
+      "bytes": 74785,
+      "path": "archive/linked/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/metadata/sampling_analysis.json",
+      "sha256": "0f12c42d1a74c3fb150b6fd433768d671a514f7299060554abf0078bdcbaa9d3"
+    },
+    {
+      "bytes": 2053,
+      "path": "archive/linked/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/metadata/stratified_analysis.json",
+      "sha256": "0598d4c87696796813b0ad2135b78cdec8e89708c663c63a09ee9227698dc932"
+    },
+    {
+      "bytes": 298,
+      "path": "archive/linked/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/validation/paired_input_validation.json",
+      "sha256": "6c384d7bfceddd683359c6cc99e3b57d6a6e7000ab3ace10bf6f4b4b76c7c7b0"
+    },
+    {
+      "bytes": 339,
+      "path": "archive/linked/attention/artifacts/runs/input_order/timelens_instruct/full/9404/validation/final_aggregation_validation.json",
+      "sha256": "475d98446f2e0de88edcb45ddea025418901b2c08cbc2be85e99e198d15c0f59"
+    },
+    {
+      "bytes": 123839,
+      "path": "archive/linked/attention/artifacts/runs/input_order/timelens_thinking/pilot/300/inputs/samples.json",
+      "sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf"
+    },
+    {
+      "bytes": 297403,
+      "path": "archive/linked/attention/artifacts/runs/token_attention/mtla/pilot/300/inputs/samples.json",
+      "sha256": "1ff1ba4132b01a7229b7303fc06613b1f3ba0af5375c96e8a995259c465c0af3"
+    },
+    {
+      "bytes": 304,
+      "path": "archive/linked/attention/artifacts/runs/token_attention/mtla/pilot/300/query/validation/final_validation.json",
+      "sha256": "898e6fd5860f35592bd447fb1256681361af5b23f10b71ee9198da0aa75b0849"
+    },
+    {
+      "bytes": 695815,
+      "path": "archive/linked/dataset_metadata/artifacts/runs/datasets/source_statistics/full/all_sources/20261101/statistics/summary.json",
+      "sha256": "0bccd68781dfd8a6139f9e251cc86eee9f7443d18f8e0731332f7a7c0cc066d3"
+    },
+    {
+      "bytes": 478,
+      "path": "archive/linked/dataset_metadata/artifacts/runs/datasets/source_statistics/full/all_sources/20261101/validation/checks.json",
+      "sha256": "13e8a85acfe44ac60da1c0ae6f77ec233b1b49bc4ec4bc91f5e13749b4a54a50"
+    },
+    {
+      "bytes": 1076818,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/test/A.jsonl",
+      "sha256": "4d6a715e19a5a607261a93172088009b09ac0b571963a891d9d639ad70121b17"
+    },
+    {
+      "bytes": 1077206,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/test/B.jsonl",
+      "sha256": "1c51890973b383cd70bbbabc5fc7dbb4a975e32d920dd7f09871de431b7cff09"
+    },
+    {
+      "bytes": 761417,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/test/initial.jsonl",
+      "sha256": "83d753e91ee91e389d26093cd1cec2c1d260f040e7f4d1f11ceff8cb228a5af8"
+    },
+    {
+      "bytes": 1045200,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/test/uniform.jsonl",
+      "sha256": "d77d356634c2dda3f1accd894efae49eccd1b12e6f9c7c2182da09f09c7e8c36"
+    },
+    {
+      "bytes": 1078895,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/test/untrained.jsonl",
+      "sha256": "06b4c9ce5739968e69a98bae6c29c84307b64f089a13d5c30c6bfd5724d01be3"
+    },
+    {
+      "bytes": 3947,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metadata/TimeLens_VoI.md",
+      "sha256": "499575537866da74f816416b01020ee330cd9372ae81add4970e2603e07a072d"
+    },
+    {
+      "bytes": 2415,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metadata/scored.json",
+      "sha256": "46dae99222596ce6880fc20ae6ab40b03387af3c1973a62f91cb210aec6d1238"
+    },
+    {
+      "bytes": 9147,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/policy.py.txt",
+      "sha256": "4043ca31cb1d5f74bc0a89360c232bbea6a391537c85a76fe1e6cbd0d2db6cd8"
+    },
+    {
+      "bytes": 1615,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/select.py.txt",
+      "sha256": "76ffe339e8f72e35c9d0a771de768159827b005839561682b816c6f6cc637f6b"
+    },
+    {
+      "bytes": 17324,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/templates.json",
+      "sha256": "1fb3b1cd7214c9b6a1d6f2f54c57705c331f2cdd436f5fb0587d793d557c2c17"
+    },
+    {
+      "bytes": 1928,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/validation/grammar.json",
+      "sha256": "97ce85a13d6beed390aff90ebc9433503284a7607e1836ae72810001c1c2502f"
+    },
+    {
+      "bytes": 910,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/validation/smoke.json",
+      "sha256": "7f73443596798aaabbf6cb904f32d5122bfdd5e79333fe16aef197943b7e53ca"
+    },
+    {
+      "bytes": 882398,
+      "path": "archive/linked/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/sample_metrics.json",
+      "sha256": "ac7e98352a6df21b117658c32b60d6eca9f8886950bbb0c964c476bafcc3d49f"
+    },
+    {
+      "bytes": 123839,
+      "path": "archive/linked/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/samples.json",
+      "sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf"
+    },
+    {
+      "bytes": 123839,
+      "path": "archive/linked/zero-shot/artifacts/common/predictions/legacy/cohorts/pilot_300/samples.json",
+      "sha256": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf"
+    },
+    {
+      "bytes": 733,
+      "path": "archive/linked/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/validation/token_trace_audit.json",
+      "sha256": "6c80cd8fac8935400209e49fa95cb44d325562939d6033164fb8b257fb53e40f"
+    },
+    {
+      "bytes": 1921,
+      "path": "archive/linked/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/validation/viewer_source_audit.json",
+      "sha256": "42ae32168750b9c7a34a3781c6c357807271babc211e1ffb91b3a26058a70eff"
+    },
+    {
+      "bytes": 641,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/metadata/cache_tuning.json",
+      "sha256": "64f0015cd2e9aa354637ee3ee20723f19a54ffb7409209e523b0f2822e9654f5"
+    },
+    {
+      "bytes": 60711,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/metadata/observation.json",
+      "sha256": "41c0b6ea8851a8d82b7ae80f694aa8e048daf6ee46953ff9fd4336b70a208966"
+    },
+    {
+      "bytes": 115506,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/metadata/observation_after.json",
+      "sha256": "7472973ad210364cb6856b5ba39cfadb9096ee7c39a2b2091f9b96226aae9971"
+    },
+    {
+      "bytes": 896,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/metadata/preparation.json",
+      "sha256": "36e6884d063826f9cf54b488c309b2cf2880c6013f85a6d8fb67f58baa0529f2"
+    },
+    {
+      "bytes": 685,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/metadata/tuning.json",
+      "sha256": "7be8f219d1c05ebfb4fc992ae28946e6dba64f5d8fe07eb4ac26bb77a1a756b0"
+    },
+    {
+      "bytes": 4670,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/validation/cache_validation.json",
+      "sha256": "70c323482edd1cc49b82311981702561ab450e9d8c46f82656f5fbeb2a5f0f23"
+    },
+    {
+      "bytes": 113,
+      "path": "archive/linked/zero-shot/artifacts/runs/operations/inference_performance/full/9404/validation/ready_order_validation.json",
+      "sha256": "1f11e02286bdeadc9386482e6368c2c0851780eea4d2e177b2a0eaf19a00b8b1"
+    },
+    {
+      "bytes": 418072,
+      "path": "archive/linked/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metadata/entropy_sources.json",
+      "sha256": "e55fc0391694939b07facc193129fb8e1a4f6692e7802b6496576772751e4e10"
+    },
+    {
+      "bytes": 6731074,
+      "path": "archive/linked/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/oracle_diversity/metrics/per_query.json",
+      "sha256": "a4c07f23c4599fe52006a3fb2cf7ebaa6d5f6664174943760ec9f9a4350f3534"
+    },
+    {
+      "bytes": 2185,
+      "path": "archive/linked/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/validation/entropy_checks.json",
+      "sha256": "a428b60ee19f85218bd8554baa2c26ad0e424b7437f3bce475d00a9fb50b5d51"
+    },
+    {
+      "bytes": 21415,
+      "path": "archive/linked/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/entropy_sources.json",
+      "sha256": "3eb68c1216b5b85c3a8f8d3feee825fc0dfa1668fcba1f60f0497f3ff8e1e2f1"
+    },
+    {
+      "bytes": 266,
+      "path": "archive/linked/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/validation/entropy_checks.json",
+      "sha256": "72747d9b4a9ed1388ec15f0ac2bdff53379daf1ebf903c6982c80ce3c9f45b53"
+    },
+    {
+      "bytes": 3102110,
+      "path": "archive/linked/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/interval_overlap.json",
+      "sha256": "0592042853f65cb61a11cdad461cb90ffa550aeca9a57e6469f7c2f73651e5aa"
+    },
+    {
+      "bytes": 301,
+      "path": "archive/linked/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/validation/final.json",
+      "sha256": "46e2d496c8053a76a84a0614a66ac3ba58e57335f9bec7b1462d9accf1224bc0"
+    },
+    {
+      "bytes": 21073458,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/within_path/metrics/per_path.json",
+      "sha256": "7cda8a047401ebf4b080916998d55b6538c7048330b10cfa729344ad3445c1bb"
+    },
+    {
+      "bytes": 224,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/entropy_error/validation/checks.json",
+      "sha256": "7858b2f4755ae468eefa7ad3cfe7fbb66e1385d63a154a2c408e968e3e9425a4"
+    },
+    {
+      "bytes": 24255904,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/metrics/viewer_catalog.json",
+      "sha256": "1194dc4a221819382eabd8b979fde9743a1af9686e5a71cf79c694b296aaa723"
+    },
+    {
+      "bytes": 21564915,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_step.csv.gz",
+      "sha256": "dd6b51e2de1b19d955346ae2afc13839f03b37389a1075da1f575b193b2b74b2"
+    },
+    {
+      "bytes": 343,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/validation/numerical.json",
+      "sha256": "ff11f3cd5b1b56364d9464ffc6aad26436bad7fdf905705874845a986472acda"
+    },
+    {
+      "bytes": 222,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/entropy_error/validation/checks.json",
+      "sha256": "f2be5d0c0ebfd60aab16abfc0a4f56cae866434fb781187aa25e4b0dd4f30c32"
+    },
+    {
+      "bytes": 697600,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/top30_renormalized/metrics/per_step.csv.gz",
+      "sha256": "09e665619cf379ec72ad0d5c3019d94ae8290097af372b55f2730023289b18f1"
+    },
+    {
+      "bytes": 339,
+      "path": "archive/linked/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/top30_renormalized/validation/numerical.json",
+      "sha256": "77b444e39c9c876a83bb6e20e7c88abfac133bd0950081cd5db08e73f3592f49"
+    },
+    {
+      "bytes": 77800,
       "path": "archive/links.js",
-      "sha256": "4c0a5e55327f4ed3395d8d2620a059e5c2aee8e9f745f1a61289a4bf471a5cd3"
+      "sha256": "b27d444766f14dcee72d476c33081aa8c287ea293878bf365e3f20594ae29c88"
+    },
+    {
+      "bytes": 43904,
+      "path": "archive/resource-index.json",
+      "sha256": "05ccb86e797f417906378e7329c249dd46ef8084515548945b414c87f2bd57a1"
     },
     {
       "bytes": 10414588,

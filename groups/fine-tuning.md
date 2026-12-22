@@ -8,7 +8,7 @@
 
 [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
 
-현재 관련 코드 120개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 135개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -68,6 +68,21 @@
 - [fine-tuning/_lib/image_reasoning/view.js](../code/experiments/fine-tuning/_lib/image_reasoning/view.js)
 - [fine-tuning/_lib/image_reasoning/view.py](../code/experiments/fine-tuning/_lib/image_reasoning/view.py)
 - [fine-tuning/_lib/image_reasoning/view_smoke.py](../code/experiments/fine-tuning/_lib/image_reasoning/view_smoke.py)
+- [fine-tuning/_lib/image_reasoning_frozen/__init__.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/__init__.py)
+- [fine-tuning/_lib/image_reasoning_frozen/audit.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/audit.py)
+- [fine-tuning/_lib/image_reasoning_frozen/campaign.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/campaign.py)
+- [fine-tuning/_lib/image_reasoning_frozen/core.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/core.py)
+- [fine-tuning/_lib/image_reasoning_frozen/engine.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/engine.py)
+- [fine-tuning/_lib/image_reasoning_frozen/launch.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/launch.py)
+- [fine-tuning/_lib/image_reasoning_frozen/policy.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/policy.py)
+- [fine-tuning/_lib/image_reasoning_frozen/report.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/report.py)
+- [fine-tuning/_lib/image_reasoning_frozen/smoke.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/smoke.py)
+- [fine-tuning/_lib/image_reasoning_frozen/train.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/train.py)
+- [fine-tuning/_lib/image_reasoning_frozen/view.css](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.css)
+- [fine-tuning/_lib/image_reasoning_frozen/view.js](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.js)
+- [fine-tuning/_lib/image_reasoning_frozen/view.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.py)
+- [fine-tuning/_lib/image_reasoning_frozen/view_smoke.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/view_smoke.py)
+- [fine-tuning/_lib/image_reasoning_frozen/vision.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/vision.py)
 - [fine-tuning/_lib/observation_bias/__init__.py](../code/experiments/fine-tuning/_lib/observation_bias/__init__.py)
 - [fine-tuning/_lib/observation_bias/analysis.py](../code/experiments/fine-tuning/_lib/observation_bias/analysis.py)
 - [fine-tuning/_lib/observation_bias/common.py](../code/experiments/fine-tuning/_lib/observation_bias/common.py)

@@ -1,0 +1,10 @@
+{
+  "official_annotations_verified": 300,
+  "original_source_files_unchanged": 72,
+  "copied_source_files_unchanged": 72,
+  "completed_samples": 300,
+  "validated_layers": 10800,
+  "max_row_sum_error": 0.003184378147125244,
+  "max_sequence_length": 8669,
+  "peak_gpu_allocated_gib": 25.784162998199463
+}
