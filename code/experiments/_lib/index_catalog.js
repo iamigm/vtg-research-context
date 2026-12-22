@@ -7,7 +7,7 @@
   const $ = id => document.getElementById(id);
   const projects = [...document.querySelectorAll('details[data-project]')];
   const byId = new Map(projects.map(node => [node.dataset.project, node]));
-  const groupOf = id => byId.has('fine-tuning') && ['timelens-vtg','vtg-baselines'].includes(id) ? 'fine-tuning' : id;
+  const groupOf = id => byId.has('fine-tuning') && id==='timelens-vtg' ? 'fine-tuning' : id;
   const defaults = projects.map(node => node.dataset.project);
   const key = 'experiment-project-layout';
   const pinned = $('pinned-projects'), other = $('other-projects');
@@ -169,14 +169,14 @@
       group.querySelectorAll('[data-topic]').forEach(topic => {
         const count = [...topic.querySelectorAll('article')].filter(row => !row.hidden).length;
         topic.hidden = !count;
-        topic.querySelector('.topic-count').textContent = count + '개 실험 계열';
+        topic.querySelector('.topic-count').textContent = count + (topic.hasAttribute('data-tuning')?'개 방법':'개 실험 계열');
       });
       group.hidden = !visible;
       group.open = !!visible && !!(query || project.value);
       if (visible) p++;
       n += visible;
     });
-    $('count').textContent = `${p}개 프로젝트 · ${n}개 실험 계열`;
+    $('count').textContent = `${p}개 프로젝트 · ${n}개 항목`;
     $('empty').hidden = !!n;
     try { sessionStorage.setItem('experiment-filter', JSON.stringify([search.value, project.value])); } catch {}
   }

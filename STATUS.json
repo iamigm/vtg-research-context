@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-22T15:00:00.001444+09:00",
+  "observed_at": "2026-12-22T21:00:00.001512+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -31,26 +31,6 @@
       "path": "evidence/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/pilot/300/qwen/status.json",
       "source_modified_at": "2026-10-29T19:37:41.297150+09:00",
       "sha256": "216939bb5dfc3fcc0d33a59b0d51cf20e07e7bfcdbca0fc0e7a153e22af7d4a9"
-    },
-    {
-      "path": "evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metadata/status.json",
-      "source_modified_at": "2026-12-21T23:19:51.595038+09:00",
-      "sha256": "b40e529cbbfff874226a18242b39b4f0d69d8aba3a02df632504ca5e40ff4123"
-    },
-    {
-      "path": "evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/metadata/status.json",
-      "source_modified_at": "2026-12-21T22:55:56.077120+09:00",
-      "sha256": "4d8c1c2465f62311dc0cc8b0b80c8f0a3f03746f1db976e6fe678104a26e5015"
-    },
-    {
-      "path": "evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metadata/status.json",
-      "source_modified_at": "2026-12-21T19:11:31.062042+09:00",
-      "sha256": "76e3b869da2dcd7d5e23ccf758b6bff998d321b9ad1db8bd167f001694248184"
-    },
-    {
-      "path": "evidence/experiments/vtg-timelens/artifacts/runs/grounding/gt_sft/pilot/256/metadata/status.json",
-      "source_modified_at": "2026-12-22T05:10:06.843107+09:00",
-      "sha256": "99e539b381fc64281419e5370d5b29f75dab2342fd6cfa1aca60533fd4507aed"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/common/status.json",

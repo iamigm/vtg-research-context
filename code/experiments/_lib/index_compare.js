@@ -3,7 +3,7 @@
   const choices = [...document.querySelectorAll('input[name="compare"]')];
   const pages = new Map(choices.map(choice => {
     const article = choice.closest('article');
-    return [choice.value, `${article.querySelector('h3').textContent} · ${article.querySelector('.run').textContent}`];
+    return [choice.value, `${article.querySelector('.family-name a').textContent} · ${article.querySelector('.run').textContent}`];
   }));
   let selected = (history.state?.comparisonSelection || []).filter(href => pages.has(href));
   for (const side of ['left', 'right']) {
@@ -26,11 +26,13 @@
       const url = new URL(location.href);
       url.searchParams.set('left', selected[0]);
       url.searchParams.set('right', selected[1]);
+      const [a,b]=selected.map(id=>choices.find(choice=>choice.value===id).dataset);
+      if(a.cohort && a.cohort===b.cohort){
+        url.href=new URL(a.cohort,location.href).href;
+        url.hash=new URLSearchParams({ref:a.method,vs:b.method}).toString();
+      }
+      link.textContent=a.cohort&&a.cohort===b.cohort?'두 방법 비교':'두 계열 비교';
       link.href = url;
-      const newTab = choices.some(choice => selected.includes(choice.value) &&
-        choice.closest('article').querySelector('h3 a').target === '_blank');
-      link.target = newTab ? '_blank' : '_self';
-      link.rel = newTab ? 'noopener' : '';
     } else link.removeAttribute('href');
     if (!$('catalog').hidden)
       history.replaceState({...history.state, comparisonSelection: selected}, '');

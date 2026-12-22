@@ -15,9 +15,7 @@ PROJECTS = {
     'similarity': 'Similarity',
     'analysis/failure_mode_timestamp/failure_cases': 'Failure analysis',
     'audio_caption_resources_20260930': 'Audio caption resources',
-    'vtg-baselines': 'Fine-tuning',
-    'vtg-timelens': 'VTG TimeLens',
-    'timelens-vtg': 'Fine-tuning',
+    'fine-tuning': 'Fine-tuning',
 }
 
 # Research questions group related runs without changing their stable paths.
@@ -138,10 +136,55 @@ def _prepare_all():
     build_project_pilot_catalogs()
     build_report_appendices(PROJECTS)
     # Keep published catalogs usable independently of the chat server.
-    mark = ROOT.parent / 'qwen-chat/static/studio.svg'
+    mark = ROOT.parent / 'local-ai-studio/qwen-studio/static/studio.svg'
     if mark.is_file():
         (ROOT / '_lib/studio.svg').write_bytes(mark.read_bytes())
 
+
+def tuning_rows(members,topic):
+    """One shared comparison target per split, with direct links to each method and its report."""
+    by_family={f['family']:f for f in members}
+    base=by_family['zero-shot-gt-sft']
+    project=ROOT/base['project']
+    cohort=json.loads((project/'artifacts/common/charades_timelens/split_manifest.json').read_text())
+    n=len(cohort['test'])
+    path=project/'artifacts/runs'/base['topic']/base['family']/'pilot'/str(n)/'web/registry.json'
+    bundle=json.loads(path.read_text())
+    data=bundle['test']
+    val_ids={m['id'] for m in bundle['val']['methods']}
+    assert data['order']==[s['sample_key'] for s in cohort['test']]
+    methods=[m for m in data['methods'] if m['primary']]
+    split_counts=''.join(f'<span>{label} <b>{len(cohort[key]):,}</b></span>'
+                         for key,label in [('train','Train'),('val','Val'),('test','Test')])
+    header=(f'<header class="topic-heading"><h2>{escape(cohort["dataset"])} <small>pilot</small></h2>'
+            f'<div class="split-counts">{split_counts} <span>query</span></div>'
+            f'<span class="topic-count">{len(methods)}개 방법</span></header>')
+    sections={}
+    for m in methods:
+        ident=m['id']
+        family=by_family.get(m.get('family','zero-shot-gt-sft'),base)
+        baseline=m.get('baseline',False)
+        prefix=m['group']+' · ' if baseline and m['label'].startswith(m['group']+' · ') else ''
+        name=(f'<span class="sr-only">{escape(prefix)}</span>' if prefix else '')+escape(m['label'][len(prefix):])
+        section=('Baseline · '+m['group']) if baseline else '후속 실험'
+        rows=sections.setdefault(section,[])
+        href=base['href']
+        target=href if ident=='B' else href+'#ref=B&amp;vs='+ident
+        report=family['href']+'?view=pilot/'+str(n)+'/REPORT.md'
+        search=escape(('Fine-tuning '+topic+' '+section+' '+family['title']+' '+m['label']+' '+ident).lower(),quote=True)
+        role='Val · Test' if ident in val_ids else 'Test'
+        rows.append(f'<article data-search="{search}" data-method="{ident}"><div class="family-name"><h4><a href="{target}" target="_blank" rel="noopener">{name}</a></h4><p class="run">{role}</p></div><a class="method-report" href="{report}" target="_blank" rel="noopener">보고서</a><label class="compare-choice"><input type="checkbox" name="compare" data-cohort="{href}" data-method="{ident}" value="{target}"> 비교</label></article>')
+    groups=[]
+    for section,rows in sections.items():
+        name=escape(section.removeprefix('Baseline · '))
+        kind='<small>Baseline</small>' if section.startswith('Baseline · ') else ''
+        groups.append(f'<section class="method-section"><h3 class="method-group">{name}{kind}</h3>{"".join(rows)}</section>')
+    # Family links follow the same baseline-first order as the registered methods.
+    order=list(dict.fromkeys([base['family'],*[m.get('family') for m in methods if m.get('family')]]))
+    members=sorted(members,key=lambda f:order.index(f['family']) if f['family'] in order else len(order))
+    reports=''.join(f'<a href="{f["href"]}" target="_blank" rel="noopener">{escape(f["title"])}</a>' for f in members)
+    links=f'<nav class="tuning-links" aria-label="실험 계열별 상세 결과">상세 결과 {reports}</nav>'
+    return len(methods),f'<section data-topic data-tuning>{header}{"".join(groups)}{links}</section>'
 
 def _document(families, projects):
     from family_catalog import catalog_project
@@ -152,25 +195,32 @@ def _document(families, projects):
         for f in values:
             topics.setdefault(f['topic_title'], []).append(f)
         groups = []
+        method_count = 0
         for topic, members in topics.items():
+            if project=='fine-tuning' and any(f['family']=='zero-shot-gt-sft' for f in members):
+                count,section=tuning_rows(members,topic)
+                method_count += count
+                groups.append(section)
+                continue
             rows = []
             for f in members:
                 search = (label + ' ' + f['project'] + ' ' + topic + ' ' + f['title'] + ' ' + f['search']).lower()
                 scopes = ' · '.join(f['scopes'])
-                target = ' target="_blank" rel="noopener"' if f.get("open_in_new_tab") else ''
+                target = ' target="_blank" rel="noopener"'
                 rows.append(f'<article data-search="{escape(search, quote=True)}"><div class="family-name"><h3><a href="{f["href"]}"{target}>{escape(f["title"])}</a></h3><p>{escape(scopes)}</p><p class="run">{escape(f["topic"] + "/" + f["family"])}</p></div><a class="open" href="{f["href"]}" target="_blank" rel="noopener" title="새 탭에서 열기" aria-label="{escape(f["title"], quote=True)} 새 탭에서 열기">{catalog_icon("external")}</a><label class="compare-choice"><input type="checkbox" name="compare" value="{f["href"]}"> 비교</label></article>')
             groups.append(f'<section data-topic><header class="topic-heading"><h2>{escape(topic)}</h2><span class="topic-count">{len(members)}개 실험 계열</span></header>{"".join(rows)}</section>')
-        sections.append(f'''<details class="project" data-project="{project}" data-label="{escape(label, quote=True)}"><summary><button type="button" class="drag-handle" aria-label="{escape(label)} 프로젝트 끌어서 이동" title="끌어서 순서 변경">{catalog_icon("grip")}</button><span class="project-title">{escape(label)}<small>{len(values)}개 계열</small></span><span class="project-actions"><button type="button" class="move-up" aria-label="{escape(label)} 위로 이동" title="위로 이동">↑</button><button type="button" class="move-down" aria-label="{escape(label)} 아래로 이동" title="아래로 이동">↓</button><button type="button" class="pin-project" aria-label="{escape(label)} 상단 고정" aria-pressed="false" title="상단 고정">{catalog_icon("star")}</button></span></summary><div class="project-body">{"".join(groups)}</div></details>''')
+        summary_count=(f"{method_count}개 방법" if method_count else f"{len(values)}개 계열")
+        sections.append(f'''<details class="project" data-project="{project}" data-label="{escape(label, quote=True)}"><summary><button type="button" class="drag-handle" aria-label="{escape(label)} 프로젝트 끌어서 이동" title="끌어서 순서 변경">{catalog_icon("grip")}</button><span class="project-title">{escape(label)}<small>{summary_count}</small></span><span class="project-actions"><button type="button" class="move-up" aria-label="{escape(label)} 위로 이동" title="위로 이동">↑</button><button type="button" class="move-down" aria-label="{escape(label)} 아래로 이동" title="아래로 이동">↓</button><button type="button" class="pin-project" aria-label="{escape(label)} 상단 고정" aria-pressed="false" title="상단 고정">{catalog_icon("star")}</button></span></summary><div class="project-body">{"".join(groups)}</div></details>''')
     options = ''.join(f'<option value="{p}">{label}</option>' for p, label in projects.items())
     document = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 목록 · Qwen Studio</title><link rel="icon" href="_lib/studio.svg" type="image/svg+xml"><link rel="stylesheet" href="_lib/experiment_theme.css"><link rel="stylesheet" href="_lib/index_catalog.css"><link rel="stylesheet" href="_lib/index_compare.css"><script defer src="_lib/history_controls.js"></script></head><body><main id="catalog">
 <header class="studio-bar"><div class="studio-bar-inner">__HISTORY_CONTROLS__
-<nav class="chat-links" aria-label="워크스페이스"><a class="studio-brand" id="qwen-chat" href="../7860/"><img src="_lib/studio.svg" width="28" height="28" alt=""><span>Qwen <span>Studio</span></span></a></nav></div></header>
+<nav class="chat-links" aria-label="워크스페이스"><a class="studio-brand" id="qwen-studio" href="../7860/"><img src="_lib/studio.svg" width="28" height="28" alt=""><span>Qwen <span>Studio</span></span></a></nav></div></header>
 <div class="catalog-content"><h1>실험 목록</h1>
 <div class="controls"><label class="search-box">__SEARCH__<input id="search" type="search" aria-label="실험 검색" placeholder="실험 검색" title="프로젝트, 실험 계열, 분석 검색"></label><select id="project" aria-label="프로젝트 선택"><option value="">전체 프로젝트</option>__OPTIONS__</select></div>
 <div class="order-help"><span id="count" aria-live="polite"></span><button id="reset-project-order" type="button" title="고정과 순서를 초기화합니다">__RESET__순서 초기화</button></div>
 <section class="project-zone" aria-labelledby="pinned-heading"><h2 id="pinned-heading" class="zone-heading">고정한 프로젝트</h2><div id="pinned-projects" class="project-list" data-pinned="true"><p class="pin-empty">별표를 누르거나 여기로 드래그해 고정하세요.</p></div></section>
 <section class="project-zone" aria-labelledby="projects-heading"><h2 id="projects-heading" class="zone-heading">프로젝트</h2><div id="other-projects" class="project-list" data-pinned="false">__SECTIONS__</div></section><p id="empty" hidden>검색 조건에 맞는 실험 계열이 없습니다.</p><p id="order-status" class="sr-only" role="status"></p>
-<div id="compare-tray"><span id="selection-status" role="status">비교할 실험 계열 2개를 선택하세요 (0/2)</span><button id="clear-selection" type="button" disabled>선택 해제</button><a id="open-comparison" aria-disabled="true">두 계열 비교</a></div></div></main>
+<div id="compare-tray"><span id="selection-status" role="status">비교할 실험 계열 2개를 선택하세요 (0/2)</span><button id="clear-selection" type="button" disabled>선택 해제</button><a id="open-comparison" target="_blank" rel="noopener" aria-disabled="true">두 계열 비교</a></div></div></main>
 <div id="comparison" hidden><div class="comparison-toolbar">__HISTORY_CONTROLS__<h1>실험 계열 비교</h1><button id="swap-comparison" type="button">좌우 바꾸기</button></div><div class="comparison-panes"><div class="comparison-pane"><div class="pane-toolbar"><label for="left-experiment">실험 A</label><select id="left-experiment"></select><a id="left-open" target="_blank" rel="noopener">새 탭 ↗</a></div><iframe id="left-frame" title="실험 A 결과"></iframe></div><div class="comparison-pane"><div class="pane-toolbar"><label for="right-experiment">실험 B</label><select id="right-experiment"></select><a id="right-open" target="_blank" rel="noopener">새 탭 ↗</a></div><iframe id="right-frame" title="실험 B 결과"></iframe></div></div></div>
 <script src="_lib/index_catalog.js"></script><script src="_lib/index_compare.js"></script></body></html>'''
     document = document.replace('__OPTIONS__', options).replace('__SECTIONS__', '\n'.join(sections)).replace('__HISTORY_CONTROLS__', history_controls())

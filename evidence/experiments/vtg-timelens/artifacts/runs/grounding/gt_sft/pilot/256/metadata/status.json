@@ -1,1 +1,0 @@
-{"completed":155,"elapsed":340.527434438467,"epoch":3,"epoch_step":27,"eta_seconds":362.496946337723,"grad_norm":0.45729243755340576,"loss":0.1513443998992443,"lr":2e-05,"peak_gib":36.4812068939209,"queries":620,"resumed_from":0,"run_id":"timelens-gt-sft-8bda5096403f","stage":"train GT-SFT","timestamp":"2026-12-22T05:10:06.843246+09:00","total":320,"total_queries":1280}

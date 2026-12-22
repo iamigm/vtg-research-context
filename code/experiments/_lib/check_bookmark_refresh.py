@@ -25,9 +25,12 @@ with sync_playwright() as pw:
  assert exp.locator('#experiment-nav>details').first.get_attribute('class')=='bookmark-pinned'
  exp.locator('#bookmark-search').fill('Embedding vs generation cost (16 FPS)')
  assert exp.locator('#experiment-nav a[data-family]').count()==1
- exp.locator('#experiment-nav a[data-family]').click()
- exp.locator('#family-app[data-ready=true]').wait_for();assert len(ctx.pages)==2
- exp.go_back();exp.locator('#family-sidebar[data-bookmarks-ready=true]').wait_for(state='attached')
+ original=exp.url
+ with ctx.expect_page() as opened:exp.locator('#experiment-nav a[data-family]').click()
+ other=opened.value
+ other.locator('#family-app[data-ready=true]').wait_for()
+ assert len(ctx.pages)==3 and exp.url==original and other.evaluate("window.opener===null")
+ other.close()
  if exp.locator('#family-sidebar').is_hidden():exp.locator('#toggle-sidebar').click()
  exp.locator('#bookmark-search').fill('not-a-real-experiment-xyz')
  assert exp.locator('#experiment-nav a[data-family]').count()==0
@@ -93,7 +96,7 @@ with sync_playwright() as pw:
  assert exp.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  browser.close()
 result=dict(passed=True,global_experiment_bookmarks=total,saved_project_order=True,bookmark_search=True,
-            bookmark_same_tab=True,scope_and_analysis=True,supplementary_documents=True,
+            bookmark_new_tab=True,scope_and_analysis=True,supplementary_documents=True,
             independent_index_refresh=True,independent_experiment_refresh=True,refresh_preserves_context=True,mobile=True)
 (ROOT/'artifacts/maintenance/bookmark_refresh_validation.json').write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps(result))

@@ -60,7 +60,7 @@
           const link = document.createElement('a');
           link.href = new URL(family.href, new URL(sidebar.dataset.home, location.href));
           link.dataset.family = family.href;
-          if (family.open_in_new_tab) {link.target = '_blank'; link.rel = 'noopener';}
+          link.target = '_blank'; link.rel = 'noopener';
           link.title = family.title;
           if (family.href === sidebar.dataset.current) link.setAttribute('aria-current', 'page');
           const title = document.createElement('span'); title.textContent = family.title;

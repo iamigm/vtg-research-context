@@ -5507,3 +5507,154 @@
 - code/experiments/vtg-baselines/results/grounding/gt_sft/viewer.html
 
 결과표 1307개 · 압축 CSV 39개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-22T21:00:00.001512+09:00
+
+원본 파일 직접 관찰: 19개 실행, 968개 코드·의존성 파일. 이전 commit: 742b0f2e5c77fed57c5505eef08e7a8df266791d.
+
+추가 6 / 변경 11 / 현재 원본에서 사라짐 125. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/_shared/timelens/_lib/baseline_core.py
+- code/experiments/_shared/timelens/_lib/baseline_validate.py
+- code/experiments/_shared/timelens/_lib/baseline_view.css
+- code/experiments/_shared/timelens/_lib/baseline_view.js
+- code/experiments/_shared/timelens/_lib/baseline_view.py
+- code/experiments/_shared/timelens/_lib/train_gt.py
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/check_bookmark_refresh.py
+- code/experiments/_lib/check_comparison.py
+- code/experiments/_lib/check_family_views.py
+- code/experiments/_lib/check_index_preferences.py
+- code/experiments/_lib/family_bookmarks.js
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/index_catalog.css
+- code/experiments/_lib/index_catalog.js
+- code/experiments/_lib/index_compare.js
+- code/experiments/similarity/_lib/check_viewer.py
+- 원본 부재: reports/experiments/vtg-baselines/README.md
+- 원본 부재: code/experiments/vtg-baselines/run.sh
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_core.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_data.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_dev.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_pairs.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_publish.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_report.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_validate.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_view.css
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_view.js
+- 원본 부재: code/experiments/vtg-baselines/_lib/baseline_view.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/eval_baselines.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/finish.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/serve_index.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/test_baseline_pairs.py
+- 원본 부재: code/experiments/vtg-baselines/_lib/train_gt.py
+- 원본 부재: reports/experiments/vtg-baselines/artifacts/README.md
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/common/charades_pilot/evaluation.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/common/charades_pilot/protocol.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/overview/web/catalog_entry.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/overview/web/view_manifest.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metadata/config.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metadata/status.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/dev.csv
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/free.csv
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/paired.csv
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/thresholds.csv
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/training.csv
+- 원본 부재: code/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/web/baseline.css
+- 원본 부재: code/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/web/baseline.js
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/web/sources.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/metadata/config.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/metadata/status.json
+- 원본 부재: evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft_cosine/pilot/96/protocol/protocol.json
+- 원본 부재: code/experiments/vtg-baselines/results/grounding/gt_sft/viewer.html
+- 원본 부재: reports/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/APPENDIX.md
+- 원본 부재: reports/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/REPORT.md
+- 원본 부재: reports/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/SPECIFICATION.md
+- 원본 부재: code/experiments/vtg-baselines/results/grounding/gt_sft/pilot/96/detail.html
+- 원본 부재: reports/experiments/vtg-branch/README.md
+- 원본 부재: code/experiments/vtg-branch/run.sh
+- 원본 부재: code/experiments/vtg-branch/_lib/audit.py
+- 원본 부재: code/experiments/vtg-branch/_lib/comparison.py
+- 원본 부재: code/experiments/vtg-branch/_lib/core.py
+- 원본 부재: code/experiments/vtg-branch/_lib/data.py
+- 원본 부재: code/experiments/vtg-branch/_lib/detail.py
+- 원본 부재: code/experiments/vtg-branch/_lib/experiment.py
+- 원본 부재: code/experiments/vtg-branch/_lib/input_checks.py
+- 원본 부재: code/experiments/vtg-branch/_lib/mechanism.py
+- 원본 부재: code/experiments/vtg-branch/_lib/pilot.py
+- 원본 부재: code/experiments/vtg-branch/_lib/publish.py
+- 원본 부재: code/experiments/vtg-branch/_lib/report.py
+- 원본 부재: code/experiments/vtg-branch/_lib/serve_index.py
+- 원본 부재: code/experiments/vtg-branch/_lib/specification.py
+- 원본 부재: code/experiments/vtg-branch/_lib/stages.py
+- 원본 부재: code/experiments/vtg-branch/_lib/verify.py
+- 원본 부재: reports/experiments/vtg-branch/artifacts/README.md
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/overview/web/catalog_entry.json
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/overview/web/view_manifest.json
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/evaluation/Base.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/evaluation/Branch-RFT.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/evaluation/Branch-SFT.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/evaluation/GT-SFT.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/mechanism/Base.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/mechanism/Branch-RFT.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/mechanism/Branch-SFT.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/mechanism/GT-SFT.jsonl
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metadata/config.json
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metadata/status.json
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/argmax_ties.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/branch.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/branch_contrast.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/forced.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/forced_paired.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/free.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/mechanism.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/paired.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/patch.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/rollout.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/timing.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/training.csv
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/rollouts/eval.jsonl
+- 원본 부재: code/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/web/detail.js
+- 원본 부재: evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/web/sources.json
+- 원본 부재: code/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/web/style.css
+- 원본 부재: code/experiments/vtg-branch/results/grounding/start_branch/viewer.html
+- 원본 부재: reports/experiments/vtg-branch/results/grounding/start_branch/pilot/96/APPENDIX.md
+- 원본 부재: reports/experiments/vtg-branch/results/grounding/start_branch/pilot/96/REPORT.md
+- 원본 부재: reports/experiments/vtg-branch/results/grounding/start_branch/pilot/96/SPECIFICATION.md
+- 원본 부재: code/experiments/vtg-branch/results/grounding/start_branch/pilot/96/detail.html
+- 원본 부재: evidence/experiments/vtg-branch/results/grounding/start_branch/pilot/96/preview_desktop.png
+- 원본 부재: evidence/experiments/vtg-branch/results/grounding/start_branch/pilot/96/preview_mobile.png
+- 원본 부재: code/experiments/vtg-timelens/env.sh
+- 원본 부재: code/experiments/vtg-timelens/launch.py
+- 원본 부재: code/experiments/vtg-timelens/run.sh
+- 원본 부재: code/experiments/vtg-timelens/_lib/ablation_report.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/cohort.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/compare.css
+- 원본 부재: code/experiments/vtg-timelens/_lib/compare.js
+- 원본 부재: code/experiments/vtg-timelens/_lib/confidence_analysis.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/confidence_figures.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/confidence_text.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/decoding.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/documentation.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/experiment.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/historical.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/inputs.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/policy.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/provenance.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/publish.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/runtime.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/sampling.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/selected.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/sft_report.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/start_base.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/start_base.sh
+- 원본 부재: code/experiments/vtg-timelens/_lib/test_policy_chain.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/train_sft.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/validate_pipeline.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/validate_view.py
+- 원본 부재: code/experiments/vtg-timelens/_lib/warm_frames.py
+- 원본 부재: evidence/experiments/vtg-timelens/artifacts/common/charades_timelens/protocol.json
+- 원본 부재: evidence/experiments/vtg-timelens/artifacts/runs/grounding/gt_sft/pilot/256/metadata/config.json
+- 원본 부재: evidence/experiments/vtg-timelens/artifacts/runs/grounding/gt_sft/pilot/256/metadata/status.json
+
+결과표 1290개 · 압축 CSV 39개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

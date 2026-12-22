@@ -18,23 +18,32 @@ ANALYSIS_LABELS={'reconsideration':'Reconsideration','dynamics':'토큰별 atten
 FAMILIES['event_tree_search']='Event proposal and tree search'
 TOPICS['query']='Query interpretation'
 TOPICS['grounding']='Video temporal grounding'
-FAMILIES['gt_sft']='이전 분할 · Charades-STA 학습 · Zero-shot과 GT-SFT'
-# Keep immutable experiment paths and source project IDs. The two published
-# families share a navigation group, never a population or a metrics table.
 def catalog_project(project):
- return 'fine-tuning' if project in ('timelens-vtg','vtg-baselines') else project
+ return project
+
+def split_heading(project):
+ manifest=ROOT/project/'artifacts/common/charades_timelens/split_manifest.json'
+ split=json.loads(manifest.read_text())
+ counts=[len(split[k]) for k in ('train','val','test')]
+ samples=[s for k in ('train','val','test') for s in split[k]]
+ assert len({s['video_id'] for s in samples})==len({s['sample_key'] for s in samples})==sum(counts)
+ return '{} · pilot  |  Train {} · Val {} · Test {} query'.format(split['dataset'],*counts)
+
 # TimeLens publishes complete comparisons one at a time. A report produced
 # during an unfinished stage must not appear prematurely as a separate result.
 PROJECT_FAMILY_NAMES = {
- 'timelens-vtg': {'holdout':'Charades-TimeLens · Baseline과 Fine-tuning 비교',
-                  'voi':'Charades-TimeLens · Entropy RL과 Accuracy RL'},
- 'vtg-timelens': {
-  'gt_sft':'초기 2 FPS · Zero-shot과 GT-SFT',
-  'confidence_observation':'초기 confidence와 추가 관찰',
-  'observation_policy':'관찰 위치 선택과 답변 검증',
-  'confidence_error':'Confidence와 시간 구간 오차',
- },
+ 'fine-tuning': {'zero-shot-gt-sft':'Zero-shot · GT-SFT',
+                 'entropy-rl-tiou-rl':'Entropy RL · tIoU RL',
+                 'observation-bias':'Observation Bias'},
 }
+
+def directory_key(title):
+ return re.sub(r'[\s·_-]+','-',title.strip().casefold())
+
+def check_tuning_name(project,project_label,topic,heading,family,title):
+ for folder,label in ((project,project_label),(topic,heading.split(' · ')[0]),(family,title)):
+  if directory_key(label)!=folder.casefold():
+   raise ValueError(f'Page title {label!r} disagrees with experiment directory {folder!r}')
 
 FAMILIES['semantic_branch_consistency']='Semantic branch consistency'
 
@@ -155,7 +164,9 @@ def build_family_catalog(projects, *, write_catalog=True):
     if not marker.is_file():continue
    key=family.relative_to(ROOT).as_posix()
    entry=families.setdefault(key,dict(project=project,project_label=project_label,topic=topic,topic_title=TOPICS.get(topic,topic),family=family_id,title=names.get(family_id,FAMILIES.get(family_id,family_id.replace('_',' '))),root=family,entries=[]))
-   if catalog_project(project)!=project:entry['catalog_project']=catalog_project(project)
+   if project=='fine-tuning':
+    entry['topic_title']=split_heading(project)
+    check_tuning_name(project,project_label,topic,entry['topic_title'],family_id,entry['title'])
    scope_key,scope,queries=scope_info(rel)
    report=next((path.with_name(name) for name in ['FINAL_REPORT.md','REPORT.md','FINDINGS.md','final_report.md'] if path.with_name(name).exists()),None)
    parts=analysis_parts(rel)

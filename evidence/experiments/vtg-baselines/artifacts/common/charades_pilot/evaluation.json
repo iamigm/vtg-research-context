@@ -1,7 +1,0 @@
-{
-  "dev_manifest": "artifacts/runs/grounding/gt_sft/pilot/96/metadata/dev_manifest.json",
-  "dev_sha256": "7883049a0fabff540418905da50e416a98963e8f05b03fe4f3d626c1574fc2f2",
-  "input_hashes_sha256": "1e610a7fd72b069dd21880299511d18617e37047c9f2c7c095d7782a496dc8e6",
-  "evaluation_plan": "artifacts/runs/grounding/gt_sft/pilot/96/metadata/evaluation_plan.json",
-  "primary_epoch": 5
-}

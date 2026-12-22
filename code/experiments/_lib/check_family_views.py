@@ -40,9 +40,11 @@ def browser_checks():
  with sync_playwright() as pw:
   browser=pw.chromium.launch(headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--autoplay-policy=no-user-gesture-required'])
   home=browser.new_page(viewport={'width':1440,'height':1000});home.goto('http://127.0.0.1:8780/',wait_until='networkidle')
-  assert home.locator('article').count()==len(catalog)
+  links=home.locator('article .family-name a, .tuning-links a')
+  assert set(links.evaluate_all('nodes=>nodes.map(n=>n.getAttribute("href").split("#")[0])'))=={f["href"] for f in catalog}
+  assert links.evaluate_all('nodes=>nodes.every(n=>n.target==="_blank" && n.relList.contains("noopener"))')
   assert home.locator('details[data-project][open]').count()==0
-  assert all(href.endswith('/viewer.html') for href in home.locator('article h3 a').evaluate_all('(nodes)=>nodes.map(n=>n.getAttribute("href"))'))
+  assert all(href.split('#')[0].endswith('/viewer.html') for href in home.locator('article .family-name a').evaluate_all('(nodes)=>nodes.map(n=>n.getAttribute("href"))'))
   home.locator('#search').fill('no-such-experiment-xyz');assert home.locator('#empty').is_visible()
   home.locator('#search').fill('deterministic rollout');assert home.locator('article:visible').count()==1
   home.locator('#search').fill('');home.locator('#project').select_option('similarity');assert home.locator('article:visible').count()==2
@@ -90,13 +92,13 @@ def browser_checks():
    row.update(errors=errors,failed_requests=failed);rows.append(row);print(json.dumps(row,ensure_ascii=False),flush=True);page.close()
   # Independent scope selection is retained in each comparison pane.
   home.locator('article:visible input[name="compare"]').nth(0).check();home.locator('article:visible input[name="compare"]').nth(1).check()
-  home.locator('#open-comparison').click()
-  comparison=home;comparison.wait_for_load_state()
+  with home.context.expect_page() as opened:home.locator('#open-comparison').click()
+  comparison=opened.value;comparison.wait_for_load_state()
   for side in ['left','right']:
    outer=comparison.frame_locator('#'+side+'-frame');outer.locator('#family-app[data-ready="true"]').wait_for(timeout=45000)
   comparison.reload();comparison.frame_locator('#left-frame').locator('#family-app[data-ready="true"]').wait_for(timeout=45000)
   summary['comparison_and_url_restore']=True
-  comparison.go_back();home.set_viewport_size({'width':390,'height':844});assert home.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+  comparison.close();home.set_viewport_size({'width':390,'height':844});assert home.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
   browser.close()
  result=dict(passed=all(r['passed'] for r in rows),summary=summary,families=rows)
  (S/'family_browser.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');assert result['passed']

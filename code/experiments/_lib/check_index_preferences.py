@@ -35,7 +35,7 @@ with sync_playwright() as pw:
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto(BASE)
     defaults = ids(page)
-    assert len(defaults) == 6 and not ids(page, 'pinned')
+    assert len(defaults) == page.locator('#project option').count()-1 and not ids(page, 'pinned')
     row = project(page, 'zero-shot')
     row.locator('.pin-project').click()
     assert ids(page, 'pinned') == ['zero-shot']
@@ -66,11 +66,7 @@ with sync_playwright() as pw:
     page.locator('#search').fill('')
     page.locator('#project').select_option('similarity')
     original_url = page.url
-    page.locator('article:visible h3 a').first.click()
-    page.wait_for_selector('#family-app[data-ready="true"]')
-    page.go_back()
-    assert page.url == original_url and page.locator('#project').input_value() == 'similarity'
-    for selector in ['article:visible a.open']:
+    for selector in ['article:visible .family-name a','article:visible a.open']:
         with context.expect_page() as opened:
             page.locator(selector).first.click()
         experiment = opened.value
@@ -80,17 +76,19 @@ with sync_playwright() as pw:
         experiment.close()
     page.locator('article:visible input[name=compare]').nth(0).check()
     page.locator('article:visible input[name=compare]').nth(1).check()
-    page.locator('#open-comparison').click()
-    comparison = page
+    with context.expect_page() as opened:
+        page.locator('#open-comparison').click()
+    comparison = opened.value
     comparison.wait_for_selector('body.comparing')
-    assert len(context.pages) == 1 and page.url != original_url
+    assert len(context.pages) == 2 and page.url == original_url
     for side in ['left', 'right']:
         comparison.frame_locator('#'+side+'-frame').locator('#family-app[data-ready="true"]').wait_for()
     comparison.locator('#swap-comparison').click()
     url = comparison.url; comparison.reload(); comparison.wait_for_selector('body.comparing')
     assert comparison.url == url
     comparison.go_back()
-    comparison.go_back()
+    comparison.wait_for_selector("body.comparing")
+    comparison.close()
     page.wait_for_selector("#catalog")
     page.locator('#project').select_option('')
     page.locator('#reset-project-order').click()
@@ -163,7 +161,7 @@ with sync_playwright() as pw:
 
 result = dict(passed=True, saved_order=True, pin_and_unpin=True, pointer_drag=True, touch_drag=True, drag_cancel=True,
               keyboard_controls=True, cross_tab_sync=True, new_experiment_tabs=True,
-              same_tab_comparison=True, search=True, mobile=True, storage_fallback=True,
+              new_tab_comparison=True, search=True, mobile=True, storage_fallback=True,
               themed_details=checked)
 (ROOT/'artifacts/maintenance/index_ui_validation.json').write_text(json.dumps(result, indent=2)+'\n')
 print(json.dumps(result))

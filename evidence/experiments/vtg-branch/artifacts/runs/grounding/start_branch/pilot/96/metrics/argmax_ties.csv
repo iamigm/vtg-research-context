@@ -1,5 +1,0 @@
-model,n,ties,restricted,full,mismatch,restricted_changes,full_changes,strict_n,strict_best
-Base,91,6,33,33,0,0,0,83,31
-GT-SFT,91,4,29,31,4,9,13,83,29
-Branch-SFT,91,4,28,31,4,9,13,83,28
-Branch-RFT,91,4,33,31,4,0,4,83,31

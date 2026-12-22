@@ -1,6 +1,6 @@
 # 실험별 정량 결과표
 
-2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,307개를 아래에 연결했다. 현재 확인한 압축 표 39개를 더하면 총 1,346개다.
+2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,290개를 아래에 연결했다. 현재 확인한 압축 표 39개를 더하면 총 1,329개다.
 
 [압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 39개 · 이전 사본 0개 · 사본 없음 0개
 
@@ -1320,30 +1320,3 @@
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [compute_cost.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/compute_cost.csv) | 7,200 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [metrics.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/metrics.csv) | 360 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [spatial_inputs.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/spatial_inputs.csv) | 1,800 | 14 |
-
-## 시작 시각 분기와 종료 예측 · 12개
-
-| 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
-| --- | --- | ---: | ---: |
-| grounding/start_branch/pilot/96 | [argmax_ties.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/argmax_ties.csv) | 4 | 10 |
-| grounding/start_branch/pilot/96 | [branch.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/branch.csv) | 12 | 10 |
-| grounding/start_branch/pilot/96 | [branch_contrast.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/branch_contrast.csv) | 5 | 6 |
-| grounding/start_branch/pilot/96 | [forced.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/forced.csv) | 8 | 6 |
-| grounding/start_branch/pilot/96 | [forced_paired.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/forced_paired.csv) | 8 | 8 |
-| grounding/start_branch/pilot/96 | [free.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/free.csv) | 4 | 19 |
-| grounding/start_branch/pilot/96 | [mechanism.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/mechanism.csv) | 4 | 12 |
-| grounding/start_branch/pilot/96 | [paired.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/paired.csv) | 4 | 11 |
-| grounding/start_branch/pilot/96 | [patch.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/patch.csv) | 24 | 9 |
-| grounding/start_branch/pilot/96 | [rollout.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/rollout.csv) | 2 | 24 |
-| grounding/start_branch/pilot/96 | [timing.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/timing.csv) | 13 | 4 |
-| grounding/start_branch/pilot/96 | [training.csv](../evidence/experiments/vtg-branch/artifacts/runs/grounding/start_branch/pilot/96/metrics/training.csv) | 3 | 13 |
-
-## vtg-baselines · 5개
-
-| 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
-| --- | --- | ---: | ---: |
-| grounding/gt_sft/pilot/96 | [dev.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/dev.csv) | 6 | 39 |
-| grounding/gt_sft/pilot/96 | [free.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/free.csv) | 2 | 25 |
-| grounding/gt_sft/pilot/96 | [paired.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/paired.csv) | 6 | 8 |
-| grounding/gt_sft/pilot/96 | [thresholds.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/thresholds.csv) | 3 | 11 |
-| grounding/gt_sft/pilot/96 | [training.csv](../evidence/experiments/vtg-baselines/artifacts/runs/grounding/gt_sft/pilot/96/metrics/training.csv) | 5 | 12 |

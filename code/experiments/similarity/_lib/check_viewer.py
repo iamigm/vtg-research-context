@@ -13,7 +13,7 @@ RESOURCES=Path('/home/irteam/experiments/_shared/timelens')
 sys.path.insert(0,str(RESOURCES/'browser_deps'))
 os.environ['PLAYWRIGHT_BROWSERS_PATH']=str(RESOURCES/'browser_cache')
 os.environ['LD_LIBRARY_PATH']=str(RESOURCES/'browser_libs/usr/lib/x86_64-linux-gnu')+':'+os.environ.get('LD_LIBRARY_PATH','')
-os.environ['FONTCONFIG_FILE']='/home/irteam/qwen-chat/runtime/browser-libs/fonts.conf'
+os.environ['FONTCONFIG_FILE']=str(RESOURCES/'browser_libs/fonts.conf')
 
 def preview():
     rows=json.loads((OUT/'samples.json').read_text());samples=[];records=[]
