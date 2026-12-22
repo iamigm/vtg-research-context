@@ -6,14 +6,20 @@
 }
 :root {
   color-scheme: light;
-  --ui-bg: #f5f7f4;
+  --ui-bg: #f8f8f8;
   --ui-surface: #ffffff;
-  --ui-soft: #edf4ef;
-  --ui-ink: #203730;
-  --ui-muted: #62736b;
-  --ui-line: #d8e2da;
-  --ui-accent: #256650;
-  --ui-focus: #85b9a6;
+  --ui-soft: #f2f2f2;
+  --ui-ink: #202020;
+  --ui-muted: #646464;
+  --ui-line: #e3e3e3;
+  --ui-accent: #4549b8;
+  --ui-focus: #6366d5;
+  --ui-selection: #eef0ff;
+  --ui-selection-line: #b6bbf4;
+  --ui-heading: #283958;
+  --ui-table-head: #eaf0f9;
+  --ui-metric: #116962;
+  --ui-favorite: #aa6407;
   --ui-radius: 12px;
   --ui-font: ResearchSans, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font: 15px/1.65 var(--ui-font);
@@ -53,28 +59,66 @@ html[data-experiment-detail] body:not(:has(main)) {
 html[data-experiment-detail] body > main { max-width: 1800px; margin-inline: auto; }
 html[data-experiment-detail] :is(h1, h2, h3) { color: var(--ui-ink); line-height: 1.4; overflow-wrap: anywhere; }
 html[data-experiment-detail] h1 { font-size: clamp(23px, 2.4vw, 30px); letter-spacing: -.035em; }
-html[data-experiment-detail] h2 { font-size: 21px; }
+html[data-experiment-detail] h2 { font-size: 21px; color: var(--ui-heading); }
 html[data-experiment-detail] a { color: var(--ui-accent); }
 html[data-experiment-detail] :is(body > header, main > header, .page-header) {
   background: var(--ui-surface); color: var(--ui-ink);
   padding: 24px; border-bottom: 1px solid var(--ui-line);
 }
-html[data-experiment-detail] :is(header p, header .sub, #coverage, .muted, .section-description) { color: var(--ui-muted); }
+html[data-experiment-detail] :is(header p:not(.eyebrow), header .sub, #coverage, .muted, .section-description) { color: var(--ui-muted); }
 html[data-experiment-detail] :is(header small, #status) { color: var(--ui-muted); }
+[data-experiment-detail] body:has(#cases) small { color: var(--ui-muted); }
 html[data-experiment-detail] :is(.panel, .card, section, article, .note) {
   border-color: var(--ui-line); border-radius: var(--ui-radius);
 }
-html[data-experiment-detail] :is(.panel, .card, main > section, main > article, article > section) { background: var(--ui-surface); }
-html[data-experiment-detail] :is(input:not([type=range]):not([type=checkbox]):not([type=radio]), select, textarea, button) {
+/* Use low specificity for painted surfaces. Viewers own the colors of their
+   timelines, token types, chart legends and prediction/ground-truth controls. */
+:where(html[data-experiment-detail]) :where(.panel, .card, main > section, main > article, article > section) { background-color: var(--ui-surface); }
+[data-experiment-detail] :where(input:not([type=range],[type=checkbox],[type=radio]),select,textarea,button) {
   border: 1px solid var(--ui-line); border-radius: 7px;
-  background: var(--ui-surface); color: var(--ui-ink); max-width: 100%;
+  background-color: var(--ui-surface); color: var(--ui-ink); max-width: 100%;
 }
-html[data-experiment-detail] :is(button:hover:enabled, button.active, button.selected, button[aria-pressed=true], #cases .active) {
-  background: var(--ui-soft); border-color: var(--ui-accent); color: var(--ui-accent);
+[data-experiment-detail] :where(button):hover:enabled { border-color: var(--ui-selection-line); }
+[data-experiment-detail] :where(button:not([data-selection-kind])):is(.active,.selected,[aria-pressed=true],[aria-selected=true],[aria-current=true]) {
+  background-color: var(--ui-selection); border-color: var(--ui-focus); color: var(--ui-accent);
 }
-html[data-experiment-detail] :is(th, td) { border-color: var(--ui-line); }
-html[data-experiment-detail] th { background: var(--ui-soft); color: var(--ui-muted); }
-html[data-experiment-detail] tr.selected { background: var(--ui-soft); color: var(--ui-ink); }
+[data-experiment-detail] :is(#samples,#cases,.samplelist,.list,.finder) button:is(.selected,.active,[aria-current=true]) {
+  color: var(--ui-heading); background-color: var(--ui-selection);
+  box-shadow: inset 3px 0 var(--ui-accent); border-color: var(--ui-selection-line);
+}
+html[data-experiment-detail] :is(th,td) { border-color: var(--ui-line); }
+[data-experiment-detail] th { background-color: var(--ui-table-head); color: var(--ui-heading); }
+[data-experiment-detail] tr.selected { background-color: var(--ui-selection); color: var(--ui-ink); }
+:where([data-experiment-detail]) tr:has(td):hover { background-color: #f3f6fc; }
+[data-experiment-detail] :is(#metrics,#summary) td:is(.clip,.qwen) { font-weight:650; }
+[data-experiment-detail] :is(#metrics,#summary) tr:has(td.clip) { background:#f2f7ff; }
+[data-experiment-detail] :is(#metrics,#summary) tr:has(td.qwen) { background:#fff6ed; }
+[data-experiment-detail] :is(#metrics,#summary) td.qwen { color:#a9490f; }
+[data-experiment-detail] :is(#metrics,#summary) tr:has(td:is(.clip,.qwen)) td:nth-child(3) { font-weight:650; }
+[data-experiment-detail] :is(.summary,.target-metrics,.statgrid,.stats,.search-summary,.screening-summary,.metric-card,.cards) :where(b,strong) {
+  color: var(--ui-metric); font-variant-numeric: tabular-nums;
+}
+[data-experiment-detail] :is(.metric-card,.summary > div,.target-metrics > div,.cards > .card,.stat) {
+  background-color: #f0f8f7; border-color: #d5e9e5;
+}
+[data-experiment-detail] .eyebrow, [data-experiment-detail] summary::marker { color: var(--ui-accent); }
+[data-experiment-detail] :is(.notice,.path-notice,.method-note) {
+  background-color: #fff7e7; color: #77490f; border-left: 3px solid #d59436; padding-inline-start: 12px;
+}
+[data-experiment-detail] :is(.note,.explanation) a { text-decoration: underline; }
+/* Preserve the viewer's special token fills and the matching distribution key. */
+[data-token-unified] .token-strip button.selected:not([data-selection-kind=forced],[data-selection-kind=conditioned]) {
+  background-color: #f3edff; color: #603894;
+}
+[data-token-unified] .sample-result-summary #gt { color: var(--ui-metric); }
+[data-token-unified] .sample-result-summary #prediction { color:#225eac; }
+[data-token-unified] .sample-result-summary #sample-iou { color:var(--ui-accent); }
+[data-experiment-detail] :is(button#play-gt,button#gt) { color:var(--ui-metric); background:#edf9f4; border-color:#b1d8cf; }
+[data-experiment-detail] :is(button#play-pred,button#pred) { color:#225eac; background:#edf5ff; border-color:#c0d6f6; }
+[data-experiment-detail] :is(#play-pred,#play-gt,button#gt,button#pred):enabled:hover { border-color:currentColor; }
+[data-experiment-detail] #tokens button.active:not([data-selection-kind]) {
+  background-color: var(--ui-accent); color: white;
+}
 html[data-experiment-detail] :is(img, video) { max-width: 100%; }
 html[data-experiment-detail] :is(main, section, article, aside) { min-width: 0; }
 html[data-experiment-detail] :is(pre, code) { overflow-wrap: anywhere; }

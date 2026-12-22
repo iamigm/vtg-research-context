@@ -365,41 +365,51 @@ def confidence(row):
 
 
 def write_report(cfg, free, paired, transition, counts, epochs, examples, train_gt_over, eval_gt_over, dev_gt_over, dev):
+    from urllib.parse import quote
+
     base, sft = free
     primary, r05 = paired[0], paired[2]
     flip = transition[1]
-    ci_note = ("95% 구간이 0을 포함한다. 이 표본만으로 차이의 방향을 확정하기 어렵다."
-               if primary["ci_low"] <= 0 <= primary["ci_high"] else
-               "95% 구간 전체가 0보다 높다." if primary["ci_low"]>0 else "95% 구간 전체가 0보다 낮다.")
-    errors = paired[4:]
-    if counts["valid_pairs"]:
-        boundary = (f"동일한 유효 응답 쌍에서 시작 MAE 차이는 {fmt(errors[0]['delta'],3,True)}초, "
-                    f"종료 MAE 차이는 {fmt(errors[1]['delta'],3,True)}초였다.")
-    else:
-        boundary = "두 조건이 함께 성공한 응답이 없어 경계 MAE 차이를 계산할 수 없었다."
+    ci_note = ("mIoU 차이의 95% 구간은 0을 포함한다." if primary["ci_low"] <= 0 <= primary["ci_high"]
+               else "mIoU 차이의 95% 구간 전체가 0보다 높다." if primary["ci_low"]>0
+               else "mIoU 차이의 95% 구간 전체가 0보다 낮다.")
+    # The fixed pilot has exactly one query per video. Keep the same tie break as the appendix.
+    sample_keys = {x["video_id"]: x["sample_key"] for x in read("metadata/split_manifest.json")["eval"]}
+    links = []
+    for direction in ("개선","악화"):
+        first = next((row for row in examples if row[0]==direction), None)
+        if first:
+            video, delta = first[1], first[6]
+            key = quote(sample_keys[video], safe="")
+            links.append(f"[최대 {direction} · {video} ({delta}%p)](detail.html#sample={key})")
     training_time = math.fsum(x["seconds"] for x in epochs)
     peak = max(r["peak_gib"] for r in [*free,*dev,*epochs])
     body = [
-        f"# VTG · Base와 GT-SFT 비교 · Charades-TimeLens pilot {EVAL_N} query",
-        f"**GT-SFT − Base의 mIoU 차이는 {fmt(primary['delta'],2,True)}%p**이며 "
-        f"영상 단위 paired bootstrap 95% 구간은 {confidence(primary)}%p다. {ci_note}",
-        f"Base는 {pc(base['miou'])}%, GT-SFT는 {pc(sft['miou'])}%였다. "
-        f"같은 {EVAL_N}개 query 중 IoU가 오른 경우는 {counts['wins']}개, 내린 경우는 {counts['losses']}개, "
-        f"같은 경우는 {counts['ties']}개였다. R@0.5 차이는 {fmt(r05['delta'],2,True)}%p로, "
-        f"기존 오답 {flip['base_misses']}개 중 {flip['recovered']}개를 교정하고 "
-        f"기존 정답 {flip['base_hits']}개 중 {flip['harmed']}개를 훼손했다.",
-        boundary,
-        "## 실험 조건",
+        f"# VTG · Zero-shot과 GT-SFT 비교 · Charades-TimeLens pilot {EVAL_N} query",
+        f"평가 영상 {EVAL_V}개에서 같은 {EVAL_N}개 query를 짝지었다. "
+        f"**Δ = GT-SFT(epoch {EPOCHS}) − Base(zero-shot)**이며 반올림 전 점수로 계산했다. "
+        f"Charades-STA Dev {DEV_N}개는 학습 경과를 확인하는 별도 집합이다.",
+        table(["지표","Base %",f"GT-SFT epoch {EPOCHS} %","Δ %p","Δ의 95% 구간 %p"],[
+            [v["metric"],pc(base[k]),pc(sft[k]),fmt(v["delta"],3,True),confidence(v)]
+            for k,v in zip(("miou","r03","r05","r07"),paired[:4])]),
+        f"**Query별 tIoU**는 {counts['wins']}개에서 개선되고 {counts['losses']}개에서 악화됐다. "
+        f"동률은 {counts['ties']}개였다. {ci_note}",
+        f"**R@0.5** 정답은 {base['hits05']}개에서 {sft['hits05']}개로 변했다({fmt(r05['delta'],2,True)}%p). "
+        f"Base 오답 {flip['base_misses']}개 중 {flip['recovered']}개를 교정했고 "
+        f"정답 {flip['base_hits']}개 중 {flip['harmed']}개를 훼손했다.",
+        *(["결과에서 보기 · " + " · ".join(links)] if links else []),
+        "## 후속 RL 비교 기준",
+        f"동일한 원본 모델과 초기 LoRA, Train {TRAIN_N}개와 epoch별 순서, optimizer 설정, "
+        f"{cfg['total_steps']}회 update를 유지한다. 같은 pilot에 영상 입력·prompt·greedy 1회·"
+        f"{cfg['max_tokens']} token 상한·채점 규칙을 그대로 적용한다. "
+        "각 query에서 **RL − GT-SFT**와 **RL − Base**를 따로 계산하고, 학습용 rollout 비용도 별도로 기록한다.",
+        "## 실험 조건과 평가 방법",
         f"Charades-STA train의 고정된 {TRAIN_N}개 query를 보상이나 후보 수로 거르지 않고 "
-        f"{EPOCHS} epoch 동안 매번 한 번씩 학습했다. 총 {TRAIN_N*EPOCHS:,}회 입력과 "
-        f"{cfg['total_steps']}회 optimizer update를 사용했다. 학습 영상 {TRAIN_V}개와 평가 영상 "
-        f"{EVAL_V}개 사이의 원본 video ID 중복은 0개다.",
-        "Base는 미세조정 전 Instruct checkpoint의 zero-shot 결과다. GT-SFT는 GT 시간 구간을 정답 응답으로 학습한 "
-        f"마지막 epoch {EPOCHS}의 checkpoint다. 평가 점수로 checkpoint를 선택하지 않았다. "
-        f"동일한 영상·query를 두 조건에서 각각 한 번 greedy로 새로 생성해 총 {2*EVAL_N}개 응답을 평가했다.",
-        "## Pilot 주 결과 · Base와 epoch 5",
-        table(["조건","query","영상","mIoU %","R@0.3 %","R@0.5 %","R@0.7 %"],[
-            [r["model"],r["queries"],r["videos"],*[pc(r[k]) for k in ("miou","r03","r05","r07")]] for r in free]),
+        f"{EPOCHS} epoch 동안 매번 한 번씩 학습했다. 총 {TRAIN_N*EPOCHS:,}회 입력을 사용했다. "
+        f"학습 영상 {TRAIN_V}개와 평가 영상 {EVAL_V}개 사이의 원본 video ID 중복은 0개다.",
+        "Base는 미세조정 전 Instruct checkpoint다. GT-SFT는 GT 시간 구간을 정답 응답으로 학습한 "
+        f"마지막 checkpoint다. 평가 점수로 checkpoint를 선택하지 않았다. "
+        f"두 조건에서 각각 한 번 greedy로 새로 생성해 총 {2*EVAL_N}개 응답을 평가했다.",
         "연속 시간 tIoU는 예측과 GT 구간의 교집합 길이를 합집합 길이로 나눈 값이다. 구간을 반올림하거나 영상 길이로 자르지 않는다. "
         "EOS 미도달, 시각 추출 실패, 음수 시작 또는 길이 0 이하인 구간은 0점이다. "
         "mIoU는 전체 query의 tIoU 평균, R@τ는 tIoU≥τ인 query의 비율이다. 두 지표 모두 높을수록 좋다.",
@@ -409,12 +419,12 @@ def write_report(cfg, free, paired, transition, counts, epochs, examples, train_
         "시작·종료 MAE는 각 조건의 유효 응답에서 해당 경계의 |예측−GT|를 평균한 값으로 낮을수록 좋다. "
         "파싱 실패는 구간을 추출하지 못한 경우이며 EOS 미도달과 겹칠 수 있다. 전체 실패는 0점 처리 사유의 합집합이다. "
         "길이 초과는 추출된 구간의 한쪽 경계가 영상 끝을 넘은 경우로 별도로 센다. 세 비율의 분모는 각 조건의 전체 query다.",
-        "## 동일 query에서의 변화",
-        table(["지표","단위","query","GT-SFT − Base","95% 구간"],[
-            [v["metric"],"%p" if v["unit"]=="pp" else "초",v["n"],fmt(v["delta"],3,True),confidence(v)] for v in paired]),
+        "## 동일 query에서의 경계 오차 변화",
+        table(["지표","유효 쌍","GT-SFT − Base (초)","Δ의 95% 구간 (초)"],[
+            [v["metric"],v["n"],fmt(v["delta"],3,True),confidence(v)] for v in paired[4:]]),
         f"시작·종료 MAE 차이는 두 조건 모두에서 유효한 {counts['valid_pairs']}개 query만 짝지어 계산했다. "
-        "음수이면 GT-SFT의 오차가 더 작다. mIoU와 R@ 차이는 실패를 포함한 전체 query에서 계산하며 양수이면 GT-SFT가 더 높다. "
-        "차이는 반올림 전 점수로 계산했다.",
+        "음수이면 GT-SFT의 오차가 더 작다. mIoU와 R@ 차이는 실패를 포함한 전체 query를 사용한다.",
+        "## 영상 단위 paired bootstrap",
         f"seed {BOOT_SEED}로 영상 ID {EVAL_V}개를 복원 추출하고, 선택한 영상의 모든 query를 두 조건에서 함께 포함했다. "
         f"이를 {DRAWS:,}회 반복해 query 평균 차이 분포의 2.5·97.5 백분위수를 사용했다. "
         "이 pilot에는 영상당 query가 한 개다. 한 seed의 탐색 결과이므로 이 구간은 재학습에 따른 변동을 반영하지 않는다.",

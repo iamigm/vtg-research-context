@@ -1,5 +1,9 @@
 /* Browser history controls shared by family, detail and comparison views. */
 (() => {
+  // The parent viewer already provides the navigation bar, even while media loads.
+  if (window !== window.top && document.documentElement.hasAttribute('data-experiment-detail')) {
+    document.querySelectorAll('[data-experiment-home]').forEach(bar => bar.hidden = true);
+  }
   function refresh() {
     const navigation = window.navigation;
     document.querySelectorAll('[data-history-back]').forEach(button => {

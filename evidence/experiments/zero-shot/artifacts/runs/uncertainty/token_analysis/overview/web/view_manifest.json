@@ -44,6 +44,32 @@
       "reference_label": "Token uncertainty · within-path 비교 · full · 9,404 queries"
     },
     {
+      "id": "full/9404/confidence_error/APPENDIX.md",
+      "href": "full/9404/confidence_error/APPENDIX.md",
+      "title": "Confidence와 오류의 세부 비교 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Confidence와 오류의 세부 비교 · full · 9,404 queries"
+    },
+    {
+      "id": "full/9404/confidence_error/REPORT.md",
+      "href": "full/9404/confidence_error/REPORT.md",
+      "title": "Confidence와 시간 구간 오류 · full · 9,404 queries",
+      "kind": "md",
+      "scope_key": "full/9404",
+      "scope": "full · 9,404 queries",
+      "queries": 9404,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "full/9404/REPORT.md",
+      "reference_label": "Confidence와 시간 구간 오류 · full · 9,404 queries"
+    },
+    {
       "id": "full/9404/digit_correctness/REPORT.md",
       "href": "full/9404/digit_correctness/REPORT.md",
       "title": "반올림 기준 자릿수별 불확실성 · full · 9,404 queries",
@@ -444,6 +470,32 @@
       "reference_label": "Token uncertainty · decoding 경로별 비교 · pilot · 900 queries"
     },
     {
+      "id": "pilot/900/confidence_error/APPENDIX.md",
+      "href": "pilot/900/confidence_error/APPENDIX.md",
+      "title": "Confidence와 오류의 세부 비교 · pilot · 900 queries",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md",
+      "reference_label": "Confidence와 오류의 세부 비교 · pilot · 900 queries"
+    },
+    {
+      "id": "pilot/900/confidence_error/REPORT.md",
+      "href": "pilot/900/confidence_error/REPORT.md",
+      "title": "Confidence와 시간 구간 오류 · pilot · 900 queries",
+      "kind": "md",
+      "scope_key": "pilot/900",
+      "scope": "pilot · 900 queries",
+      "queries": 900,
+      "analysis": "main results",
+      "analysis_path": [],
+      "report": "pilot/900/REPORT.md",
+      "reference_label": "Confidence와 시간 구간 오류 · pilot · 900 queries"
+    },
+    {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
       "title": "Pilot overview · uncertainty/token_analysis/pilot",
@@ -481,6 +533,8 @@
                   "full/9404/report.html",
                   "full/9404/APPENDIX.md",
                   "full/9404/REPORT.md",
+                  "full/9404/confidence_error/APPENDIX.md",
+                  "full/9404/confidence_error/REPORT.md",
                   "full/9404/digit_correctness/REPORT.md",
                   "full/9404/entropy_error/REPORT.md",
                   "full/9404/top30_renormalized/REPORT.md",
@@ -494,6 +548,8 @@
                 "report": "full/9404/REPORT.md",
                 "documents": [
                   "full/9404/APPENDIX.md",
+                  "full/9404/confidence_error/APPENDIX.md",
+                  "full/9404/confidence_error/REPORT.md",
                   "full/9404/digit_correctness/REPORT.md",
                   "full/9404/entropy_error/REPORT.md",
                   "full/9404/top30_renormalized/REPORT.md",
@@ -606,12 +662,16 @@
                 "entries": [
                   "pilot/900/report.html",
                   "pilot/900/APPENDIX.md",
-                  "pilot/900/REPORT.md"
+                  "pilot/900/REPORT.md",
+                  "pilot/900/confidence_error/APPENDIX.md",
+                  "pilot/900/confidence_error/REPORT.md"
                 ],
                 "result": "pilot/900/report.html",
                 "report": "pilot/900/REPORT.md",
                 "documents": [
-                  "pilot/900/APPENDIX.md"
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/confidence_error/APPENDIX.md",
+                  "pilot/900/confidence_error/REPORT.md"
                 ],
                 "children": []
               }

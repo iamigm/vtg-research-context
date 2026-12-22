@@ -1,4 +1,9 @@
 (() => {
+  if (location.port === '8780' && !location.pathname.includes('/proxy/')) {
+    for (const link of document.querySelectorAll('.chat-links a')) {
+      link.href = location.protocol + '//' + location.hostname + ':7860/' + link.hash;
+    }
+  }
   const $ = id => document.getElementById(id);
   const projects = [...document.querySelectorAll('details[data-project]')];
   const byId = new Map(projects.map(node => [node.dataset.project, node]));
@@ -30,7 +35,6 @@
       rows.forEach((row, index) => {
         const isPinned = list === pinned, button = row.querySelector('.pin-project');
         button.setAttribute('aria-pressed', String(isPinned));
-        button.textContent = isPinned ? '★' : '☆';
         button.title = isPinned ? '상단 고정 해제' : '상단 고정';
         button.setAttribute('aria-label', row.dataset.label + ' ' + button.title);
         row.querySelector('.move-up').disabled = index === 0;
@@ -179,5 +183,24 @@
     const saved = JSON.parse(sessionStorage.getItem('experiment-filter'));
     if (Array.isArray(saved) && saved.length === 2) [search.value, project.value] = saved;
   } catch {}
-  search.addEventListener('input', filter); project.addEventListener('change', filter); filter();
+  const savedCatalog = history.state?.catalog;
+  if (savedCatalog) {
+    search.value = savedCatalog.search;
+    project.value = savedCatalog.project;
+  }
+  filter();
+  if (savedCatalog) {
+    for (const row of projects) row.open = savedCatalog.expanded.includes(row.dataset.project);
+  }
+  function rememberCatalog() {
+    if ($('catalog').hidden) return;
+    const expanded = projects.filter(row => row.open).map(row => row.dataset.project);
+    history.replaceState({...history.state, catalog: {search: search.value, project: project.value, expanded}}, '');
+  }
+  for (const row of projects) row.addEventListener('toggle', rememberCatalog);
+  search.addEventListener('input', filter);
+  search.addEventListener('change', rememberCatalog);
+  window.addEventListener('pagehide', rememberCatalog);
+  project.addEventListener('change', () => { filter(); rememberCatalog(); });
+  $('catalog').addEventListener('click', e => { if (e.target.closest('a[href]')) rememberCatalog(); });
 })();

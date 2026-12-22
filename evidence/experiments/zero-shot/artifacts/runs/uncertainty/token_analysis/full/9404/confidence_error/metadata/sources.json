@@ -1,0 +1,21 @@
+{
+  "scope": "full/9404",
+  "sha256": {
+    "artifacts/runs/uncertainty/token_analysis/full/9404/inputs/samples.json": "3aa33d81ef30573374edc8bd1d824814fb87934a5629f984710ea31e3f2981cc",
+    "artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_step.csv": "7fc36095fe805ef52f93e12ff22d76b85d00a8f14ba1e59543d6c7186827e701",
+    "artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/metrics/per_endpoint.csv": "741d3ad3b56d5469580e73950b8ada385c87a37a7e3e3b0bb367032a79811357",
+    "artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_query.csv": "e493a9c30856fa933f1499b74dd590e7388cc9753e6816cb6a9de601d413b0dc",
+    "artifacts/runs/uncertainty/token_analysis/full/9404/top30_renormalized/metrics/per_step.csv.gz": "dd6b51e2de1b19d955346ae2afc13839f03b37389a1075da1f575b193b2b74b2",
+    "artifacts/runs/uncertainty/token_analysis/full/9404/configs/qwen3_shard0.json": "8b09a1102ed339c1293ce0c7bb22b6de9ac0ee519ba8445b35cf9c646ed75529",
+    "artifacts/runs/uncertainty/token_analysis/full/9404/configs/qwen25_shard0.json": "201812e152277317f4d55da94e3d7465dd0bb442edec402494b94cea90fe3a0a"
+  },
+  "confidence": "1 - max(raw H30 over integer digits) / ln(30)",
+  "confidence_bins": "global quintiles within each scope and model",
+  "seed": 42,
+  "replicates": 1000,
+  "resampling": "Exp(1) multiplier per video, fixed confidence cuts and stratum proportions",
+  "score": "original rounded",
+  "python": "3.10.20",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+}

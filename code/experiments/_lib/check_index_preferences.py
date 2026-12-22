@@ -66,7 +66,11 @@ with sync_playwright() as pw:
     page.locator('#search').fill('')
     page.locator('#project').select_option('similarity')
     original_url = page.url
-    for selector in ['article:visible h3 a', 'article:visible a.open']:
+    page.locator('article:visible h3 a').first.click()
+    page.wait_for_selector('#family-app[data-ready="true"]')
+    page.go_back()
+    assert page.url == original_url and page.locator('#project').input_value() == 'similarity'
+    for selector in ['article:visible a.open']:
         with context.expect_page() as opened:
             page.locator(selector).first.click()
         experiment = opened.value
@@ -76,17 +80,18 @@ with sync_playwright() as pw:
         experiment.close()
     page.locator('article:visible input[name=compare]').nth(0).check()
     page.locator('article:visible input[name=compare]').nth(1).check()
-    with context.expect_page() as opened: page.locator('#open-comparison').click()
-    comparison = opened.value
+    page.locator('#open-comparison').click()
+    comparison = page
     comparison.wait_for_selector('body.comparing')
-    assert page.url == original_url and page.locator('#catalog').is_visible()
-    assert comparison.evaluate('window.opener === null')
+    assert len(context.pages) == 1 and page.url != original_url
     for side in ['left', 'right']:
         comparison.frame_locator('#'+side+'-frame').locator('#family-app[data-ready="true"]').wait_for()
     comparison.locator('#swap-comparison').click()
     url = comparison.url; comparison.reload(); comparison.wait_for_selector('body.comparing')
     assert comparison.url == url
-    comparison.close()
+    comparison.go_back()
+    comparison.go_back()
+    page.wait_for_selector("#catalog")
     page.locator('#project').select_option('')
     page.locator('#reset-project-order').click()
     assert ids(page) == defaults and not ids(page, 'pinned')
@@ -146,7 +151,7 @@ with sync_playwright() as pw:
             # Some existing details construct thousands of options on load.
             detail.goto(BASE + str((Path(family['href']).parent / entry['href'])), wait_until='domcontentloaded', timeout=90000)
             assert detail.locator('link[data-experiment-theme]').count() == 1
-            assert detail.evaluate("getComputedStyle(document.body).backgroundColor") == 'rgb(245, 247, 244)', entry['href']
+            assert detail.evaluate("getComputedStyle(document.body).backgroundColor") == 'rgb(248, 248, 248)', entry['href']
             assert detail.locator('meta[name=viewport]').count() == 1
             assert detail.locator('[data-experiment-home]').is_visible()
             if entry['href'] == 'pilot/300/report.html' and family['family'] == 'stochastic':
@@ -158,7 +163,7 @@ with sync_playwright() as pw:
 
 result = dict(passed=True, saved_order=True, pin_and_unpin=True, pointer_drag=True, touch_drag=True, drag_cancel=True,
               keyboard_controls=True, cross_tab_sync=True, new_experiment_tabs=True,
-              new_comparison_tab=True, search=True, mobile=True, storage_fallback=True,
+              same_tab_comparison=True, search=True, mobile=True, storage_fallback=True,
               themed_details=checked)
 (ROOT/'artifacts/maintenance/index_ui_validation.json').write_text(json.dumps(result, indent=2)+'\n')
 print(json.dumps(result))

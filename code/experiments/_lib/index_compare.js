@@ -5,7 +5,7 @@
     const article = choice.closest('article');
     return [choice.value, `${article.querySelector('h3').textContent} · ${article.querySelector('.run').textContent}`];
   }));
-  let selected = [];
+  let selected = (history.state?.comparisonSelection || []).filter(href => pages.has(href));
   for (const side of ['left', 'right']) {
     for (const [href, title] of pages) $(side + '-experiment').add(new Option(title, href));
     $(side + '-experiment').addEventListener('change', () => {
@@ -20,7 +20,20 @@
     $('selection-status').textContent = selected.length === 2
       ? '2개 선택됨 · 두 계열을 함께 열 수 있습니다'
       : `비교할 실험 계열 2개를 선택하세요 (${selected.length}/2)`;
-    $('open-comparison').disabled = selected.length !== 2;
+    const link = $('open-comparison');
+    link.setAttribute('aria-disabled', String(selected.length !== 2));
+    if (selected.length === 2) {
+      const url = new URL(location.href);
+      url.searchParams.set('left', selected[0]);
+      url.searchParams.set('right', selected[1]);
+      link.href = url;
+      const newTab = choices.some(choice => selected.includes(choice.value) &&
+        choice.closest('article').querySelector('h3 a').target === '_blank');
+      link.target = newTab ? '_blank' : '_self';
+      link.rel = newTab ? 'noopener' : '';
+    } else link.removeAttribute('href');
+    if (!$('catalog').hidden)
+      history.replaceState({...history.state, comparisonSelection: selected}, '');
     $('clear-selection').disabled = !selected.length;
   }
   choices.forEach(choice => choice.addEventListener('change', () => {
@@ -69,12 +82,6 @@
     history.pushState(null, '', url);
     render(left, right);
   }
-  $('open-comparison').addEventListener('click', () => {
-    const url = new URL(location.href);
-    url.searchParams.set('left', selected[0]);
-    url.searchParams.set('right', selected[1]);
-    window.open(url.href, '_blank', 'noopener');
-  });
   $('clear-selection').addEventListener('click', () => { selected = []; updateSelection(); });
   $('swap-comparison').addEventListener('click', () => open($('right-experiment').value, $('left-experiment').value));
   function restore() {

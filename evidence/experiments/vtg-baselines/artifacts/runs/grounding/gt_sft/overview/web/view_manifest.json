@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "title": "Base와 GT-SFT 구간 비교",
+  "title": "Zero-shot · GT-SFT baseline",
   "project": "vtg-baselines",
   "family": "grounding/gt_sft",
   "default": "pilot/96/detail.html",
@@ -8,7 +8,7 @@
     {
       "id": "pilot/96/detail.html",
       "href": "pilot/96/detail.html",
-      "title": "Base와 GT-SFT 구간 비교 · Charades-TimeLens pilot 96 query",
+      "title": "Charades-TimeLens · pilot 96 query · 구간 비교",
       "kind": "html",
       "scope_key": "pilot/96",
       "scope": "pilot · 96 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/96/REPORT.md",
       "href": "pilot/96/REPORT.md",
-      "title": "VTG · Base와 GT-SFT 비교 · Charades-TimeLens pilot 96 query",
+      "title": "VTG · Zero-shot과 GT-SFT 비교 · Charades-TimeLens pilot 96 query",
       "kind": "md",
       "scope_key": "pilot/96",
       "scope": "pilot · 96 queries",
@@ -57,7 +57,7 @@
   "navigation": {
     "kind": "family",
     "id": "family",
-    "label": "Base와 GT-SFT 구간 비교",
+    "label": "Zero-shot · GT-SFT baseline",
     "children": [
       {
         "kind": "mode",
@@ -74,7 +74,7 @@
                 "kind": "analysis",
                 "id": "pilot/96::",
                 "path": [],
-                "label": "Base와 GT-SFT 구간 비교",
+                "label": "Zero-shot · GT-SFT baseline",
                 "entries": [
                   "pilot/96/detail.html",
                   "pilot/96/APPENDIX.md",
@@ -95,5 +95,6 @@
       }
     ]
   },
-  "aliases": {}
+  "aliases": {},
+  "report_only_appendix": true
 }

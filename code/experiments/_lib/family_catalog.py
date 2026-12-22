@@ -5,7 +5,7 @@ family → mode → query scope → analysis → child analysis. Analysis nodes 
 result/report entry IDs and supplementary documents; synthetic ancestors have no
 actions. New nested analyses are discovered from paths, without renderer changes.
 """
-import hashlib,json,os,re
+import hashlib,json,os,re,tempfile
 from html import escape,unescape
 from pathlib import Path
 from urllib.parse import quote
@@ -17,6 +17,20 @@ LEAF_NAMES={'REPORT.md','FINAL_REPORT.md','FINDINGS.md','SPEC.md','ANALYSIS.md',
 ANALYSIS_LABELS={'reconsideration':'Reconsideration','dynamics':'토큰별 attention','generation':'Query·답변 attention','hidden':'Hidden state similarity','query':'Query attention','spatial':'Spatial attention','generation / head_analysis':'Layer·head attention','generation / distribution_analysis':'Attention 분포','consistency':'Input order consistency','budget_comparison':'공간 예산 비교','allocation_sweep':'공간·시간 배정','digit_correctness':'자릿수별 정답','digit_correctness / blue_analysis':'정답 가능성','digit_correctness / first_error_distance':'최초 오류 거리','integrated':'Entropy 통합 분석','entropy_iou':'Entropy와 IoU','numeric_uncertainty':'숫자 불확실성','prefix_entropy':'Prefix entropy','all_sources':'데이터 출처 통계'}
 FAMILIES['event_tree_search']='Event proposal and tree search'
 TOPICS['query']='Query interpretation'
+TOPICS['grounding']='Video temporal grounding'
+FAMILIES['gt_sft']='Zero-shot · GT-SFT baseline'
+# TimeLens publishes complete comparisons one at a time. A report produced
+# during an unfinished stage must not appear prematurely as a separate result.
+PROJECT_FAMILY_NAMES = {
+ 'timelens-vtg': {'holdout':'Charades-TimeLens · 추가 관찰과 답변 검증'},
+ 'vtg-timelens': {
+  'gt_sft':'초기 2 FPS · Zero-shot과 GT-SFT',
+  'confidence_observation':'초기 confidence와 추가 관찰',
+  'observation_policy':'관찰 위치 선택과 답변 검증',
+  'confidence_error':'Confidence와 시간 구간 오차',
+ },
+}
+
 FAMILIES['semantic_branch_consistency']='Semantic branch consistency'
 
 def analysis_parts(relative):
@@ -86,11 +100,39 @@ def title_for(path):
  title=re.sub(r' · (?:pilot\d+ \(\d+질문\)|전체 full\d+ \([^)]*\)|pilot 누적 통합 · 등록된 표본 범위)$','',title)
  return re.sub(r'(?:\s|_)v\d+\b','',normalize_terms(title)).strip()
 
-def write(path,text):
- path.parent.mkdir(parents=True,exist_ok=True)
- if not path.exists() or path.read_text()!=text:path.write_text(text)
+def write_group(documents):
+ """Stage UTF-8 files before any public rename and restore on a failed commit."""
+ staged={};before={};committed=[]
+ try:
+  for path,text in documents.items():
+   path.parent.mkdir(parents=True,exist_ok=True)
+   data=text.encode('utf-8')
+   old=path.read_bytes() if path.exists() else None
+   if old==data:continue
+   before[path]=old
+   with tempfile.NamedTemporaryFile(dir=path.parent,prefix='.'+path.name+'.',delete=False) as tmp:
+    staged[path]=Path(tmp.name)
+    os.fchmod(tmp.fileno(),(path.stat().st_mode & 0o777) if old is not None else 0o644)
+    tmp.write(data)
+    tmp.flush()
+    os.fsync(tmp.fileno())
+  for path,tmp in staged.items():
+   tmp.replace(path)
+   committed.append(path)
+ except BaseException:
+  for path in reversed(committed):
+   if before[path] is None:path.unlink(missing_ok=True)
+   else:write_group({path:before[path].decode('utf-8')})
+  raise
+ finally:
+  for tmp in staged.values():tmp.unlink(missing_ok=True)
 
-def build_family_catalog(projects):
+
+def write(path,text):
+ write_group({path:text})
+
+
+def build_family_catalog(projects, *, write_catalog=True):
  from build_index import add_navigation,history_controls
  families={}
  for project,project_label in projects.items():
@@ -102,8 +144,12 @@ def build_family_catalog(projects):
    family=family_root(project,path)
    if family is None:continue
    rel=path.relative_to(family);topic,family_id=family.relative_to(result).parts[:2]
+   names=PROJECT_FAMILY_NAMES.get(project,{})
+   if project in PROJECT_FAMILY_NAMES:
+    marker=ROOT/project/'artifacts/runs'/topic/family_id/'overview/web/view_groups.json'
+    if not marker.is_file():continue
    key=family.relative_to(ROOT).as_posix()
-   entry=families.setdefault(key,dict(project=project,project_label=project_label,topic=topic,topic_title=TOPICS.get(topic,topic),family=family_id,title=FAMILIES.get(family_id,family_id.replace('_',' ')),root=family,entries=[]))
+   entry=families.setdefault(key,dict(project=project,project_label=project_label,topic=topic,topic_title=TOPICS.get(topic,topic),family=family_id,title=names.get(family_id,FAMILIES.get(family_id,family_id.replace('_',' '))),root=family,entries=[]))
    scope_key,scope,queries=scope_info(rel)
    report=next((path.with_name(name) for name in ['FINAL_REPORT.md','REPORT.md','FINDINGS.md','final_report.md'] if path.with_name(name).exists()),None)
    parts=analysis_parts(rel)
@@ -111,7 +157,7 @@ def build_family_catalog(projects):
    entry['entries'].append(dict(id=rel.as_posix(),href=rel.as_posix(),title=title_for(path),kind='html' if path.suffix=='.html' else 'md',scope_key=scope_key,scope=scope,queries=queries,analysis=analysis,analysis_path=parts,report=report.relative_to(family).as_posix() if report else None))
    if path.suffix=='.html':
     original=path.read_text();updated=add_navigation(path,original)
-    if updated!=original:path.write_text(updated)
+    if updated!=original:write(path,updated)
  output=[]
  for key,f in sorted(families.items()):
   family=f['root'];entries=f['entries']
@@ -132,12 +178,15 @@ def build_family_catalog(projects):
   rel=family.relative_to(ROOT/f['project']/'results');web=ROOT/f['project']/'artifacts/runs'/rel/'overview/web'
   manifest=web/'view_manifest.json'
   config=dict(schema_version=1,title=f['title'],project=f['project'],family=rel.as_posix(),default=default['id'],entries=entries,navigation=build_navigation(f['title'],entries),aliases=groups.get('aliases',{}))
+  if groups.get('report_only_appendix'):config['report_only_appendix']=True
+  if groups.get('open_in_new_tab'):f['open_in_new_tab']=True
   write(manifest,json.dumps(config,ensure_ascii=False,indent=2)+'\n')
   css=os.path.relpath(ROOT/'_lib/family_view.css',family);theme=os.path.relpath(ROOT/'_lib/experiment_theme.css',family);js=os.path.relpath(ROOT/'_lib/family_view.js',family);data=os.path.relpath(manifest,family);history_js=os.path.relpath(ROOT/'_lib/history_controls.js',family);bookmarks_js=os.path.relpath(ROOT/'_lib/family_bookmarks.js',family);home=os.path.relpath(ROOT/'index.html',family);catalog=os.path.relpath(ROOT/'artifacts/maintenance/family_catalog.json',family)
-  shell=f'''<!doctype html><html lang="ko" data-family-shell><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(f['title'])} · 실험 계열</title><link rel="stylesheet" href="{theme}"><link rel="stylesheet" href="{css}"><script defer src="{history_js}"></script><script defer src="{bookmarks_js}"></script></head><body>
-<header class="family-header"><div class="family-heading"><h1>{escape(f['title'])}</h1><p>{escape(f['project_label'])} / {escape(f['topic_title'])}</p></div><div class="viewer-controls"><div class="viewer-navigation">{history_controls(home, "실험 새로고침")}<span class="control-divider" aria-hidden="true"></span><button id="toggle-sidebar" class="view-control" type="button" aria-controls="family-sidebar" aria-expanded="false" aria-label="실험 목록 펼치기" title="실험 목록 펼치기"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><span>실험</span></button></div><div class="viewer-context"><details id="view-browser" class="view-browser"><summary><span class="view-location-line"><b>결과 탐색</b><span id="view-location"></span></span><span id="view-availability-summary" class="view-availability-summary"></span></summary><nav id="view-tree" aria-label="범위와 하위 실험"><div class="view-tree-heading"><b>범위 → 하위 실험 → 결과·보고서</b><button id="close-view-browser" type="button" aria-label="결과 탐색 닫기">×</button></div><div id="view-availability" class="view-availability"></div><div id="view-tree-items"></div></nav></details><div id="analysis-tabs" class="analysis-tabs" role="tablist" aria-label="현재 분석의 화면 보기"></div><details id="reference-menu" class="reference-menu" hidden><summary>appendix</summary><nav id="reference-list" aria-label="appendix 문서"></nav></details></div><div class="view-actions"><a id="source-md" hidden target="_blank" rel="noopener" title="원본 Markdown" aria-label="원본 Markdown 열기">MD</a><a id="original" target="_blank" rel="noopener" title="현재 결과 새 탭에서 열기" aria-label="현재 결과 새 탭에서 열기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></svg></a></div></div></header>
-<main id="family-app" class="layout sidebar-collapsed" data-manifest="{data}"><aside id="family-sidebar" data-catalog="{catalog}" data-home="{home}" data-current="{(family/"viewer.html").relative_to(ROOT).as_posix()}" hidden><div class="bookmarks-heading"><h2>실험</h2><span id="bookmark-count"></span><button id="close-bookmarks" type="button" aria-label="실험 목록 접기" title="실험 목록 접기">×</button></div><input id="bookmark-search" type="search" aria-label="전체 실험 검색" placeholder="프로젝트·실험 검색"><nav id="experiment-nav" aria-label="전체 실험"><p class="bookmark-status">불러오는 중…</p></nav></aside><section id="view-panel" class="view" role="tabpanel"><span id="view-title" class="sr-only" role="status"></span><div id="message" role="status">결과 목록을 불러오는 중…</div><iframe id="detail-frame" class="detail-frame" title="선택한 인터랙티브 결과" hidden></iframe><article id="report" hidden></article></section></main><script src="{js}"></script></body></html>'''
+  mark=os.path.relpath(ROOT/'_lib/studio.svg',family)
+  shell=f'''<!doctype html><html lang="ko" data-family-shell><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(f['title'])} · 실험 계열</title><link rel="icon" href="{mark}" type="image/svg+xml"><link rel="stylesheet" href="{theme}"><link rel="stylesheet" href="{css}"><script defer src="{history_js}"></script><script defer src="{bookmarks_js}"></script></head><body>
+<header class="family-header"><div class="family-heading"><h1>{escape(f['title'])}</h1><p>{escape(f['project_label'])} / {escape(f['topic_title'])}</p></div><div class="viewer-controls"><div class="viewer-navigation">{history_controls(home, "실험 새로고침")}<span class="control-divider" aria-hidden="true"></span><button id="toggle-sidebar" class="view-control" type="button" aria-controls="family-sidebar" aria-expanded="false" aria-label="실험 목록 펼치기" title="실험 목록 펼치기"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><span>실험</span></button></div><div class="viewer-context"><details id="view-browser" class="view-browser"><summary><span class="view-location-line"><b>결과 탐색</b><span id="view-location"></span></span><span id="view-availability-summary" class="view-availability-summary"></span></summary><nav id="view-tree" aria-label="범위와 하위 실험"><div class="view-tree-heading"><b>범위 → 하위 실험 → 결과·보고서</b><button id="close-view-browser" type="button" aria-label="결과 탐색 닫기">×</button></div><div id="view-availability" class="view-availability"></div><div id="view-tree-items"></div></nav></details><div id="analysis-tabs" class="analysis-tabs" role="tablist" aria-label="현재 분석의 화면 보기"></div><details id="reference-menu" class="reference-menu"><summary aria-disabled="true" tabindex="-1">appendix</summary><nav id="reference-list" aria-label="appendix 문서"></nav></details></div><div class="view-actions"><a id="source-md" hidden target="_blank" rel="noopener" title="원본 Markdown" aria-label="원본 Markdown 열기">MD</a><a id="original" target="_blank" rel="noopener" title="현재 결과 새 탭에서 열기" aria-label="현재 결과 새 탭에서 열기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></svg></a></div></div></header>
+<main id="family-app" class="layout sidebar-collapsed" data-manifest="{data}"><aside id="family-sidebar" data-catalog="{catalog}" data-home="{home}" data-current="{(family/"viewer.html").relative_to(ROOT).as_posix()}" hidden><div class="bookmarks-heading"><img src="{mark}" width="25" height="25" alt=""><h2>실험 목록</h2><span id="bookmark-count"></span><button id="close-bookmarks" type="button" aria-label="실험 목록 접기" title="실험 목록 접기">×</button></div><input id="bookmark-search" type="search" aria-label="전체 실험 검색" placeholder="프로젝트, 실험 검색"><nav id="experiment-nav" aria-label="전체 실험"><p class="bookmark-status">불러오는 중…</p></nav></aside><section id="view-panel" class="view" role="tabpanel"><span id="view-title" class="sr-only" role="status"></span><div id="message" role="status">결과 목록을 불러오는 중…</div><iframe id="detail-frame" class="detail-frame" title="선택한 인터랙티브 결과" hidden></iframe><article id="report" hidden></article></section></main><script src="{js}"></script></body></html>'''
   write(family/'viewer.html',shell)
   output.append({k:v for k,v in f.items() if k not in ['root','entries']}|dict(href=(family/'viewer.html').relative_to(ROOT).as_posix(),manifest=manifest.relative_to(ROOT).as_posix(),default=default['id'],entry_count=len(entries),html_count=len(html),scopes=list(dict.fromkeys(e['scope'] for e in entries)),search=' '.join(e['title']+' '+e['id']+' '+e['scope'] for e in entries)))
- write(ROOT/'artifacts/maintenance/family_catalog.json',json.dumps(dict(schema_version=1,project_order=list(projects),families=output),ensure_ascii=False,indent=2)+'\n')
+ if write_catalog:write(ROOT/'artifacts/maintenance/family_catalog.json',json.dumps(dict(schema_version=1,project_order=list(projects),families=output),ensure_ascii=False,indent=2)+'\n')
  return output

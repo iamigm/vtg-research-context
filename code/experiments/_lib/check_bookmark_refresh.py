@@ -25,8 +25,10 @@ with sync_playwright() as pw:
  assert exp.locator('#experiment-nav>details').first.get_attribute('class')=='bookmark-pinned'
  exp.locator('#bookmark-search').fill('Embedding vs generation cost (16 FPS)')
  assert exp.locator('#experiment-nav a[data-family]').count()==1
- with ctx.expect_page() as opened:exp.locator('#experiment-nav a[data-family]').click()
- opened.value.locator('#family-app[data-ready=true]').wait_for();opened.value.close()
+ exp.locator('#experiment-nav a[data-family]').click()
+ exp.locator('#family-app[data-ready=true]').wait_for();assert len(ctx.pages)==2
+ exp.go_back();exp.locator('#family-sidebar[data-bookmarks-ready=true]').wait_for(state='attached')
+ if exp.locator('#family-sidebar').is_hidden():exp.locator('#toggle-sidebar').click()
  exp.locator('#bookmark-search').fill('not-a-real-experiment-xyz')
  assert exp.locator('#experiment-nav a[data-family]').count()==0
  exp.locator('#bookmark-search').fill('')
@@ -37,13 +39,16 @@ with sync_playwright() as pw:
  exp.goto(BASE+'zero-shot/results/uncertainty/token_analysis/viewer.html?view=pilot%2F300%2Fintegrated%2FREPORT.md')
  exp.locator('#family-app[data-ready=true]').wait_for()
  assert exp.locator('#view-tree-items .view-tree-row').count()>1
- assert exp.locator('#analysis-tabs [aria-selected=true]').evaluate('(el)=>el.closest(".analysis-tab-group").dataset.analysis')=='integrated'
- select_view(exp,'pilot/300/digit_correctness/REPORT.md')
+ assert exp.locator('#reference-list [aria-current=page]').get_attribute('data-view')=='pilot/300/integrated/REPORT.md'
+ exp.locator('#reference-menu>summary').click()
+ exp.locator('#reference-list a[data-view="pilot/300/digit_correctness/REPORT.md"]').click()
  exp.wait_for_url('**view=pilot%2F300%2Fdigit_correctness%2FREPORT.md')
  assert exp.locator('#tab-report').get_attribute('aria-selected')=='true'
- select_view(exp,'full/9404/digit_correctness/REPORT.md')
+ select_view(exp,'full/9404/REPORT.md')
+ exp.locator('#reference-menu>summary').click()
+ exp.locator('#reference-list a[data-view="full/9404/digit_correctness/REPORT.md"]').click()
  exp.wait_for_url('**view=full%2F9404%2Fdigit_correctness%2FREPORT.md')
- assert exp.locator('#analysis-tabs [aria-selected=true]').evaluate('(el)=>el.closest(".analysis-tab-group").dataset.analysis')=='digit_correctness'
+ assert exp.locator('#reference-list [aria-current=page]').get_attribute('data-view')=='full/9404/digit_correctness/REPORT.md'
  exp.goto(BASE+'zero-shot/results/rollout/deterministic/viewer.html?view=pilot%2F900%2FSTRATA.md')
  exp.locator('#family-app[data-ready=true]').wait_for()
  assert exp.locator('#reference-list [aria-current=page]').get_attribute('data-view')=='pilot/900/STRATA.md'
@@ -88,7 +93,7 @@ with sync_playwright() as pw:
  assert exp.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  browser.close()
 result=dict(passed=True,global_experiment_bookmarks=total,saved_project_order=True,bookmark_search=True,
-            bookmark_new_tab=True,scope_and_analysis=True,supplementary_documents=True,
+            bookmark_same_tab=True,scope_and_analysis=True,supplementary_documents=True,
             independent_index_refresh=True,independent_experiment_refresh=True,refresh_preserves_context=True,mobile=True)
 (ROOT/'artifacts/maintenance/bookmark_refresh_validation.json').write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps(result))

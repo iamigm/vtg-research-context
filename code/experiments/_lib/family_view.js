@@ -29,6 +29,10 @@
  $('close-view-browser').onclick=()=>{$('view-browser').open=false;$('view-browser').querySelector('summary').focus();};
  $('view-browser').addEventListener('keydown',event=>{if(event.key==='Escape'){$('view-browser').open=false;$('view-browser').querySelector('summary').focus();}});
  $('view-tree-items').addEventListener('click',event=>{const button=event.target.closest('button[data-view]');if(button&&!button.disabled){$('view-browser').open=false;show(button.dataset.view);}});
+ const appendix=$('reference-menu'),appendixToggle=appendix.querySelector('summary');
+ appendixToggle.addEventListener('click',event=>{
+  if(appendixToggle.getAttribute('aria-disabled')==='true')event.preventDefault();
+ });
  $('reference-menu').addEventListener('keydown',event=>{if(event.key==='Escape'){$('reference-menu').open=false;$('reference-menu').querySelector('summary').focus();}});
  const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const urlFor=e=>new URL(e.href,location.href).href;
@@ -163,8 +167,13 @@
    if(id===e.id)link.setAttribute('aria-current','page');
    link.onclick=event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();$('reference-menu').open=false;show(id);};references.append(link);
   }
-  $('reference-menu').hidden=e.kind!=='md'||!node.documents.length;if(e.kind!=='md')$('reference-menu').open=false;
-  $('reference-menu').querySelector('summary').textContent='appendix';
+  const available=node.documents.length>0;
+  appendix.open=false;
+  appendix.hidden=Boolean(config.report_only_appendix && e.kind!=='md');
+  appendixToggle.setAttribute('aria-disabled',String(!available));
+  appendixToggle.title=available?'부록과 참고 문서 열기':'이 분석에는 부록이 없습니다';
+  appendixToggle.tabIndex=available?0:-1;
+  appendix.classList.toggle('current',node.documents.includes(e.id));
   $('view-panel').setAttribute('aria-labelledby',e.kind==='html'?'tab-result':'tab-report');renderTree(e);
  }
  function positionBrowser(){
@@ -184,7 +193,7 @@
   $('original').title=$('original').ariaLabel=e.kind==='md'?'현재 보고서 새 탭에서 열기':'현재 결과 새 탭에서 열기';
   const frame=$('detail-frame'),report=$('report');frame.hidden=e.kind!=='html';report.hidden=e.kind==='html';$('message').hidden=true;
   if(e.kind==='html'){
-   report.replaceChildren();frame.onload=()=>{try{const doc=frame.contentDocument;doc.querySelectorAll('[data-experiment-home]').forEach(n=>n.hidden=true);const top=doc.querySelector('body');if(top)top.dataset.familyEmbedded='true';const syncDetailHash=()=>{if(active?.id!==e.id||active.kind!=='html')return;const outer=new URL(location.href);outer.hash=frame.contentWindow.location.hash;history.replaceState(null,'',outer)};frame.contentWindow.addEventListener('hashchange',syncDetailHash);frame.contentWindow.addEventListener('rollout:context',syncDetailHash);syncDetailHash()}catch{}};
+   report.replaceChildren();frame.onload=()=>{try{const doc=frame.contentDocument;doc.querySelectorAll('[data-experiment-home]').forEach(n=>n.hidden=true);const top=doc.querySelector('body');if(top)top.dataset.familyEmbedded='true';const syncDetailHash=()=>{if(active?.id!==e.id||active.kind!=='html')return;const outer=new URL(location.href);outer.hash=frame.contentWindow.location.hash;history.replaceState(null,'',outer);$('original').href=urlFor(e)+outer.hash};frame.contentWindow.addEventListener('hashchange',syncDetailHash);frame.contentWindow.addEventListener('rollout:context',syncDetailHash);syncDetailHash()}catch{}};
    // Only the outer selection owns a history entry. Iframe loads must not add
    // extra browser-history steps between the result and its report.
    const target=urlFor(e)+location.hash;
@@ -193,7 +202,7 @@
   }else{
    try{frame.contentDocument?.querySelectorAll('video,audio').forEach(media=>media.pause())}catch{}
    report.textContent='보고서를 불러오는 중…';
-   try{const response=await fetch(urlFor(e),{cache:refresh?'no-store':'default'});if(!response.ok)throw Error(response.status);const text=await response.text();if(call!==serial)return;report.innerHTML=markdown(text,urlFor(e));report.scrollTop=0;report.querySelectorAll('a').forEach(a=>{const target=config.entries.find(x=>new URL(urlFor(x)).pathname===new URL(a.href).pathname);if(target)a.onclick=ev=>{ev.preventDefault();show(target.id,false,new URL(a.href).hash)};else{a.target='_blank';a.rel='noopener'}});await renderMath(report);if(call!==serial)return;revealReportHash(report,location.hash)}catch(error){if(call===serial)report.textContent='보고서를 불러오지 못했습니다: '+error.message}
+   try{const response=await fetch(urlFor(e),{cache:refresh?'no-store':'default'});if(!response.ok)throw Error(response.status);const text=await response.text();if(call!==serial)return;report.innerHTML=markdown(text,urlFor(e));report.scrollTop=0;report.querySelectorAll('a').forEach(a=>{const target=config.entries.find(x=>new URL(urlFor(x)).pathname===new URL(a.href).pathname);if(target)a.onclick=ev=>{if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();show(target.id,false,new URL(a.href).hash)};else if(new URL(a.href).origin!==location.origin){a.target='_blank';a.rel='noopener'}});await renderMath(report);if(call!==serial)return;revealReportHash(report,location.hash)}catch(error){if(call===serial)report.textContent='보고서를 불러오지 못했습니다: '+error.message}
   }
  }
  try{

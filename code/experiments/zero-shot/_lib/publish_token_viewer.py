@@ -23,8 +23,16 @@ def publish_page(scope, config, manifest):
     base=RESULT/scope;web=ART/scope/'web'
     base.mkdir(parents=True,exist_ok=True);web.mkdir(parents=True,exist_ok=True)
     rel=lambda path:os.path.relpath(path,base)
+    confidence=ART/scope/'confidence_error/metrics/summary.json'
+    if confidence.is_file():
+        config['confidence_summary']=rel(confidence)
+    else:
+        config.pop('confidence_summary',None)
     for name in ('viewer.js','style.css'):
         path=web/('token_viewer.'+name.split('.')[-1]);text=(ASSETS/name).read_text()
+        if confidence.is_file():
+            extra=(ASSETS/('confidence'+path.suffix)).read_text()
+            text=extra+'\n'+text if name=='viewer.js' else text+'\n'+extra
         if name=='style.css':
             font=relocate_path(RESULT/'pilot/300/digit_correctness/NotoSansKR.ttf')
             text=text.replace('__FONT__',os.path.relpath(font,web))
@@ -88,6 +96,10 @@ def publish_saved_stage(scope, stage, saved_path_index):
     appendix=[f'# Token uncertainty appendix · pilot · {stage["queries"]:,} queries','',
               '현재 scope의 interactive 결과는 [sample viewer](report.html)에 통합했다. 아래 정량 자료는 링크에 적힌 원래 실험 범위의 결과이며 현재 scope의 집계로 바꾸어 읽지 않는다.','',
               *['- '+link for link in links]]
+    local_docs=sorted((base/'confidence_error').glob('*.md'))
+    if local_docs:
+        appendix[2]='현재 scope의 [sample viewer](report.html)와 같은 표본의 분석이다. 다른 실험의 표본과 합산하지 않는다.'
+        appendix[4:4]=['- ['+p.read_text().splitlines()[0].removeprefix('# ')+']('+os.path.relpath(p,base)+')' for p in local_docs]+['','## 다른 실험의 저장된 자료','']
     write_result_text(base/'APPENDIX.md','\n'.join(appendix)+'\n')
 
 
@@ -191,7 +203,8 @@ def publish():
             source_catalog=str(index.relative_to(ROOT)),primary='within_path_entropy',
             saved_path_catalog=str(saved_path_index.relative_to(ROOT)) if has_saved else None,
             supporting=['token_distribution','rounded_endpoint_feasibility','fixed_gt_iou','role_comparison'],
-            producer=Path(__file__).name,producer_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+            confidence_summary=str((out/'confidence_error/metrics/summary.json').relative_to(ROOT)) if config.get('confidence_summary') else None,
+        producer=Path(__file__).name,producer_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
             assets={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in ASSETS.iterdir() if p.is_file()}))
         # Keep the old root scientific report, including its relative source links.
         main=base/'REPORT.md'

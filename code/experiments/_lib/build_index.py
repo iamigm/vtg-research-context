@@ -1,5 +1,8 @@
 """Build the single experiment entry point from existing result pages."""
 from pathlib import Path
+import argparse
+import fcntl
+import json
 from html import escape
 import os
 import re
@@ -12,6 +15,9 @@ PROJECTS = {
     'similarity': 'Similarity',
     'analysis/failure_mode_timestamp/failure_cases': 'Failure analysis',
     'audio_caption_resources_20260930': 'Audio caption resources',
+    'vtg-baselines': 'VTG Baselines',
+    'vtg-timelens': 'VTG TimeLens',
+    'timelens-vtg': 'TimeLens VTG',
 }
 
 # Research questions group related runs without changing their stable paths.
@@ -72,6 +78,17 @@ def scope_label(path):
     return ''
 
 
+def catalog_icon(name):
+    paths = {
+        'search': '<circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/>',
+        'grip': ''.join(f'<circle cx="{x}" cy="{y}" r="1.45" stroke="none" fill="currentColor"/>' for x in (9,15) for y in (5,12,19)),
+        'star': '<path d="m12 2 3 6.4 7 1-5.1 5 1.2 7-6.1-3.3-6.1 3.3 1.2-7-5.1-5 7-1Z"/>',
+        'reset': '<path d="M3 5v6h6M3.3 11a9 9 0 1 1 2.4 7"/>',
+        'external': '<path d="M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/>',
+    }
+    return f'<svg class="catalog-icon" viewBox="0 0 24 24" aria-hidden="true">{paths[name]}</svg>'
+
+
 def history_controls(home="index.html", refresh_label="목록 새로고침"):
     return f'<nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="{escape(refresh_label, quote=True)}" title="{escape(refresh_label, quote=True)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="{escape(home, quote=True)}" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav>'
 
@@ -106,7 +123,7 @@ def add_navigation(path, text):
     return text[:pos] + nav + text[pos:]
 
 
-def build():
+def _prepare_all():
     # The token family publishes one sample viewer per scope from saved analyses.
     token_lib=ROOT/'zero-shot/_lib'
     if (token_lib/'publish_token_viewer.py').exists():
@@ -116,14 +133,19 @@ def build():
         publish()
     from pilot_catalog import build_pilot_catalog
     from project_pilot_catalog import build_project_pilot_catalogs
-    from family_catalog import build_family_catalog
     from report_appendices import build_report_appendices
     build_pilot_catalog()
     build_project_pilot_catalogs()
     build_report_appendices(PROJECTS)
-    families = build_family_catalog(PROJECTS)
+    # Keep published catalogs usable independently of the chat server.
+    mark = ROOT.parent / 'qwen-chat/static/studio.svg'
+    if mark.is_file():
+        (ROOT / '_lib/studio.svg').write_bytes(mark.read_bytes())
+
+
+def _document(families, projects):
     sections = []
-    for project, label in PROJECTS.items():
+    for project, label in projects.items():
         values = [f for f in families if f['project'] == project]
         topics = {}
         for f in values:
@@ -134,23 +156,79 @@ def build():
             for f in members:
                 search = (label + ' ' + topic + ' ' + f['title'] + ' ' + f['search']).lower()
                 scopes = ' · '.join(f['scopes'])
-                rows.append(f'<article data-search="{escape(search, quote=True)}"><div class="family-name"><h3><a href="{f["href"]}" target="_blank" rel="noopener">{escape(f["title"])}</a></h3><p>{escape(scopes)}</p><p class="run">{escape(f["topic"] + "/" + f["family"])}</p></div><a class="open" href="{f["href"]}" target="_blank" rel="noopener">새 탭에서 보기 ↗</a><label class="compare-choice"><input type="checkbox" name="compare" value="{f["href"]}"> 비교</label></article>')
+                target = ' target="_blank" rel="noopener"' if f.get("open_in_new_tab") else ''
+                rows.append(f'<article data-search="{escape(search, quote=True)}"><div class="family-name"><h3><a href="{f["href"]}"{target}>{escape(f["title"])}</a></h3><p>{escape(scopes)}</p><p class="run">{escape(f["topic"] + "/" + f["family"])}</p></div><a class="open" href="{f["href"]}" target="_blank" rel="noopener" title="새 탭에서 열기" aria-label="{escape(f["title"], quote=True)} 새 탭에서 열기">{catalog_icon("external")}</a><label class="compare-choice"><input type="checkbox" name="compare" value="{f["href"]}"> 비교</label></article>')
             groups.append(f'<section data-topic><header class="topic-heading"><h2>{escape(topic)}</h2><span class="topic-count">{len(members)}개 실험 계열</span></header>{"".join(rows)}</section>')
-        sections.append(f'''<details class="project" data-project="{project}" data-label="{escape(label, quote=True)}"><summary><button type="button" class="drag-handle" aria-label="{escape(label)} 프로젝트 끌어서 이동" title="끌어서 순서 변경">⠿</button><span class="project-title">{escape(label)}<small>{len(values)}개 실험 계열</small></span><span class="project-actions"><button type="button" class="move-up" aria-label="{escape(label)} 위로 이동" title="위로 이동">↑</button><button type="button" class="move-down" aria-label="{escape(label)} 아래로 이동" title="아래로 이동">↓</button><button type="button" class="pin-project" aria-label="{escape(label)} 상단 고정" aria-pressed="false" title="상단 고정">☆</button></span></summary><div class="project-body">{"".join(groups)}</div></details>''')
-    options = ''.join(f'<option value="{p}">{label}</option>' for p, label in PROJECTS.items())
-    document = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 목록</title><link rel="stylesheet" href="_lib/experiment_theme.css"><link rel="stylesheet" href="_lib/index_catalog.css"><link rel="stylesheet" href="_lib/index_compare.css"><script defer src="_lib/history_controls.js"></script></head><body><main id="catalog"><header>__HISTORY_CONTROLS__<div class="eyebrow">EXPERIMENTS / RESEARCH FAMILIES</div><h1>실험 목록</h1><p>프로젝트에서 주제와 실험 계열을 탐색하세요.<br>실험과 비교 화면은 새 탭에서 열립니다.</p></header>
-<div class="controls"><input id="search" type="search" aria-label="실험 검색" placeholder="주제, 실험 계열, full/pilot 또는 분석명 검색"><select id="project" aria-label="프로젝트 선택"><option value="">전체 프로젝트</option>__OPTIONS__</select></div><p id="count" aria-live="polite"></p>
-<div class="order-help"><p>⠿ 핸들을 끌어 순서를 바꾸거나 ☆로 상단에 고정하세요. 순서는 이 브라우저에 저장됩니다.</p><button id="reset-project-order" type="button">기본 순서로</button></div>
-<section class="project-zone" aria-labelledby="pinned-heading"><h2 id="pinned-heading" class="zone-heading">고정한 프로젝트 <span>PINNED</span></h2><div id="pinned-projects" class="project-list" data-pinned="true"><p class="pin-empty">자주 보는 프로젝트를 여기로 끌어다 놓으세요.</p></div></section>
+        sections.append(f'''<details class="project" data-project="{project}" data-label="{escape(label, quote=True)}"><summary><button type="button" class="drag-handle" aria-label="{escape(label)} 프로젝트 끌어서 이동" title="끌어서 순서 변경">{catalog_icon("grip")}</button><span class="project-title">{escape(label)}<small>{len(values)}개 계열</small></span><span class="project-actions"><button type="button" class="move-up" aria-label="{escape(label)} 위로 이동" title="위로 이동">↑</button><button type="button" class="move-down" aria-label="{escape(label)} 아래로 이동" title="아래로 이동">↓</button><button type="button" class="pin-project" aria-label="{escape(label)} 상단 고정" aria-pressed="false" title="상단 고정">{catalog_icon("star")}</button></span></summary><div class="project-body">{"".join(groups)}</div></details>''')
+    options = ''.join(f'<option value="{p}">{label}</option>' for p, label in projects.items())
+    document = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 목록 · Qwen Studio</title><link rel="icon" href="_lib/studio.svg" type="image/svg+xml"><link rel="stylesheet" href="_lib/experiment_theme.css"><link rel="stylesheet" href="_lib/index_catalog.css"><link rel="stylesheet" href="_lib/index_compare.css"><script defer src="_lib/history_controls.js"></script></head><body><main id="catalog">
+<header class="studio-bar"><div class="studio-bar-inner">__HISTORY_CONTROLS__
+<nav class="chat-links" aria-label="워크스페이스"><a class="studio-brand" id="qwen-chat" href="../7860/"><img src="_lib/studio.svg" width="28" height="28" alt=""><span>Qwen <span>Studio</span></span></a></nav></div></header>
+<div class="catalog-content"><h1>실험 목록</h1>
+<div class="controls"><label class="search-box">__SEARCH__<input id="search" type="search" aria-label="실험 검색" placeholder="실험 검색" title="프로젝트, 실험 계열, 분석 검색"></label><select id="project" aria-label="프로젝트 선택"><option value="">전체 프로젝트</option>__OPTIONS__</select></div>
+<div class="order-help"><span id="count" aria-live="polite"></span><button id="reset-project-order" type="button" title="고정과 순서를 초기화합니다">__RESET__순서 초기화</button></div>
+<section class="project-zone" aria-labelledby="pinned-heading"><h2 id="pinned-heading" class="zone-heading">고정한 프로젝트</h2><div id="pinned-projects" class="project-list" data-pinned="true"><p class="pin-empty">별표를 누르거나 여기로 드래그해 고정하세요.</p></div></section>
 <section class="project-zone" aria-labelledby="projects-heading"><h2 id="projects-heading" class="zone-heading">프로젝트</h2><div id="other-projects" class="project-list" data-pinned="false">__SECTIONS__</div></section><p id="empty" hidden>검색 조건에 맞는 실험 계열이 없습니다.</p><p id="order-status" class="sr-only" role="status"></p>
-<div id="compare-tray"><span id="selection-status" role="status">비교할 실험 계열 2개를 선택하세요 (0/2)</span><button id="clear-selection" type="button" disabled>선택 해제</button><button id="open-comparison" type="button" disabled>두 계열 비교 ↗</button></div></main>
+<div id="compare-tray"><span id="selection-status" role="status">비교할 실험 계열 2개를 선택하세요 (0/2)</span><button id="clear-selection" type="button" disabled>선택 해제</button><a id="open-comparison" aria-disabled="true">두 계열 비교</a></div></div></main>
 <div id="comparison" hidden><div class="comparison-toolbar">__HISTORY_CONTROLS__<h1>실험 계열 비교</h1><button id="swap-comparison" type="button">좌우 바꾸기</button></div><div class="comparison-panes"><div class="comparison-pane"><div class="pane-toolbar"><label for="left-experiment">실험 A</label><select id="left-experiment"></select><a id="left-open" target="_blank" rel="noopener">새 탭 ↗</a></div><iframe id="left-frame" title="실험 A 결과"></iframe></div><div class="comparison-pane"><div class="pane-toolbar"><label for="right-experiment">실험 B</label><select id="right-experiment"></select><a id="right-open" target="_blank" rel="noopener">새 탭 ↗</a></div><iframe id="right-frame" title="실험 B 결과"></iframe></div></div></div>
 <script src="_lib/index_catalog.js"></script><script src="_lib/index_compare.js"></script></body></html>'''
     document = document.replace('__OPTIONS__', options).replace('__SECTIONS__', '\n'.join(sections)).replace('__HISTORY_CONTROLS__', history_controls())
+    for name in ('search', 'reset'):
+        document = document.replace('__' + name.upper() + '__', catalog_icon(name))
+    return document
+
+
+def _build_locked(project):
+    from family_catalog import build_family_catalog, write_group
     target = ROOT / 'index.html'
-    target.write_text(document)
-    print(f'Built {target}: {len(families)} experiment families across {len(PROJECTS)} projects')
+    catalog = ROOT / 'artifacts/maintenance/family_catalog.json'
+    projects = dict(PROJECTS)
+    if project is None:
+        _prepare_all()
+        meta = {'schema_version': 1}
+        families = build_family_catalog(projects, write_catalog=False)
+    else:
+        # A scoped publication reads prior entries as-is. In particular it never
+        # runs the other projects' token, pilot or appendix generators.
+        if project not in projects:
+            raise ValueError(f'Unknown experiment project: {project}')
+        meta = json.loads(catalog.read_text())
+        if meta['schema_version'] != 1:
+            raise ValueError('Unrecognized catalog schema')
+        original = [f for f in meta['families'] if f['project'] != project]
+        for family in original:
+            projects.setdefault(family['project'], family['project_label'])
+        changed = build_family_catalog({project: projects[project]}, write_catalog=False)
+        if not changed:
+            raise ValueError(f'No results found for {project}, leaving the catalog in place')
+        families = sorted(original + changed, key=lambda f: f['href'])
+    if len({f['href'] for f in families}) != len(families):
+        raise ValueError('Duplicate experiment family links')
+    # A configured project appears only after its first published family.
+    active = {f['project'] for f in families}
+    projects = {k:v for k,v in projects.items() if k in active}
+    document = _document(families, projects)
+    if any(f'href="{f["href"]}"' not in document for f in families):
+        raise ValueError('Published index is missing a family link')
+    meta.update(project_order=list(projects), families=families)
+    write_group({catalog: json.dumps(meta, ensure_ascii=False, indent=2) + '\n', target: document})
+    print(f'Built {target}: {len(families)} experiment families across {len(projects)} projects')
+    return families
+
+
+def build(project=None):
+    """Refresh the full catalog or just one project against an existing catalog."""
+    # Serialize the read/merge/write cycle without a persistent lock file.
+    fd = os.open(ROOT, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX)
+        return _build_locked(project)
+    finally:
+        os.close(fd)
 
 
 if __name__ == '__main__':
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--project', choices=PROJECTS,
+                        help='Update only this project, retaining all other catalog entries')
+    build(parser.parse_args().project)

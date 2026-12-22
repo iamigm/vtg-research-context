@@ -1,6 +1,6 @@
 {
-  "manifest_observed_at": "2026-12-21T20:32:19.354200+09:00",
-  "verified_at": "2026-12-21T11:32:48+00:00",
+  "manifest_observed_at": "2026-12-22T09:00:00.000651+09:00",
+  "verified_at": "2026-12-22T00:00:24+00:00",
   "scope": "Lossless VTG result tables. Retained files are historical only. Rows exclude header and blank lines.",
   "previous_manifest_sha256": "57ae1d6a989035e6784222431b7253f62f136a0fee30faa85bc14d63fac0d8c9",
   "previous_manifest": {
@@ -169,11 +169,11 @@
       }
     ]
   },
-  "file_count": 38,
-  "current_count": 38,
+  "file_count": 39,
+  "current_count": 39,
   "retained_count": 0,
-  "bytes": 220717993,
-  "gzip_bytes": 31455483,
+  "bytes": 225775282,
+  "gzip_bytes": 32708985,
   "files": [
     {
       "path": "experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv",
@@ -554,6 +554,16 @@
       "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv.gz",
       "gzip_bytes": 368301,
       "gzip_sha256": "0ee9f0ac9665be1dc8bb125a86641968d32bfe4b00d38c5a849ccf78abd72746"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv",
+      "bytes": 5057289,
+      "sha256": "2b960ec55652482438fb3669a2c94c408cee07f694a82dcc54410693277298c4",
+      "rows": 18591,
+      "columns": 21,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv.gz",
+      "gzip_bytes": 1253502,
+      "gzip_sha256": "155d9d688d1c02fa2eaa751de099ee482c1d4a29b00dba136f316b82894ec19b"
     }
   ],
   "pending": []

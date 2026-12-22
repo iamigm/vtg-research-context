@@ -1,11 +1,59 @@
 {
-  "models": [
-    "Base",
-    "GT-SFT"
+  "methods": [
+    {
+      "id": "Base",
+      "label": "Zero-shot",
+      "file": "../../../../../artifacts/runs/grounding/gt_sft/pilot/96/evaluation/Base.jsonl",
+      "sha256": "991d398082976e94a0c5a006be6ad0af9349c7356fb94e57e1b41b6ee480966b",
+      "values": [
+        "44.28",
+        "63.54",
+        "40.62",
+        "22.92"
+      ]
+    },
+    {
+      "id": "GT-SFT",
+      "label": "GT-SFT",
+      "file": "../../../../../artifacts/runs/grounding/gt_sft/pilot/96/evaluation/GT-SFT.jsonl",
+      "sha256": "974540ed173e5dbf181059d4a41a5b051ca267b1f17445327f80c654b62ed009",
+      "values": [
+        "39.25",
+        "57.29",
+        "33.33",
+        "16.67"
+      ]
+    }
   ],
-  "files": [
-    "../../../../../artifacts/runs/grounding/gt_sft/pilot/96/evaluation/Base.jsonl",
-    "../../../../../artifacts/runs/grounding/gt_sft/pilot/96/evaluation/GT-SFT.jsonl"
+  "pairs": [
+    {
+      "left": 0,
+      "right": 1,
+      "delta": [
+        "-5.03",
+        "-6.25",
+        "-7.29",
+        "-6.25"
+      ],
+      "ci": [
+        "-9.488",
+        "-0.758"
+      ]
+    },
+    {
+      "left": 1,
+      "right": 0,
+      "delta": [
+        "+5.03",
+        "+6.25",
+        "+7.29",
+        "+6.25"
+      ],
+      "ci": [
+        "0.758",
+        "9.488"
+      ]
+    }
   ],
   "media": {
     "G71O7": "../../../../../../similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/media/adf8d108df73073b3f10.mp4",
@@ -104,5 +152,6 @@
     "LKNZD": "../../../../../../similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/media/d10343e1dc9edb56a347.mp4",
     "O0349": "../../../../../../similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/media/09ea15d79027ff16bba5.mp4",
     "759MY": "../../../../../../similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/media/36821d7fe460d86fcdca.mp4"
-  }
+  },
+  "queries": 96
 }

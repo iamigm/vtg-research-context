@@ -1,8 +1,8 @@
-# 서버 CSV 38개
+# 서버 CSV 39개
 
-현재 확인 38개 · 이전 사본 0개 · 사본 없음 0개
+현재 확인 39개 · 이전 사본 0개 · 사본 없음 0개
 
-보관한 표는 총 1,081,488행이다. 원본 220,717,993바이트를 31,455,483바이트로 무손실 압축했다. 행 수는 헤더와 빈 줄을 제외한 CSV 레코드 수다.
+보관한 표는 총 1,100,079행이다. 원본 225,775,282바이트를 32,708,985바이트로 무손실 압축했다. 행 수는 헤더와 빈 줄을 제외한 CSV 레코드 수다.
 
 ## 일괄 복원
 
@@ -54,3 +54,4 @@ python3 supplement/restore_csv.py restored-tables
 | [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv.gz) | 확인 | 5,905 | 24 | 1,408,183 | 161,130 |
 | [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/endpoint_gt_entropy/per_step.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/endpoint_gt_entropy/per_step.csv.gz) | 확인 | 5,905 | 20 | 1,251,913 | 169,837 |
 | [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv.gz) | 확인 | 10,659 | 20 | 2,530,994 | 368,301 |
+| [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv.gz) | 확인 | 18,591 | 21 | 5,057,289 | 1,253,502 |

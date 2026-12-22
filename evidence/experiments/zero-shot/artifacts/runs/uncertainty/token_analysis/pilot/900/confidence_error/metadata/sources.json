@@ -1,0 +1,17 @@
+{
+  "scope": "pilot/900",
+  "sha256": {
+    "artifacts/runs/rollout/deterministic/pilot/900/metadata/source_records.json": "4e59186eb7f1d52f84838fbd7921589decdffc5d2dbf00b813d6860c932f8cbe",
+    "artifacts/runs/rollout/deterministic/pilot/900/oracle_diversity/metrics/per_query.json": "a4c07f23c4599fe52006a3fb2cf7ebaa6d5f6664174943760ec9f9a4350f3534",
+    "trace_index_ordered_sha256": "3a679264ef9f215f60926b76eca0abf2262908f2f9f66206b70f038f913fd5b5"
+  },
+  "confidence": "1 - max(raw H30 over integer digits) / ln(30)",
+  "confidence_bins": "global quintiles within each scope and model",
+  "seed": 42,
+  "replicates": 1000,
+  "resampling": "Exp(1) multiplier per video, fixed confidence cuts and stratum proportions",
+  "score": "original continuous",
+  "python": "3.10.20",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+}

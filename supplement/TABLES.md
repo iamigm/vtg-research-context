@@ -1,12 +1,12 @@
 # 실험별 정량 결과표
 
-2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,306개를 아래에 연결했다. 현재 확인한 압축 표 38개를 더하면 총 1,344개다.
+2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,307개를 아래에 연결했다. 현재 확인한 압축 표 39개를 더하면 총 1,346개다.
 
-[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 38개 · 이전 사본 0개 · 사본 없음 0개
+[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 39개 · 이전 사본 0개 · 사본 없음 0개
 
 이전 사본과 사본이 없는 표는 현재 합계에서 제외했다. 행 수는 열 이름과 빈 줄을 제외한 레코드 수다. 질의 하나에 여러 조건이나 토큰이 대응할 수 있어 표본 수와 다를 수 있다.
 
-## 기준선·숫자 불확실성·후보 탐색 · 58개
+## 기준선·숫자 불확실성·후보 탐색 · 59개
 
 | 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
 | --- | --- | ---: | ---: |
@@ -68,6 +68,7 @@
 | uncertainty/token_analysis/pilot/300/numeric_uncertainty | [endpoint_role_summary.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/numeric_uncertainty/metrics/endpoint_role_summary.csv) | 76 | 10 |
 | uncertainty/token_analysis/pilot/300/prefix_entropy | [excluded.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metrics/excluded.csv) | 6 | 4 |
 | uncertainty/token_analysis/pilot/300/top30_renormalized | [per_query.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/top30_renormalized/metrics/per_query.csv) | 600 | 18 |
+| uncertainty/token_analysis/pilot/900/confidence_error | [per_query.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/900/confidence_error/metrics/per_query.csv) | 900 | 21 |
 
 ## 입력 변환과 실패 유형 · 4개
 

@@ -29,7 +29,13 @@ for record in records:
  family,node,manifest=lookup[record['path']]
  relative=Path(record['path']).relative_to(Path(family['href']).parent).as_posix()
  appendix=str(Path(relative).with_name('APPENDIX.md'))
- assert node['report']==relative and appendix in node['documents'],record['path']
+ # Explicitly grouped analyses share a scope report and list each subreport and appendix.
+ groups=Path(ROOT/family['manifest']).with_name('view_groups.json')
+ source=next(e for e in manifest['entries'] if e['id']==relative)
+ group=json.loads(groups.read_text())['scopes'].get(source['scope_key']) if groups.exists() else None
+ assert node['report']==(group['report'] if group else relative),record['path']
+ if relative!=node['report']:assert relative in node['documents'],record['path']
+ assert appendix in node['documents'],record['path']
  assert not any(child['path'][-1:] == ['appendix'] for child in node['children'])
 
 shared=ROOT/'_shared/timelens';sys.path.insert(0,str(shared/'browser_deps'))
@@ -44,22 +50,26 @@ with sync_playwright() as pw:
  page=browser.new_page(viewport={'width':1440,'height':1000});page.on('pageerror',lambda e:errors.append(str(e)))
  assert page.request.get(BASE).status==200
  for record in records:
-  family,node,manifest=lookup[record['path']];report=node['report'];appendix=str(Path(report).with_name('APPENDIX.md'))
+  family,node,manifest=lookup[record['path']];report=node['report']
+  subreport=Path(record['path']).relative_to(Path(family['href']).parent)
+  appendix=subreport.with_name('APPENDIX.md').as_posix()
+  appendix_path=ROOT/Path(family['href']).parent/appendix
+  heading=next(line[2:].strip() for line in appendix_path.read_text().splitlines() if line.startswith('# '))
   page.goto(BASE+family['href']+'?view='+quote(report,safe=''))
   page.locator('#family-app[data-ready=true]').wait_for();page.locator('#report h1').wait_for()
   assert page.locator('#reference-menu>summary').inner_text()=='appendix'
   page.locator('#reference-menu>summary').click()
   page.locator('#reference-list a[data-view='+json.dumps(appendix)+']').click()
-  page.wait_for_function("document.querySelector('#report h1')?.textContent.startsWith('Appendix')")
+  page.wait_for_function("heading=>document.querySelector('#report h1')?.textContent===heading",arg=heading)
   assert page.locator('#reference-menu>summary').inner_text()=='appendix'
-  assert page.locator('#source-md').get_attribute('href').endswith('/APPENDIX.md')
+  assert page.locator('#source-md').get_attribute('href').endswith('/'+appendix)
   assert page.locator('#tab-report').get_attribute('data-view')==report
   assert page.locator('#tab-report').get_attribute('aria-selected')=='true'
   if 'blue_analysis' in appendix:assert page.locator('#report table').count()>=3
   page.reload();page.locator('#family-app[data-ready=true]').wait_for()
-  page.wait_for_function("document.querySelector('#report h1')?.textContent.startsWith('Appendix')")
+  page.wait_for_function("heading=>document.querySelector('#report h1')?.textContent===heading",arg=heading)
   page.locator('#tab-report').click()
-  page.wait_for_function("document.querySelector('#report h1')&&!document.querySelector('#report h1').textContent.startsWith('Appendix')")
+  page.wait_for_function("heading=>document.querySelector('#report h1') && document.querySelector('#report h1').textContent!==heading",arg=heading)
   assert page.locator('#source-md').get_attribute('href').endswith('/'+report)
  # Existing supplementary files with nonstandard names are reachable, too.
  page.goto(BASE+'zero-shot/results/sampling/spatial_allocation/viewer.html?view=allocation_sweep%2Fpilot%2F900%2FREPORT.md')
@@ -80,7 +90,14 @@ with sync_playwright() as pw:
  frame.locator('#videoDetails>summary').click()
  video.wait_for();video.evaluate('(v)=>{v.muted=true;v.play().catch(()=>{});}');page.wait_for_timeout(1200)
  assert video.evaluate('(v)=>v.readyState>=2 && v.currentTime>0')
- assert page.locator('#reference-menu').is_hidden()
+ assert page.locator('#reference-menu').is_visible()
+ page.locator('#reference-menu>summary').click()
+ page.locator('#reference-list a[data-view="pilot/900/APPENDIX.md"]').click()
+ page.wait_for_function("document.querySelector('#report h1')?.textContent.startsWith('Appendix')")
+ assert page.locator('#reference-menu.current').is_visible()
+ page.go_back()
+ page.locator('#detail-frame').wait_for()
+ assert page.locator('#reference-menu').is_visible()
  assert not errors,errors
  browser.close()
 result=dict(passed=True,reports=len(records),original_lines=sum(r['source_lines'] for r in records),core_lines=sum(r['main_lines'] for r in records),lossless_partition=True,idempotent_generation=True,appendix_navigation=True,core_report_return=True,scope_and_analysis_context=True,deep_links_and_reload=True,existing_detail_documents=True,raw_html_tables=True,mobile=True,video_playback=True,records=records)

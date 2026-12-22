@@ -2,6 +2,8 @@
 
 같은 자료의 서로 다른 정량 분석이다. sample 시각화는 [통합 결과](report.html) 하나에서 제공한다.
 
+- [Confidence와 오류의 세부 비교 · full · 9,404 queries](confidence_error/APPENDIX.md)
+- [Confidence와 시간 구간 오류 · full · 9,404 queries](confidence_error/REPORT.md)
 - [반올림 기준 자릿수별 불확실성 · full · 9,404 queries](digit_correctness/REPORT.md)
 - [Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries](digit_correctness/blue_analysis/APPENDIX.md)
 - [정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries](digit_correctness/blue_analysis/REPORT.md)
