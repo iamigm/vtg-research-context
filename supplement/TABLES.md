@@ -1,6 +1,6 @@
 # 실험별 정량 결과표
 
-2026-12-23 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,370개를 아래에 연결했다. 현재 확인한 압축 표 40개를 더하면 총 1,410개다.
+2026-12-23 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,372개를 아래에 연결했다. 현재 확인한 압축 표 40개를 더하면 총 1,412개다.
 
 [압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 40개 · 이전 사본 0개 · 사본 없음 0개
 
@@ -1321,7 +1321,7 @@
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [metrics.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/metrics.csv) | 360 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [spatial_inputs.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/spatial_inputs.csv) | 1,800 | 14 |
 
-## fine-tuning · 80개
+## fine-tuning · 82개
 
 | 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
 | --- | --- | ---: | ---: |
@@ -1345,6 +1345,8 @@
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [test.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/test.csv) | 7 | 15 |
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/training.csv) | 10 | 15 |
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [val.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/val.csv) | 10 | 16 |
+| charades-timelens/image-reasoning/pilot/256/training_profile | [replay.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/replay.csv) | 3 | 13 |
+| charades-timelens/image-reasoning/pilot/256/training_profile | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/training.csv) | 9 | 16 |
 | charades-timelens/observation-bias/pilot/96 | [conditions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/conditions.csv) | 14 | 34 |
 | charades-timelens/observation-bias/pilot/96 | [contrasts.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/contrasts.csv) | 115 | 10 |
 | charades-timelens/observation-bias/pilot/96 | [distribution.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/distribution.csv) | 260 | 5 |

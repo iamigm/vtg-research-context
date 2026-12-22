@@ -6095,3 +6095,23 @@
 - code/experiments/fine-tuning/_lib/presentation/frames.js
 
 결과표 1370개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-23T00:39:09.907315+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1066개 코드·의존성 파일. 이전 commit: 0d99d4b998466ce0f3ef4208ed9094967a095b6e.
+
+추가 11 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/fine-tuning/_lib/profile_frame_cost.py
+- code/experiments/fine-tuning/_lib/profile_training_cost.py
+- code/experiments/fine-tuning/_lib/summarize_training_cost.py
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/replay.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/summary.json
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/training.csv
+- conversations/01a29e47-b2fb-7d03-abdf-7a991f62921d.md
+- conversations/01a29e48-466e-7fb2-b532-802c23bde3cc.md
+- conversations/01a29e4c-8318-74f1-814d-185a6862494f.md
+- conversations/01a29e4c-8e92-7841-891f-9e51250728ad.md
+- conversations/01a29e4c-9955-75f1-8930-fccfbe30e6ed.md
+
+결과표 1372개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

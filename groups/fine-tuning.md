@@ -8,7 +8,7 @@
 
 [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
 
-현재 관련 코드 117개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 120개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -36,6 +36,8 @@
 - [fine-tuning/_lib/holdout_text.py](../code/experiments/fine-tuning/_lib/holdout_text.py)
 - [fine-tuning/_lib/inputs.py](../code/experiments/fine-tuning/_lib/inputs.py)
 - [fine-tuning/_lib/policy.py](../code/experiments/fine-tuning/_lib/policy.py)
+- [fine-tuning/_lib/profile_frame_cost.py](../code/experiments/fine-tuning/_lib/profile_frame_cost.py)
+- [fine-tuning/_lib/profile_training_cost.py](../code/experiments/fine-tuning/_lib/profile_training_cost.py)
 - [fine-tuning/_lib/provenance.py](../code/experiments/fine-tuning/_lib/provenance.py)
 - [fine-tuning/_lib/publish.py](../code/experiments/fine-tuning/_lib/publish.py)
 - [fine-tuning/_lib/reuse.py](../code/experiments/fine-tuning/_lib/reuse.py)
@@ -43,6 +45,7 @@
 - [fine-tuning/_lib/sampling.py](../code/experiments/fine-tuning/_lib/sampling.py)
 - [fine-tuning/_lib/selected.py](../code/experiments/fine-tuning/_lib/selected.py)
 - [fine-tuning/_lib/study.py](../code/experiments/fine-tuning/_lib/study.py)
+- [fine-tuning/_lib/summarize_training_cost.py](../code/experiments/fine-tuning/_lib/summarize_training_cost.py)
 - [fine-tuning/_lib/train_sft.py](../code/experiments/fine-tuning/_lib/train_sft.py)
 - [fine-tuning/_lib/unified_report.py](../code/experiments/fine-tuning/_lib/unified_report.py)
 - [fine-tuning/_lib/validate_view.py](../code/experiments/fine-tuning/_lib/validate_view.py)

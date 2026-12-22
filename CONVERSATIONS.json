@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-23T00:00:00.001615+09:00",
+  "observed_at": "2026-12-23T00:39:09.907315+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -630,6 +630,91 @@
       "last_user_message": "2026-12-03T03:14:11.564Z",
       "turn_running": false,
       "retained_snapshot": true
+    },
+    {
+      "id": "01a29e47-b2fb-7d03-abdf-7a991f62921d",
+      "title": "Timelens 1fps zero-shot 실행 여부 확인",
+      "group": "thinking-fps",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a29e47-b2fb-7d03-abdf-7a991f62921d.md",
+      "sha256": "24b0409607de6b5f75dee839ed79f401e245d50bfcfa9ff28319f818603c2196",
+      "bytes": 18485,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/23/rollout-2026-12-23T00-03-48-01a29e47-b2fb-7d03-abdf-7a991f62921d.jsonl",
+      "source_modified_at": "2026-12-23T00:16:27.845182+09:00",
+      "messages": 4,
+      "last_user_message": "2026-12-22T15:09:00.594Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a29e48-466e-7fb2-b532-802c23bde3cc",
+      "title": "우리가 timelens set에서 1fps zero-shot을 해본 적 있어?",
+      "group": "thinking-fps",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a29e48-466e-7fb2-b532-802c23bde3cc.md",
+      "sha256": "e16b26ae9f415f828e036668db88860e20433a07aa9dbca1f8eec24720fd2ee2",
+      "bytes": 629,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/23/rollout-2026-12-23T00-04-26-01a29e48-466e-7fb2-b532-802c23bde3cc.jsonl",
+      "source_modified_at": "2026-12-23T00:04:59.991157+09:00",
+      "messages": 2,
+      "last_user_message": "2026-12-22T15:04:26.532Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a29e4c-8318-74f1-814d-185a6862494f",
+      "title": "우리가 timelens set에서 1fps zero-shot을 해본 적 있어?",
+      "group": "thinking-fps",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a29e4c-8318-74f1-814d-185a6862494f.md",
+      "sha256": "cf025075ae919abcdadf88560a0b73e5cc3c07a8a811fd9bd53ca4d0f872c6e0",
+      "bytes": 2994,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/23/rollout-2026-12-23T00-09-04-01a29e4c-8318-74f1-814d-185a6862494f.jsonl",
+      "source_modified_at": "2026-12-23T00:10:26.605710+09:00",
+      "messages": 4,
+      "last_user_message": "2026-12-22T15:09:04.204Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a29e4c-8e92-7841-891f-9e51250728ad",
+      "title": "우리가 timelens set에서 1fps zero-shot을 해본 적 있어?",
+      "group": "thinking-fps",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a29e4c-8e92-7841-891f-9e51250728ad.md",
+      "sha256": "e491be55acd788279e793a462a6704ff91952af999fedc6e70cf96dea233f22c",
+      "bytes": 3297,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/23/rollout-2026-12-23T00-09-07-01a29e4c-8e92-7841-891f-9e51250728ad.jsonl",
+      "source_modified_at": "2026-12-23T00:11:15.423487+09:00",
+      "messages": 4,
+      "last_user_message": "2026-12-22T15:09:07.142Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a29e4c-9955-75f1-8930-fccfbe30e6ed",
+      "title": "우리가 timelens set에서 1fps zero-shot을 해본 적 있어?",
+      "group": "thinking-fps",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a29e4c-9955-75f1-8930-fccfbe30e6ed.md",
+      "sha256": "595762c86cbc703f6684a97a025b74697be532ddd5c85c03bce3933f9eb694ac",
+      "bytes": 2827,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/23/rollout-2026-12-23T00-09-09-01a29e4c-9955-75f1-8930-fccfbe30e6ed.jsonl",
+      "source_modified_at": "2026-12-23T00:11:06.175527+09:00",
+      "messages": 4,
+      "last_user_message": "2026-12-22T15:09:09.905Z",
+      "turn_running": false,
+      "retained_snapshot": false
     }
   ]
 }
