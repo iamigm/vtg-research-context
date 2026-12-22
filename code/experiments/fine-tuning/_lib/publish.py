@@ -124,6 +124,11 @@ def followups(run,scope,sample,check_input,register):
         run_cfg=read(folder/'metadata/run.json')
         require(all(run_cfg[k]==cfg[k] for k in ('split_sha256','model','revision')),'split or base model mismatch')
         require(run_cfg['run_id']==item['run_id'],'different training run')
+        if item.get('format')=='image_reasoning':
+            from image_reasoning.view import checked_projection
+            path,values=checked_projection(item,scope,list(sample.values()),folder)
+            register(item,path,values)
+            continue
         if item.get('format')=='timestamp_policy':
             src=folder/'evaluation'/scope
             path=(src/item['files'][scope]).resolve()
@@ -205,13 +210,18 @@ def _registry(run,location,scope,samples):
         source(source_id,path)
         methods[name]=dict(id=name,label=item['label'],source=source_id,group=group(name) if name in BASELINES else ("추가 대조군" if item.get("control") else "후속 실험"),
                            tag=item.get('tag'),condition=item.get('condition'),run_id=item['run_id'],primary=True,
-                           policy=item.get('method') if item.get('format')=='timestamp_policy' else None,
+                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning') else None,
                            family=Path(item['run']).parts[-3],control=item.get('control',False))
+        if item.get('format')=='image_reasoning' and item.get('control'):
+            methods[name]['group']='Zero-shot'
+            methods[name]['baseline']=True
         scores[name]=values
     followups(run,scope,sample,check_input,register)
     ordered=[methods[k] for k in display_order(methods)]
     for m in ordered:
-        m['baseline']=m['id'] in BASELINES or m['id'].startswith('epoch_')
+        m.setdefault('baseline',m['id'] in BASELINES or m['id'].startswith('epoch_'))
+    # A fresh baseline which actually differs from the prior result stays with Zero-shot.
+    ordered.sort(key=lambda m:0 if m['group']=='Zero-shot' else 1 if m['baseline'] else 2)
     return dict(scope=scope,queries=n,default=["B","GT-SFT-B"],order=list(sample),files=files,
                 methods=ordered,pairs=_pairs(scores,sample),
                 media=_media(samples,location),inputs=href(COM/"inputs",location),

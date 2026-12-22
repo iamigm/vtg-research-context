@@ -6064,3 +6064,34 @@
 - reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/overview/REPORT.md
 
 결과표 1370개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-23T00:00:00.001615+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1063개 코드·의존성 파일. 이전 commit: f22f2d9fbc881b9781d4d8116e5eaa9e4355cd16.
+
+추가 17 / 변경 5 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/fine-tuning/_lib/image_reasoning/__init__.py
+- code/experiments/fine-tuning/_lib/image_reasoning/audit.py
+- code/experiments/fine-tuning/_lib/image_reasoning/campaign.py
+- code/experiments/fine-tuning/_lib/image_reasoning/core.py
+- code/experiments/fine-tuning/_lib/image_reasoning/engine.py
+- code/experiments/fine-tuning/_lib/image_reasoning/frames.py
+- code/experiments/fine-tuning/_lib/image_reasoning/launch.py
+- code/experiments/fine-tuning/_lib/image_reasoning/policy.py
+- code/experiments/fine-tuning/_lib/image_reasoning/report.py
+- code/experiments/fine-tuning/_lib/image_reasoning/report_figures.py
+- code/experiments/fine-tuning/_lib/image_reasoning/smoke.py
+- code/experiments/fine-tuning/_lib/image_reasoning/statistics_report.py
+- code/experiments/fine-tuning/_lib/image_reasoning/train.py
+- code/experiments/fine-tuning/_lib/image_reasoning/view.css
+- code/experiments/fine-tuning/_lib/image_reasoning/view.js
+- code/experiments/fine-tuning/_lib/image_reasoning/view.py
+- code/experiments/fine-tuning/_lib/image_reasoning/view_smoke.py
+- code/experiments/_lib/family_catalog.py
+- reports/experiments/fine-tuning/README.md
+- code/experiments/fine-tuning/_lib/publish.py
+- code/experiments/fine-tuning/_lib/validate_view.py
+- code/experiments/fine-tuning/_lib/presentation/frames.js
+
+결과표 1370개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

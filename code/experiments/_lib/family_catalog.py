@@ -34,7 +34,8 @@ def split_heading(project):
 PROJECT_FAMILY_NAMES = {
  'fine-tuning': {'zero-shot-gt-sft':'Zero-shot · GT-SFT',
                  'entropy-rl-tiou-rl':'Entropy RL · tIoU RL',
-                 'observation-bias':'Observation Bias'},
+                 'observation-bias':'Observation Bias',
+                 'image-reasoning':'Image Reasoning'},
 }
 
 def directory_key(title):

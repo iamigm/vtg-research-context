@@ -4,7 +4,18 @@ function metadata(path){
  if(!frameData.has(path))frameData.set(path,read(frameRoot+path).then(JSON.parse));
  return frameData.get(path);
 }
-async function frameCanvas(key,id,hw,pts){
+async function frameCanvas(key,id,hw,pts,imageRoot){
+ if(imageRoot){
+  const image=new Image();
+  image.src=frameRoot+imageRoot+encodeURIComponent(key)+"/"+String(id).padStart(6,"0")+".png";
+  await image.decode();
+  if(image.naturalWidth!==hw[1]||image.naturalHeight!==hw[0])throw Error("저장된 입력 이미지 크기 불일치");
+  const button=el("button",null,"rgb-frame"),canvas=el("canvas");
+  canvas.width=hw[1];canvas.height=hw[0];canvas.getContext("2d").drawImage(image,0,0);
+  button.type="button";button.append(canvas,el("span","원본 "+id+" · "+pts.toFixed(3)+"초"));
+  button.onclick=()=>{video.pause();stopAt=pending=null;video.currentTime=pts;};
+  return button;
+ }
  const dir="common/charades_timelens/pixels/"+encodeURIComponent(key)+"/";
  let {data:layout}=await metadata(dir+"layout.json");
  let index=layout.loc[id],file=dir+"rgb.npy";
@@ -40,15 +51,16 @@ function frameTimeline(m,method,o,r,base,side){
  head.append(el("b",(side?"비교 · ":"기준 · ")+method.label),el("span",mode+" · 실제 평균 "+(ids.length/r.duration).toFixed(2)+" FPS · "+ids.length+"장"));
  line.append(head,el("div","원본 "+Number(base.source_fps).toFixed(2)+" FPS · 입력 "+m.hw[1]+" × "+m.hw[0]+" px · "+m.visual_tokens.toLocaleString()+" visual tokens","small"));
  if(count)line.append(el("div","새로 추출 "+(count-reuse)+"장 · 그중 GT 내부 "+hit+"장 · 재사용 "+reuse+"장","small"));
+ if(o.trajectory)line.append(link("이 영상의 전체 관측 과정과 생성 원문",o.trajectory));
  if(o.timestamps?.length){
   const times=el("details",null,"times");
   times.append(el("summary","모델이 요청한 시각과 실제 추출 시각 "+o.timestamps.length+"개 (초)"));
   const table=el("table"),heading=table.createTHead().insertRow(),body=table.createTBody();
   for(const h of ["요청 시각","실제 PTS","평균 PTS − 요청"])heading.append(el("th",h));
   o.timestamps.forEach((t,i)=>{
-   const times=o.requested_pairs[i].map(id=>pts[ids.indexOf(id)]);
+   const times=(o.request_frames||o.requested_pairs)[i].map(id=>pts[ids.indexOf(id)]);
    const tr=body.insertRow();
-   for(const x of [t.toFixed(1),times.map(v=>v.toFixed(3)).join(" / "),((times[0]+times[1])/2-t).toFixed(3)])tr.append(el("td",x));
+   for(const x of [o.request_frames?String(t):t.toFixed(1),times.map(v=>v.toFixed(3)).join(" / "),(times.reduce((a,b)=>a+b,0)/times.length-t).toFixed(3)])tr.append(el("td",x));
   });
   times.append(table);line.append(times);
  }
@@ -63,7 +75,7 @@ function frameTimeline(m,method,o,r,base,side){
   detail.textContent=kind(i)+" · 모델 표기 "+m.time_strings[i]+" · 원본 PTS "+pts.slice(j,j+2).map(t=>t.toFixed(3)).join(" / ")+"초";
   gallery.textContent="모델 입력 프레임을 읽는 중…";
   try{
-   const frames=await Promise.all(ids.slice(j,j+2).map((id,k)=>frameCanvas(r.sample_key,id,m.hw,pts[j+k])));
+   const frames=await Promise.all(ids.slice(j,j+2).map((id,k)=>frameCanvas(r.sample_key,id,m.hw,pts[j+k],o.image_root)));
    if(cursor===i)gallery.replaceChildren(...frames);
   }catch(err){if(cursor===i){gallery.textContent=err.message;cursor=-1;}}
  }

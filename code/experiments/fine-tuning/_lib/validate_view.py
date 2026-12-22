@@ -278,7 +278,8 @@ def verify_method_pairs(browser,bundle):
     links=page.locator("[data-tuning] article")
     ids=links.evaluate_all("rows=>rows.map(r=>r.dataset.method)")
     methods=[m for m in bundle["test"]["methods"] if m["primary"]]
-    assert ids==[m["id"] for m in methods] and ids[:5]==["B","U","untrained","GT-SFT-B","GT-SFT-U"]
+    assert ids==[m["id"] for m in methods]
+    assert [i for i in ids if i in pub.BASELINES][:5]==["B","U","untrained","GT-SFT-B","GT-SFT-U"]
     target=context.new_page()
     checks={}
     for scope,registry in bundle.items():

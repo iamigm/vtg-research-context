@@ -26,7 +26,7 @@
 
 [APPENDIX.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/REPORT.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.md)
 
-현재 관련 코드 101개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 102개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 

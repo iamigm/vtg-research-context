@@ -50,3 +50,17 @@ python3 _lib/observation_bias/launch.py
 ```
 
 위 명령은 미완료 영상부터 재개한다. 2개 검증과 Val 전체 추론 후에만 GT를 읽어 평가하며, 원자료가 고정된 뒤에는 `python3 _lib/observation_bias/launch.py --report-only`로 보고서와 결과 화면만 다시 생성한다. [실행 로그](artifacts/runs/charades-timelens/observation-bias/pilot/96/logs/campaign.log)에서 진행 상태를 확인한다. 완료 시 `results/charades-timelens/observation-bias/pilot/96/REPORT.md`와 계열 대표 뷰가 생성된다.
+
+## Image Reasoning · Charades-TimeLens pilot
+
+영상에서 질문과 일치하는 장면을 더 정확하게 찾으려면 추가로 볼 화면을 어떻게 골라야 하는지 비교한다. 초당 약 두 장만 보는 Zero-shot, 영상 전체에서 고르게 더 보는 Uniform, 모델이 직접 세 번에 걸쳐 확인 시각을 고르는 세 가지 방법을 같은 질문으로 평가한다. 결과와 보고서는 전체 평가와 게시 검증을 마친 뒤 통합 목록에 추가한다.
+
+[실험 명세](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/protocol.md) · [실행 설정](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/run.json) · [현재 단계](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/progress.json) · [실행 로그](artifacts/runs/charades-timelens/image-reasoning/pilot/256/logs/campaign.log)
+
+```bash
+cd /home/irteam/experiments/fine-tuning
+python3 _lib/image_reasoning/launch.py
+tail -f artifacts/runs/charades-timelens/image-reasoning/pilot/256/logs/campaign.log
+```
+
+같은 명령으로 중단된 학습과 평가를 재개한다. 이미 실행 중이면 두 번째 작업은 시작하지 않는다. `--smoke-only`는 최초 검증만 수행하고 같은 구현에서 이미 검증을 통과했으면 생략한다. `--report-only`는 채점이 끝난 실행의 보고서와 화면만 다시 만든다. `validation/complete.json`의 `complete=true`가 생성과 검증까지 마쳤음을 나타낸다.
