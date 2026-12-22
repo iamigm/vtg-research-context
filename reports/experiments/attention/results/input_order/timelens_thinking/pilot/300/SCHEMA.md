@@ -1,4 +1,12 @@
-# 저장 구조 · pilot300 (300질문)
+# 한 질문의 두 실행을 어떻게 대조할까?
+
+pilot · 300개 질문
+
+300개 질문에 두 가지 순서로 답한 600개 기록의 구조다. 질문 하나를 고르고 순서를 바꾼 두 실행에서 같은 화면을 썼는지부터 확인한다.
+
+각 파일의 숫자는 위치를 나타낸다. layer는 모델의 계산 단계, head는 같은 단계 안에서 따로 계산한 가중치 묶음, token은 글이나 영상을 모델이 처리하는 단위다. 한 토큰에서 읽은 값과 답변 전체의 평균을 구별해야 한다.
+
+표에서 video_query는 영상을 먼저, query_video는 질문을 먼저 제시한 경우다. 같은 질문에 순서만 바꿔 두 번 답했으므로 응답 수가 질문 수의 두 배다.
 
 Qwen3-VL-8B-Thinking, pilot manifest 300개, video_query/query_video 각각 한 번 실행한다. 입력 프롬프트·전처리는 기존 TimeLens prepare_pair를 사용한다. 샘플당 두 순서는 같은 영상 프레임을 재사용하고 입력 token block의 순서만 바뀌는지 검사한다.
 
@@ -10,7 +18,9 @@ Qwen3-VL-8B-Thinking, pilot manifest 300개, video_query/query_video 각각 한 
 
 각 결과 폴더에는 reasoning.txt, answer.txt, output_raw.txt, generation.json, input.json, tokens.json, result.json, attention.h5, validation.json, complete.json을 저장한다. 완료 표시는 모든 데이터의 검증 및 SHA-256 생성 이후에만 기록한다. 생성은 완료했지만 attention 저장이 실패하면 generation.json의 원본 생성 IDs를 재사용한다.
 
-## Attention 배열
+## 숫자 배열의 각 축은 무엇을 가리키나
+
+같은 답변의 어느 단계에서 어느 입력을 참조했는지 읽으려면 생성 위치와 입력 위치를 구분해야 한다.
 
 `attention.h5`는 FP32 배열을 LZF로 무손실 압축한다. 상세 key 축의 정보는 줄이지 않는다.
 

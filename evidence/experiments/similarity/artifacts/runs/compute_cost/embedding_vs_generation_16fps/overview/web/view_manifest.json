@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/APPENDIX.md",
       "href": "pilot/300/APPENDIX.md",
-      "title": "Appendix · Pilot 300 · 16fps 유사도와 Instruct 생성 비용 비교",
+      "title": "Appendix · 같은 화면을 써도 처리 시간이 왜 다를까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "Pilot 300 · 16fps 유사도와 Instruct 생성 비용 비교",
+      "title": "같은 화면을 써도 처리 시간이 왜 다를까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · compute_cost/embedding_vs_generation_16fps",
+      "title": "화면 검색과 문장 생성의 계산 비용 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

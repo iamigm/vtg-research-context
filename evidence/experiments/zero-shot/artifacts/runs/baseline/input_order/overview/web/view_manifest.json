@@ -8,7 +8,7 @@
     {
       "id": "overview/REPORT.md",
       "href": "overview/REPORT.md",
-      "title": "Zero-shot 성능 비교 · 전체 full9404 · pilot300 (질문 수)",
+      "title": "영상부터 보여 줄까, 질문부터 읽힐까?",
       "kind": "md",
       "scope_key": "overview",
       "scope": "family overview",
@@ -34,7 +34,7 @@
     {
       "id": "overview/consistency/REPORT.md",
       "href": "overview/consistency/REPORT.md",
-      "title": "Qwen3 input order에 따른 예측 일관성 · 전체 full9404 · pilot300 (질문 수)",
+      "title": "같은 질문을 먼저 읽히면 예측 구간도 바뀔까?",
       "kind": "md",
       "scope_key": "overview",
       "scope": "family overview",

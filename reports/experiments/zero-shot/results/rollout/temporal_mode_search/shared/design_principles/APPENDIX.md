@@ -1,11 +1,14 @@
 # Appendix · Temporal mode search: 설계 원리와 기대 효과
 
+모델이 시각을 다르게 써도 같은 장면을 가리킬 수 있다. 이 설계에서는 비슷한 시간 구간을 묶어 모델이 실제로 몇 가지 장면 사이에서 고민하는지 살펴본다. 아래의 예시는 탐색 방법을 설명하기 위한 것이다. 이 설계 문서에는 평가 표본이나 실험 성적이 없다.
+
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
 
 <!-- report-part:3:begin -->
-## 3. 어디까지를 모델이 지지하는 분기로 보는가
+## 3. 다음 숫자를 고를 때 남겨 두는 선택지
+
+모델이 매번 가장 확률이 높은 다음 글자나 숫자 단위(token)를 골라 끝까지 쓴 첫 답을 greedy라고 부른다. 다른 답을 탐색할 때도 모델이 아주 낮은 확률을 준 숫자는 제외한다.
 
 <!-- report-part:3:end -->
 <!-- report-part:4:begin -->
@@ -40,11 +43,13 @@
 
 따라서 첫 token이 A여도 뒤에서 non-core token을 선택하면 tail이다. 반대로 긴 main sequence의 전체 path probability는 매우 작을 수 있다. **Main은 “완성 문장의 확률이 일정 값보다 크다”는 뜻이 아니다.**
 
-90%는 각 위치에서의 구분 기준이다. 길이가 여러 token인 응답 전체에서 main이 모델 확률의 정확히90%를 차지한다는 뜻도 아니다. 하한 때문에 제외되는 질량도 별도로 기록한다.
+90%는 각 위치에서의 구분 기준이다. 길이가 여러 token인 응답 전체에서 main이 모델 확률의 정확히 90%를 차지한다는 뜻도 아니다. 하한 때문에 제외되는 질량도 별도로 기록한다.
 
 <!-- report-part:5:end -->
 <!-- report-part:6:begin -->
-## 4. 왜 서로 다른 응답을 temporal mode로 묶는가
+## 4. 거의 같은 시각을 하나로 묶는 이유
+
+예를 들어 10–15초와 10–14.9초는 거의 같은 장면을 가리킨다. 이처럼 시작과 끝이 가깝고 많이 겹치는 후보를 같은 시간대(temporal mode)로 묶었다. 한 답을 끝까지 만들어 보는 시도를 rollout이라 한다. 같은 답이 반복되거나 형식이 틀려도 한 번으로 센다.
 
 다음 응답들은 표기는 달라도 같은 시간 가설에 가깝다.
 
@@ -131,7 +136,7 @@ d(A,B) ≤ τ(A,B)
 2. 유효한 clipped interval이 없으면 어느 mode에도 넣지 않는다.
 3. 새 interval과 **그룹 안의 모든 interval**이 pairwise compatibility를 만족하는 mode들을 찾는다. 대표 interval이나 medoid 하나와만 비교하지 않는다.
 4. 가능한 mode가 없으면 새 mode를 만든다. 하나면 그 mode에 넣는다.
-5. 가능한 mode가 여러 개면, 각 mode의 기존 interval 중 새 interval과 **가장 가까운 interval의 경계 차이 d**를 비교해 가장 작은 mode를 고른다. 이 값도 같으면 **먼저 만들어진 mode**,즉 더 작은 mode ID를 고른다.
+5. 가능한 mode가 여러 개면, 각 mode의 기존 interval 중 새 interval과 **가장 가까운 interval의 경계 차이 d**를 비교해 가장 작은 mode를 고른다. 이 값도 같으면 **먼저 만들어진 mode**, 즉 더 작은 mode ID를 고른다.
 6. 새 interval의 좌표가 이미 그 mode에 있으면 interval 목록을 늘리지 않는다. 새로운 token sequence라면 고유 경로와 그 모델 확률 질량은 해당 mode에 추가한다.
 
 기존 mode들을 나중에 합치거나, 이미 배정한 interval을 다른 mode로 옮기거나, 전체 자료로 재clustering하지 않는다. 확률 질량·GT·query의 의미·모델의 judge 응답은 이 **그룹 배정 기준**에 사용하지 않는다. 확률 질량은 이후 대표 선택과 shortlist 정렬에 별도로 사용한다.
@@ -143,7 +148,7 @@ d(A,B) ≤ τ(A,B)
 예를 들어 `A=[10,20]`, `B=[11,21]`, `C=[12,22]`를 생각하자.
 
 - A와 B는 같은 기준을 통과한다. B와 C도 통과한다.
-- 하지만 A와 C는 경계 차이2초가 허용1초를 넘어 통과하지 못한다.
+- 하지만 A와 C는 경계 차이 2초가 허용 1초를 넘어 통과하지 못한다.
 - **A → B → C** 순서로 발견하면 `{A,B}`와 `{C}`가 된다. C는 B와 가까워도 A와 멀어서 첫 mode에 들어가지 못한다.
 - **B → C → A** 순서로 발견하면 `{B,C}`와 `{A}`가 된다.
 - **A → C → B** 순서에서는 먼저 `{A}`,`{C}`가 생긴다. B는 두 mode 모두에 들어갈 수 있고 거리도 같으므로 먼저 만들어진 A의 mode에 들어간다. 두 기존 mode를 합치지는 않는다.
@@ -162,7 +167,7 @@ Mode ID는 **query·방법·seed·main/tail 안에서 생성 순서대로 붙이
 <!-- report-part:14:begin -->
 ### Mode coverage를 따로 관리한다는 뜻
 
-100번 생성했더라도 모두 같은 mode라면 시간 가설은 하나만 확인한 셈이다. 반대로10번 생성해 세 mode를 찾았다면 서로 다른 시간 가설 세 개를 확인했다.
+100번 생성했더라도 모두 같은 mode라면 시간 가설은 하나만 확인한 셈이다. 반대로 10번 생성해 세 mode를 찾았다면 서로 다른 시간 가설 세 개를 확인했다.
 
 그래서 rollout 시도 수, unique sequence 수, unique interval 수, mode 수를 각각 기록한다. 이를 통해 “많이 생성했는가”와 “다른 시간 가설을 찾았는가”를 구분한다. 다만 GT 없는 **mode coverage는 관측한 mode의 다양성**이다. 가능한 모든 사건 중 몇%를 찾았는지를 안다는 뜻은 아니다.
 
@@ -190,13 +195,15 @@ Mode ID는 **query·방법·seed·main/tail 안에서 생성 순서대로 붙이
 | 표현만 달라짐 | Mode1/Mode2가 각각50% | Mode1/Mode2가 각각50% | Token을 알아도 mode 예측이 나아지지 않는다. MI=0bit. |
 | 시간 가설이 갈라짐 | 항상 Mode1 | 항상 Mode2 | Token이 최종 mode를 알려준다. A/B가 같은 확률이면 MI=1bit. |
 
-반대로 두 token이 서로 다른 mode로 이어져도, 한 token의 확률이99.9%라면 MI는1bit보다 훨씬 작다. MI에는 정규화된 확률 비중이 반영된다. 다만 **MI 하나만으로 여러 prefix 사이의 예산을 정하기는 부족하다.** 아주 드물게 도착하는 prefix에서도, 그 안의 두 대안은50:50으로 갈려 MI가 높을 수 있기 때문이다. 유효 응답으로 조건화하면 무효 응답이 많은 분기의 손실도 값 하나에 드러나지 않는다.
+반대로 두 token이 서로 다른 mode로 이어져도, 한 token의 확률이 99.9%라면 MI는 1bit보다 훨씬 작다. MI에는 정규화된 확률 비중이 반영된다. 다만 **MI 하나만으로 여러 prefix 사이의 예산을 정하기는 부족하다.** 아주 드물게 도착하는 prefix에서도, 그 안의 두 대안은 50:50으로 갈려 MI가 높을 수 있기 때문이다. 유효 응답으로 조건화하면 무효 응답이 많은 분기의 손실도 값 하나에 드러나지 않는다.
 
 현재 MI는 방문한 분기의 continuation으로 추정하는 **진단값**이다. 전체 트리를 정확히 알고 계산한 값이 아니며, 이것을 직접 최대화하는 것이 현재 scheduler의 구현은 아니다. 무효 응답과 유효 응답의 mode 분포를 함께 읽어야 한다.
 
 <!-- report-part:15:end -->
 <!-- report-part:16:begin -->
-## 6. 실제 예산은 어디에 더 쓰는가
+## 6. 다음에 시도할 답을 정하는 세 가지 기준
+
+세 방법은 **다음에 어디를 더 탐색할지** 정하는 기준이 다르다. probability는 확률과 계산 비용을 고려한다. token_entropy는 다음 숫자 등을 고르기 어려운 지점에, temporal_mode는 다른 시간대를 새로 찾을 가능성이 큰 지점에 더 기회를 준다.
 
 현재 세 방법은 후보 생성·mode 규칙·최종 judge를 공유하고, **다음에 조사할 분기의 우선순위**를 달리한다.
 
@@ -236,10 +243,10 @@ Sampling할 때는 허용된 token끼리 확률을 다시 정규화한다. 따�
 
 무작정 완성 응답만 반복 생성하면, 드문 대안은 한 번도 뽑히지 않을 수 있다. 그래서 **분기를 어디서 조사할지는 scheduler가 정하고, 그 분기 이후의 continuation은 stochastic하게 생성**한다.
 
-- Main 시작점에서4회 sampling해 초기 경로를 살핀다.
+- Main 시작점에서 4회 sampling해 초기 경로를 살핀다.
 - 방문한 prefix에 main 선택지가 두 개 이상이면, 다른 허용 token도 조사할 task로 등록한다.
-- 초기 main 조사 전체는 최대8회다. 새 prefix가 나올 때마다 초기 예산을 다시 크게 배정하지 않는다.
-- 초기 구간 이후에는 최대8회당1회 수준으로 미조사 분기를 우선하는 coverage 배정을 넣는다. 이때도 모델의 경로 확률이 높은 쪽을 우선한다.
+- 초기 main 조사 전체는 최대 8회다. 새 prefix가 나올 때마다 초기 예산을 다시 크게 배정하지 않는다.
+- 초기 구간 이후에는 최대 8회당 1회 수준으로 미조사 분기를 우선하는 coverage 배정을 넣는다. 이때도 모델의 경로 확률이 높은 쪽을 우선한다.
 - 나머지 배정은 위 score로 결정한다. Novelty 실적이 아직 없는 분기에도 탐색 bonus를 준다.
 - Seed42·43으로 sampling에 따른 변동을 확인한다.
 
@@ -251,9 +258,9 @@ Sampling할 때는 허용된 token끼리 확률을 다시 정규화한다. 따�
 <!-- report-part:19:begin -->
 ## 8. 발견한 후보를 모델은 어떻게 판단하는가
 
-Main mode를 **관측한 고유 경로의 원래 확률 질량 합**으로 정렬하고 상위6개까지 판단에 전달한다. 이 질량은 관측한 경로만 더한 값이므로 mode의 전체 확률 질량에 대한 하한이다. 같은 sequence를 반복 sampling했다고 질량을 여러 번 더하지 않는다.
+Main mode를 **관측한 고유 경로의 원래 확률 질량 합**으로 정렬하고 상위 6개까지 판단에 전달한다. 이 질량은 관측한 경로만 더한 값이므로 mode의 전체 확률 질량에 대한 하한이다. 같은 sequence를 반복 sampling했다고 질량을 여러 번 더하지 않는다.
 
-각 mode에서는 실제로 생성된 interval 중 최대2개를 대표로 고른다. 하나는 다른 interval들과의 가중 IoU가 큰 medoid이고, 다른 하나는 그 medoid에서 경계 차이가 가장 큰 대안이다. 평균 timestamp로 새 interval을 만들지 않는다.
+각 mode에서는 실제로 생성된 interval 중 최대 2개를 대표로 고른다. 하나는 다른 interval들과의 가중 IoU가 큰 medoid이고, 다른 하나는 그 medoid에서 경계 차이가 가장 큰 대안이다. 평균 timestamp로 새 interval을 만들지 않는다.
 
 Frozen VLM은 같은 영상을 보며 다음을 확인한다.
 
@@ -263,7 +270,7 @@ Frozen VLM은 같은 영상을 보며 다음을 확인한다.
 
 각 항목에 supported/contradicted/uncertain에 해당하는 선택 확률과 짧은 영상 근거를 기록한다. 이 항목들을 단순히 합산해 최종 답을 정하는 것은 아니다. **최종 선택은 interval 간 pairwise preference**로 한다.
 
-먼저 같은 mode의 두 대표를 비교하고, 이어 mode별 승자들을 round robin으로 비교한다. A/B 순서를 바꿔 두 번 묻고 합쳐 위치 편향을 줄인다. C는 동등하거나 영상 근거가 부족하다는 응답이다. 허용 선택지 A/B/C의 원래 확률 합이1% 미만이면 해당 pairwise 응답을 무리하게 정규화하지 않고 동률로 처리한다. 동률 해소에는 관측 질량과 고정 규칙을 사용한다.
+먼저 같은 mode의 두 대표를 비교하고, 이어 mode별 승자들을 round robin으로 비교한다. A/B 순서를 바꿔 두 번 묻고 합쳐 위치 편향을 줄인다. C는 동등하거나 영상 근거가 부족하다는 응답이다. 허용 선택지 A/B/C의 원래 확률 합이 1% 미만이면 해당 pairwise 응답을 무리하게 정규화하지 않고 동률로 처리한다. 동률 해소에는 관측 질량과 고정 규칙을 사용한다.
 
 Judge에는 tail 후보나 token rank, greedy 출처를 알려주지 않는다. 최종 답은 전달받은 실제 interval 중 하나이며 새 timestamp를 제안하게 하지 않는다.
 
@@ -277,7 +284,9 @@ Judge에는 tail 후보나 token rank, greedy 출처를 알려주지 않는다. 
 
 <!-- report-part:19:end -->
 <!-- report-part:20:begin -->
-## 9. Tail을 조사하되 후보로 주지 않는 이유
+## 9. 드문 답은 따로 조사하는 이유
+
+**Main**은 최종 답에 쓸 수 있는 후보를 찾는 탐색이다. **Tail**은 확률이 낮아 놓친 후보가 있는지 사후에 점검한다. Tail에서 좋은 답을 찾아도 모델이 고를 수 있는 후보에는 넣지 않는다.
 
 Tail은 **main에서 놓친 시간 가설이 얼마나 남아 있는가**를 보기 위한 진단 장치다. 각 checkpoint의 main 후보와 판단을 먼저 고정한 뒤, 그 시점까지 main이 방문한 prefix의 non-core 진입점을 조사한다.
 
@@ -293,7 +302,7 @@ Tail에서 GT와 가까운 interval이 발견돼도 최종 답에는 쓰지 않�
 <!-- report-part:23:begin -->
 ### 정확도: greedy보다 실제로 나아지는가
 
-IoU는 예측과 GT interval의 교집합 길이를 합집합 길이로 나눈 값이다. mIoU는 query별 IoU의 평균이고, R@τ는 IoU가τ 이상인 query의 비율이다. τ는0.3·0.5·0.7을 사용한다. 모두 높을수록 좋고 실패는0점이다.
+IoU는 예측과 GT interval의 교집합 길이를 합집합 길이로 나눈 값이다. mIoU는 query별 IoU의 평균이고, R@τ는 IoU가τ 이상인 query의 비율이다. τ는 0.3·0.5·0.7을 사용한다. 모두 높을수록 좋고 실패는 0점이다.
 
 greedy 대비 차이는 `Δpp = 100 × (탐색 성능 − 같은 query의 greedy 성능)`으로 적는다. 예를 들어 mIoU가0.50에서0.51로 오르면 +1pp다. 예산·방법 간에는 같은 완료 query 집합을 비교하고 데이터셋·영상 길이·GT/영상 길이 비율별 차이도 확인한다.
 
@@ -323,7 +332,7 @@ Main oracle은 오르는데 최종 성능이 그대로라면 selector가 병목�
 - **Independent trace work:** 각 query·method·seed·예산을 빈 cache에서 단독 실행한다고 할 때의 native decoder inputs, forward 호출 수, attention pairs를 저장된 trace로 재구성한다. Attention pairs는 context 길이를 반영하는 workload proxy이며 정확한 FLOPs가 아니다.
 - **Observed execution:** 현재 worker와 cache 환경에서 실제 걸린 wall time, native forward CUDA stream time, cache 저장·복원 시간, memory를 기록한다. CUDA stream time을 GPU 전체 active time으로 부르지 않는다.
 
-Operational 비용은 영상 prefill+greedy+main+judge이고, research total은 여기에 tail을 더한 값이다. **이번 실험에 실제로 쓴 연산을 설명할 때 tail 비용을 빼지 않는다.** 직전 절반 예산보다 얼마나 개선됐고 얼마나 비싸졌는지, 추가1,000 decoder inputs당 ΔmIoU가 얼마인지도 확인한다.
+Operational 비용은 영상 prefill+greedy+main+judge이고, research total은 여기에 tail을 더한 값이다. **이번 실험에 실제로 쓴 연산을 설명할 때 tail 비용을 빼지 않는다.** 직전 절반 예산보다 얼마나 개선됐고 얼마나 비싸졌는지, 추가 1,000 decoder inputs당 ΔmIoU가 얼마인지도 확인한다.
 
 Exact prefix KV cache와 worker3개의 MPS 실행은 중복 계산과 실행 대기를 줄이기 위한 구현이다. 탐색 규칙과 입력을 유지하며, 기존 구현과의 분포·경로·judge 일치를 검증한다. 제한된 calibration이나 microbenchmark의 가속률을 전체 pilot의 가속률로 확대 해석하지 않는다. Cache 재사용이 있는 실제 시간과, 각 방법을 독립 실행하는 비용도 구분한다.
 

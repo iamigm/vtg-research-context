@@ -1,13 +1,23 @@
-# Appendix · Event proposal and tree search · pilot600
+# Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query
+
+**모델이 한 번에 답하는 대신 여러 장면을 찾아 비교하면 더 정확한 시작과 종료 시각을 고를까?** Charades-TimeLens, ActivityNet-TimeLens, QVHighlights-TimeLens에서 각각 200개씩 뽑은 600개 질문으로 비교했다. 각 질문에서 모델은 문장에 나온 행동이 영상의 몇 초부터 몇 초까지인지 답했다. 평균 겹침 점수(mIoU)는 0부터 1까지이고 높을수록 좋다.
+
+**한 번에 답한 기준 방법의 평균 점수는 0.5157점이었다.** 15개 탐색 방법을 두 가지 계산량으로 시험한 30개 조건 중 가장 높은 평균도 0.4397점이었다. 이 실행에서는 후보를 탐색해도 기준을 넘지 못했다. 다만 기준 답과 새 후보에 서로 다른 영상 길이 제한을 적용해 방법 자체의 우열을 단정하기 어렵다.
+
+한 질문에 여러 시간 구간을 제안한 뒤, 덜 유망해 보이는 구간을 거르고 일부의 시작·종료 시각을 다시 예측했다. 이미 검토한 후보와 그 후보에서 새로 갈라진 답이 나뭇가지처럼 연결된다. 15개 방법의 차이는 다음에 어느 가지를 더 검토하는가에 있다.
+
+이 부록은 후보를 만드는 과정과 결과를 해석하는 데 필요한 세부 조건을 다룬다. 30개 탐색 조건 중 가장 높았던 행은 `token_seed_best_first@8192`이다. 탐색을 진행하지 않고 처음 모은 숫자 대안만 비교한 대조 조건(`proposal_only_token_seed`)은 0.4683점이었다. 비교하는 방법마다 적용한 처리 규칙과 실패율도 달라 이 차이를 계산량의 효과만으로 해석하기 어렵다.
 
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
+표의 한 행이 질문 한 개에 해당하는지, 같은 질문에서 새로 만든 여러 답에 해당하는지 확인해야 한다. 질문 수와 후보 수는 서로 다른 분모다.
 
 <!-- report-part:1:begin -->
 <!-- rollout-methods:begin -->
 
-## Shared pipeline — 한 query가 최종 답이 되기까지
+## 질문 하나에서 최종 시작·종료 시각을 얻는 과정
+
+먼저 장면을 여러 곳 제안한다. 다음으로 어떤 제안을 더 살펴볼지 정하고 시간 경계를 수정한다. 마지막에는 남은 구간 중 하나를 최종 답으로 고른다.
 
 이 절은 **Event proposal and tree search에서 비교한 15개 방법**의 기본 흐름을 설명한다. 앞선 stochastic rollout·deterministic rollout·reconsideration 실험은 각각 해당 보고서에 설명되어 있다.
 
@@ -93,17 +103,21 @@ search에는 4,096 또는 8,192 decoder input tokens를 배정하고, 마지막 
 
 처음 후보를 모으고 평가한 비용은 search cap 밖에서 공통 비용으로 더한다. 따라서 표의 전체 비용은 “4,096 또는 8,192”보다 클 수 있다. 아래부터는 위 절차의 기호·수식·고정 설정이며, 방법별 선택 공식은 그 뒤 토글에서 확인할 수 있다.
 
-## Autoregressive decoding — 시간 구간 답변은 어떻게 만들어지는가
+## 시간 구간을 숫자로 쓰는 과정
 
-모델은 start와 end를 한 번에 독립적으로 고르지 않는다. 응답을 앞에서부터 token 하나씩 생성한다. 앞에서 선택한 token들이 다음 token의 확률을 바꾼다. 이 생성 방식을 **autoregressive decoding**이라고 한다.
+여기서 토큰은 모델이 한 번에 쓰는 문자나 단어 조각이다. 예를 들어 종료 시각이 ‘1’로 시작하면 다음 한 글자에 따라 1초대가 될 수도, 10초 이상이 될 수도 있다.
 
-예를 들어 start의 첫 token이 `1`이어도, 뒤에 `.`이 오면 1초대가 되고 `4`가 오면 14초 또는 그 뒤로 더 이어지는 숫자가 될 수 있다. 그 start를 생성한 뒤에 end를 쓰므로, start를 바꿔 생성한 답의 end도 새 조건에서 계산해야 한다.
+모델은 시작 시각을 먼저 쓰고 그 뒤에 종료 시각을 쓴다. 앞에서 어떤 토큰을 썼느냐에 따라 다음에 쓸 토큰의 확률이 바뀐다. 이 방식을 자기회귀 생성(autoregressive decoding)이라고 한다.
 
-각 step에서 확률이 가장 높은 token을 고르면 **greedy decoding**이다. 어떤 위치에서 다른 token을 강제로 선택하고 그 뒤를 greedy로 완성하면 그 선택이 어떤 다른 interval로 이어지는지 볼 수 있다. 이때 같은 interval을 얻어도 실제 token 순서가 다르면 모델이 따라간 경로는 다르다.
+가령 시작 시각의 첫 글자가 `1`일 때 다음 글자가 `.`이면 1초대가 된다. `4`라면 14초이거나 더 긴 숫자의 일부일 수 있다. 시작 시각이 달라졌다면 뒤에 오는 종료 시각도 다시 생성해야 한다.
+
+매번 확률이 가장 높은 토큰을 고르면 greedy 방식이다. 한 자리에서만 다른 토큰을 강제로 넣고 나머지는 다시 greedy로 쓰면 그 선택으로 시간이 얼마나 바뀌는지 알 수 있다. 숫자로 읽은 구간이 같아도 실제로 쓴 토큰이 다르면 서로 다른 생성 경로다.
 
 아래는 이 설명의 정확한 기호와 계산식이다. 뒤의 방법별 토글도 실제 실행 코드에 대응한다. 논문 알고리즘을 변형한 부분은 해당 토글에 적었으며, snake_case 문자열은 저장된 실험 식별자다.
 
-### Notation — 기호가 가리키는 값
+### 수식에 나오는 기호
+
+표에서 입력과 이미 쓴 답을 먼저 구분한다. 같은 숫자를 쓰더라도 앞에서 생성한 문장이 다르면 다음 숫자의 확률이 달라진다.
 
 | 기호·용어 | 이 문서에서의 의미 |
 |---|---|
@@ -142,7 +156,9 @@ $$
 
 일반 timestamp 응답에는 seconds 형식을 요청했지만 별도 형식으로 강제 변환한 뒤 token distribution을 측정하지 않았다. parsing에서 `MM:SS`·`HH:MM:SS` 예외를 처리하는 계열도, 분포는 실제로 생성된 원래 token prefix에서 계산한다. 동일 시각의 표기만 같다고 context를 합치지 않는다. JSON proposal은 별도의 prompt를 추가한 model operation이므로 원래 timestamp 응답과 context 및 distribution이 다르다.
 
-### Probability normalization — 어떤 집합 안에서의 확률인가
+### 어느 후보를 분모에 넣은 확률인가
+
+전체 어휘에서의 확률과 몇 개 후보만 남겨 다시 합계를 1로 맞춘 확률은 크기가 다르다. 예를 들어 두 후보에 각각 0.10과 0.05를 줬다면 그 둘만 비교한 첫 후보의 몫은 0.10 ÷ 0.15, 약 67%다.
 
 다음 세 값은 분모가 다르다. 전체 vocabulary에서 한 token이 나올 확률, 두 응답만 비교한 조건부 확률, 유한한 interval 후보 목록 안에서의 조건부 확률을 섞지 않는다.
 
@@ -161,7 +177,9 @@ q_i=\frac{\exp(\ell_i-\ell_{\max})}{\sum_{j\in\mathcal C}\exp(\ell_j-\ell_{\max}
 \ell_{\max}=\max_{j\in\mathcal C}\ell_j.
 $$
 
-### Evaluation and cost — 성능과 계산량
+### 정답과의 겹침 및 계산 비용
+
+정답을 아는 채점자가 가장 좋은 후보를 골랐을 때의 점수와 실제로 모델이 선택한 답의 점수를 나란히 본다. 계산량에는 후보를 만들어 놓고 버린 비용도 포함될 수 있다.
 
 query 수를 $N$, 해당 query의 평가 IoU를 $u_n$이라고 하면 $\mathrm{mIoU}=N^{-1}\sum_n u_n$, $R@\tau=N^{-1}\sum_n\mathbf1[u_n\ge\tau]$이며 $\tau\in\{0.3,0.5,0.7\}$이다. mIoU와 R은 높을수록 좋다. 둘 다 기본 범위는 0–1이며, 기존 표에서 %로 표시한 값은 100을 곱한 값이다. $\Delta R$의 pp는 $100(R_{\mathrm{method}}-R_{\mathrm{reference}})$다. 실패 응답의 처리와 interval 유효성은 각 계열의 실제 정책을 아래에 따로 명시한다.
 
@@ -169,7 +187,9 @@ query 수를 $N$, 해당 query의 평가 IoU를 $u_n$이라고 하면 $\mathrm{m
 
 후보 수, node expansion 수, model operation 수, decoder input token 수는 서로 다른 예산이다. token 수에는 새 prompt 처리·prefix replay·생성 token의 실제 입력 처리를 구분해 기록하고, 영상 prefill은 별도로 표시한다. 같은 token 상한이 같은 FLOPs나 latency를 보장하지 않는다. exact cache reuse로 실제 실행이 줄어든 경우에도, 각 방법을 독립 배치할 때 필요한 비용과 실제 실행 비용을 구분한다.
 
-## Implementation details — 위 절차의 수식과 고정 설정
+## 각 단계에서 쓴 입력, 계산식과 고정 설정
+
+구간을 제안하는 비용과 후보를 채점하는 비용을 나눠 기록해야 서로 다른 탐색 방법의 계산량을 비교할 수 있다.
 
 ### Inputs and contexts — 같은 영상으로 무엇을 다시 계산했는가
 
@@ -272,7 +292,9 @@ query별 정확한 입력·parameter가 같은 model operation은 cache로 재�
 
 구현 근거는 `_lib/event_tree_core.py`의 `initial_proposals`, `assess`, `Search.select`, `Search.expand`, `Search.final_select`다.
 
-## Search policies — 다음에 무엇을 검토할지 고르는 방법
+## 15개 탐색 방법이 다음 후보를 고르는 기준
+
+어떤 방법은 이미 점수가 높은 후보를 집중적으로 다듬고, 다른 방법은 아직 살펴보지 않은 구간에 계산을 쓴다. 같은 예산에서 이 선택이 성능에 미치는 차이를 본다.
 
 <details id="method-likelihood-best-first">
 <summary>Best-first search — sequence log-likelihood 우선</summary>
@@ -524,7 +546,9 @@ $$
 <!-- rollout-methods:end -->
 <!-- report-part:1:end -->
 <!-- report-part:5:begin -->
-## 사건 proposal과 oracle
+## 제안한 장면 중 정답에 가까운 구간이 있었나
+
+제안된 구간 중 실제 정답에 가장 가까운 것을 사후에 골랐다. 영상 길이 기준을 통과한 후보와 장면 적합성 검사까지 통과한 후보를 비교하면 어느 단계에서 좋은 구간이 사라지는지 알 수 있다.
 
 duration-valid는 시간 범위 검사 통과 후 model gate 이전이며, gated는 사건 적합성 gate 이후다. 시간 범위 검사 이전의 oracle은 실패 분석에 별도 표시한다. oracle은 GT를 보고 가장 좋은 후보를 고른 상한이며 실제 선택 결과가 아니다. new는 실제 생성된 유효 unique interval이며 의미적으로 다른 사건 개수가 아니다.
 
@@ -548,7 +572,9 @@ Temporal complete-link cluster(IoU≥.5)의 query당 평균은 old8 2.12 → new
 
 <!-- report-part:5:end -->
 <!-- report-part:6:begin -->
-## 사건 선택 이후 boundary refinement와 backtracking
+## 장면을 고른 뒤 시작과 끝을 다듬으면 얼마나 좋아졌나
+
+처음 고른 구간(root)과 마지막 구간(final)이 모두 유효한 질문에서만 두 점수를 비교한다. 이 표의 질문 수가 작아지면 실패가 빠져 평균이 높아질 수 있다.
 
 root는 최종 선택한 사건의 coarse interval이다. Δroot는 final IoU−root IoU의 paired-valid 평균이다. MAE는 두 endpoint 절대오차 평균(초), 낮을수록 좋다. 모순은 모델이 두 질문에서 확인한 mismatch이며 실제 사실로 확정된 라벨이 아니다. backtrack은 모순 이후 실제 다른 event node를 확장한 횟수다.
 
@@ -587,7 +613,9 @@ root는 최종 선택한 사건의 coarse interval이다. Δroot는 final IoU−
 
 <!-- report-part:6:end -->
 <!-- report-part:8:begin -->
-## Paired video bootstrap
+## 같은 영상에서 비교한 점수 차이와 불확실성
+
+각 행에서 minus 앞의 조건에서 뒤의 조건을 뺀다. 대괄호 안에 0이 들어 있으면 이 영상 표본에서 어느 쪽이 더 좋은지 확정하기 어렵다.
 
 400회, seed42, video 단위로 모든 query와 조건을 함께 재표집했다. 아래는 greedy 대비95% CI다. CI가0을 포함하면 해당 차이를 확정하지 않는다.
 

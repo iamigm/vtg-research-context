@@ -8,7 +8,7 @@
     {
       "id": "overview/APPENDIX.md",
       "href": "overview/APPENDIX.md",
-      "title": "Appendix · 기존 zero-shot 전체 집계 · 전체 full9404 · pilot300 (질문 수)",
+      "title": "Appendix · 답을 만드는 규칙이 다른 실험들",
       "kind": "md",
       "scope_key": "overview",
       "scope": "family overview",
@@ -20,7 +20,7 @@
     {
       "id": "overview/REPORT.md",
       "href": "overview/REPORT.md",
-      "title": "기존 zero-shot 전체 집계 · 전체 full9404 · pilot300 (질문 수)",
+      "title": "추가 학습 없이 같은 질문을 풀면 두 모델은 얼마나 다를까?",
       "kind": "md",
       "scope_key": "overview",
       "scope": "family overview",

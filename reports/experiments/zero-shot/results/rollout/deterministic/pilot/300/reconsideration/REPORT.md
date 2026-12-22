@@ -1,8 +1,16 @@
 <!-- report-appendix:APPENDIX.md parts=12 -->
 <!-- report-part:0:begin -->
-# Rollout reconsideration · pilot300
+# 완성한 답을 다시 검토한 효과 · pilot 300 query
 
-완료: 300 query, dataset별100. 3개 접근과 direct regeneration control을 같은 고정 cohort에서 평가했다. 생성 input hash는 기존 deterministic rollout과 일치하며 GT는 보고 단계에서만 사용했다.
+**영상 속 행동의 시작과 끝을 한 번 답한 뒤 후보들을 다시 검토하면 더 정확해질까?** Charades-TimeLens, ActivityNet-TimeLens, QVHighlights-TimeLens에서 각각 100개씩 뽑은 300개 질문으로 비교했다. 각 질문에서 모델은 문장에 나온 행동이 영상의 몇 초부터 몇 초까지인지 답했다. 평균 겹침 점수(mIoU)는 0부터 1까지이고 높을수록 좋다.
+
+**첫 답의 평균 점수는 0.4870점, 후보를 최대 8개 모아 한 번 다시 답한 점수는 0.4957점이었다.** 최대 32개를 모아 모델이 장면과 시간 경계를 채점하면 0.4907점이었다. 같은 후보 범위에서 모델을 다시 호출하지 않고 후보끼리의 겹침과 생성 확률로 고르면 0.5051점이었다.
+
+한 질문의 답 후보 중 처음 8개 또는 32개를 모았다. 이 범위를 pool8, pool32라고 쓴다. 단순히 한 번 다시 답하는 방식(direct), 모델이 확인할 후보를 스스로 고르는 방식(agent), 장면과 경계를 채점하는 방식(verifier), 두 후보씩 대결시키는 방식(tts)을 비교했다.
+
+**점수를 읽는 법**　문장에서 설명한 행동의 정답 구간을 GT라고 한다. 예측과 정답이 겹친 시간을 둘 중 하나에라도 속한 시간으로 나누면 IoU다. 예를 들어 정답은 2–6초이고 예측은 2–4초라면 2초가 겹치고 전체는 4초여서 IoU는 0.5다. 질문별 IoU를 평균한 값이 mIoU다. R@0.5는 IoU가 0.5 이상인 질문의 비율이다. R@0.3과 R@0.7도 같은 방식으로 기준만 바꾼다. 모두 높을수록 정확하다.
+
+같은 영상과 질문이 들어갔는지 기존 입력의 hash를 대조했다. 세 가지 재검토 방식과 한 번 다시 답하는 대조군 모두 정답을 숨긴 채 실행했다. GT는 결과를 채점할 때 사용했다.
 
 [실험 설계](../../900/reconsideration/SPEC.md)
 
@@ -11,7 +19,9 @@
 
 <!-- report-part:2:end -->
 <!-- report-part:3:begin -->
-## 지표와 비교 기준
+## 어떤 답을 기준으로 얼마나 좋아졌는지 계산하는 법
+
+첫 답(greedy)에 비해 평균 점수가 얼마나 달라졌는지 Δ로 표시했다. R@의 변화는 정답률 차이를 퍼센트포인트(%p)로 나타냈다.
 
 <!-- clipping-exception:begin -->
 
@@ -23,7 +33,11 @@ mIoU는 300 query의 temporal IoU 평균, R@τ는 IoU≥τ query 비율이다. I
 
 <!-- report-part:3:end -->
 <!-- report-part:4:begin -->
-## 전체 성능
+## 한 질문당 한 답씩 채점한 전체 비교
+
+pool은 처음 모은 후보 수의 상한이고 select는 두 후보씩 대결시킬 때 남기는 최대 개수다. 0회 평가로 표시한 방법은 저장된 후보를 그대로 사용했다. R@ 열의 0.50은 50%다.
+
+후보를 최대 32개 모았을 때, 모델이 검사 순서를 직접 정하면 0.4828점, 장면과 경계를 채점하면 0.4907점, 최대 8개를 두 개씩 겨루면 0.4782점이었다. 세 값은 같은 질문을 쓴 각 방법의 평균이다. 재검토 비용이 큰 방법일수록 정확하다는 경향은 보이지 않았다.
 
 | method | n | mIoU (Δ) | R@.3 (Δpp) | R@.5 (Δpp) | R@.7 (Δpp) | model evaluations | decoder tokens (proposal+review) | review model seconds | failure |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -47,9 +61,11 @@ mIoU는 300 query의 temporal IoU 평균, R@τ는 IoU≥τ query 비율이다. I
 
 <!-- report-part:4:end -->
 <!-- report-part:5:begin -->
-## Paired comparison · 95% bootstrap CI
+## 같은 영상에서 두 방식의 점수 차이는 얼마나 확실한가
 
-video 단위 paired bootstrap의 방법 간 차이다. CI가0을 포함하면 순위 차이를 확정하지 않는다.
+minus 앞 방법의 점수에서 뒤 방법의 점수를 뺀 값이다. 같은 영상을 묶어 다시 뽑았을 때 차이가 얼마나 달라지는지 95% 신뢰구간으로 표시했다. 구간에 0이 포함되면 어느 쪽이 우세한지 확정하기 어렵다.
+
+한 영상에 속한 결과는 하나로 묶어 복원추출했다. 95% 구간이 0을 포함하는 비교에서는 방법 간 차이의 방향을 확정하지 않는다.
 
 | comparison | ΔmIoU [95% CI] | ΔR@.5 [95% CI] |
 |---|---|---|
@@ -66,20 +82,24 @@ video 단위 paired bootstrap의 방법 간 차이다. CI가0을 포함하면 �
 
 <!-- report-part:5:end -->
 <!-- report-part:11:begin -->
-## Reconsideration 프로세스 탐색
+## 모델이 어떤 후보를 검토하고 무엇을 답했는지 확인하기
+
+초기 답, 모델이 살펴본 후보, 최종적으로 쓴 시각을 순서대로 비교한다. 검토 목록의 마지막 후보와 실제 출력은 다를 수 있다.
 
 [접근별 프로세스](viewer.html)는 deterministic rollout의 하위 분석이다. 기존 사례 유형·수치 필터와 같은 질문을 사용하며 원래 trajectory 문장·분기 지도·baseline 분포는 원본 뷰 링크에서 확인한다. 이 페이지는 그 화면을 복제하지 않는다.
 
-agent는 실제 controller action과 inspector observation을 시간순으로 표시한다. 명시적 selected candidate가 없으므로 마지막 inspection을 최종 선택으로 간주하지 않는다. verifier는 후보별 event/경계 Yes 확률과 그 곱, 실제 선택 및 final regeneration을 연결한다. test-time scaling은 양쪽 presentation order의 pairwise 점수, round별 승자와 bye를 대진 구조로 표시한다. direct regeneration은 추가 평가 없이 같은 ledger로 생성한 두 pool 조건의 대조다. 각 접근 안에서 예산 조건을 비교한다.
+agent에서는 모델이 한 행동과 후보를 검사한 결과를 시간 순서대로 볼 수 있다. 명시적으로 고른 후보가 없어 마지막으로 검사한 답을 최종 선택으로 세지 않았다. verifier에서는 해당 장면과 시간 경계가 적절하다고 판단한 확률, 그 곱, 선택한 후보, 마지막에 다시 쓴 답을 대조한다. tts에서는 두 후보의 제시 순서를 바꾼 두 비교의 점수와 각 라운드의 승자·부전승을 확인한다.
 
-pool은 기존 deterministic 후보의 앞8/32개다. 유효하고 중복되지 않은 구간에서 GT 없이 farthest-first로 다양성을 확보하며, ledger의 후보 목록은 최대8개다. verifier는 별도로 최대3/7개를 평가하고 TTS는 최대4/8개를 대진에 넣는다. 실제 목록·평가 수·원문은 저장된 기록을 사용한다. final answer는 선택 후보와 다를 수 있다. 사후 token distribution 진단은 기본 검토 과정과 분리한다. 원본 응답·영상·baseline token distribution는 복제하지 않는다.
+기존 생성 목록의 앞 8개 또는 32개가 출발점이다. 유효한 구간만 남겨 중복을 빼고, 이미 고른 구간과 멀리 떨어진 후보부터 골라 검토 목록에 최대 8개를 남긴다. 이때 정답은 보지 않는다. verifier는 최대 3개 또는 7개를 평가하고 tts는 최대 4개 또는 8개를 대결시킨다. 화면에는 실제 기록한 후보 수와 원문을 표시한다. 마지막에 생성한 구간이 처음 고른 답과 달라질 수 있다.
 <!-- reconsideration-viewer:end -->
 
 <!-- report-part:11:end -->
-## 핵심 지표 정의
+## 채점 기준과 표의 단위
+
+질문이 한 개라면 여러 번 답해도 질문 수는 한 개다. 성공률 차이를 나타내는 %p는 두 백분율을 그대로 뺀 값이다.
 
 IoU=예측·GT 시간 구간의 교집합 길이/합집합 길이, mIoU=평가 query의 IoU 평균, R@τ=IoU≥τ인 query 수/평가 query 수(τ=.3/.5/.7)다. 모두 높을수록 좋으며 % 표시는 100을 곱한다. Δpp=100×(방법−기준)이다. Oracle은 GT로 고른 후보 집합의 사후 상한이며 실제 선택 성능과 구분한다. 반복 응답은 query 안에서 평균한 뒤 query 간 집계한다.
 
-## Appendix
+## 상세 설정과 조건별 결과
 
 [상세 방법·조건별 결과·검증](APPENDIX.md)는 상단 `appendix` 메뉴에서도 열 수 있다.

@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/APPENDIX.md",
       "href": "pilot/300/APPENDIX.md",
-      "title": "Appendix · deterministic rollout: 고정 pilot300 성능과 계산량",
+      "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/300/END_DECIMAL_CASES.md",
       "href": "pilot/300/END_DECIMAL_CASES.md",
-      "title": "종료 시각의 소수점 분기 사례",
+      "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "deterministic rollout: 고정 pilot300 성능과 계산량",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -56,7 +56,7 @@
     {
       "id": "pilot/300/SPEC.md",
       "href": "pilot/300/SPEC.md",
-      "title": "Deterministic rollout · pilot300 · Methods",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 실험 방법 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -68,7 +68,7 @@
     {
       "id": "pilot/300/STRATA.md",
       "href": "pilot/300/STRATA.md",
-      "title": "고정 코호트 길이·GT비율별 성능",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -94,7 +94,7 @@
     {
       "id": "pilot/300/oracle_diversity/APPENDIX.md",
       "href": "pilot/300/oracle_diversity/APPENDIX.md",
-      "title": "Appendix · Oracle interval overlap · pilot300",
+      "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -108,7 +108,7 @@
     {
       "id": "pilot/300/oracle_diversity/REPORT.md",
       "href": "pilot/300/oracle_diversity/REPORT.md",
-      "title": "Oracle interval overlap · pilot300",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -122,7 +122,7 @@
     {
       "id": "pilot/300/oracle_diversity/STRATA.md",
       "href": "pilot/300/oracle_diversity/STRATA.md",
-      "title": "Stratified oracle interval overlap · pilot300",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -136,7 +136,7 @@
     {
       "id": "pilot/300/reconsideration/APPENDIX.md",
       "href": "pilot/300/reconsideration/APPENDIX.md",
-      "title": "Appendix · Rollout reconsideration · pilot300",
+      "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -150,7 +150,7 @@
     {
       "id": "pilot/300/reconsideration/REPORT.md",
       "href": "pilot/300/reconsideration/REPORT.md",
-      "title": "Rollout reconsideration · pilot300",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -164,7 +164,7 @@
     {
       "id": "pilot/300/reconsideration/STRATA.md",
       "href": "pilot/300/reconsideration/STRATA.md",
-      "title": "Stratified results · pilot300",
+      "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -190,7 +190,7 @@
     {
       "id": "pilot/600/APPENDIX.md",
       "href": "pilot/600/APPENDIX.md",
-      "title": "Appendix · deterministic rollout: 고정 중첩 pilot600 성능과 계산량",
+      "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -202,7 +202,7 @@
     {
       "id": "pilot/600/END_DECIMAL_CASES.md",
       "href": "pilot/600/END_DECIMAL_CASES.md",
-      "title": "종료 시각의 소수점 분기 사례",
+      "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -214,7 +214,7 @@
     {
       "id": "pilot/600/REPORT.md",
       "href": "pilot/600/REPORT.md",
-      "title": "deterministic rollout: 고정 중첩 pilot600 성능과 계산량",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -226,7 +226,7 @@
     {
       "id": "pilot/600/STRATA.md",
       "href": "pilot/600/STRATA.md",
-      "title": "고정 코호트 길이·GT비율별 성능",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -252,7 +252,7 @@
     {
       "id": "pilot/600/oracle_diversity/APPENDIX.md",
       "href": "pilot/600/oracle_diversity/APPENDIX.md",
-      "title": "Appendix · Oracle interval overlap · pilot600",
+      "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -266,7 +266,7 @@
     {
       "id": "pilot/600/oracle_diversity/REPORT.md",
       "href": "pilot/600/oracle_diversity/REPORT.md",
-      "title": "Oracle interval overlap · pilot600",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -280,7 +280,7 @@
     {
       "id": "pilot/600/oracle_diversity/STRATA.md",
       "href": "pilot/600/oracle_diversity/STRATA.md",
-      "title": "Stratified oracle interval overlap · pilot600",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -294,7 +294,7 @@
     {
       "id": "pilot/600/reconsideration/APPENDIX.md",
       "href": "pilot/600/reconsideration/APPENDIX.md",
-      "title": "Appendix · Rollout reconsideration · pilot600",
+      "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -308,7 +308,7 @@
     {
       "id": "pilot/600/reconsideration/REPORT.md",
       "href": "pilot/600/reconsideration/REPORT.md",
-      "title": "Rollout reconsideration · pilot600",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -322,7 +322,7 @@
     {
       "id": "pilot/600/reconsideration/SPEC.md",
       "href": "pilot/600/reconsideration/SPEC.md",
-      "title": "Rollout reconsideration · pilot600 · Methods",
+      "title": "완성한 답을 다시 검토한 효과 · 실험 방법 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -336,7 +336,7 @@
     {
       "id": "pilot/600/reconsideration/STRATA.md",
       "href": "pilot/600/reconsideration/STRATA.md",
-      "title": "Stratified results · pilot600",
+      "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -362,7 +362,7 @@
     {
       "id": "pilot/900/APPENDIX.md",
       "href": "pilot/900/APPENDIX.md",
-      "title": "Appendix · deterministic rollout: 고정 중첩 pilot900 성능과 계산량",
+      "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -374,7 +374,7 @@
     {
       "id": "pilot/900/APPENDIX_ENTROPY.md",
       "href": "pilot/900/APPENDIX_ENTROPY.md",
-      "title": "저장된 다른 decoding 경로의 entropy와 오류 · pilot · 900 queries",
+      "title": "숫자에 대한 확신과 시각 오류의 관계 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -386,7 +386,7 @@
     {
       "id": "pilot/900/END_DECIMAL_CASES.md",
       "href": "pilot/900/END_DECIMAL_CASES.md",
-      "title": "종료 시각의 소수점 분기 사례",
+      "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -398,7 +398,7 @@
     {
       "id": "pilot/900/REPORT.md",
       "href": "pilot/900/REPORT.md",
-      "title": "deterministic rollout: 고정 중첩 pilot900 성능과 계산량",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -410,7 +410,7 @@
     {
       "id": "pilot/900/STRATA.md",
       "href": "pilot/900/STRATA.md",
-      "title": "고정 코호트 길이·GT비율별 성능",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -436,7 +436,7 @@
     {
       "id": "pilot/900/oracle_diversity/APPENDIX.md",
       "href": "pilot/900/oracle_diversity/APPENDIX.md",
-      "title": "Appendix · Oracle interval overlap · pilot900",
+      "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -450,7 +450,7 @@
     {
       "id": "pilot/900/oracle_diversity/REPORT.md",
       "href": "pilot/900/oracle_diversity/REPORT.md",
-      "title": "Oracle interval overlap · pilot900",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -464,7 +464,7 @@
     {
       "id": "pilot/900/oracle_diversity/STRATA.md",
       "href": "pilot/900/oracle_diversity/STRATA.md",
-      "title": "Stratified oracle interval overlap · pilot900",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -478,7 +478,7 @@
     {
       "id": "pilot/900/reconsideration/APPENDIX.md",
       "href": "pilot/900/reconsideration/APPENDIX.md",
-      "title": "Appendix · Rollout reconsideration · pilot900",
+      "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -492,7 +492,7 @@
     {
       "id": "pilot/900/reconsideration/REPORT.md",
       "href": "pilot/900/reconsideration/REPORT.md",
-      "title": "Rollout reconsideration · pilot900",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -506,7 +506,7 @@
     {
       "id": "pilot/900/reconsideration/SPEC.md",
       "href": "pilot/900/reconsideration/SPEC.md",
-      "title": "Rollout reconsideration · pilot900 · Methods",
+      "title": "완성한 답을 다시 검토한 효과 · 실험 방법 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -520,7 +520,7 @@
     {
       "id": "pilot/900/reconsideration/STRATA.md",
       "href": "pilot/900/reconsideration/STRATA.md",
-      "title": "Stratified results · pilot900",
+      "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -534,7 +534,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · rollout/deterministic/pilot",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300·600·900 query",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",
@@ -546,7 +546,7 @@
     {
       "id": "pilot/overview/reconsideration/REPORT.md",
       "href": "pilot/overview/reconsideration/REPORT.md",
-      "title": "Reconsideration · pilot overview",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 300·600·900 query",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",
@@ -560,7 +560,7 @@
     {
       "id": "shared/reconsideration/NEXT_EXPERIMENT.md",
       "href": "shared/reconsideration/NEXT_EXPERIMENT.md",
-      "title": "Branch feedback · pilot600 후속 실험 설계",
+      "title": "시각을 쓰던 중간에 되돌아가는 후속 실험 설계 · pilot 600 query",
       "kind": "md",
       "scope_key": "shared",
       "scope": "shared resources",

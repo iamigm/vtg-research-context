@@ -1,0 +1,91 @@
+# fine-tuning
+
+실행별 원본 보고서에서 설정과 결과, 진행 상태를 확인한다.
+
+## 실행별 보고서·관련 코드
+
+### fine-tuning/charades-timelens
+
+[APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
+
+현재 관련 코드 100개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+
+## 관련 실험 대화
+
+## 코드 백업
+
+아래는 현재 구현의 연결이다. 역사적 실행 revision의 증명은 아니다. 공용 dependency는 [shared](shared.md)를 참조한다.
+
+- [fine-tuning/env.sh](../code/experiments/fine-tuning/env.sh)
+- [fine-tuning/launch.py](../code/experiments/fine-tuning/launch.py)
+- [fine-tuning/run.sh](../code/experiments/fine-tuning/run.sh)
+- [fine-tuning/_lib/ablation_report.py](../code/experiments/fine-tuning/_lib/ablation_report.py)
+- [fine-tuning/_lib/audit_split.py](../code/experiments/fine-tuning/_lib/audit_split.py)
+- [fine-tuning/_lib/cohort.py](../code/experiments/fine-tuning/_lib/cohort.py)
+- [fine-tuning/_lib/compare.css](../code/experiments/fine-tuning/_lib/compare.css)
+- [fine-tuning/_lib/compare.js](../code/experiments/fine-tuning/_lib/compare.js)
+- [fine-tuning/_lib/confidence_analysis.py](../code/experiments/fine-tuning/_lib/confidence_analysis.py)
+- [fine-tuning/_lib/confidence_figures.py](../code/experiments/fine-tuning/_lib/confidence_figures.py)
+- [fine-tuning/_lib/confidence_text.py](../code/experiments/fine-tuning/_lib/confidence_text.py)
+- [fine-tuning/_lib/decoding.py](../code/experiments/fine-tuning/_lib/decoding.py)
+- [fine-tuning/_lib/deliver.py](../code/experiments/fine-tuning/_lib/deliver.py)
+- [fine-tuning/_lib/develop.py](../code/experiments/fine-tuning/_lib/develop.py)
+- [fine-tuning/_lib/documentation.py](../code/experiments/fine-tuning/_lib/documentation.py)
+- [fine-tuning/_lib/final.py](../code/experiments/fine-tuning/_lib/final.py)
+- [fine-tuning/_lib/first.py](../code/experiments/fine-tuning/_lib/first.py)
+- [fine-tuning/_lib/holdout_text.py](../code/experiments/fine-tuning/_lib/holdout_text.py)
+- [fine-tuning/_lib/inputs.py](../code/experiments/fine-tuning/_lib/inputs.py)
+- [fine-tuning/_lib/policy.py](../code/experiments/fine-tuning/_lib/policy.py)
+- [fine-tuning/_lib/provenance.py](../code/experiments/fine-tuning/_lib/provenance.py)
+- [fine-tuning/_lib/publish.py](../code/experiments/fine-tuning/_lib/publish.py)
+- [fine-tuning/_lib/reuse.py](../code/experiments/fine-tuning/_lib/reuse.py)
+- [fine-tuning/_lib/runtime.py](../code/experiments/fine-tuning/_lib/runtime.py)
+- [fine-tuning/_lib/sampling.py](../code/experiments/fine-tuning/_lib/sampling.py)
+- [fine-tuning/_lib/selected.py](../code/experiments/fine-tuning/_lib/selected.py)
+- [fine-tuning/_lib/study.py](../code/experiments/fine-tuning/_lib/study.py)
+- [fine-tuning/_lib/train_sft.py](../code/experiments/fine-tuning/_lib/train_sft.py)
+- [fine-tuning/_lib/unified_report.py](../code/experiments/fine-tuning/_lib/unified_report.py)
+- [fine-tuning/_lib/validate_view.py](../code/experiments/fine-tuning/_lib/validate_view.py)
+- [fine-tuning/_lib/verify_flow.py](../code/experiments/fine-tuning/_lib/verify_flow.py)
+- [fine-tuning/_lib/warm_frames.py](../code/experiments/fine-tuning/_lib/warm_frames.py)
+- [fine-tuning/_lib/observation_bias/__init__.py](../code/experiments/fine-tuning/_lib/observation_bias/__init__.py)
+- [fine-tuning/_lib/observation_bias/analysis.py](../code/experiments/fine-tuning/_lib/observation_bias/analysis.py)
+- [fine-tuning/_lib/observation_bias/common.py](../code/experiments/fine-tuning/_lib/observation_bias/common.py)
+- [fine-tuning/_lib/observation_bias/figures.py](../code/experiments/fine-tuning/_lib/observation_bias/figures.py)
+- [fine-tuning/_lib/observation_bias/generate.py](../code/experiments/fine-tuning/_lib/observation_bias/generate.py)
+- [fine-tuning/_lib/observation_bias/intervene.py](../code/experiments/fine-tuning/_lib/observation_bias/intervene.py)
+- [fine-tuning/_lib/observation_bias/launch.py](../code/experiments/fine-tuning/_lib/observation_bias/launch.py)
+- [fine-tuning/_lib/observation_bias/report.py](../code/experiments/fine-tuning/_lib/observation_bias/report.py)
+- [fine-tuning/_lib/observation_bias/run.sh](../code/experiments/fine-tuning/_lib/observation_bias/run.sh)
+- [fine-tuning/_lib/observation_bias/view.py](../code/experiments/fine-tuning/_lib/observation_bias/view.py)
+- [fine-tuning/_lib/presentation/__init__.py](../code/experiments/fine-tuning/_lib/presentation/__init__.py)
+- [fine-tuning/_lib/presentation/baseline.py](../code/experiments/fine-tuning/_lib/presentation/baseline.py)
+- [fine-tuning/_lib/presentation/frames.css](../code/experiments/fine-tuning/_lib/presentation/frames.css)
+- [fine-tuning/_lib/presentation/frames.js](../code/experiments/fine-tuning/_lib/presentation/frames.js)
+- [fine-tuning/_lib/presentation/gt_focus.py](../code/experiments/fine-tuning/_lib/presentation/gt_focus.py)
+- [fine-tuning/_lib/presentation/player.py](../code/experiments/fine-tuning/_lib/presentation/player.py)
+- [fine-tuning/_lib/presentation/report.py](../code/experiments/fine-tuning/_lib/presentation/report.py)
+- [fine-tuning/_lib/presentation/sampling_report.py](../code/experiments/fine-tuning/_lib/presentation/sampling_report.py)
+- [fine-tuning/_lib/presentation/wording.py](../code/experiments/fine-tuning/_lib/presentation/wording.py)
+- [fine-tuning/_lib/voi/__init__.py](../code/experiments/fine-tuning/_lib/voi/__init__.py)
+- [fine-tuning/_lib/voi/answers.py](../code/experiments/fine-tuning/_lib/voi/answers.py)
+- [fine-tuning/_lib/voi/campaign.py](../code/experiments/fine-tuning/_lib/voi/campaign.py)
+- [fine-tuning/_lib/voi/core.py](../code/experiments/fine-tuning/_lib/voi/core.py)
+- [fine-tuning/_lib/voi/engine.py](../code/experiments/fine-tuning/_lib/voi/engine.py)
+- [fine-tuning/_lib/voi/evaluate.py](../code/experiments/fine-tuning/_lib/voi/evaluate.py)
+- [fine-tuning/_lib/voi/launch.py](../code/experiments/fine-tuning/_lib/voi/launch.py)
+- [fine-tuning/_lib/voi/policy.py](../code/experiments/fine-tuning/_lib/voi/policy.py)
+- [fine-tuning/_lib/voi/policy_test.py](../code/experiments/fine-tuning/_lib/voi/policy_test.py)
+- [fine-tuning/_lib/voi/report.py](../code/experiments/fine-tuning/_lib/voi/report.py)
+- [fine-tuning/_lib/voi/train.py](../code/experiments/fine-tuning/_lib/voi/train.py)
+- [fine-tuning/_lib/voi/video.py](../code/experiments/fine-tuning/_lib/voi/video.py)
+- [fine-tuning/_lib/voi/video_test.py](../code/experiments/fine-tuning/_lib/voi/video_test.py)
+- [fine-tuning/_lib/voi/view.css](../code/experiments/fine-tuning/_lib/voi/view.css)
+- [fine-tuning/_lib/voi/view.js](../code/experiments/fine-tuning/_lib/voi/view.js)
+- [fine-tuning/_lib/voi/view.py](../code/experiments/fine-tuning/_lib/voi/view.py)
+- [fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html)
+- [fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html)
+- [fine-tuning/results/charades-timelens/observation-bias/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/observation-bias/viewer.html)
+- [fine-tuning/results/charades-timelens/observation-bias/pilot/96/detail.html](../code/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/detail.html)
+- [fine-tuning/results/charades-timelens/zero-shot-gt-sft/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/viewer.html)
+- [fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html)

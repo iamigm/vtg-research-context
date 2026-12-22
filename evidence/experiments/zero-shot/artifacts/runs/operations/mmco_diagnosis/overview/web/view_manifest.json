@@ -8,7 +8,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "H.264 MMCO 경고 원인 진단",
+      "title": "영상 읽기 경고가 뜨면 파일이 손상된 걸까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -20,7 +20,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · operations/mmco_diagnosis/pilot",
+      "title": "건너뛰어 읽을 때 발생한 영상 경고 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

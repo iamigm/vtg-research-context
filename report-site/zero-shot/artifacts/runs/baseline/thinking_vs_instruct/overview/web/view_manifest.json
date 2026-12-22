@@ -1,0 +1,92 @@
+{
+  "aliases": {},
+  "default": "pilot/300/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/REPORT.md",
+      "id": "pilot/300/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/300/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "생각을 길게 적는 모델이 더 정확할까?"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/overview/REPORT.md",
+      "id": "pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "바로 답하기와 추론한 뒤 답하기 · pilot"
+    }
+  ],
+  "family": "baseline/thinking_vs_instruct",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/300/REPORT.md"
+                ],
+                "id": "pilot/300::",
+                "kind": "analysis",
+                "label": "Thinking vs Instruct",
+                "path": [],
+                "report": "pilot/300/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/300",
+            "kind": "scope",
+            "label": "pilot · 300 queries",
+            "queries": 300
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "Thinking vs Instruct",
+                "path": [],
+                "report": "pilot/overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Thinking vs Instruct"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Thinking vs Instruct"
+}

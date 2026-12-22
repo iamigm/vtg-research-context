@@ -1,0 +1,74 @@
+{
+  "aliases": {},
+  "default": "overview/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "overview/APPENDIX.md",
+      "id": "overview/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/baseline/all_zeroshot/overview/APPENDIX.pdf",
+      "queries": 0,
+      "report": "overview/REPORT.md",
+      "scope": "family overview",
+      "scope_key": "overview",
+      "title": "Appendix · 답을 만드는 규칙이 다른 실험들"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "overview/REPORT.md",
+      "id": "overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/baseline/all_zeroshot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "overview/REPORT.md",
+      "scope": "family overview",
+      "scope_key": "overview",
+      "title": "추가 학습 없이 같은 질문을 풀면 두 모델은 얼마나 다를까?"
+    }
+  ],
+  "family": "baseline/all_zeroshot",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "overview/APPENDIX.md"
+                ],
+                "entries": [
+                  "overview/APPENDIX.md",
+                  "overview/REPORT.md"
+                ],
+                "id": "overview::",
+                "kind": "analysis",
+                "label": "Zero-shot evaluation",
+                "path": [],
+                "report": "overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "overview",
+            "kind": "scope",
+            "label": "family overview",
+            "queries": 0
+          }
+        ],
+        "id": "overview",
+        "kind": "mode",
+        "label": "overview"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Zero-shot evaluation"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Zero-shot evaluation"
+}

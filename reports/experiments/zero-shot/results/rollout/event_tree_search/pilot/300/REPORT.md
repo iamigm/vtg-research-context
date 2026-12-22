@@ -1,8 +1,16 @@
 <!-- report-appendix:APPENDIX.md parts=11 -->
 <!-- report-part:0:begin -->
-# Event proposal and tree search · pilot300
+# 여러 장면 후보를 탐색한 효과 · pilot 300 query
 
-완료: 300 query, dataset별100. 15개 방법×2 search budget 및 proposal-only controls를 같은 고정 query에서 비교했다. 반복 조건 수를 query 수로 합산하지 않았다.
+**모델이 한 번에 답하는 대신 여러 장면을 찾아 비교하면 더 정확한 시작과 종료 시각을 고를까?** Charades-TimeLens, ActivityNet-TimeLens, QVHighlights-TimeLens에서 각각 100개씩 뽑은 300개 질문으로 비교했다. 각 질문에서 모델은 문장에 나온 행동이 영상의 몇 초부터 몇 초까지인지 답했다. 평균 겹침 점수(mIoU)는 0부터 1까지이고 높을수록 좋다.
+
+**한 번에 답한 기준 방법의 평균 점수는 0.4870점이었다.** 15개 탐색 방법을 두 가지 계산량으로 시험한 30개 조건 중 가장 높은 평균도 0.4081점이었다. 이 실행에서는 후보를 탐색해도 기준을 넘지 못했다. 다만 기준 답과 새 후보에 서로 다른 영상 길이 제한을 적용해 방법 자체의 우열을 단정하기 어렵다.
+
+한 질문에 여러 시간 구간을 제안한 뒤, 덜 유망해 보이는 구간을 거르고 일부의 시작·종료 시각을 다시 예측했다. 이미 검토한 후보와 그 후보에서 새로 갈라진 답이 나뭇가지처럼 연결된다. 15개 방법의 차이는 다음에 어느 가지를 더 검토하는가에 있다.
+
+**점수를 읽는 법**　문장에서 설명한 행동의 정답 구간을 GT라고 한다. 예측과 정답이 겹친 시간을 둘 중 하나에라도 속한 시간으로 나누면 IoU다. 예를 들어 정답은 2–6초이고 예측은 2–4초라면 2초가 겹치고 전체는 4초여서 IoU는 0.5다. 질문별 IoU를 평균한 값이 mIoU다. R@0.5는 IoU가 0.5 이상인 질문의 비율이다. R@0.3과 R@0.7도 같은 방식으로 기준만 바꾼다. 모두 높을수록 정확하다.
+
+여러 후보를 만든 뒤 더 탐색하지 않는 조건도 함께 평가했다. 같은 질문에 방법을 바꿔 여러 번 답했어도 질문 수에는 한 번만 포함했다.
 
 해석 주의: 실패 분석에서 기존 greedy와 신규 후보의 duration 기준 불일치, 최종 비교 pool의 동일 interval 중복, 숫자 prefix 내부 확장 부족을 확인했다. 아래는 원래 실행 정책의 결과이며, 알고리즘 일반의 우열이나 초기 가설 기각으로 해석하지 않는다. [실패 원인 분석](../900/FINDINGS.md).
 
@@ -13,13 +21,19 @@
 
 <!-- report-part:2:end -->
 <!-- report-part:3:begin -->
-## 지표
+## 어떤 답을 기준으로 얼마나 좋아졌는지 계산하는 법
+
+첫 답(greedy)에 비해 평균 점수가 얼마나 달라졌는지 Δ로 표시했다. R@의 변화는 정답률 차이를 퍼센트포인트(%p)로 나타냈다.
 
 mIoU=전체 query의 temporal IoU 평균, R@t=IoU≥t인 query 수/전체 query 수(t=.3/.5/.7), 높을수록 좋다. IoU=시간 교집합/합집합. Δ는 기존 greedy 대비이며 R의 변화는pp다. 실패는0점. decoder tokens는 seed 생성·공통 proposal/critic·search·최종 선택을 합산한 conceptual cost이며 exact cache reuse로 줄어든 실행 비용과 다르다. model seconds는 새 model operation의 cold-cache 측정 시간 합이고 공통 video prefill 및 과거 seed 생성 시간은 제외되어 latency로 직접 해석하지 않는다. 같은 token 상한이 같은 FLOPs를 뜻하지 않는다.
 
 <!-- report-part:3:end -->
 <!-- report-part:4:begin -->
-## 전체 성능
+## 한 질문당 한 답씩 채점한 전체 비교
+
+방법 이름의 @ 뒤 숫자는 탐색에 배정한 토큰 예산이다. 같은 이름의 두 행을 비교하면 예산을 4,096에서 8,192로 늘린 영향을 볼 수 있다. R@ 열은 백분율이다.
+
+30개 탐색 조건 중 가장 높았던 행은 `token_seed_best_first@8192`이다. 탐색을 진행하지 않고 처음 모은 숫자 대안만 비교한 대조 조건(`proposal_only_token_seed`)은 0.4383점이었다. 비교하는 방법마다 적용한 처리 규칙과 실패율도 달라 이 차이를 계산량의 효과만으로 해석하기 어렵다.
 
 | method | n | mIoU (Δ) | R@.3 (Δpp) | R@.5 (Δpp) | R@.7 (Δpp) | decoder tokens | model seconds | failure |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -59,7 +73,9 @@ mIoU=전체 query의 temporal IoU 평균, R@t=IoU≥t인 query 수/전체 query 
 
 <!-- report-part:4:end -->
 <!-- report-part:7:begin -->
-## Analytic coverage audit
+## 시간대를 고르게 덮는 계산이 제대로 작동했나
+
+여기서 확인한 값은 후보 네 개로 여러 시간대를 얼마나 잘 덮었는지를 나타내는 내부 점수다. 가능한 네 개 조합을 모두 살핀 최고값과 비교했다. 비율이 1에 가까워도 정답 장면과의 겹침이 크다는 뜻은 아니다.
 
 고정 초기 eligible 후보에서 F의 greedy 선택과 cardinality4의 정확한 optimum을 enumeration으로 비교했다. 이 비율은 F에 대한 것이며 GT IoU의 보장이 아니다.
 
@@ -71,6 +87,6 @@ mIoU=전체 query의 temporal IoU 평균, R@t=IoU≥t인 query 수/전체 query 
 
 [dataset·영상 길이·GT 비율·두 축 교차표](STRATA.md). paired-valid 결과는 실패를 제외하므로 전체 성능·실패율과 함께 해석한다.
 <!-- report-part:10:end -->
-## Appendix
+## 상세 설정과 조건별 결과
 
 [상세 방법·조건별 결과·검증](APPENDIX.md)는 상단 `appendix` 메뉴에서도 열 수 있다.

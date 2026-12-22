@@ -1,16 +1,22 @@
 # Greedy attribution · pilot900
 
-고정 pilot **900 query** 중 **900 query**의 계측을 완료했다. 전체 범위의 고유 영상은 892개이며 완료 query에 포함된 고유 영상은 892개다. Query 수·영상 수·backward target 수를 구분한다. 이 범위의 원자료 계측이 완료되었다. Viewer 검증의 완료 여부는 아래 검증 기록을 따른다.
+모델이 시작·종료 시각을 쓸 때 숫자 하나를 다르게 골랐다면 다른 장면을 가리켰을까? 영상 892개에 대한 질문 900개에서 원래 답의 숫자 등과 다른 후보를 비교할 지점 3,600개를 살펴봤다.
 
-## 목적과 현재 범위
+그중 다른 후보를 넣고 나머지를 모델이 직접 완성한 기록은 **2,432개**였다. 이 기록 중 **879개**에서 시작이나 끝이 1초와 영상 길이의 2% 중 더 큰 값보다 많이 움직였다. 한 질문에 여러 지점이 있다. 구간이 달라졌어도 정확도가 올랐는지는 별도 문제다.
 
-Source greedy token열을 고정한 계측 replay에서 모든 선행 입력의 gradient를 계산하고, 현재 경쟁 분기와 지정한 입력 변화에 민감한 잠재 분기를 함께 추적한다. 원영상 prefill 이후 one-token decoding을 재현하고 differentiable KV로 모든 선행 입력까지 gradient를 연결한다. Source KV와 계측 replay probability를 함께 기록한다. 새 답변을 생성하거나 성능을 개선하는 실험이 아니다. 기존 deterministic continuation은 mode 후보의 사후 참조로만 사용한다.
+
+## 원래 모델의 숫자 선택을 다시 살펴보는 방법
+
+모델이 매번 가장 확률이 높은 다음 글자나 숫자 단위(token)를 골라 끝까지 쓴 첫 답을 greedy라고 부른다. 원래 답을 앞에서부터 같은 순서로 넣고, 각 자리에서 고른 숫자와 다른 후보의 점수 차이(margin)를 계산했다. 입력을 아주 조금 바꿀 때 이 점수 차이가 얼마나 움직일지 나타내는 값이 gradient다. 값이 커도 그 장면을 바꾸면 실제 답이 꼭 바뀐다고 보장할 수 없다.
+
+영상을 한 번 읽고 저장한 모델 내부 상태(KV)를 재현하면서 앞선 모든 입력까지 연결해 측정했다. 처음과 재현 시점의 확률을 함께 남겼다. 다른 숫자로 완성한 답은 기존 기록만 사용했다.
+
 
 [계측 정의·실행 조건·층화 결과](APPENDIX.md)
 
 완료 query 구성: activitynet-timelens: 300 / 300, charades-timelens: 300 / 300, qvhighlights-timelens: 300 / 300. 진행 순서에 따라 dataset 구성이 치우칠 수 있으므로 현재 평균을 pilot 전체로 일반화하지 않는다.
 
-## Viewer를 읽는 순서
+## 샘플 화면에서 숫자와 입력을 비교하는 순서
 
 먼저 한 query의 상세 계측 분기를 고른다. 기본 선택은 직접 conditional rollout에서 시간 구간이 달라진 분기, 그 외 직접 continuation이 있는 분기, 나머지 분기 순으로 정하고 같은 조건에서는 alternative의 source probability가 큰 것을 먼저 연다. 이는 읽기 순서이며 정답 여부나 gradient 크기에 따른 표본 선별이 아니다.
 
@@ -25,7 +31,7 @@ Viewer의 입력 방향 막대는 ΔL̂=εS, ε=0.03125인 gradient 1차 예측�
 
 Screen gap은 지정한 ±3.125% group scaling 방향의 중앙 유한차분으로 추정한 두 token의 격차다. 실측 최소 gap은 같은 유한 변화에서 다시 계산한 두 token의 최소 logit 격차다. 음수이면 그 비교에서 alternative가 greedy보다 높지만, 다른 token까지 포함한 top1이나 전체 rollout의 mode 전환을 확인한 것은 아니다. Top30 밖은 미계측이다.
 
-## 영상 overlay 읽기
+## 영상에 겹쳐 그린 색은 무엇을 뜻하나
 
 영상 위치 화면은 원래 영상 위에 저장된 spatial gradient 지도를 겹쳐 표시한다. Pixel 지도는 실제 sampled frame 하나의 16×16 입력 pixel patch별 집계이며, visual embedding 지도는 두 sampled frame과 공간상 2×2 patch를 합친 위치별 값이다. 크기는 모델용 resize 이후 입력 기준이다. 원래 영상은 입력 전체 영역으로 resize되었고 crop·spatial padding을 사용하지 않았으므로 지도는 원본 영상의 가시 영역 전체에 대응시키며 player의 letterbox 영역에는 표시하지 않는다. Resize 과정에서 입력과 원본의 종횡비가 달라질 수 있으므로 원본 전체의 정규화 좌표에 대응시키며 입력 H×W를 함께 표시한다.
 
@@ -35,7 +41,9 @@ Screen gap은 지정한 ±3.125% group scaling 방향의 중앙 유한차분으�
 
 Overlay의 color scale은 선택한 target·표현·metric의 모든 frame에 공통인 최대 절댓값 M=maxₜ,ᵢ|vₜ,ᵢ|을 기준으로 한다. Gradient norm은 u=min(1,|v|/M)을 보라 → 파랑 → 청록 → 초록 → 노랑의 sequential palette로 표시한다. Signed activation × gradient는 u=(clip(v/M,−1,1)+1)/2인 diverging palette를 사용한다. 음수는 빨강·주황, 0은 밝은 회색, 양수는 하늘색·파랑이며 양끝으로 갈수록 절댓값이 크다. 두 palette는 9개의 등간격 color stop 사이에서 RGB를 선형 보간한다. M=0이면 모든 patch를 해당 palette의 0 색상으로 표시한다. Legend는 같은 함수로 생성하며 norm은 0·M/4·M/2·3M/4·M, signed는 −M·−M/2·0·M/2·M의 실제 값을 표기한다. 시간 버튼과 선행 위치 heatmap에도 같은 palette를 사용하되, 각각 frame 집계값과 전체 선행 위치 값의 최대 절댓값을 기준으로 한다. 모든 patch의 색 자체는 완전히 불투명하다. 투명도 T(%)에 따른 전체 overlay alpha는 1−T/100이다. T=0이면 0값 patch까지 heatmap이 영상을 완전히 가리고, T=100이면 원영상만 보인다. 투명도 조절은 화면 표시만 바꾸며 원래 수치를 바꾸지 않는다. 표현이나 target을 바꾸면 M도 다시 정해지므로 서로 다른 선택 간 색만 비교하지 않는다. Visual embedding은 이미 다른 위치의 정보를 섞은 표현이며, overlay 영역만의 독립적 인과 효과는 아니다.
 
-## 계측 coverage
+## 질문 수, 숫자 위치 수, 측정 횟수가 다른 이유
+
+한 질문에 여러 token이 있고 같은 자리에서도 서로 다른 후보를 비교한다. 표의 step은 출력 위치, target은 측정 대상이다. 나머지 답을 직접 완성한 기록이 없는 항목은 변화 여부를 모른다.
 
 | 항목 | 실제 수 | 분모·해석 |
 |---|---:|---|
@@ -56,7 +64,9 @@ Overlay의 color scale은 선택한 target·표현·metric의 모든 frame에 �
 
 현재 경쟁은 source KV의 고정 top30 안에서 계측 replay native probability≥1% 또는 greedy와 logit gap≤log(100)인 후보이며, 잠재 경쟁은 지정한 source-group 변화 방향의 screening에서 선택된 후보다. 세부 threshold·후보 상한·source와 replay probability는 appendix와 실행 설정에 기록한다. Top30 밖은 미계측이며 이 수치는 full mode probability나 전체 입력 방향에 대한 coverage가 아니다.
 
-## Source greedy 성능
+## 바꾸기 전 원래 답의 정확도
+
+표에서 정답 구간은 GT라고 쓴다. 예측과 정답이 겹친 시간을 두 구간 중 하나라도 포함한 시간으로 나누면 IoU가 된다. 완전히 겹치면 1, 전혀 겹치지 않으면 0이다. mIoU는 질문별 IoU의 평균이다. R@.5는 IoU가 0.5 이상인 질문의 비율이고, R@.3과 R@.7은 기준만 다르다. 모두 높을수록 좋다. 원래 답 자체가 기준이므로 차이는 0이다.
 
 IoU=예측·GT 교집합 길이÷합집합 길이, mIoU=query별 IoU 평균, R@τ=IoU≥τ인 query 수÷완료 query 수다. 유효 구간이 없으면 IoU=0으로 평가하며 높을수록 좋다. 같은 source greedy 답변을 유지하므로 Δpp=100×(현재−동일 source)=0.00이다.
 
@@ -64,7 +74,9 @@ IoU=예측·GT 교집합 길이÷합집합 길이, mIoU=query별 IoU 평균, R@�
 |---|---:|---:|---:|---:|---:|
 | Source greedy · 답변 고정 | 900 | 0.5193 (+0.00) | 0.6767 (+0.00) | 0.5456 (+0.00) | 0.3967 (+0.00) |
 
-## 입력 종류별 계측
+## 영상·질문·앞서 쓴 답 중 어디에 민감했나
+
+입력 종류마다 길이와 값의 단위가 다르다. 숫자가 두 배라고 해서 답에 두 배 더 기여했다고 해석할 수는 없다.
 
 아래 값은 chosen-token target에서 입력 group별 값을 먼저 query 내 평균한 뒤 query 간 평균한 값이다. 각 query를 동일 가중하며 endpoint 합계와 branch margin은 섞지 않는다. Gradient L2는 민감도이고 signed sum은 해당 group 표현을 미소 배율 확대하는 방향의 변화량이다. 절댓값 합은 위치별 signed 값의 절댓값 합으로 상쇄 정도를 보조한다. 세 값은 성공률이 아니며 크기가 클수록 좋은 지표도 아니다. 서로 다른 표현 단위의 raw 값과 그룹 크기에 영향을 받는다.
 
@@ -98,7 +110,7 @@ IoU=예측·GT 교집합 길이÷합집합 길이, mIoU=query별 IoU 평균, R@�
 
 원자료: [900 query source references](../../../../../artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/source_records.json) · [동결 실행 설정](../../../../../artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/config.json) · [계측 상태](../../../../../artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/status.json)
 
-## Backward 반복 감사에서 확인한 한계
+## 같은 계산을 반복했을 때 달라진 부분
 
 `activitynet-timelens_00261`의 `margin_12_20` 한 target에서 forward logits는 저장값과 일치했지만, 같은 graph의 backward 반복은 동일한 pixel gradient를 재현하지 못했다. 저장 pixel signed sum은 -0.050869, 원래 message hook을 포함한 두 반복값은 0.219944 · 0.105905였다. 두 반복의 gradient 상대 L2 차이 ‖g₂−g₁‖₂/‖g₁‖₂는 0.014233이며 낮을수록 잘 재현된다. 이 사례의 작게 상쇄된 pixel signed 방향을 안정적인 방향으로 해석하지 않는다. 원인을 특정 연산으로 확정하지 않았으며 다른 모든 target의 반복 안정성을 검사한 결과도 아니다.
 

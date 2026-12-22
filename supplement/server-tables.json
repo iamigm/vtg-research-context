@@ -1,6 +1,6 @@
 {
-  "manifest_observed_at": "2026-12-22T09:00:00.000651+09:00",
-  "verified_at": "2026-12-22T00:00:24+00:00",
+  "manifest_observed_at": "2026-12-22T21:40:41.424088+09:00",
+  "verified_at": "2026-12-22T12:40:57+00:00",
   "scope": "Lossless VTG result tables. Retained files are historical only. Rows exclude header and blank lines.",
   "previous_manifest_sha256": "57ae1d6a989035e6784222431b7253f62f136a0fee30faa85bc14d63fac0d8c9",
   "previous_manifest": {
@@ -169,11 +169,11 @@
       }
     ]
   },
-  "file_count": 39,
-  "current_count": 39,
+  "file_count": 40,
+  "current_count": 40,
   "retained_count": 0,
-  "bytes": 225775282,
-  "gzip_bytes": 32708985,
+  "bytes": 228796870,
+  "gzip_bytes": 32892586,
   "files": [
     {
       "path": "experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metrics/sample_metrics.csv",
@@ -564,6 +564,16 @@
       "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv.gz",
       "gzip_bytes": 1253502,
       "gzip_sha256": "155d9d688d1c02fa2eaa751de099ee482c1d4a29b00dba136f316b82894ec19b"
+    },
+    {
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/requests.csv",
+      "bytes": 3021588,
+      "sha256": "96f8a341c0fc519ea0ecac088050b6a5268f38746f863348e6bb530affbb4cfa",
+      "rows": 18264,
+      "columns": 18,
+      "archive": "supplement/server-tables/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/requests.csv.gz",
+      "gzip_bytes": 183601,
+      "gzip_sha256": "705c7d18d134d7363b2669f50ead48c4afee1b5622408add7be4e17f900f68f6"
     }
   ],
   "pending": []

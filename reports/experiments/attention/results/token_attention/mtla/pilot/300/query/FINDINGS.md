@@ -1,4 +1,12 @@
-# 데이터셋별 100개 attention–GT 분석 · pilot300 (300질문)
+# 질문을 읽을 때부터 찾는 장면에 주목할까?
+
+pilot · 300개 질문
+
+행동을 설명하는 문장을 읽을 때 모델이 가장 크게 주목한 시점이 정답 구간에 들어가는지 셌다. 세 데이터셋에서 서로 다른 영상 100개씩을 골랐다.
+
+**가장 큰 가중치가 정답 구간 안에 있던 영상은 300개 중 149개였다.** Charades와 ActivityNet은 각각 50개, QVHighlights는 49개였다. 정답 구간이 길면 우연히 들어갈 가능성도 높아, 아래 표에서 임의로 고른 경우와 함께 비교했다.
+
+여기서 **attention**은 모델이 입력의 각 부분에 주는 가중치다. 영상에 준 가중치만 모아 시간순으로 놓으면 어느 장면을 많이 참고했는지 볼 수 있다. 가중치가 가장 큰 시점이 최고점(peak)이고, 찾으려는 행동의 실제 시작부터 끝까지가 정답 구간(GT)이다. 최고점이 정답 안에 있어도 시작과 끝을 정확히 맞혔다는 뜻은 아니다.
 
 Charades-STA test, QVHighlights val, ActivityNet-Captions val_1에서 각각 서로 다른 영상 100개씩, 총 300개를 분석했다. 기존 실험과 같은 seed 20260929, 백본, query 정의, FPS/pixel budget 및 레이어 8–21 집계를 유지했다. 모든 샘플의 초 단위 attention 곡선과 별도 GT 트랙을 저장했다. Pearson correlation은 계산하지 않았다.
 
@@ -6,7 +14,9 @@ Charades-STA test, QVHighlights val, ActivityNet-Captions val_1에서 각각 서
 
 **GT 구간으로 attention이 모이는 경향과 영상 초반에 집중되는 경향이 함께 나타난다.** 세 데이터셋 모두 GT 질량 초과의 중앙값이 양수지만, 전체 최고점이 GT 안에 있는 경우는 약 절반이다. 따라서 GT와의 대응을 볼 때 최고점 하나와 분포 전체를 구분해야 한다.
 
-## GT와의 대응
+## 우연히 정답 안을 고를 확률보다 높은가
+
+영상의 시간을 짧은 칸으로 나누었다. 모든 칸을 같은 확률로 고르는 경우와 언제나 첫 칸을 고르는 경우가 각각의 비교 기준이다.
 
 최고 attention peak가 GT 안에 있는 빈도와, GT의 길이 때문에 자연히 들어갈 수 있는 attention을 구분해 집계했다. 아래 ‘GT 질량 초과’는 영상 내부 attention을 합계 1로 정규화한 후, GT attention 질량에서 GT 시간 비율을 뺀 값의 중앙값이다.
 
@@ -32,7 +42,7 @@ GT 질량 초과가 양수이면 GT의 길이만으로 설명되는 것보다 at
 
 레이어별로 보면 중간 레이어에서 GT peak 정렬이 높다. 관측 최고값은 Charades-STA의 15번 레이어 55%, QVHighlights의 15번 레이어 65%, ActivityNet의 16번 레이어 57%다. 이는 동일 100개에서 살펴본 사후 관찰이며, 기본 집계 범위인 레이어 8–21은 변경하지 않았다.
 
-## 전체 그림과 예시 선택
+## 아래 사례를 고른 기준
 
 예시는 GT 질량 초과의 25·50·75 분위수에 가장 가까운 순위의 샘플을 각 데이터셋에서 1개씩 선택했다. attention이 잘 맞는 사례만 골라 보여주지 않도록 선택 규칙과 ID를 공개한다. 대표 그림의 각 행은 데이터셋, 각 열은 해당 분위수다.
 
@@ -52,7 +62,7 @@ GT 질량 초과가 양수이면 GT의 길이만으로 설명되는 것보다 at
 - [QVHighlights 100개 전체 곡선](../../../../../../artifacts/runs/token_attention/mtla/pilot/300/query/figures/QVHighlights_overview.pdf) / [상세](../../../../../../artifacts/runs/token_attention/mtla/pilot/300/query/figures/QVHighlights_detail.pdf)
 - [ActivityNet 100개 전체 곡선](../../../../../../artifacts/runs/token_attention/mtla/pilot/300/query/figures/ActivityNet-Captions_overview.pdf) / [상세](../../../../../../artifacts/runs/token_attention/mtla/pilot/300/query/figures/ActivityNet-Captions_detail.pdf)
 
-## Annotation 범위와 검증
+## 정답 구간을 어디까지 사용했나
 
 GT가 실제 영상 끝을 넘는 경우에도 원본 GT와 샘플 선택을 유지했다. 그림에는 원본 GT 전체와 영상 밖의 회색 영역을 표시했고, 수치 요약만 실제 영상과 겹치는 구간을 사용했다. 아주 작은 길이 차이도 포함한 개수와 1초를 넘는 경우를 나누어 기록한다.
 

@@ -1,0 +1,850 @@
+{
+  "aliases": {
+    "pilot/300/reconsideration/viewer.html": "pilot/300/reconsideration/REPORT.md",
+    "pilot/300/viewer.html": "pilot/300/REPORT.md",
+    "pilot/600/reconsideration/viewer.html": "pilot/600/reconsideration/REPORT.md",
+    "pilot/600/viewer.html": "pilot/600/REPORT.md",
+    "pilot/900/reconsideration/viewer.html": "pilot/900/reconsideration/REPORT.md",
+    "pilot/900/viewer.html": "pilot/900/REPORT.md"
+  },
+  "default": "pilot/900/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/APPENDIX.md",
+      "id": "pilot/300/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/APPENDIX.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 300 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/END_DECIMAL_CASES.md",
+      "id": "pilot/300/END_DECIMAL_CASES.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/END_DECIMAL_CASES.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 300 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/REPORT.md",
+      "id": "pilot/300/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/SPEC.md",
+      "id": "pilot/300/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/SPEC.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 실험 방법 · pilot 300 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/STRATA.md",
+      "id": "pilot/300/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/STRATA.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 300 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/300/oracle_diversity/APPENDIX.md",
+      "id": "pilot/300/oracle_diversity/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/APPENDIX.pdf",
+      "queries": 300,
+      "report": "pilot/300/oracle_diversity/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 300 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/300/oracle_diversity/REPORT.md",
+      "id": "pilot/300/oracle_diversity/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/oracle_diversity/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 300 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/300/oracle_diversity/STRATA.md",
+      "id": "pilot/300/oracle_diversity/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/STRATA.pdf",
+      "queries": 300,
+      "report": "pilot/300/oracle_diversity/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 300 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/300/reconsideration/APPENDIX.md",
+      "id": "pilot/300/reconsideration/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/APPENDIX.pdf",
+      "queries": 300,
+      "report": "pilot/300/reconsideration/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 300 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/300/reconsideration/REPORT.md",
+      "id": "pilot/300/reconsideration/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/reconsideration/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 300 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/300/reconsideration/STRATA.md",
+      "id": "pilot/300/reconsideration/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/STRATA.pdf",
+      "queries": 300,
+      "report": "pilot/300/reconsideration/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 300 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/600/APPENDIX.md",
+      "id": "pilot/600/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/APPENDIX.pdf",
+      "queries": 600,
+      "report": "pilot/600/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 600 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/600/END_DECIMAL_CASES.md",
+      "id": "pilot/600/END_DECIMAL_CASES.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/END_DECIMAL_CASES.pdf",
+      "queries": 600,
+      "report": "pilot/600/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 600 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/600/REPORT.md",
+      "id": "pilot/600/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/REPORT.pdf",
+      "queries": 600,
+      "report": "pilot/600/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 600 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/600/STRATA.md",
+      "id": "pilot/600/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/STRATA.pdf",
+      "queries": 600,
+      "report": "pilot/600/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 600 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/600/oracle_diversity/APPENDIX.md",
+      "id": "pilot/600/oracle_diversity/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/APPENDIX.pdf",
+      "queries": 600,
+      "report": "pilot/600/oracle_diversity/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 600 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/600/oracle_diversity/REPORT.md",
+      "id": "pilot/600/oracle_diversity/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/REPORT.pdf",
+      "queries": 600,
+      "report": "pilot/600/oracle_diversity/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 600 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/600/oracle_diversity/STRATA.md",
+      "id": "pilot/600/oracle_diversity/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/STRATA.pdf",
+      "queries": 600,
+      "report": "pilot/600/oracle_diversity/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 600 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/600/reconsideration/APPENDIX.md",
+      "id": "pilot/600/reconsideration/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/APPENDIX.pdf",
+      "queries": 600,
+      "report": "pilot/600/reconsideration/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 600 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/600/reconsideration/REPORT.md",
+      "id": "pilot/600/reconsideration/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/REPORT.pdf",
+      "queries": 600,
+      "report": "pilot/600/reconsideration/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 600 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/600/reconsideration/SPEC.md",
+      "id": "pilot/600/reconsideration/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/SPEC.pdf",
+      "queries": 600,
+      "report": "pilot/600/reconsideration/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "완성한 답을 다시 검토한 효과 · 실험 방법 · pilot 600 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/600/reconsideration/STRATA.md",
+      "id": "pilot/600/reconsideration/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/STRATA.pdf",
+      "queries": 600,
+      "report": "pilot/600/reconsideration/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 600 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/APPENDIX.md",
+      "id": "pilot/900/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/APPENDIX.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 900 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/APPENDIX_ENTROPY.md",
+      "id": "pilot/900/APPENDIX_ENTROPY.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/APPENDIX_ENTROPY.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "숫자에 대한 확신과 시각 오류의 관계 · pilot 900 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/END_DECIMAL_CASES.md",
+      "id": "pilot/900/END_DECIMAL_CASES.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/END_DECIMAL_CASES.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 900 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/REPORT.md",
+      "id": "pilot/900/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/REPORT.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 900 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/STRATA.md",
+      "id": "pilot/900/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/STRATA.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 900 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/900/oracle_diversity/APPENDIX.md",
+      "id": "pilot/900/oracle_diversity/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/APPENDIX.pdf",
+      "queries": 900,
+      "report": "pilot/900/oracle_diversity/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 900 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/900/oracle_diversity/REPORT.md",
+      "id": "pilot/900/oracle_diversity/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/REPORT.pdf",
+      "queries": 900,
+      "report": "pilot/900/oracle_diversity/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 900 query"
+    },
+    {
+      "analysis": "oracle_diversity",
+      "analysis_path": [
+        "oracle_diversity"
+      ],
+      "href": "pilot/900/oracle_diversity/STRATA.md",
+      "id": "pilot/900/oracle_diversity/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/STRATA.pdf",
+      "queries": 900,
+      "report": "pilot/900/oracle_diversity/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 900 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/900/reconsideration/APPENDIX.md",
+      "id": "pilot/900/reconsideration/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/APPENDIX.pdf",
+      "queries": 900,
+      "report": "pilot/900/reconsideration/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 900 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/900/reconsideration/REPORT.md",
+      "id": "pilot/900/reconsideration/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/REPORT.pdf",
+      "queries": 900,
+      "report": "pilot/900/reconsideration/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 900 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/900/reconsideration/SPEC.md",
+      "id": "pilot/900/reconsideration/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/SPEC.pdf",
+      "queries": 900,
+      "report": "pilot/900/reconsideration/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "완성한 답을 다시 검토한 효과 · 실험 방법 · pilot 900 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/900/reconsideration/STRATA.md",
+      "id": "pilot/900/reconsideration/STRATA.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/STRATA.pdf",
+      "queries": 900,
+      "report": "pilot/900/reconsideration/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 900 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/overview/REPORT.md",
+      "id": "pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300·600·900 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "pilot/overview/reconsideration/REPORT.md",
+      "id": "pilot/overview/reconsideration/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/pilot/overview/reconsideration/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/reconsideration/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "완성한 답을 다시 검토한 효과 · pilot 300·600·900 query"
+    },
+    {
+      "analysis": "reconsideration",
+      "analysis_path": [
+        "reconsideration"
+      ],
+      "href": "shared/reconsideration/NEXT_EXPERIMENT.md",
+      "id": "shared/reconsideration/NEXT_EXPERIMENT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.pdf",
+      "queries": 0,
+      "report": null,
+      "scope": "shared resources",
+      "scope_key": "shared",
+      "title": "시각을 쓰던 중간에 되돌아가는 후속 실험 설계 · pilot 600 query"
+    }
+  ],
+  "family": "rollout/deterministic",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "pilot/300/reconsideration/APPENDIX.md",
+                      "pilot/300/reconsideration/STRATA.md"
+                    ],
+                    "entries": [
+                      "pilot/300/reconsideration/APPENDIX.md",
+                      "pilot/300/reconsideration/REPORT.md",
+                      "pilot/300/reconsideration/STRATA.md"
+                    ],
+                    "id": "pilot/300::reconsideration",
+                    "kind": "analysis",
+                    "label": "Reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "report": "pilot/300/reconsideration/REPORT.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [
+                      "pilot/300/oracle_diversity/APPENDIX.md",
+                      "pilot/300/oracle_diversity/STRATA.md"
+                    ],
+                    "entries": [
+                      "pilot/300/oracle_diversity/APPENDIX.md",
+                      "pilot/300/oracle_diversity/REPORT.md",
+                      "pilot/300/oracle_diversity/STRATA.md"
+                    ],
+                    "id": "pilot/300::oracle_diversity",
+                    "kind": "analysis",
+                    "label": "Oracle diversity",
+                    "path": [
+                      "oracle_diversity"
+                    ],
+                    "report": "pilot/300/oracle_diversity/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/END_DECIMAL_CASES.md",
+                  "pilot/300/SPEC.md",
+                  "pilot/300/STRATA.md"
+                ],
+                "entries": [
+                  "pilot/300/APPENDIX.md",
+                  "pilot/300/END_DECIMAL_CASES.md",
+                  "pilot/300/REPORT.md",
+                  "pilot/300/SPEC.md",
+                  "pilot/300/STRATA.md"
+                ],
+                "id": "pilot/300::",
+                "kind": "analysis",
+                "label": "Deterministic rollout",
+                "path": [],
+                "report": "pilot/300/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/300",
+            "kind": "scope",
+            "label": "pilot · 300 queries",
+            "queries": 300
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "pilot/600/reconsideration/APPENDIX.md",
+                      "pilot/600/reconsideration/SPEC.md",
+                      "pilot/600/reconsideration/STRATA.md"
+                    ],
+                    "entries": [
+                      "pilot/600/reconsideration/APPENDIX.md",
+                      "pilot/600/reconsideration/REPORT.md",
+                      "pilot/600/reconsideration/SPEC.md",
+                      "pilot/600/reconsideration/STRATA.md"
+                    ],
+                    "id": "pilot/600::reconsideration",
+                    "kind": "analysis",
+                    "label": "Reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "report": "pilot/600/reconsideration/REPORT.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [
+                      "pilot/600/oracle_diversity/APPENDIX.md",
+                      "pilot/600/oracle_diversity/STRATA.md"
+                    ],
+                    "entries": [
+                      "pilot/600/oracle_diversity/APPENDIX.md",
+                      "pilot/600/oracle_diversity/REPORT.md",
+                      "pilot/600/oracle_diversity/STRATA.md"
+                    ],
+                    "id": "pilot/600::oracle_diversity",
+                    "kind": "analysis",
+                    "label": "Oracle diversity",
+                    "path": [
+                      "oracle_diversity"
+                    ],
+                    "report": "pilot/600/oracle_diversity/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/END_DECIMAL_CASES.md",
+                  "pilot/600/STRATA.md"
+                ],
+                "entries": [
+                  "pilot/600/APPENDIX.md",
+                  "pilot/600/END_DECIMAL_CASES.md",
+                  "pilot/600/REPORT.md",
+                  "pilot/600/STRATA.md"
+                ],
+                "id": "pilot/600::",
+                "kind": "analysis",
+                "label": "Deterministic rollout",
+                "path": [],
+                "report": "pilot/600/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/600",
+            "kind": "scope",
+            "label": "pilot · 600 queries",
+            "queries": 600
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "pilot/900/reconsideration/APPENDIX.md",
+                      "pilot/900/reconsideration/SPEC.md",
+                      "pilot/900/reconsideration/STRATA.md"
+                    ],
+                    "entries": [
+                      "pilot/900/reconsideration/APPENDIX.md",
+                      "pilot/900/reconsideration/REPORT.md",
+                      "pilot/900/reconsideration/SPEC.md",
+                      "pilot/900/reconsideration/STRATA.md"
+                    ],
+                    "id": "pilot/900::reconsideration",
+                    "kind": "analysis",
+                    "label": "Reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "report": "pilot/900/reconsideration/REPORT.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [
+                      "pilot/900/oracle_diversity/APPENDIX.md",
+                      "pilot/900/oracle_diversity/STRATA.md"
+                    ],
+                    "entries": [
+                      "pilot/900/oracle_diversity/APPENDIX.md",
+                      "pilot/900/oracle_diversity/REPORT.md",
+                      "pilot/900/oracle_diversity/STRATA.md"
+                    ],
+                    "id": "pilot/900::oracle_diversity",
+                    "kind": "analysis",
+                    "label": "Oracle diversity",
+                    "path": [
+                      "oracle_diversity"
+                    ],
+                    "report": "pilot/900/oracle_diversity/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_ENTROPY.md",
+                  "pilot/900/END_DECIMAL_CASES.md",
+                  "pilot/900/STRATA.md"
+                ],
+                "entries": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_ENTROPY.md",
+                  "pilot/900/END_DECIMAL_CASES.md",
+                  "pilot/900/REPORT.md",
+                  "pilot/900/STRATA.md"
+                ],
+                "id": "pilot/900::",
+                "kind": "analysis",
+                "label": "Deterministic rollout",
+                "path": [],
+                "report": "pilot/900/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/900",
+            "kind": "scope",
+            "label": "pilot · 900 queries",
+            "queries": 900
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "pilot/overview/reconsideration/REPORT.md"
+                    ],
+                    "id": "pilot/overview::reconsideration",
+                    "kind": "analysis",
+                    "label": "Reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "report": "pilot/overview/reconsideration/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "Deterministic rollout",
+                "path": [],
+                "report": "pilot/overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "shared/reconsideration/NEXT_EXPERIMENT.md"
+                    ],
+                    "id": "shared::reconsideration",
+                    "kind": "analysis",
+                    "label": "Reconsideration",
+                    "path": [
+                      "reconsideration"
+                    ],
+                    "report": "shared/reconsideration/NEXT_EXPERIMENT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "shared::",
+                "kind": "analysis",
+                "label": "Deterministic rollout",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "shared",
+            "kind": "scope",
+            "label": "shared resources",
+            "queries": 0
+          }
+        ],
+        "id": "shared",
+        "kind": "mode",
+        "label": "shared"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Deterministic rollout"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Deterministic rollout"
+}

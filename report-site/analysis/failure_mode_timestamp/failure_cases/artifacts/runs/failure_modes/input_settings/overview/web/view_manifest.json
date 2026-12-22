@@ -1,0 +1,110 @@
+{
+  "aliases": {
+    "pilot/200/report.html": "pilot/200/REPORT.md"
+  },
+  "default": "pilot/200/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/200/APPENDIX.md",
+      "id": "pilot/200/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../../../pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/APPENDIX.pdf",
+      "queries": 200,
+      "report": "pilot/200/REPORT.md",
+      "scope": "pilot · 200 queries",
+      "scope_key": "pilot/200",
+      "title": "Appendix · 세 가지 영상 입력 방식에서 틀린 사례 비교"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/200/REPORT.md",
+      "id": "pilot/200/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../../../pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/REPORT.pdf",
+      "queries": 200,
+      "report": "pilot/200/REPORT.md",
+      "scope": "pilot · 200 queries",
+      "scope_key": "pilot/200",
+      "title": "시간을 글자로 적어 주면 장면을 더 잘 찾을까?"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/overview/REPORT.md",
+      "id": "pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../../../pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "세 가지 입력 방식에서 어떤 오류가 생겼나 · pilot"
+    }
+  ],
+  "family": "failure_modes/input_settings",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/200/APPENDIX.md"
+                ],
+                "entries": [
+                  "pilot/200/APPENDIX.md",
+                  "pilot/200/REPORT.md"
+                ],
+                "id": "pilot/200::",
+                "kind": "analysis",
+                "label": "Input settings",
+                "path": [],
+                "report": "pilot/200/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/200",
+            "kind": "scope",
+            "label": "pilot · 200 queries",
+            "queries": 200
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "Input settings",
+                "path": [],
+                "report": "pilot/overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Input settings"
+  },
+  "project": "analysis/failure_mode_timestamp/failure_cases",
+  "schema_version": 1,
+  "title": "Input settings"
+}

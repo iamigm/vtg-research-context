@@ -1,11 +1,16 @@
 # Appendix · Probability budget · pilot900
 
+세 방법은 가능한 답을 얼마나 폭넓게 찾아봤을까? 900개 질문에서 처음으로 숫자 선택지가 갈라지는 곳을 기준으로 경로를 묶었다. 계산 한도 512에서 유효한 답을 하나라도 완성한 묶음의 비율은 질문별 평균으로 levin 0.860, native_mass 0.996였다. 여러 묶음에서 답을 완성해도 같은 시간대일 수 있다.
+
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
 
 <!-- report-part:4:begin -->
-## 분기 coverage와 확률 질량
+## 숫자 후보 묶음 중 몇 곳에서 답을 완성했나
+
+**levin**은 확률이 높고 짧은 답의 앞부분부터 이어 쓴다. **native_mass**는 첫 숫자 선택에서 갈라진 경로 중 아직 살펴보지 않은 확률의 합이 큰 쪽을 우선한다. **numeric_novelty**는 여기에 이미 나온 후보와 덜 겹치는 시간대를 찾아낸 경로를 조금 더 우대한다.
+
+512·1,024·2,048은 질문 하나와 방법 하나에 허용한 누적 계산량이다. 답을 쓰는 모델에 입력한 token 위치를 앞부분의 재계산까지 포함해 센다. 한 번의 탐색 도중에 세 번 기록하므로 세 예산을 더하지 않는다. 아래 표의 확률 가중 비율은 모델이 처음부터 더 높은 확률을 준 묶음을 더 크게 반영한다.
 
 Coverage는 초기 numeric fork의 subtree 중 유효 후보를 하나 이상 완성한 그룹 비율이다. 그룹은 semantic mode가 아니다. 확률 가중 coverage는 그 그룹 root의 native 질량 합으로 가중한다. 균등 coverage 극대화를 목표로 하지 않고 고확률 그룹에 더 많은 연산을 배분한다.
 
@@ -23,9 +28,11 @@ Coverage는 초기 numeric fork의 subtree 중 유효 후보를 하나 이상 �
 
 <!-- report-part:4:end -->
 <!-- report-part:5:begin -->
-## Dataset·영상 길이·GT 비율별 결과
+## 데이터셋과 영상 길이에 따라 달라지는 성능
 
-기본 예산1,024의 최대 native-mass 후보를 평가한다. n<10은 작은 표본이며 n=0은 빈 칸이다. 고정 cohort는 층화 진단 표본이며 전체 benchmark 분포의 무작위 평균이 아니다.
+표에서 정답 구간은 GT라고 쓴다. 예측과 정답이 겹친 시간을 두 구간 중 하나라도 포함한 시간으로 나누면 IoU가 된다. 완전히 겹치면 1, 전혀 겹치지 않으면 0이다. mIoU는 질문별 IoU의 평균이다. R@.5는 IoU가 0.5 이상인 질문의 비율이고, R@.3과 R@.7은 기준만 다르다. 모두 높을수록 좋다. GT 비율은 정답 구간 길이를 영상 전체 길이로 나눈 값이다.
+
+기본 예산 1,024의 최대 native-mass 후보를 평가한다. n<10은 작은 표본이며 n=0은 빈 칸이다. 고정 cohort는 층화 진단 표본이며 전체 benchmark 분포의 무작위 평균이 아니다.
 
 <!-- report-part:5:end -->
 <!-- report-part:6:begin -->
@@ -156,7 +163,7 @@ Coverage는 초기 numeric fork의 subtree 중 유효 후보를 하나 이상 �
 
 <!-- report-part:12:end -->
 <!-- report-part:13:begin -->
-## Viewer용 token distribution 보충
+## 샘플 화면에서 숫자별 확률을 더 보여 주기 위해 한 계산
 
 초기 원자료에 실제 numeric fork의 분포만 남아 있어, 나머지 계산 위치의 native top30을 동일 입력 hash·동일 token prefix로 보충한다. 이후 query는 탐색 시 모든 계산 위치의 분포와 정책 이유를 직접 기록해 별도 재계산을 줄인다. 탐색에서 직접 저장한 분포와 기존 deterministic trace를 먼저 재사용하고 누락 prefix만 single-token KV 실행으로 재계산한다. 새 후보를 생성하거나 기존 탐색의 node·확률·예산 배분·정답을 바꾸지 않는다. 소수 자릿수의 token distribution 표시는 fractional branching 또는 branch entropy 측정이 아니다.
 

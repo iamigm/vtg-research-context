@@ -1,0 +1,110 @@
+{
+  "aliases": {
+    "pilot/60/detail.html": "pilot/60/REPORT.md"
+  },
+  "default": "pilot/60/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/60/APPENDIX_ENTROPY.md",
+      "id": "pilot/60/APPENDIX_ENTROPY.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.pdf",
+      "queries": 60,
+      "report": "pilot/60/REPORT.md",
+      "scope": "pilot · 60 queries",
+      "scope_key": "pilot/60",
+      "title": "영상 입력 개입과 entropy · pilot · 60 queries"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/60/REPORT.md",
+      "id": "pilot/60/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/REPORT.pdf",
+      "queries": 60,
+      "report": "pilot/60/REPORT.md",
+      "scope": "pilot · 60 queries",
+      "scope_key": "pilot/60",
+      "title": "Visual perturbation controls · pilot60"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/overview/REPORT.md",
+      "id": "pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "Pilot overview · rollout/oracle_switch_controls/pilot"
+    }
+  ],
+  "family": "rollout/oracle_switch_controls",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/60/APPENDIX_ENTROPY.md"
+                ],
+                "entries": [
+                  "pilot/60/APPENDIX_ENTROPY.md",
+                  "pilot/60/REPORT.md"
+                ],
+                "id": "pilot/60::",
+                "kind": "analysis",
+                "label": "oracle switch controls",
+                "path": [],
+                "report": "pilot/60/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/60",
+            "kind": "scope",
+            "label": "pilot · 60 queries",
+            "queries": 60
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "oracle switch controls",
+                "path": [],
+                "report": "pilot/overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "oracle switch controls"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "oracle switch controls"
+}

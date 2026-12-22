@@ -1,4 +1,6 @@
-# 종료 시각의 소수점 분기 사례
+# 종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 600 query
+
+**종료 시각에 소수점을 찍는 위치만 달라져도 답이 크게 달라질까?** pilot 600개 질문 중 59개에서 소수점 기호 자체를 다른 토큰으로 바꿔 보았다. 한 질문에서 여러 번 바꿀 수 있어 새로 만든 답은 171개였다. 예를 들어 ‘1.’을 ‘10’으로 바꾸면 1초대에서 끝나던 답이 10초 이상으로 이어질 수 있다. 아래는 해당 질문의 사례 모음이다.
 
 종료 시각의 소수점 기호 `.` 자체를 다른 토큰으로 바꾼 분기다. 내부 코드 `end.seconds.decimal_separator`는 end=종료 시각, seconds=초 필드, decimal_separator=소수점 자체라는 뜻이다. 소수점 아래 숫자를 조정한 분기와 다르다.
 
@@ -6,7 +8,9 @@
 
 [모든 샘플 HTML](viewer.html) · [종료 소수점 전체](viewer.html#preset=dot) · [최초 greedy부터 1초대였던 경우](viewer.html#preset=greedy_short) · [탐색 부모까지 포함한 경우](viewer.html#preset=parent_short)
 
-## GT 종료는100초대인데 부모가1초대로 답한 사례
+## 정답은 100초대에 끝나지만 분기 직전 답이 1초대인 사례
+
+‘부모’는 숫자를 바꾸기 직전의 답이다. 앞서 다른 숫자도 바꿨다면 처음 만든 답과 다를 수 있다.
 
 아래 각 질문에서는 이 조건에 해당하는 분기 중 부모 대비 IoU 개선이 가장 큰 분기를 표시했다. GT와의 IoU가 낮다고 다른 사건이라고 단정하지 않는다. 모델의 내부 의도는 알 수 없지만, `1.`에서 정수 부분을 끝내어 실제 출력이1초대가 된 것은 확인할 수 있다.
 
@@ -16,7 +20,9 @@
 | [activitynet-timelens_01723](viewer.html#sample=activitynet-timelens_01723&candidate=3&preset=parent_short) | 예 | [0, 106] | The event happens in 0.0 - 1.3 seconds. | The event happens in 0.0 - 1.3 seconds. | The event happens in 0.0 - 107.3 seconds. | +0.9756 |
 | [qvhighlights-timelens_00841](viewer.html#sample=qvhighlights-timelens_00841&candidate=16&preset=parent_short) | 아니오, 탐색 부모만 | [80, 115] | The event happens in 1.0 - 116.0 seconds. | The event happens in 1.2 - 1.7 seconds seconds. | The event happens in 1.2 - 116.8 seconds. | +0.3028 |
 
-## 종료 소수점 분기가 있었던 전체59개 질문
+## 종료 소수점 분기가 있었던 전체 59개 질문
+
+아래는 이 분기가 한 번이라도 나온 질문만 모은 표다. 한 질문에서 여러 후보를 만들었어도 한 행만 표시한다.
 
 각 질문을 클릭하면 해당 후보로 이동한다. 위 조건에 해당하면 해당 조건 분기를, 그 외에는 부모 대비 개선이 가장 큰 소수점 분기를 표시한다. 평균이 아닌 개별 사례 목록이다. Δ부모=후보 IoU−분기 직전 부모 IoU, Δgreedy=후보 IoU−greedy 응답 IoU. 두 값은 다를 수 있다.
 

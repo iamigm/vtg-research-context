@@ -1,22 +1,29 @@
 # Appendix · Temporal mode search · capped rollouts · pilot600
 
+질문 600개에서 새 시간대를 찾는 방법(temporal_mode)은 **어느 단계에서 좋은 후보를 놓쳤을까?** 최대 32회와 256회를 비교하면, 정답을 보고 가장 좋은 후보를 고른 평균 겹침 점수는 0.7097에서 0.7807로 바뀌었다. 256회 조건에서 최종 모델에 보여 준 후보만 남기면 이 값은 0.6861이고, 모델이 스스로 고른 결과는 0.5267이었다.
+
+예를 들어 10–15초와 10–14.9초는 거의 같은 장면을 가리킨다. 이처럼 시작과 끝이 가깝고 많이 겹치는 후보를 같은 시간대(temporal mode)로 묶었다. 한 답을 끝까지 만들어 보는 시도를 rollout이라 한다. 같은 답이 반복되거나 형식이 틀려도 한 번으로 센다. **Main**은 최종 답에 쓸 수 있는 후보를 찾는 탐색이다. **Tail**은 확률이 낮아 놓친 후보가 있는지 사후에 점검한다. Tail에서 좋은 답을 찾아도 모델이 고를 수 있는 후보에는 넣지 않는다.
+
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
 
-## 연산 비용과 성능 대비 비용
+## 시도 횟수가 같아도 계산량과 실행 시간이 다른 이유
+
+긴 답을 쓰거나 앞부분을 여러 번 처리하면 같은 시도 횟수로도 더 많은 계산이 필요하다. 한 방법만 실행한다고 가정해 재구성한 작업량과 여러 방법이 계산을 공유할 때 실제로 걸린 시간을 나눠 읽는다.
 
 <!-- report-part:3:begin -->
 ### greedy 성능 비교
 
-greedy 기준은 동일 모델·동일 영상 입력·원래 query prompt에서 얻은 greedy 단일 응답이다. 추가 rollout이나 후보 판단 없이 생성했으며 deterministic 원본과 token IDs가 일치함을 실행 시 검증한다. 탐색 결과와 동일하게 [0,D] clipping·유효성 검사·IoU 평가를 적용한다. 모든 비교는 해당 행과 동일한 query 집합을 사용하고 seed42·43을 query 안에서 먼저 평균한다. 각 성능 cell은 greedy → 결과 (Δpp)이며 Δpp=100×(결과−greedy)이다. mIoU와 R@.3/.5/.7은0–1 값이고 양의 Δpp는 개선,음수는 악화다. 진행 중에는 조건별 완료 query 집합이 다를 수 있으므로 행별 query 수와 greedy 기준값을 함께 읽는다.
+greedy 기준은 동일 모델·동일 영상 입력·원래 query prompt에서 얻은 greedy 단일 응답이다. 추가 rollout이나 후보 판단 없이 생성했으며 deterministic 원본과 token IDs가 일치함을 실행 시 검증한다. 탐색 결과와 동일하게 [0, D] clipping·유효성 검사·IoU 평가를 적용한다. 모든 비교는 해당 행과 동일한 query 집합을 사용하고 seed42·43을 query 안에서 먼저 평균한다. 각 성능 cell은 greedy → 결과 (Δpp)이며 Δpp=100×(결과−greedy)이다. mIoU와 R@.3/.5/.7은 0–1 값이고 양의 Δpp는 개선, 음수는 악화다. 진행 중에는 조건별 완료 query 집합이 다를 수 있으므로 행별 query 수와 greedy 기준값을 함께 읽는다.
 
 
 <!-- report-part:3:end -->
 <!-- report-part:4:begin -->
-### Exact prefix KV cache
+### 같은 앞부분을 다시 계산하지 않아 절약한 비용
 
-생성의 input·token distribution·RNG·draw stream·mode·judge prompt는 유지한다. 한 query 안에서 이미 계산한 prefix의 CPU logits와 token별 KV를 재사용한다. 영상 KV는 한 번만 별도 참조하고 text KV는 token당 한 개를 저장하며 최대4,096 prefix로 제한한다. cache가 가득 차면 추가 prefix는 기존 native replay를 사용한다. judge text prefill과 관측 근거 생성은 기존 경로를 유지한다.
+입력과 이미 쓴 답이 같을 때만 저장한 모델의 내부 상태를 재사용했다.
+
+생성의 input·token distribution·RNG·draw stream·mode·judge prompt는 유지한다. 한 query 안에서 이미 계산한 prefix의 CPU logits와 token별 KV를 재사용한다. 영상 KV는 한 번만 별도 참조하고 text KV는 token당 한 개를 저장하며 최대 4,096 prefix로 제한한다. cache가 가득 차면 추가 prefix는 기존 native replay를 사용한다. judge text prefill과 관측 근거 생성은 기존 경로를 유지한다.
 
 현재 independent trace work는 이 prefix cache를 fresh 상태로 시작했을 때의 native forward 횟수다. 과거 query에도 같은 trace의 최적화된 연산 횟수를 재구성한다. 기존 single-KV replay 횟수는 `single_kv_reference`로 함께 보존하며 같은 query·method·seed·예산에서 비교한다. cache 저장·복원 kernel은 decoder forward가 아니므로 decoder inputs/attention pairs에는 더하지 않고 별도 CUDA 시간과 memory로 실측한다.
 
@@ -24,14 +31,16 @@ greedy 기준은 동일 모델·동일 영상 입력·원래 query prompt에서 
 
 worker3개의 CUDA 실행은 이 실험 전용 pipe의 NVIDIA MPS를 사용한다. 서로 다른 process의 kernel 실행을 겹칠 수 있는 실행 서비스이며 모델·입력·dtype·rollout 정책은 바꾸지 않는다. [NVIDIA MPS 설명](https://docs.nvidia.com/deploy/mps/when-to-use-mps.html). 동일3 client·8,192 context·client당80 native single-token forward의 microbenchmark는 실험 전체 가속률과 구분한다. MPS 전후 전체 logits byte hash와 세 데이터셋의 기존 분포·경로·judge 기록을 대조한다. 기존 kernel replay 비용과 새 MPS+prefix cache 실측은 합산하지 않는다.
 
-paired microbenchmark 중 일시 정지된 기존 worker의3 query는 예측·trace를 유지하되 기존 구현의 wall/CUDA 평균에서 제외한다. 중단 시간과 query는 metadata/execution_interruptions.json에 기록하고 원래 시간 계측은 responses에 보존한다. 행정적 대기 시간을 탐색 연산 시간으로 해석하지 않는다.
+paired microbenchmark 중 일시 정지된 기존 worker의 3 query는 예측·trace를 유지하되 기존 구현의 wall/CUDA 평균에서 제외한다. 중단 시간과 query는 metadata/execution_interruptions.json에 기록하고 원래 시간 계측은 responses에 보존한다. 행정적 대기 시간을 탐색 연산 시간으로 해석하지 않는다.
 
 
-비교 공통 query: **600/600**. 전체12조건의 두 seed 실측까지 있는 공통 query: **473/600**. 계측 전 결과도 independent trace work를 계산하며 실측은 소급 생성하지 않는다.
+비교 공통 query: **600/600**. 전체 12조건의 두 seed 실측까지 있는 공통 query: **473/600**. 계측 전 결과도 independent trace work를 계산하며 실측은 소급 생성하지 않는다.
 
 <!-- report-part:4:end -->
 <!-- report-part:6:begin -->
-### Observed execution · shared-cache nested sweep
+### 여러 방법이 계산을 공유한 실행에서 실측한 시간
+
+먼저 실행한 방법이 저장한 결과를 뒤에서 재사용할 수 있다. 이 시간으로 각 방법을 따로 실행했을 때의 속도 순위를 매길 수 없다.
 
 아래 시간은 CUDA event 계측을 추가한 뒤의 공통 query에서 측정한다. 독립 조건 실행시간이나 단일 worker latency로 해석하지 않는다. CUDA stream·wall 각각 main/tail/judge를 표시하고 전체 nested sweep에는 이전 judge 비용도 포함한다.
 
@@ -72,7 +81,7 @@ paired microbenchmark 중 일시 정지된 기존 worker의3 query는 예측·tr
 | 128 | temporal_mode | 1463.0 → 1060.3 | 27.5% | 473 | 0.0011 | 228.7 / 943.3 |
 | 256 | temporal_mode | 2474.3 → 1582.3 | 36.1% | 473 | 0.0523 | 233.5 / 962.9 |
 
-기존 single-KV replay의 실측 공통 query는108개이며 prefix cache 표와 합산하지 않는다.
+기존 single-KV replay의 실측 공통 query는 108개이며 prefix cache 표와 합산하지 않는다.
 
 | 총 rollout | 방법 | 기존 공통 n | 기존 sweep native CUDA / wall s | 기존 native forwards |
 |---:|---|---:|---:|---:|
@@ -103,20 +112,18 @@ paired microbenchmark 중 일시 정지된 기존 worker의3 query는 예측·tr
 <!-- report-part:9:begin -->
 ### MPS paired microbenchmark
 
-동일 native decode,context8,192 tokens,client3개. 기존48.26 forwards/s → MPS82.80 forwards/s (1.72×). 전체 logits hash 일치=True. 영상 처리와 main/tail scheduling을 포함한 전체 pilot 처리량이 아닌 제한된 microbenchmark다.
-
-
-
-
+동일 native decode, context8,192 tokens, client3개. 기존 48.26 forwards/s → MPS82.80 forwards/s (1.72×). 전체 logits hash 일치=True. 영상 처리와 main/tail scheduling을 포함한 전체 pilot 처리량이 아닌 제한된 microbenchmark다.
 
 <!-- case-presentation:start -->
 <!-- report-part:9:end -->
 <!-- report-part:10:begin -->
-## Rollout 예산별 mIoU · 최종 선택과 oracle
+## 좋은 후보를 놓친 단계 찾기
 
-전체 cohort의 집계다. 같은 query의 seed42·43을 먼저 평균한다. mIoU는 GT와의 temporal IoU를 query별로 평균한 값이며 높을수록 좋다. Main oracle은 발견한 main interval 전체,judge 후보 oracle은 전달한 대표 interval,diagnostic oracle은 main+tail의 사후 최고 IoU다. GT는 후보 생성·선택에 사용하지 않는다. Oracle은 실제 모델 성능이 아니다.
+표에서 정답 구간은 GT라고 쓴다. 예측과 정답이 겹친 시간을 두 구간 중 하나라도 포함한 시간으로 나누면 IoU가 된다. 완전히 겹치면 1, 전혀 겹치지 않으면 0이다. mIoU는 질문별 IoU의 평균이다. R@.5는 IoU가 0.5 이상인 질문의 비율이고, R@.3과 R@.7은 기준만 다르다. 모두 높을수록 좋다. 표의 **oracle**은 정답을 알고 나서 후보 중 가장 많이 겹치는 구간을 고른 점수다. 후보 안에 얼마나 좋은 답이 있었는지 보여 준다. 실제로 모델이 정답을 모른 채 고른 점수와 구분해야 한다.
 
-**탐색과 선택을 구분한다.** Main oracle − judge 후보 oracle은 shortlist에서 잃은 기회,judge 후보 oracle − 최종 선택 mIoU는 모델의 선택에서 잃은 기회다. Tail은 diagnostic oracle에만 포함하고 최종 선택 후보로 쓰지 않는다.
+전체 cohort의 집계다. 같은 query의 seed42·43을 먼저 평균한다. mIoU는 GT와의 temporal IoU를 query별로 평균한 값이며 높을수록 좋다. Main oracle은 발견한 main interval 전체, judge 후보 oracle은 전달한 대표 interval, diagnostic oracle은 main+tail의 사후 최고 IoU다. GT는 후보 생성·선택에 사용하지 않는다. Oracle은 실제 모델 성능이 아니다.
+
+**탐색과 선택을 구분한다.** Main oracle − judge 후보 oracle은 shortlist에서 잃은 기회, judge 후보 oracle − 최종 선택 mIoU는 모델의 선택에서 잃은 기회다. Tail은 diagnostic oracle에만 포함하고 최종 선택 후보로 쓰지 않는다.
 
 | 총 rollout | 방법 | Query | 최종 선택 mIoU | Main oracle | Judge 후보 oracle | 선택 손실 | Diagnostic oracle (tail 포함) |
 |---:|---|---:|---:|---:|---:|---:|---:|
@@ -145,9 +152,9 @@ paired microbenchmark 중 일시 정지된 기존 worker의3 query는 예측·tr
 | 2 · 가운데 | token_entropy | 위 조건에 더해,다음 token 확률이 여러 대안으로 흩어져 있는 분기 |
 | 3 · 오른쪽 | temporal_mode | 위 조건에 더해,유효한 새 시간 가설을 발견할 전망이 있는 분기 |
 
-**가로축은 조사 횟수의 상한이다.** 32·64·128·256은 query·방법·seed 한 경우의 main+tail 총 rollout 상한이다. 예를 들어256이면 main128회와 진단용 tail128회다. 서로 다른 후보256개라는 뜻은 아니며 중복·무효 생성도 시도 수에 포함한다. Judge 호출은 이 횟수에 넣지 않는다. 오른쪽 한 칸마다 상한이 두 배가 되므로 칸 간격이 같아도32→64와128→256의 증가량은 다르다.
+**가로축은 조사 횟수의 상한이다.** 32·64·128·256은 query·방법·seed 한 경우의 main+tail 총 rollout 상한이다. 예를 들어 256이면 main128회와 진단용 tail128회다. 서로 다른 후보 256개라는 뜻은 아니며 중복·무효 생성도 시도 수에 포함한다. Judge 호출은 이 횟수에 넣지 않는다. 오른쪽 한 칸마다 상한이 두 배가 되므로 칸 간격이 같아도 32→64와 128→256의 증가량은 다르다.
 
-**세로축은 최종 interval이 GT와 얼마나 겹치는지의 평균(mIoU)이다.** 1에 가까울수록 좋다. 0.5는 전체 query에서 interval 겹침 점수의 평균이0.5라는 뜻이며,정답률50%라는 뜻이 아니다. 세 그래프는 같은0–1 눈금을 사용한다. 각 query의 seed42·43을 먼저 평균하고 query들을 평균한다.
+**세로축은 최종 interval이 GT와 얼마나 겹치는지의 평균(mIoU)이다.** 1에 가까울수록 좋다. 0.5는 전체 query에서 interval 겹침 점수의 평균이 0.5라는 뜻이며, 정답률 50%라는 뜻이 아니다. 세 그래프는 같은 0–1 눈금을 사용한다. 각 query의 seed42·43을 먼저 평균하고 query들을 평균한다.
 
 | 선의 색·모양 | 그림의 범례 | 쉽게 읽는 뜻 | 실제 모델 성능인가? |
 |---|---|---|---|
@@ -158,33 +165,33 @@ paired microbenchmark 중 일시 정지된 기존 worker의3 query는 예측·tr
 
 ![그래프1·2·3: 예산별 최종 선택과 oracle](../../../../../../artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/web/budget_oracle.png)
 
-**읽는 순서는 초록 → 황갈색 → 파랑이다.** 먼저 좋은 후보를 발견했는지,그 후보가 judge에 전달됐는지,judge가 실제로 골랐는지를 순서대로 본다. 같은 가로 위치에서 초록과 황갈색 사이의 틈은 shortlist에서 잃은 기회이고,황갈색과 파랑 사이의 틈은 최종 선택에서 잃은 기회다. 이 값은 query마다 최고점을 구한 뒤 평균한 것이며,모든 query에 공통인 하나의 정답 후보가 있다는 뜻은 아니다.
+**읽는 순서는 초록 → 황갈색 → 파랑이다.** 먼저 좋은 후보를 발견했는지, 그 후보가 judge에 전달됐는지, judge가 실제로 골랐는지를 순서대로 본다. 같은 가로 위치에서 초록과 황갈색 사이의 틈은 shortlist에서 잃은 기회이고, 황갈색과 파랑 사이의 틈은 최종 선택에서 잃은 기회다. 이 값은 query마다 최고점을 구한 뒤 평균한 것이며, 모든 query에 공통인 하나의 정답 후보가 있다는 뜻은 아니다.
 
-**초록만 오르고 파랑이 그대로라면 “좋은 대안은 더 찾았지만 실제 답은 좋아지지 않았다”고 읽는다.** 후보가 늘어도 상위6 mode와 대표 interval이 바뀔 수 있어 황갈색 선은 내려갈 수 있고,모델의 선택도 바뀌므로 파란 선 역시 내려갈 수 있다. 선을 연결한 것은 네 예산의 변화를 보기 위한 것이며 중간 예산을 모두 실험한 것은 아니다. Tail을 포함한 diagnostic oracle은 표에만 있고,이 세 선에는 포함하지 않는다.
+**초록만 오르고 파랑이 그대로라면 “좋은 대안은 더 찾았지만 실제 답은 좋아지지 않았다”고 읽는다.** 후보가 늘어도 상위 6 mode와 대표 interval이 바뀔 수 있어 황갈색 선은 내려갈 수 있고, 모델의 선택도 바뀌므로 파란 선 역시 내려갈 수 있다. 선을 연결한 것은 네 예산의 변화를 보기 위한 것이며 중간 예산을 모두 실험한 것은 아니다. Tail을 포함한 diagnostic oracle은 표에만 있고, 이 세 선에는 포함하지 않는다.
 
 <!-- report-part:11:end -->
 <!-- report-part:12:begin -->
 #### 이 pilot의 숫자로 읽어 보기
 
-- **그래프1 · probability:** greedy 기준 mIoU는0.5164다. 총 rollout 상한32에서 실제 선택 mIoU는0.5259(greedy 대비+0.95pp), 상한256에서는0.5224(greedy 대비+0.60pp, 개선)다. 최대 예산의 main oracle은0.7737, judge 후보 oracle은0.6837다.
-- **그래프2 · token_entropy:** greedy 기준 mIoU는0.5164다. 총 rollout 상한32에서 실제 선택 mIoU는0.5298(greedy 대비+1.34pp), 상한256에서는0.5269(greedy 대비+1.05pp, 개선)다. 최대 예산의 main oracle은0.7773, judge 후보 oracle은0.6851다.
-- **그래프3 · temporal_mode:** greedy 기준 mIoU는0.5164다. 총 rollout 상한32에서 실제 선택 mIoU는0.5263(greedy 대비+0.99pp), 상한256에서는0.5267(greedy 대비+1.03pp, 개선)다. 최대 예산의 main oracle은0.7807, judge 후보 oracle은0.6861다.
+- **그래프 1 · probability:** greedy 기준 mIoU는 0.5164다. 총 rollout 상한 32에서 실제 선택 mIoU는 0.5259(greedy 대비+0.95pp), 상한 256에서는 0.5224(greedy 대비+0.60pp, 개선)다. 최대 예산의 main oracle은 0.7737, judge 후보 oracle은 0.6837다.
+- **그래프 2 · token_entropy:** greedy 기준 mIoU는 0.5164다. 총 rollout 상한 32에서 실제 선택 mIoU는 0.5298(greedy 대비+1.34pp), 상한 256에서는 0.5269(greedy 대비+1.05pp, 개선)다. 최대 예산의 main oracle은 0.7773, judge 후보 oracle은 0.6851다.
+- **그래프 3 · temporal_mode:** greedy 기준 mIoU는 0.5164다. 총 rollout 상한 32에서 실제 선택 mIoU는 0.5263(greedy 대비+0.99pp), 상한 256에서는 0.5267(greedy 대비+1.03pp, 개선)다. 최대 예산의 main oracle은 0.7807, judge 후보 oracle은 0.6861다.
 
-모든 성능 변화는 **같은 query의 greedy 대비**다. Δpp=100×(선택 mIoU−greedy mIoU)이며 양수일수록 좋다. 예를 들어0.01 차이는1pp다.
+모든 성능 변화는 **같은 query의 greedy 대비**다. Δpp=100×(선택 mIoU−greedy mIoU)이며 양수일수록 좋다. 예를 들어 0.01 차이는 1pp다.
 
 <!-- report-part:12:end -->
 <!-- report-part:13:begin -->
 ### 그래프4: 정확도를 조금 높이는 데 계산은 얼마나 더 필요한가?
 
-앞의 세 그래프는 가로축을 생성 시도 수로 맞췄다. 네 번째 그래프는 **같은 시도 수라도 응답 길이와 후보 비교량에 따라 계산이 다를 수 있으므로,실제 처리할 token position 수를 기준으로 다시 배치한 그림**이다.
+앞의 세 그래프는 가로축을 생성 시도 수로 맞췄다. 네 번째 그래프는 **같은 시도 수라도 응답 길이와 후보 비교량에 따라 계산이 다를 수 있으므로, 실제 처리할 token position 수를 기준으로 다시 배치한 그림**이다.
 
 ![그래프4: 전체 샘플의 성능과 연산 비용](../../../../../../artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/web/performance_cost.png)
 
-**가로축은 query·방법·seed·예산 한 경우를 독립 실행할 때 필요한 decoder inputs의 query 평균이다.** 숫자가 클수록 모델에 더 많은 token position을 처리시킨다는 뜻이다. 출력 문장의 token 수나 GPU seconds가 아니다. 영상 prefill,greedy,main 탐색,judge 비교,진단용 tail까지 포함한 research total이다. 저장된 trace를 빈 cache에서 실행하는 기준으로 재구성하며,다른 방법·seed·작은 예산에서 계산한 cache를 공짜로 빌려 쓰지 않는다. Vision encoder의 모든 연산까지 나타내는 FLOPs 측정은 아니다.
+**가로축은 query·방법·seed·예산 한 경우를 독립 실행할 때 필요한 decoder inputs의 query 평균이다.** 숫자가 클수록 모델에 더 많은 token position을 처리시킨다는 뜻이다. 출력 문장의 token 수나 GPU seconds가 아니다. 영상 prefill, greedy, main 탐색, judge 비교, 진단용 tail까지 포함한 research total이다. 저장된 trace를 빈 cache에서 실행하는 기준으로 재구성하며, 다른 방법·seed·작은 예산에서 계산한 cache를 공짜로 빌려 쓰지 않는다. Vision encoder의 모든 연산까지 나타내는 FLOPs 측정은 아니다.
 
-**세로축은 모델이 실제 고른 답의 평균 IoU다.** 앞의 세 그래프의 파란 Selected 선과 같은 종류의 점수다. Oracle 선은 없다. 네 번째 그림의 세로축은 값 차이를 보기 위해 자동으로 범위를 잡으므로,0부터1까지 고정된 앞의 세 그래프와 선의 기울기나 높이를 눈대중으로 직접 비교하지 않는다.
+**세로축은 모델이 실제 고른 답의 평균 IoU다.** 앞의 세 그래프의 파란 Selected 선과 같은 종류의 점수다. Oracle 선은 없다. 네 번째 그림의 세로축은 값 차이를 보기 위해 자동으로 범위를 잡으므로,0부터 1까지 고정된 앞의 세 그래프와 선의 기울기나 높이를 눈대중으로 직접 비교하지 않는다.
 
-**여기서는 색의 뜻이 바뀐다.** 앞의 세 그래프는 색으로 평가값을 구분했지만,그래프4는 색으로 탐색 방법을 구분한다.
+**여기서는 색의 뜻이 바뀐다.** 앞의 세 그래프는 색으로 평가값을 구분했지만, 그래프 4는 색으로 탐색 방법을 구분한다.
 
 | 색·표시 | 의미 |
 |---|---|
@@ -194,21 +201,23 @@ paired microbenchmark 중 일시 정지된 기존 worker의3 query는 예측·tr
 | 회색 점 greedy | 추가 탐색·후보 judge 없이 greedy 답 하나를 생성한 기준 |
 | 각 점 옆의32·64·128·256 | 그 점을 얻을 때의 main+tail 총 rollout 상한. Query 수나 계산량 값 자체가 아니다. |
 
-**같은 높이라면 왼쪽 점이 더 적은 계산으로 같은 성능을 낸다. 같은 가로 위치라면 위쪽 점이 더 정확하다.** 한 점이 다른 점보다 오른쪽에만 있고 위로 올라가지 않았다면,이 비용 지표상 계산만 늘고 정확도는 좋아지지 않은 것이다. 선이 거의 수평으로 오른쪽으로 뻗으면 추가 계산의 이득이 작다는 뜻이다. greedy 회색 점보다 위에 있는지와,그만큼 오른쪽으로 얼마나 이동했는지를 함께 본다. Tail은 답에 사용하지 않았어도 이번 연구에 쓴 계산이므로 비용에 포함한다.
+**같은 높이라면 왼쪽 점이 더 적은 계산으로 같은 성능을 낸다. 같은 가로 위치라면 위쪽 점이 더 정확하다.** 한 점이 다른 점보다 오른쪽에만 있고 위로 올라가지 않았다면, 이 비용 지표상 계산만 늘고 정확도는 좋아지지 않은 것이다. 선이 거의 수평으로 오른쪽으로 뻗으면 추가 계산의 이득이 작다는 뜻이다. greedy 회색 점보다 위에 있는지와, 그만큼 오른쪽으로 얼마나 이동했는지를 함께 본다. Tail은 답에 사용하지 않았어도 이번 연구에 쓴 계산이므로 비용에 포함한다.
 
 <!-- report-part:13:end -->
 <!-- report-part:14:begin -->
 #### 이 pilot의 비용·정확도 예시
 
-temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 총 rollout 상한256의 평균 decoder inputs는19,834로 greedy의 약1.91배다. 실제 선택 mIoU는0.5267, greedy 대비+1.03pp다. 비용과 성능 모두 같은 greedy를 기준으로 비교한다.
+temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 총 rollout 상한 256의 평균 decoder inputs는 19,834로 greedy의 약 1.91배다. 실제 선택 mIoU는 0.5267, greedy 대비+1.03pp다. 비용과 성능 모두 같은 greedy를 기준으로 비교한다.
 
-그래프4의 공통 비교 query 수는600개다. 같은 query 집합에서 모든 방법·예산·두 seed가 완료된 경우를 비교한다. 이 그림에는 error bar가 없으므로 작은 차이가 통계적으로 확실하다고 결론 내리지 않는다. 실제 wall/CUDA 시간,forward 호출 수,memory는 이 보고서의 연산 비용 표와 함께 읽는다. Operational 비용은 tail을 제외한 video prefill+greedy+main+judge이고,research total은 tail까지 포함한다. Viewer에는 선택한 query의 값만 표시한다.
+그래프 4의 공통 비교 query 수는 600개다. 같은 query 집합에서 모든 방법·예산·두 seed가 완료된 경우를 비교한다. 이 그림에는 error bar가 없으므로 작은 차이가 통계적으로 확실하다고 결론 내리지 않는다. 실제 wall/CUDA 시간, forward 호출 수, memory는 이 보고서의 연산 비용 표와 함께 읽는다. Operational 비용은 tail을 제외한 video prefill+greedy+main+judge이고, research total은 tail까지 포함한다. Viewer에는 선택한 query의 값만 표시한다.
 
 <!-- case-presentation:end -->
 
 <!-- report-part:14:end -->
 <!-- report-part:16:begin -->
-## 총 rollout 상한 32 · 세부 집계
+## 최대 32회 시도한 결과 · 후보 탐색 16회와 별도 점검 16회
+
+각 행의 n은 질문 수다. 한 질문에 같은 방법을 두 번 돌린 결과는 먼저 그 질문 안에서 평균했다. 질문 수가 작은 칸은 한두 사례만으로도 값이 크게 움직인다.
 
 | 조건 | query / seed 응답 | mIoU: greedy → 결과 (Δpp) | R@.3: greedy → 결과 (Δpp) | R@.5: greedy → 결과 (Δpp) | R@.7: greedy → 결과 (Δpp) | main oracle | diagnostic oracle |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -252,7 +261,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:20:end -->
 <!-- report-part:21:begin -->
-### Seed별
+### 난수 설정에 따라 달라지는 결과
 
 <!-- report-part:21:end -->
 <!-- report-part:22:begin -->
@@ -330,7 +339,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:29:end -->
 <!-- report-part:30:begin -->
-### GT ratio별
+### 정답 구간 길이 ÷ 영상 전체 길이로 나눈 결과
 
 <!-- report-part:30:end -->
 <!-- report-part:31:begin -->
@@ -511,13 +520,17 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:39:end -->
 <!-- report-part:40:begin -->
-### greedy 대비 paired ΔmIoU 95% CI
+### 같은 질문에서 첫 답 대비 평균 변화의 95% 신뢰구간
+
+구간에 0이 포함되면 개선과 악화 중 어느 쪽이 일관적인지 판단하기 어렵다.
 
 {'probability': [-0.008022911877815312, 0.026335543573356737], 'token_entropy': [-0.004362534303749441, 0.0294752828025535], 'temporal_mode': [-0.006849097510322744, 0.026700576546585034]}
 
 <!-- report-part:40:end -->
 <!-- report-part:41:begin -->
-## 총 rollout 상한 64 · 세부 집계
+## 최대 64회 시도한 결과 · 후보 탐색 32회와 별도 점검 32회
+
+각 행의 n은 질문 수다. 한 질문에 같은 방법을 두 번 돌린 결과는 먼저 그 질문 안에서 평균했다. 질문 수가 작은 칸은 한두 사례만으로도 값이 크게 움직인다.
 
 | 조건 | query / seed 응답 | mIoU: greedy → 결과 (Δpp) | R@.3: greedy → 결과 (Δpp) | R@.5: greedy → 결과 (Δpp) | R@.7: greedy → 결과 (Δpp) | main oracle | diagnostic oracle |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -561,7 +574,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:45:end -->
 <!-- report-part:46:begin -->
-### Seed별
+### 난수 설정에 따라 달라지는 결과
 
 <!-- report-part:46:end -->
 <!-- report-part:47:begin -->
@@ -639,7 +652,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:54:end -->
 <!-- report-part:55:begin -->
-### GT ratio별
+### 정답 구간 길이 ÷ 영상 전체 길이로 나눈 결과
 
 <!-- report-part:55:end -->
 <!-- report-part:56:begin -->
@@ -820,13 +833,17 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:64:end -->
 <!-- report-part:65:begin -->
-### greedy 대비 paired ΔmIoU 95% CI
+### 같은 질문에서 첫 답 대비 평균 변화의 95% 신뢰구간
+
+구간에 0이 포함되면 개선과 악화 중 어느 쪽이 일관적인지 판단하기 어렵다.
 
 {'probability': [-0.009301611422198038, 0.02537412284494665], 'token_entropy': [-0.010185517180538986, 0.025379255772085715], 'temporal_mode': [-0.01152474151535659, 0.02420994107321877]}
 
 <!-- report-part:65:end -->
 <!-- report-part:66:begin -->
-## 총 rollout 상한 128 · 세부 집계
+## 최대 128회 시도한 결과 · 후보 탐색 64회와 별도 점검 64회
+
+각 행의 n은 질문 수다. 한 질문에 같은 방법을 두 번 돌린 결과는 먼저 그 질문 안에서 평균했다. 질문 수가 작은 칸은 한두 사례만으로도 값이 크게 움직인다.
 
 | 조건 | query / seed 응답 | mIoU: greedy → 결과 (Δpp) | R@.3: greedy → 결과 (Δpp) | R@.5: greedy → 결과 (Δpp) | R@.7: greedy → 결과 (Δpp) | main oracle | diagnostic oracle |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -870,7 +887,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:70:end -->
 <!-- report-part:71:begin -->
-### Seed별
+### 난수 설정에 따라 달라지는 결과
 
 <!-- report-part:71:end -->
 <!-- report-part:72:begin -->
@@ -948,7 +965,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:79:end -->
 <!-- report-part:80:begin -->
-### GT ratio별
+### 정답 구간 길이 ÷ 영상 전체 길이로 나눈 결과
 
 <!-- report-part:80:end -->
 <!-- report-part:81:begin -->
@@ -1129,13 +1146,17 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:89:end -->
 <!-- report-part:90:begin -->
-### greedy 대비 paired ΔmIoU 95% CI
+### 같은 질문에서 첫 답 대비 평균 변화의 95% 신뢰구간
+
+구간에 0이 포함되면 개선과 악화 중 어느 쪽이 일관적인지 판단하기 어렵다.
 
 {'probability': [-0.013229392099807946, 0.020680805735264117], 'token_entropy': [-0.009649956578875957, 0.02562282094259814], 'temporal_mode': [-0.012627522277598712, 0.021623761453723758]}
 
 <!-- report-part:90:end -->
 <!-- report-part:91:begin -->
-## 총 rollout 상한 256 · 세부 집계
+## 최대 256회 시도한 결과 · 후보 탐색 128회와 별도 점검 128회
+
+각 행의 n은 질문 수다. 한 질문에 같은 방법을 두 번 돌린 결과는 먼저 그 질문 안에서 평균했다. 질문 수가 작은 칸은 한두 사례만으로도 값이 크게 움직인다.
 
 | 조건 | query / seed 응답 | mIoU: greedy → 결과 (Δpp) | R@.3: greedy → 결과 (Δpp) | R@.5: greedy → 결과 (Δpp) | R@.7: greedy → 결과 (Δpp) | main oracle | diagnostic oracle |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -1179,7 +1200,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:95:end -->
 <!-- report-part:96:begin -->
-### Seed별
+### 난수 설정에 따라 달라지는 결과
 
 <!-- report-part:96:end -->
 <!-- report-part:97:begin -->
@@ -1257,7 +1278,7 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:104:end -->
 <!-- report-part:105:begin -->
-### GT ratio별
+### 정답 구간 길이 ÷ 영상 전체 길이로 나눈 결과
 
 <!-- report-part:105:end -->
 <!-- report-part:106:begin -->
@@ -1438,7 +1459,9 @@ temporal_mode의 greedy 기준은 평균 decoder inputs 10,381, mIoU 0.5164다. 
 
 <!-- report-part:114:end -->
 <!-- report-part:115:begin -->
-### greedy 대비 paired ΔmIoU 95% CI
+### 같은 질문에서 첫 답 대비 평균 변화의 95% 신뢰구간
+
+구간에 0이 포함되면 개선과 악화 중 어느 쪽이 일관적인지 판단하기 어렵다.
 
 {'probability': [-0.011208928326757971, 0.02399489745597856], 'token_entropy': [-0.007379892858550458, 0.02857003269548201], 'temporal_mode': [-0.008174297447986669, 0.028318927661377186]}
 

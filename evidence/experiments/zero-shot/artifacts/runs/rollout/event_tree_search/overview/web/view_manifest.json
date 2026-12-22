@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/APPENDIX.md",
       "href": "pilot/300/APPENDIX.md",
-      "title": "Appendix · Event proposal and tree search · pilot300",
+      "title": "Appendix · 여러 장면 후보를 탐색한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "Event proposal and tree search · pilot300",
+      "title": "여러 장면 후보를 탐색한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/300/STRATA.md",
       "href": "pilot/300/STRATA.md",
-      "title": "Stratified results · pilot300",
+      "title": "여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -68,7 +68,7 @@
     {
       "id": "pilot/600/APPENDIX.md",
       "href": "pilot/600/APPENDIX.md",
-      "title": "Appendix · Event proposal and tree search · pilot600",
+      "title": "Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -80,7 +80,7 @@
     {
       "id": "pilot/600/REPORT.md",
       "href": "pilot/600/REPORT.md",
-      "title": "Event proposal and tree search · pilot600",
+      "title": "여러 장면 후보를 탐색한 효과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -92,7 +92,7 @@
     {
       "id": "pilot/600/STRATA.md",
       "href": "pilot/600/STRATA.md",
-      "title": "Stratified results · pilot600",
+      "title": "여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 600 query",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -116,7 +116,7 @@
     {
       "id": "pilot/900/APPENDIX.md",
       "href": "pilot/900/APPENDIX.md",
-      "title": "Appendix · Event proposal and tree search · pilot900",
+      "title": "Appendix · 여러 장면 후보를 탐색한 효과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -128,7 +128,7 @@
     {
       "id": "pilot/900/FINDINGS.md",
       "href": "pilot/900/FINDINGS.md",
-      "title": "Failure analysis · pilot900",
+      "title": "장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -140,7 +140,7 @@
     {
       "id": "pilot/900/REPORT.md",
       "href": "pilot/900/REPORT.md",
-      "title": "Event proposal and tree search · pilot900",
+      "title": "여러 장면 후보를 탐색한 효과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -152,7 +152,7 @@
     {
       "id": "pilot/900/SPEC.md",
       "href": "pilot/900/SPEC.md",
-      "title": "Event proposal and tree search · pilot900 · Methods",
+      "title": "여러 장면 후보를 탐색한 효과 · 실험 방법 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -164,7 +164,7 @@
     {
       "id": "pilot/900/STRATA.md",
       "href": "pilot/900/STRATA.md",
-      "title": "Stratified results · pilot900",
+      "title": "여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 900 query",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -176,7 +176,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · rollout/event_tree_search/pilot",
+      "title": "여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

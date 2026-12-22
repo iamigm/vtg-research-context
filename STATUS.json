@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-22T21:00:00.001512+09:00",
+  "observed_at": "2026-12-22T21:40:41.424088+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -256,6 +256,21 @@
       "path": "evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/prefix_entropy/metadata/status.json",
       "source_modified_at": "2026-11-16T21:19:33.100362+09:00",
       "sha256": "b059bafc217fb64eaac9b9f9714c1fc1c3efd7ac032739234bc677f650565299"
+    },
+    {
+      "path": "evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metadata/status.json",
+      "source_modified_at": "2026-12-21T19:11:31.062042+09:00",
+      "sha256": "76e3b869da2dcd7d5e23ccf758b6bff998d321b9ad1db8bd167f001694248184"
+    },
+    {
+      "path": "evidence/experiments/fine-tuning/artifacts/common/split_sources/prior-timelens/gt-sft/metadata/status.json",
+      "source_modified_at": "2026-12-22T05:10:06.843107+09:00",
+      "sha256": "99e539b381fc64281419e5370d5b29f75dab2342fd6cfa1aca60533fd4507aed"
+    },
+    {
+      "path": "evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metadata/status.json",
+      "source_modified_at": "2026-12-22T05:30:40.259173+09:00",
+      "sha256": "7ade98877244ecf545b639ad4044905f9043464d5d8d51c3a29572e8076fe734"
     }
   ]
 }

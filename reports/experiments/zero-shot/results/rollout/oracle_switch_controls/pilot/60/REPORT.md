@@ -1,10 +1,12 @@
 # Visual perturbation controls · pilot60
 
-**Control 확정 60/60 query · 이 중 baseline 재현 실패 0 · 상태 `complete`**
+영상의 색을 같은 크기로 바꿔도 모델이 특정 숫자를 고르도록 방향을 정하면 무작위로 바꿀 때보다 답이 더 자주 바뀔까? 세 데이터셋에서 20개씩 고른 **60개 질문**에서, 정답에 가장 가까운 기존 후보가 처음으로 다른 숫자를 쓴 자리를 찾았다. 그 숫자가 목표다.
 
-같은 RGB 변경 예산에서 targeted 방향의 효과를 반대·random·반복 gradient·8-bit roundtrip과 비교한다. 기존 극단 3사례는 이 60개의 집계에 포함하지 않는다.
+색 값의 변화 한도를 0–255 척도에서 0.25로 고정했다. **목표 숫자에 도달한 비율은 목표 방향 49.9%, 무작위 방향 1.1%**였다. 선정 기준을 충족한 805개 질문의 데이터셋 비중에 맞춰 가중한 비율이다. 여기서 전환은 처음 두 답이 달라진 자리에서 원하는 숫자를 고르는 일이다. 이후 숫자까지 모두 맞히거나 정답 장면에 더 가까워지는지는 따로 확인해야 한다.
 
-## 현재 관측의 해석
+## 더 자주 전환하면 장면을 더 정확히 찾았나
+
+변화 한도를 0.25에서 1로 키우자 목표 방향의 도달률은 49.9%에서 56.8%로 올랐다. 하지만 정답과의 평균 겹침 개선량은 0.0675에서 0.0199로 줄었다. 원래 입력의 답은 60개 모두 재현했다.
 
 선정 60 query의 처리가 확정됐다(Charades 20/20, ActivityNet 20/20, QVHighlights 20/20; baseline 재현 실패 0). Branch token 도달과 저장된 oracle 전체 경로 재현·GT IoU 개선은 별개다.
 
@@ -18,13 +20,15 @@
 
 사전 지정 precision 진단의 첫 projection FP32 · FP32 입력에서 native baseline prefix·선택 token 일치는 관측 4/6 query다. 두 예산의 실제 branch 결과가 native와 같은 비교 11/12, 다른 비교 1/12다.
 
-Precision 진단은 사전 지정6 query의 첫 projection만 바꾼 비교이며 전체 FP32 모델 실험이 아니다. 각 mode의 자체 baseline 기준 Δoracle margin과 baseline 일치 여부를 함께 읽는다. 방향·양자화·첫 계산 정밀도의 영향을 좁혀 보는 증거이며 한 원인을 확정하지 않는다.
+Precision 진단은 사전 지정 6 query의 첫 projection만 바꾼 비교이며 전체 FP32 모델 실험이 아니다. 각 mode의 자체 baseline 기준 Δoracle margin과 baseline 일치 여부를 함께 읽는다. 방향·양자화·첫 계산 정밀도의 영향을 좁혀 보는 증거이며 한 원인을 확정하지 않는다.
 
-## 모집단과 표본
+## 어떤 질문을 골랐나
 
 기존 fixed pilot900 중 저장된 oracle의 GT IoU가 greedy보다 높고, 최초 oracle 분기 token이 원래 top30에 있는 query에서 기존 극단 사례 3개를 제외했다. 이 조건부 모집단은 **805 query**(Charades 277, ActivityNet 266, QVHighlights 262)다. Dataset별로 SHA256(`oracle_switch_controls|42|`+sample_key)가 작은 20개씩, 총 60개를 사전에 고정했다. 기존 3개를 60개에 합산하지 않는다. 결과는 이 조건부 모집단을 대상으로 하며 전체 benchmark·oracle 개선이 없는 query·다른 모델·자연스러운 영상 수정으로 일반화하지 않는다.
 
-## 같은 변경량에서 비교하는 조건
+## 색 값을 바꾸는 다섯 방법
+
+원하는 숫자에 유리한 방향, 반대 방향, 무작위 방향을 비교했다. 같은 계산을 다시 했을 때와 색 값을 8비트 정수로 반올림했을 때도 확인했다. 무작위 3회는 한 질문 안에서 먼저 평균했다.
 
 주 비교 예산은 ε₂₅₅=0.25, 1이며 전체 영상의 같은 변경 범위를 사용한다. 모든 결과 행은 변경된 입력에서 **응답 처음부터 같은 greedy decoding**으로 생성한다. Targeted gradient, 반대 방향, random seed42·43·44, 반복 gradient, targeted 후 8-bit roundtrip을 비교한다. 고정 prefix의 다음 token을 평가하는 probe는 별도 진단이며 decoding 방식이 아니다. 요청 RGB L∞를 맞춰도 clipping 뒤 실제 RGB L∞·RMS가 같다고 가정하지 않는다.
 
@@ -34,7 +38,7 @@ Random의 세 seed는 같은 query의 반복 측정이다. 주 표에는 세 see
 
 ## 변경 범위와 관측 경계
 
-Native scan은 전체 영상, gradient 크기로 선택한 frame pair, 선택한 spatial cell에서 각각 하나의 고정 gradient 방향을 시험한다. ε₂₅₅∈{0.25,0.5,1,2,4,8,16,32}에서 처음 관측된 branch 도달 구간을6회 좁히며 upper에서 반복 probe와 실제 greedy 응답을 확인한다. 표의 검증 upper 중앙값은 **검증된 사례만의 중앙값**이다. 검사 완료 중 경계가 없거나 검증되지 않은 경우와 아직 미관측인 경우를 따로 센다. 최대32/255까지 경계를 못 찾았다고 해당 branch가 불가능한 것은 아니다. 이 값은 선택한 gradient ray의 탐색 결과이며 전역 최소 변경량이 아니다.
+Native scan은 전체 영상, gradient 크기로 선택한 frame pair, 선택한 spatial cell에서 각각 하나의 고정 gradient 방향을 시험한다. ε₂₅₅∈{0.25,0.5,1,2,4,8,16,32}에서 처음 관측된 branch 도달 구간을 6회 좁히며 upper에서 반복 probe와 실제 greedy 응답을 확인한다. 표의 검증 upper 중앙값은 **검증된 사례만의 중앙값**이다. 검사 완료 중 경계가 없거나 검증되지 않은 경우와 아직 미관측인 경우를 따로 센다. 최대 32/255까지 경계를 못 찾았다고 해당 branch가 불가능한 것은 아니다. 이 값은 선택한 gradient ray의 탐색 결과이며 전역 최소 변경량이 아니다.
 
 원인 후보는 네 축으로 읽는다. ①같은 예산의 targeted−random 차이는 시험한 방향의 특이성, ②전체 영상과 pair/cell의 경계는 변경 범위와 누적 효과, ③8-bit roundtrip은 실제 양자화 이후의 효과 유지, ④첫 projection precision은 입력 반올림과 첫 계산 정밀도의 영향을 각각 조사한다. 범위마다 gradient와 clipping도 달라지므로 범위 비교만으로 누적 효과를 유일 원인으로 확정하지 않는다. 이 통제들은 원인 후보를 좁히며 하나의 설명을 자동으로 확정하지 않는다.
 
@@ -44,11 +48,11 @@ Native scan은 전체 영상, gradient 크기로 선택한 frame pair, 선택한
 - **확인 전환률**: 확인된 branch reached 수 / 선정 query 수. Random은 query별 세 seed 성공 비율을 합한다. Baseline 재현 실패는 확인 성공 0으로 포함하되 실패 수를 별도 표시한다. 아직 대기 중인 query를 실패로 분류하지 않는다. 진행 중 값은 현재까지 확인된 전환의 하한이며 완료된 성공률이 아니다.
 - **관측 전환률**: 실제 decoding을 평가할 수 있었던 query의 전환률. 실패와 대기를 분모에서 제외하므로 확인 전환률과 함께 읽는다.
 - **GT IoU**: length(예측 구간∩GT)/length(예측 구간∪GT). **ΔIoU**는 같은 query의 실제 native baseline greedy IoU를 뺀 값이다. 생성된 응답의 parse 실패가 원자료에서 IoU0으로 정의되어 있으면 그 관측값을 사용한다. 추론 자체가 실패해 응답이 없으면 IoU0을 임의로 채우지 않으며 관측 평균·관측 n·미관측 실패 수를 별도로 표시한다.
-- **모집단 가중값**: Σ_d (N_d/805)×dataset d의 평균, N_d∈{277,266,262}. Dataset별 표본 수20의 단순 pooled 평균과 다르다. 확인 전환률의 진행 중 하한은 각 dataset의 선정20 query를 분모로 계산한다. 가중 관측 평균은 세 dataset 모두에 해당 지표의 관측이 있을 때만 표시한다. 가중 관측 IoU는 관측된 응답 평균이며 미관측 실패를 포함한 805개 전체의 결과를 복원하지 않는다.
-- **95% Wilson 구간**: binary 조건의 dataset별 확인 전환에 사용한다. n=선정 query 수, p=확인 성공/n, z=1.959964이며 중심=(p+z²/(2n))/(1+z²/n), 반폭=z√(p(1−p)/n+z²/(4n²))/(1+z²/n)이다. 실패를 확인 성공0으로 둔 보수적 프로토콜 지표의 구간이다. 대기 query가 있으면 구간을 계산하지 않는다.
-- **Bootstrap 구간**: random query 평균, 모집단 가중 전환률, paired 차이에 사용한다. Dataset별 video cluster를 복원추출하며 같은 영상의 query와 query 안의 모든 seed를 함께 유지한다. 1,000회, seed42, percentile2.5–97.5%다. Targeted−random 및 targeted−opposite는 같은 query 안에서 차이를 구해 재표집한다. IoU 차이는 두 조건 모두 관측된 query를 사용하고 그 n을 명시한다. 미완료 비교의 95% 구간은 표시하지 않는다. 관측값이 모두 같아 empirical bootstrap 구간의 폭이0이어도 모집단 빈도가 확정된 것은 아니다.
+- **모집단 가중값**: Σ_d (N_d/805)×dataset d의 평균, N_d∈{277,266,262}. Dataset별 표본 수 20의 단순 pooled 평균과 다르다. 확인 전환률의 진행 중 하한은 각 dataset의 선정 20 query를 분모로 계산한다. 가중 관측 평균은 세 dataset 모두에 해당 지표의 관측이 있을 때만 표시한다. 가중 관측 IoU는 관측된 응답 평균이며 미관측 실패를 포함한 805개 전체의 결과를 복원하지 않는다.
+- **95% Wilson 구간**: binary 조건의 dataset별 확인 전환에 사용한다. n=선정 query 수, p=확인 성공/n, z=1.959964이며 중심=(p+z²/(2n))/(1+z²/n), 반폭=z√(p(1−p)/n+z²/(4n²))/(1+z²/n)이다. 실패를 확인 성공 0으로 둔 보수적 프로토콜 지표의 구간이다. 대기 query가 있으면 구간을 계산하지 않는다.
+- **Bootstrap 구간**: random query 평균, 모집단 가중 전환률, paired 차이에 사용한다. Dataset별 video cluster를 복원추출하며 같은 영상의 query와 query 안의 모든 seed를 함께 유지한다. 1,000회, seed42, percentile2.5–97.5%다. Targeted−random 및 targeted−opposite는 같은 query 안에서 차이를 구해 재표집한다. IoU 차이는 두 조건 모두 관측된 query를 사용하고 그 n을 명시한다. 미완료 비교의 95% 구간은 표시하지 않는다. 관측값이 모두 같아 empirical bootstrap 구간의 폭이 0이어도 모집단 빈도가 확정된 것은 아니다.
 
-## 수치 정밀도 진단
+## 컴퓨터가 소수점을 처리하는 방식에 따른 차이
 
 Dataset별 hash 순서 첫 두 query, 총 6개를 결과 전에 지정했다. Native, 첫 Conv3D projection만 FP32로 계산하되 입력을 BF16으로 반올림한 조건, 같은 projection에 FP32 입력을 유지한 조건을 비교한다. 기존 BF16 가중치를 FP32로 올려 사용하며 projection 출력과 이후 모델은 BF16 그대로다. **전체 FP32 모델 실험이 아니다.**
 
@@ -56,7 +60,7 @@ Dataset별 hash 순서 첫 두 query, 총 6개를 결과 전에 지정했다. Na
 
 실제 RGB 변경량, native BF16 cast 전후 normalized input 차이, 8-bit roundtrip 뒤 원본 tensor와의 일치를 함께 기록한다. 이 비교는 원인 후보를 좁히기 위한 통제다. 한 조건의 성공이나 실패만으로 의미 이해·수치 정밀도·특정 layer를 유일한 원인으로 단정하지 않는다.
 
-## 변경 범위별 native scan · 선정60 query
+## 60개 질문에서 영상 전체와 일부 영역을 바꾼 결과
 
 | 변경 범위 | 검증 경계 도달/검사 query | 검증 upper ε₂₅₅ 중앙값 | 검사 중 경계 미확인 | 미관측 query |
 | --- | --- | --- | --- | --- |
@@ -64,7 +68,9 @@ Dataset별 hash 순서 첫 두 query, 총 6개를 결과 전에 지정했다. Na
 | 선택 frame pair | 9/60 | 2.4688 | 51 | 0 |
 | 선택 spatial cell | 2/60 | 6.2949 | 58 | 0 |
 
-## 공통 예산 ε₂₅₅=0.25
+## 한 색 값당 최대 0.25단계 바꾼 결과 (0–255 척도)
+
+첫 표는 전체 데이터셋의 비중을 반영한다. 이어지는 데이터셋별 표는 각각 20개 질문의 결과다. ‘관측 전환률’은 목표 숫자를 고른 비율이고 ΔIoU는 바꾸기 전보다 정답과 얼마나 더 겹치는지 나타낸다.
 
 ### 모집단 가중 요약
 
@@ -119,7 +125,9 @@ Dataset별 hash 순서 첫 두 query, 총 6개를 결과 전에 지정했다. Na
 | QVHighlights | Targeted − Random · 3 seed 평균 | 20/20 | 0.4833 | (0.2333, 0.7) | 0.0320 | 20 | (-0.1767, 0.2182) |
 | QVHighlights | Targeted − 반대 방향 | 20/20 | 0.5000 | (0.25, 0.7) | 0.0769 | 20 | (-0.1413, 0.2761) |
 
-## 공통 예산 ε₂₅₅=1
+## 한 색 값당 최대 1단계 바꾼 결과 (0–255 척도)
+
+첫 표는 전체 데이터셋의 비중을 반영한다. 이어지는 데이터셋별 표는 각각 20개 질문의 결과다. ‘관측 전환률’은 목표 숫자를 고른 비율이고 ΔIoU는 바꾸기 전보다 정답과 얼마나 더 겹치는지 나타낸다.
 
 ### 모집단 가중 요약
 

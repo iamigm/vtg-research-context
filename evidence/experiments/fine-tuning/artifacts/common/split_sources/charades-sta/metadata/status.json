@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-21T19:11:31.062690+09:00",
+  "stage": "complete",
+  "completed": 1,
+  "total": 1,
+  "elapsed": 0,
+  "progress": 100.0,
+  "eta_seconds": null,
+  "eta_scope": "complete",
+  "run_id": "charades-start-20261221-184334-910dfe25"
+}

@@ -1,0 +1,29 @@
+#board{margin-bottom:14px;background:var(--ui-surface);padding:12px 16px;border:1px solid var(--ui-line);border-radius:12px}
+#board .row{flex-wrap:wrap;gap:6px}
+#board #csv{display:flex;flex-wrap:wrap;gap:12px;font-size:12px}
+#all-scores{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;margin:8px 0}
+#all-scores :is(th,td){text-align:right;padding:6px 10px;border-top:1px solid var(--ui-line)}
+#all-scores th:first-child{text-align:left}
+#all-scores tbody th{background:inherit}
+#all-scores tr[data-role=ref]{background:#edf4ff;color:var(--ref)}
+#all-scores tr[data-role=vs]{background:#fff7ed;color:var(--test)}
+#comparison #all-scores button{font-size:inherit;font-weight:600;color:inherit;background:none;border:none;text-align:left;padding:0;height:auto;min-height:23px}
+#all-scores button:hover:not(:disabled){text-decoration:underline}
+#all-scores button:disabled{opacity:1}
+#all-scores small{margin-left:8px}
+#comparison #scores tbody th{white-space:normal;line-height:1.4}
+#observation{font-size:13px;padding:12px 0;border-top:1px solid var(--ui-line);font-variant-numeric:tabular-nums}
+.obs-title,.obs-header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.obs-header{margin:12px 0 7px;gap:5px 12px}
+.obs-header span,.obs-title span,.obs-status{font-size:12px;color:var(--ui-muted)}
+.obs-title b{margin-right:auto}
+.obs-title span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+.samples-track{position:relative;height:24px;background:var(--ui-bg);border:1px solid var(--ui-line);border-radius:4px}
+#comparison .samples-track button{position:absolute;transform:translateX(-50%);height:100%;padding:0;width:4px;min-width:0;border:0;border-radius:2px;cursor:pointer}
+#comparison .samples-track .base,.obs-title .base:before{background:#8fa8bf}
+#comparison .samples-track .add,.obs-title .add:before{background:#07816f}
+#comparison .samples-track button:hover,#comparison .samples-track button:focus-visible{outline:2px solid var(--ui-accent)}
+.obs-status{margin:4px 0}
+#observation details{font-size:12px;overflow-wrap:anywhere}
+#observation summary{cursor:pointer;color:var(--ui-accent)}
+@media(max-width:570px){#board{padding:10px}#board p{font-size:11px}#all-scores{font-size:11px}#all-scores :is(th,td){padding:5px 2px}#all-scores th:first-child{max-width:88px}#all-scores small{display:none}#all-scores td{white-space:nowrap}#comparison .samples-track button{width:3px}}

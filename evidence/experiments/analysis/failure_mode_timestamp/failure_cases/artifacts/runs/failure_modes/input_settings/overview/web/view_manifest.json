@@ -20,7 +20,7 @@
     {
       "id": "pilot/200/APPENDIX.md",
       "href": "pilot/200/APPENDIX.md",
-      "title": "Appendix · 세 세팅의 zero-shot failure 분석",
+      "title": "Appendix · 세 가지 영상 입력 방식에서 틀린 사례 비교",
       "kind": "md",
       "scope_key": "pilot/200",
       "scope": "pilot · 200 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/200/REPORT.md",
       "href": "pilot/200/REPORT.md",
-      "title": "세 세팅의 zero-shot failure 분석",
+      "title": "시간을 글자로 적어 주면 장면을 더 잘 찾을까?",
       "kind": "md",
       "scope_key": "pilot/200",
       "scope": "pilot · 200 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · failure_modes/input_settings",
+      "title": "세 가지 입력 방식에서 어떤 오류가 생겼나 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

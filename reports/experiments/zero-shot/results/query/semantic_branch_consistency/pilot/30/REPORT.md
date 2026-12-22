@@ -1,16 +1,24 @@
-# Semantic branch consistency · pilot30
+# 질문을 다르게 해석했을 때 나온 답으로 첫 예측의 오류를 찾을 수 있을까?
 
-상태: **추론·집계 검증 완료 · 전체 후처리 상태는 status.json 참조**. 갱신 2026-12-03T12:32:10+09:00. 완료 query 30/30. 완료 전 수치는 부분 결과다.
+pilot · 30개 질문
+
+세 데이터셋에서 10개씩 뽑은 질문 30개에서 처음 찾은 장면을 바탕으로 문장의 다른 해석을 만들고 각 해석으로 장면을 다시 찾게 했다. 문장의 뜻을 유지하고 말투만 바꾼 경우도 함께 살폈다.
+
+**서로 다른 해석을 두 개 이상 비교할 수 있었던 질문은 30개 중 하나도 없었다. 여기서는 첫 답을 보여 주고 다른 해석을 쓰게 한 조건만 셌다.** 28개에서는 유효한 해석이 하나였고 두 개에서는 없었다. 따라서 일관성으로 오류를 찾을 수 있는지는 판단할 수 없다. 표의 undefined는 계산할 수 없다는 표시다.
+
+예를 들어 “사람이 들어온다”가 어느 출입 장면을 말하는지 여러 해석을 만들어 각 해석에서 시작과 끝을 예측한다. 각각 다른 뜻으로 풀면 해석 분기(branch), 뜻을 유지하고 표현만 바꾸면 바꿔 쓰기(paraphrase)다. 해석별 예측이 서로 비슷한 정도가 일관성이다. 모두 같은 장면을 잘못 골라도 일관성은 높을 수 있다.
+
+상태: **추론·집계 검증 완료 · 전체 후처리 상태는 status.json 참조**. 갱신 2026-12-03T12:32:10+09:00. 완료 query 30/30. 이 문서의 분모는 완료한 질문 30개다.
 
 ## 목적과 비교
 
-최초 grounding을 참고해 query의 서로 다른 plausible interpretation을 만들고 각 interpretation을 fresh context에서 다시 grounding한다. branch disagreement가 baseline 오류와 연결되는지와 GT-free 선택이 original benchmark 성능을 바꾸는지는 별도로 확인한다.
+처음 답한 구간이 틀렸는지 알아보기 위해 같은 질문을 세 방식으로 다시 썼다. 원래 답을 보여 주고 해석을 바꾸거나, 뜻을 유지한 채 문장만 바꾸거나, 원래 답을 숨기고 다른 해석을 시도했다. 새 문장마다 이전 대화를 비우고 영상을 다시 보여 줬다.
 
 고정 pilot300에서 dataset별 첫 10개를 기존 global 순서대로 선택한 pilot30이다. Charades-TimeLens·ActivityNet-TimeLens·QVHighlights-TimeLens 각 10 query이며 원래 benchmark 분포의 무작위 표본이 아니다. local Qwen3-VL-4B-Instruct로 baseline부터 새로 생성한다.
 
 frame sampling은 2 FPS, 목표 면적 100,352 pixels ±10%, input order는 `video_query`다. 모든 조건에서 같은 source frames·timestamp·실제 H×W·video tensor와 official TimeLens grounding template을 사용하며, 동적 total-token budget으로 입력을 줄이지 않는다. 모델 revision·generation 상한·실제 입력은 동결 설정과 query input metadata를 따른다.
 
-| 조건 | 해석 생성 입력/목적 |
+| 기록의 조건 이름 | 질문을 다시 쓰는 규칙 |
 |---|---|
 | baseline | 원본 query + 전체 video의 최초 grounding |
 | conditioned_branches | 전체 video + 원본 query + fresh baseline 응답; 서로 다른 plausible 의미 |
@@ -20,7 +28,7 @@ frame sampling은 2 FPS, 목표 면적 100,352 pixels ±10%, input order는 `vid
 
 각 조건은 최대 3개를 생성하며, 모호하지 않으면 semantic branch 1개를 허용한다. 각 재-grounding은 전체 video와 해당 rewritten query만 포함한 새 user context이고 이전 답변·다른 branch·KV cache를 재사용하지 않는다. GT는 평가에만 사용한다. 최대 호출 수는 30×(baseline 1 + generator 3 + grounding 9)=390이며 실제 호출 수와 query 수는 구분한다.
 
-## 지표와 사전 고정 선택 규칙
+## 정답을 보지 않고 최종 구간을 고른 규칙
 
 tIoU(a,b)=시간 구간의 교집합 길이/합집합 길이. mIoU=완료 query의 tIoU(prediction,original GT) 평균, R@τ=IoU≥τ인 query 수/완료 query 수(τ=.3/.5/.7). %는 100배이며 높을수록 original benchmark와 잘 일치한다. Δpp=100×(조건−baseline). 완료 query의 invalid/missing prediction은 IoU=0; 미실행 query는 부분 결과 분모에서 제외한다.
 
@@ -32,7 +40,9 @@ GT-free medoid는 유효 baseline과 해당 조건의 유효 branch 중 다른 �
 
 paired 변화의 95% CI는 dataset별 video cluster 복원 추출 2,000회(seed42)의 percentile 구간이다. 같은 video의 query는 함께 움직이며 dataset 가중치는 원래 평가 query 수 비율이다. 작은 탐색적 표본의 구간으로 일반화나 유의성을 확정하지 않는다.
 
-## 현재 성능
+## 처음 답한 구간보다 정확해졌나
+
+baseline은 처음 얻은 답이다. 후보가 부족해 첫 답을 그대로 쓴 경우도 전체 질문 수에 들어간다.
 
 | 조건 | query 수 | mIoU % (Δpp) [95% CI] | R@.3 % (Δpp) [95% CI] | R@.5 % (Δpp) [95% CI] | R@.7 % (Δpp) [95% CI] |
 |---|---|---|---|---|---|
@@ -44,7 +54,7 @@ paired 변화의 95% CI는 dataset별 video cluster 복원 추출 2,000회(seed4
 
 현재 30 query / 고유 video 30개를 집계했다. baseline invalid는 2 query다. 완료 query에서 기록한 실제 model calls=232, generated tokens=5443. 진행 중 query의 호출은 여기 포함되지 않으며 실행 상태와 로그에서 확인한다.
 
-## Consistency와 baseline 오류
+## 해석 간 일치도로 첫 예측의 오류를 구분할 수 있을까?
 
 | 조건 | C | C 유효/결측 query | A | U 오류 AUROC | 오류/정답 query |
 |---|---|---|---|---|---|

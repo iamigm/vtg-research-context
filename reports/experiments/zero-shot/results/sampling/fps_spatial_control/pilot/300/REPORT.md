@@ -1,6 +1,14 @@
 <!-- report-appendix:APPENDIX.md parts=4 -->
 <!-- report-part:0:begin -->
-# spatial resolution 통제 zero-shot FPS sweep · pilot · 300 queries
+# 화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?
+
+pilot · 300개 질문
+
+FPS는 1초 동안 모델에 보여 주는 화면 수다. 한 장의 크기는 영상마다 고정하고 초당 2장, 3장, 4장, 6장, 8장을 비교했다. 두 모델에서 영상과 질문의 순서도 바꿨다.
+
+**Instruct에 영상을 먼저 보여 준 경우, 초당 두 장에서 여덟 장으로 늘려도 평균 겹침 점수는 48.70점에서 47.86점으로 바뀌었다.** 질문을 먼저 주면 31.83점에서 35.10점으로 올랐다. 같은 300개 질문에서 입력 순서에 따라 변화 방향이 달랐다.
+
+정답 구간(GT)은 사람이 표시한 행동의 시작부터 끝까지다. 예측과 정답이 겹친 시간을 두 구간 중 어느 하나에라도 포함된 시간으로 나누면 IoU가 된다. 예를 들어 정답이 2~6초이고 예측이 4~8초라면 2초가 겹치고 두 구간을 합하면 6초다. 이때 IoU는 2/6로 약 0.33이다. mIoU는 질문마다 계산한 IoU의 평균이다. R@0.5는 IoU가 0.5 이상인 질문의 비율이다. 두 값 모두 높을수록 좋다.
 
 전체 완료: 6,000개 응답. 기존 고정 pilot300 × 2모델 × 2input order × FPS 2/3/4/6/8.
 
@@ -17,7 +25,9 @@ Instruct는 greedy/max512, Thinking은 T=1,top_p=.95,top_k=20,seed42/max16384다
 
 <!-- report-part:2:end -->
 <!-- report-part:3:begin -->
-## 실제 입력과 실패
+## 같은 크기의 화면을 실제로 몇 장씩 보여 줬나
+
+목표 FPS와 실제 FPS를 구분한다. 실제 FPS는 모델에 넣은 장수를 영상 길이(초)로 나눈 값이다.
 
 | 모델 | 순서 | FPS | 평균 면적 | 평균 unique frames | 평균 실효 FPS | 평균 visual tokens | 파싱 실패 | EOS 미도달 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -46,7 +56,9 @@ Instruct는 greedy/max512, Thinking은 T=1,top_p=.95,top_k=20,seed42/max16384다
 
 [질문별 CSV](../../../../../artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/per_sample.csv) · [요약 CSV](../../../../../artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/summary.csv) · [검증](../../../../../artifacts/runs/sampling/fps_spatial_control/pilot/300/validation/final.json) · [전체 실험 목록](../../../../../../index.html)
 <!-- report-part:3:end -->
-## 전체 query의 FPS 비교
+## 초당 두 장에서 더 늘리면 무엇이 달라지나
+
+같은 모델과 순서에서 2 FPS 행을 기준으로 읽는다. 차이가 양수면 화면을 더 자주 봤을 때 점수가 높았다.
 
 | 모델 | 순서 | 데이터셋 | FPS | N | mIoU | Δpp | R@.3 | Δpp | R@.5 | Δpp | R@.7 | Δpp |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|

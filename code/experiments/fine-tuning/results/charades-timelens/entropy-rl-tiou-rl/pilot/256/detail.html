@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko" data-experiment-detail data-family-default>
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charades-TimeLens · pilot 256 query · 프레임 선택 보상 비교</title>
+<link rel="stylesheet" href="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/compare.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script>
+<script defer src="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/compare.js"></script></head>
+<body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div>
+<main id="comparison" data-sources="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/sources.json">
+<div class="title">
+  <h1>Charades-TimeLens <span>pilot 256 query</span></h1>
+  <div id="scope"></div>
+</div>
+<p id="status" role="status">평가 결과를 확인하고 있습니다.</p>
+<section id="board" hidden><div class="row"><strong>방법별 성능 비교 · Test</strong><nav id="csv"></nav></div>
+<a href="../../../zero-shot-gt-sft/viewer.html#ref=entropy-rl&amp;vs=tiou-rl" target="_blank" rel="noopener">전체 방법 비교 · Val / Test</a>
+<table id="all-scores" aria-label="Test 256 query 성능">
+<thead><tr><th>방법</th><th>mIoU</th><th>ΔmIoU</th><th>R@0.3</th><th>R@0.5</th><th>R@0.7</th></tr></thead><tbody></tbody>
+</table>
+<p class="small">방법을 누르면 같은 영상에서 기준과 비교합니다. ΔmIoU는 해당 방법에서 기준을 뺀 점수입니다. R@τ는 tIoU가 τ 이상인 비율(%)입니다.</p></section><div id="layout" hidden>
+<aside>
+  <section class="overview">
+    <div class="pair">
+      <label><span class="key ref">기준</span><select id="reference" aria-label="기준 방법"></select></label>
+      <button id="swap" title="기준과 비교 방법 바꾸기" aria-label="기준과 비교 방법 바꾸기">⇄</button>
+      <label><span class="key test">비교</span><select id="candidate" aria-label="비교 방법"></select></label>
+    </div>
+    <table id="scores" aria-label="pilot 전체 지표와 차이">
+      <thead><tr><th>전체 256</th><th>mIoU</th><th>R@0.3</th><th>R@0.5</th><th>R@0.7</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="row small"><span>Δ = 비교 − 기준</span><span id="ci"></span></div>
+  </section>
+  <section class="selection" aria-label="query 탐색">
+    <div class="row finder">
+      <input type="search" aria-label="query 검색" id="search" placeholder="query, video ID 검색" autocomplete="off">
+      <select id="sort" aria-label="정렬"><option value="original">평가 순서</option><option value="desc">상승 폭 순</option>
+      <option value="asc">하락 폭 순</option><option value="video">video ID 순</option></select>
+      <button id="reset" type="button" title="검색과 정렬, 필터 초기화">초기화</button>
+    </div>
+    <div class="filters" aria-label="IoU 변화로 필터링">
+      <div id="quick"></div>
+      <select id="filter" aria-label="변화 필터">
+        <option value="all">전체</option><option value="gain">상승</option><option value="loss">하락</option>
+        <option value="tie">동률</option><option value="correct">@0.5 교정</option><option value="damage">@0.5 훼손</option>
+        <option value="invalid">무효 응답</option><option value="over">영상 길이 초과</option>
+      </select>
+    </div>
+    <div class="list-head row"><span id="count" aria-live="polite"></span><span>ΔIoU</span></div>
+    <div id="samples" aria-label="query 목록"></div>
+    <div class="pager">
+      <select id="picker" aria-label="query 선택"></select>
+      <button id="prev" aria-label="이전 query">←</button><strong id="position"></strong>
+      <button id="next" aria-label="다음 query">→</button>
+    </div>
+  </section>
+</aside>
+<section id="detail">
+  <div class="row small"><span id="id"></span><span id="delta"></span></div>
+  <h2 id="query" lang="en"></h2>
+  <video id="video" controls playsinline muted preload="metadata" aria-label="평가 영상"></video>
+  <div id="videoError" role="alert" hidden>영상을 열 수 없습니다. 아래 영상 링크를 확인하세요.</div>
+  <div class="row small guide"><span>막대를 누르면 해당 구간이 재생됩니다.</span><span id="clock"></span></div>
+  <div id="lanes"></div>
+  <p class="small" id="hint"></p>
+  <div id="answers"></div><div id="observation"></div>
+  <div class="footer row"><nav id="links" aria-label="원자료"></nav><button id="export">선택한 query CSV</button></div>
+</section>
+<section id="empty" hidden>조건과 일치하는 query가 없습니다.</section>
+</div>
+</main>
+</body></html>

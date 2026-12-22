@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "default": "shared/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "shared/REPORT.md",
+      "id": "shared/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.pdf",
+      "queries": 0,
+      "report": "shared/REPORT.md",
+      "scope": "shared resources",
+      "scope_key": "shared",
+      "title": "사용한 화면만 공용으로 저장하면 용량이 얼마나 줄까?"
+    }
+  ],
+  "family": "operations/selected_frame_cache_migration",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "shared/REPORT.md"
+                ],
+                "id": "shared::",
+                "kind": "analysis",
+                "label": "Frame-cache migration",
+                "path": [],
+                "report": "shared/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "shared",
+            "kind": "scope",
+            "label": "shared resources",
+            "queries": 0
+          }
+        ],
+        "id": "shared",
+        "kind": "mode",
+        "label": "shared"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Frame-cache migration"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Frame-cache migration"
+}

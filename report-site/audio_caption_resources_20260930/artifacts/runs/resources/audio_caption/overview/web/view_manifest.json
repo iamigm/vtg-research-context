@@ -1,0 +1,73 @@
+{
+  "aliases": {},
+  "default": "shared/20260930/report.html",
+  "entries": [
+    {
+      "analysis": "20260930",
+      "analysis_path": [
+        "20260930"
+      ],
+      "href": "shared/20260930/report.html",
+      "id": "shared/20260930/report.html",
+      "kind": "html",
+      "queries": 0,
+      "report": null,
+      "scope": "shared resources",
+      "scope_key": "shared",
+      "title": "세 데이터셋의 음성 캡션 공개 자료 조사"
+    }
+  ],
+  "family": "resources/audio_caption",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "shared/20260930/report.html"
+                    ],
+                    "id": "shared::20260930",
+                    "kind": "analysis",
+                    "label": "20260930",
+                    "path": [
+                      "20260930"
+                    ],
+                    "report": null,
+                    "result": "shared/20260930/report.html"
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "shared::",
+                "kind": "analysis",
+                "label": "Audio caption resources",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "shared",
+            "kind": "scope",
+            "label": "shared resources",
+            "queries": 0
+          }
+        ],
+        "id": "shared",
+        "kind": "mode",
+        "label": "shared"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Audio caption resources"
+  },
+  "project": "audio_caption_resources_20260930",
+  "schema_version": 1,
+  "title": "Audio caption resources"
+}

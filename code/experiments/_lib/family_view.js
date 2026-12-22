@@ -46,18 +46,25 @@
   await mathReady;
   for(const element of expressions)window.katex.render(element.dataset.mathTex,element,{displayMode:element.classList.contains('math-block'),throwOnError:false,trust:false,maxExpand:1000});
  }
- function reportDownloads(e,report){
-  const bar=document.createElement('div');
-  bar.className='report-downloads';bar.setAttribute('role','group');bar.setAttribute('aria-label','현재 문서 다운로드');
+ const downloads=document.createElement('div');
+ downloads.className='report-downloads';
+ downloads.setAttribute('role','group');
+ downloads.setAttribute('aria-label','현재 문서 다운로드');
+ $('source-md').before(downloads);
+ function reportDownloads(e){
+  downloads.replaceChildren();
+  downloads.hidden=e.kind!=='md';
+  if(downloads.hidden)return;
   const name=[config.project,config.family,e.id.replace(/\.md$/i,'')].join('-').replace(/[^a-zA-Z0-9가-힣_.-]+/g,'-');
   for(const [type,href] of [['PDF',e.pdf],['MD',urlFor(e)]]){
    if(!href)continue;
    const a=document.createElement('a');
    a.id='download-'+type.toLowerCase();a.href=href;a.download=name+'.'+type.toLowerCase();
-   a.textContent=type+' 다운로드';a.title=e.title+' · '+type+' 다운로드';
-   bar.append(a);
+   a.textContent=type;
+   a.setAttribute('aria-label',type+' 다운로드');
+   a.title=e.title+' · '+type+' 다운로드';
+   downloads.append(a);
   }
-  report.prepend(bar);
  }
  function revealReportHash(report,hash){
   if(!hash)return;let id;try{id=decodeURIComponent(hash.slice(1))}catch{return}
@@ -199,6 +206,7 @@
   const e=config.entries.find(v=>v.id===id)||config.entries.find(v=>v.id===config.default)||config.entries[0];if(!e)return;
   if(detailHash===undefined&&active&&e.kind==='html'){try{detailHash=replace?location.hash:$('detail-frame').contentWindow.location.hash||location.hash}catch{detailHash=location.hash}}
   active=e;const call=++serial;renderContext(e);$('view-title').textContent=e.scope+' · '+e.title;$('view-title').title=$('view-title').textContent;
+  reportDownloads(e);
   $('source-md').hidden=e.kind!=='md';
   if(e.kind==='md')$('source-md').href=urlFor(e);else $('source-md').removeAttribute('href');
   const url=new URL(location.href);url.searchParams.set('view',e.id);url.hash=detailHash!==undefined?detailHash:(replace?location.hash:'');history[replace?'replaceState':'pushState'](null,'',url);
@@ -215,7 +223,7 @@
   }else{
    try{frame.contentDocument?.querySelectorAll('video,audio').forEach(media=>media.pause())}catch{}
    report.textContent='보고서를 불러오는 중…';
-   try{const response=await fetch(urlFor(e),{cache:refresh?'no-store':'default'});if(!response.ok)throw Error(response.status);const text=await response.text();if(call!==serial)return;report.innerHTML=markdown(text,urlFor(e));report.scrollTop=0;report.querySelectorAll('a').forEach(a=>{const target=config.entries.find(x=>new URL(urlFor(x)).pathname===new URL(a.href).pathname);if(target)a.onclick=ev=>{if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();show(target.id,false,new URL(a.href).hash)};else if(new URL(a.href).origin!==location.origin){a.target='_blank';a.rel='noopener'}});reportDownloads(e,report);await renderMath(report);if(call!==serial)return;revealReportHash(report,location.hash)}catch(error){if(call===serial)report.textContent='보고서를 불러오지 못했습니다: '+error.message}
+   try{const response=await fetch(urlFor(e),{cache:refresh?'no-store':'default'});if(!response.ok)throw Error(response.status);const text=await response.text();if(call!==serial)return;report.innerHTML=markdown(text,urlFor(e));report.scrollTop=0;report.querySelectorAll('a').forEach(a=>{const target=config.entries.find(x=>new URL(urlFor(x)).pathname===new URL(a.href).pathname);if(target)a.onclick=ev=>{if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();show(target.id,false,new URL(a.href).hash)};else if(new URL(a.href).origin!==location.origin){a.target='_blank';a.rel='noopener'}});await renderMath(report);if(call!==serial)return;revealReportHash(report,location.hash)}catch(error){if(call===serial)report.textContent='보고서를 불러오지 못했습니다: '+error.message}
   }
  }
  try{

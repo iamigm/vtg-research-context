@@ -79,14 +79,61 @@ aside{padding:18px 14px;background:var(--ui-surface);border-right:1px solid var(
 .reference-menu > summary { border:1px solid var(--ui-line); color:var(--ui-accent); font-weight:550; }
 .reference-menu.current > summary, .reference-menu > summary:not([aria-disabled=true]):hover { background:var(--ui-selection); border-color:var(--ui-selection-line); }
 .reference-menu > summary[aria-disabled=true] { cursor:default; font-weight:400; color:#777; background:var(--ui-bg); }
-.view-actions #source-md[hidden] { display:flex !important; visibility:hidden; }
+
 @media (max-width:480px) {
   .viewer-context { display:grid; grid-template-columns:1fr auto; }
   .view-browser { grid-column:1/-1; }
   .reference-menu { justify-self:end; }
 }
-#report .report-downloads{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-#report .report-downloads a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ui-line);padding:6px 11px;border-radius:7px;font-size:12px;line-height:1.6;font-weight:600;text-decoration:none;background:var(--ui-surface);color:var(--ui-accent)}
-#report .report-downloads a::before{content:"";width:14px;height:14px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4'/%3E%3C/svg%3E") center/contain no-repeat}
-#report .report-downloads #download-pdf{background:var(--ui-accent);border-color:var(--ui-accent);color:white}
-#report .report-downloads a:hover{filter:brightness(.94)}
+/* Document actions live in the viewer header, outside the scrolling report. */
+.view-actions .report-downloads { display:flex; align-items:center; gap:5px; }
+.view-actions .report-downloads a {
+  gap:5px; padding:0 10px; border:1px solid var(--ui-line); font-size:12px;
+  font-weight:600; text-decoration:none; background:var(--ui-surface); color:var(--ui-accent);
+}
+.view-actions .report-downloads a::before{content:"";width:14px;height:14px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4'/%3E%3C/svg%3E") center/contain no-repeat}
+.view-actions #download-pdf { background:var(--ui-accent); border-color:var(--ui-accent); color:white; }
+.view-actions .report-downloads a:hover { border-color:var(--ui-accent); filter:brightness(.94); }
+.view-actions #source-md { font-size:0; }
+.view-actions #source-md::before {
+  content:""; width:18px; height:18px; background:currentColor;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 12l-2.5 2.5L10 17m4-5 2.5 2.5L14 17'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+@media (max-width: 1050px) {
+  .view-actions { gap:3px; }
+  .view-actions .report-downloads a { padding-inline:7px; gap:4px; }
+}
+@media (max-width: 760px) {
+  body:has(#report:not([hidden])) { height:100dvh; min-height:0; }
+  .layout:has(#report:not([hidden])) { display:flex; flex-direction:column; }
+  .view:has(#report:not([hidden])) { height:auto; min-height:0; flex:1; }
+  #report { overscroll-behavior:contain; }
+}
+@media (max-width: 405px) {
+  .viewer-navigation, .viewer-navigation .history-controls, .view-actions { gap:0; }
+  .viewer-navigation .control-divider { display:none; }
+  .view-actions .report-downloads a { padding-inline:5px; gap:3px; font-size:11px; }
+  .view-actions .report-downloads { gap:3px; }
+}
+@media (max-width: 350px) {
+  .viewer-controls { padding-inline:7px; column-gap:4px; }
+  .viewer-navigation .history-controls > *, .viewer-navigation .view-control { width:28px; padding-inline:5px; }
+  .view-actions .report-downloads a { padding-inline:4px; }
+}
+@media (min-width: 761px) and (max-width: 920px) {
+  .viewer-controls:has(.report-downloads:not([hidden])) .view-control span { display:none; }
+  .viewer-controls:has(.report-downloads:not([hidden])) .view-location-line { display:block; }
+  .viewer-controls:has(.report-downloads:not([hidden])) #view-location { display:block; }
+}
+@media (max-height: 500px) {
+  body:has(#report:not([hidden])) .family-heading { padding:4px 12px; }
+  body:has(#report:not([hidden])) .family-heading h1 { font-size:15px; }
+  body:has(#report:not([hidden])) .family-heading p { display:none; }
+  body:has(#report:not([hidden])) .view-availability-summary { display:none; }
+}
+
+/* Long artifact paths and model identifiers should wrap within a paragraph.
+   Tables, code blocks and displayed equations keep their own scroll area. */
+#report :is(p,li,summary,h1,h2,h3,h4,h5,h6) {overflow-wrap:anywhere;word-break:keep-all}
+#report :not(pre)>code {white-space:normal;overflow-wrap:anywhere}
+#report pre {max-width:100%}

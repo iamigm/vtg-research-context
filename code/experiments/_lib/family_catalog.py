@@ -148,6 +148,8 @@ def write(path,text):
 
 def build_family_catalog(projects, *, write_catalog=True):
  from build_index import add_navigation,history_controls
+ from reviewed_reports import refresh
+ refresh(projects)
  families={}
  for project,project_label in projects.items():
   result=ROOT/project/'results'

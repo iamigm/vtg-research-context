@@ -1,0 +1,301 @@
+{
+  "aliases": {
+    "pilot/300/dynamics/report.html": "pilot/300/dynamics/FINDINGS.md",
+    "pilot/300/generation/head_analysis/report.html": "pilot/300/generation/head_analysis/REPORT.md",
+    "pilot/300/generation/report.html": "pilot/300/generation/FINDINGS.md",
+    "pilot/300/hidden/report.html": "pilot/300/REPORT.md",
+    "pilot/300/query/report.html": "pilot/300/query/FINDINGS.md",
+    "pilot/300/report.html": "pilot/300/REPORT.md",
+    "pilot/300/spatial/report.html": "pilot/300/REPORT.md"
+  },
+  "default": "pilot/300/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/300/REPORT.md",
+      "id": "pilot/300/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "질문을 읽을 때와 답을 쓸 때 어디에 주목할까?"
+    },
+    {
+      "analysis": "dynamics",
+      "analysis_path": [
+        "dynamics"
+      ],
+      "href": "pilot/300/dynamics/FINDINGS.md",
+      "id": "pilot/300/dynamics/FINDINGS.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/dynamics/FINDINGS.pdf",
+      "queries": 300,
+      "report": "pilot/300/dynamics/FINDINGS.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "답을 한 글자씩 만들어 갈 때 주목하는 장면도 바뀔까?"
+    },
+    {
+      "analysis": "generation",
+      "analysis_path": [
+        "generation"
+      ],
+      "href": "pilot/300/generation/FINDINGS.md",
+      "id": "pilot/300/generation/FINDINGS.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/generation/FINDINGS.pdf",
+      "queries": 300,
+      "report": "pilot/300/generation/FINDINGS.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "답을 쓸 때도 질문에서 찾던 장면을 볼까?"
+    },
+    {
+      "analysis": "query",
+      "analysis_path": [
+        "query"
+      ],
+      "href": "pilot/300/query/FINDINGS.md",
+      "id": "pilot/300/query/FINDINGS.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/query/FINDINGS.pdf",
+      "queries": 300,
+      "report": "pilot/300/query/FINDINGS.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "질문을 읽을 때부터 찾는 장면에 주목할까?"
+    },
+    {
+      "analysis": "generation / distribution_analysis",
+      "analysis_path": [
+        "generation",
+        "distribution_analysis"
+      ],
+      "href": "pilot/300/generation/distribution_analysis/REPORT.md",
+      "id": "pilot/300/generation/distribution_analysis/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/generation/distribution_analysis/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/generation/distribution_analysis/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "질문을 읽을 때와 답을 쓸 때 같은 곳을 볼까?"
+    },
+    {
+      "analysis": "generation / head_analysis",
+      "analysis_path": [
+        "generation",
+        "head_analysis"
+      ],
+      "href": "pilot/300/generation/head_analysis/APPENDIX.md",
+      "id": "pilot/300/generation/head_analysis/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/APPENDIX.pdf",
+      "queries": 300,
+      "report": "pilot/300/generation/head_analysis/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "Appendix · 어떤 계산 단계에서 영상 앞부분에 특히 큰 가중치를 줄까?"
+    },
+    {
+      "analysis": "generation / head_analysis",
+      "analysis_path": [
+        "generation",
+        "head_analysis"
+      ],
+      "href": "pilot/300/generation/head_analysis/REPORT.md",
+      "id": "pilot/300/generation/head_analysis/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/REPORT.pdf",
+      "queries": 300,
+      "report": "pilot/300/generation/head_analysis/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "어떤 계산 단계에서 영상 앞부분에 특히 큰 가중치를 줄까?"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/overview/REPORT.md",
+      "id": "pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/token_attention/mtla/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "질문을 읽을 때와 답을 쓸 때의 차이 · pilot"
+    }
+  ],
+  "family": "token_attention/mtla",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "pilot/300/dynamics/FINDINGS.md"
+                    ],
+                    "id": "pilot/300::dynamics",
+                    "kind": "analysis",
+                    "label": "토큰별 attention",
+                    "path": [
+                      "dynamics"
+                    ],
+                    "report": "pilot/300/dynamics/FINDINGS.md",
+                    "result": null
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [],
+                        "documents": [
+                          "pilot/300/generation/head_analysis/APPENDIX.md"
+                        ],
+                        "entries": [
+                          "pilot/300/generation/head_analysis/APPENDIX.md",
+                          "pilot/300/generation/head_analysis/REPORT.md"
+                        ],
+                        "id": "pilot/300::generation/head_analysis",
+                        "kind": "analysis",
+                        "label": "Layer·head attention",
+                        "path": [
+                          "generation",
+                          "head_analysis"
+                        ],
+                        "report": "pilot/300/generation/head_analysis/REPORT.md",
+                        "result": null
+                      },
+                      {
+                        "children": [],
+                        "documents": [],
+                        "entries": [
+                          "pilot/300/generation/distribution_analysis/REPORT.md"
+                        ],
+                        "id": "pilot/300::generation/distribution_analysis",
+                        "kind": "analysis",
+                        "label": "Attention 분포",
+                        "path": [
+                          "generation",
+                          "distribution_analysis"
+                        ],
+                        "report": "pilot/300/generation/distribution_analysis/REPORT.md",
+                        "result": null
+                      }
+                    ],
+                    "documents": [],
+                    "entries": [
+                      "pilot/300/generation/FINDINGS.md"
+                    ],
+                    "id": "pilot/300::generation",
+                    "kind": "analysis",
+                    "label": "Query·답변 attention",
+                    "path": [
+                      "generation"
+                    ],
+                    "report": "pilot/300/generation/FINDINGS.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [],
+                    "id": "pilot/300::hidden",
+                    "kind": "analysis",
+                    "label": "Hidden state similarity",
+                    "path": [
+                      "hidden"
+                    ],
+                    "report": null,
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "pilot/300/query/FINDINGS.md"
+                    ],
+                    "id": "pilot/300::query",
+                    "kind": "analysis",
+                    "label": "Query attention",
+                    "path": [
+                      "query"
+                    ],
+                    "report": "pilot/300/query/FINDINGS.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [],
+                    "id": "pilot/300::spatial",
+                    "kind": "analysis",
+                    "label": "Spatial attention",
+                    "path": [
+                      "spatial"
+                    ],
+                    "report": null,
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [
+                  "pilot/300/REPORT.md"
+                ],
+                "id": "pilot/300::",
+                "kind": "analysis",
+                "label": "MTLA attention",
+                "path": [],
+                "report": "pilot/300/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/300",
+            "kind": "scope",
+            "label": "pilot · 300 queries",
+            "queries": 300
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "MTLA attention",
+                "path": [],
+                "report": "pilot/overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "MTLA attention"
+  },
+  "project": "attention",
+  "schema_version": 1,
+  "title": "MTLA attention"
+}

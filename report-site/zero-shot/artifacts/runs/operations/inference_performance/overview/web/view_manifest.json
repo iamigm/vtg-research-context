@@ -1,0 +1,89 @@
+{
+  "aliases": {},
+  "default": "full/9404/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "full/9404/CACHE_REPORT.md",
+      "id": "full/9404/CACHE_REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/operations/inference_performance/full/9404/CACHE_REPORT.pdf",
+      "queries": 9404,
+      "report": "full/9404/REPORT.md",
+      "scope": "full · 9,404 queries",
+      "scope_key": "full/9404",
+      "title": "같은 영상을 여러 번 준비하지 않아도 입력이 같을까?"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "full/9404/PIPELINE_REVIEW.md",
+      "id": "full/9404/PIPELINE_REVIEW.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/operations/inference_performance/full/9404/PIPELINE_REVIEW.pdf",
+      "queries": 9404,
+      "report": "full/9404/REPORT.md",
+      "scope": "full · 9,404 queries",
+      "scope_key": "full/9404",
+      "title": "영상을 준비하는 작업을 늘렸는데도 GPU가 가끔 쉬는 이유는?"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "full/9404/REPORT.md",
+      "id": "full/9404/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/operations/inference_performance/full/9404/REPORT.pdf",
+      "queries": 9404,
+      "report": "full/9404/REPORT.md",
+      "scope": "full · 9,404 queries",
+      "scope_key": "full/9404",
+      "title": "영상 질문에 답하는 동안 어디에서 시간을 썼을까?"
+    }
+  ],
+  "family": "operations/inference_performance",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "full/9404/CACHE_REPORT.md",
+                  "full/9404/PIPELINE_REVIEW.md"
+                ],
+                "entries": [
+                  "full/9404/CACHE_REPORT.md",
+                  "full/9404/PIPELINE_REVIEW.md",
+                  "full/9404/REPORT.md"
+                ],
+                "id": "full/9404::",
+                "kind": "analysis",
+                "label": "Inference performance",
+                "path": [],
+                "report": "full/9404/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "full/9404",
+            "kind": "scope",
+            "label": "full · 9,404 queries",
+            "queries": 9404
+          }
+        ],
+        "id": "full",
+        "kind": "mode",
+        "label": "full"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Inference performance"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Inference performance"
+}

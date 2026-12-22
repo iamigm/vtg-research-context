@@ -8,7 +8,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "Qwen3-VL-8B Thinking vs Instruct — 동일 pilot 비교",
+      "title": "생각을 길게 적는 모델이 더 정확할까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -20,7 +20,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · baseline/thinking_vs_instruct/pilot",
+      "title": "바로 답하기와 추론한 뒤 답하기 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

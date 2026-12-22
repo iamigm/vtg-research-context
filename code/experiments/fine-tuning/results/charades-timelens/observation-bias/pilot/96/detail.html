@@ -1,0 +1,74 @@
+<!doctype html><html lang="ko" data-family-default data-experiment-detail>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Observation Bias · Charades-TimeLens Val pilot 96 query</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f8;color:#1d3546;font:14px/1.55 system-ui,sans-serif;margin:0}main{max-width:1440px;padding:14px;margin:auto}h1{font-size:19px;margin:0 0 10px}h2{font-size:20px;margin:6px 0 12px;line-height:1.4}h3{font-size:15px;margin:12px 0 5px}small,.note{font-size:12px;color:#486175}button,input,select{background:white;border:1px solid #c8d4dd;padding:7px 10px;color:inherit;font:inherit;border-radius:7px;min-width:0;max-width:100%}button,select,summary{cursor:pointer}button:hover{background:#eff6fc}button:focus-visible{outline:2px solid #2171ad}header,.row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;margin-bottom:9px}header h1{margin:0}#picker{flex:1}#search{max-width:220px}section,article{border:1px solid #d8e0e6;border-radius:10px;background:white;padding:15px;min-width:0}#grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px;margin-top:12px}video{display:block;width:100%;max-height:44vh;aspect-ratio:16/9;background:#121b20;border-radius:8px}#cards{display:grid;gap:11px}article select{font-weight:650;width:100%}pre{font:13px/1.6 monospace;padding:9px;border-radius:6px;background:#f3f6f9;white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 8px}.band{margin:4px 4px 4px 1px;height:26px;position:relative;background:linear-gradient(to right,#fbe6d8 10%,#fcf2e9 10% 20%,#eff3f6 20%)}.band i{display:block;position:absolute;top:4px;bottom:4px;min-width:2px;border-radius:1px}.blue{color:#175b9f}.green{color:#07705e}.orange{color:#ab4c1b}.axis{display:flex;justify-content:space-between;font-size:12px}.legend{font-size:12px;line-height:1.7}.cue{color:#175b9f;padding:3px 6px;font-size:12px}table{width:100%;border-collapse:collapse;text-align:right;font-size:12px}td,th{padding:5px;border-bottom:1px solid #e2e8ef}th:first-child,td:first-child{text-align:left}.table{overflow:auto;max-height:240px}summary{font-size:13px;color:#175b9f;margin-top:8px}a{color:#185d9d}#status{color:#a83d16}.value{font-variant-numeric:tabular-nums;font-size:13px}.links{margin-top:13px;overflow-wrap:anywhere}#source{min-width:0}#info{overflow-wrap:anywhere}
+@media(max-width:900px){#grid{grid-template-columns:1fr}main{padding:9px}section,article{padding:11px}#picker{flex-basis:55%}header h1{font-size:16px}#search{width:48%}#filter{width:48%}#sort{max-width:46%}h2{font-size:17px}}
+</style><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script></head><body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div>
+<main id="source" data-url="../../../../../artifacts/runs/charades-timelens/observation-bias/pilot/96/web/sources.json"><header><h1>Charades-TimeLens · Val pilot 96 query</h1><span class="note">Qwen3-VL-8B-Instruct · 학습 전 · 추가 프레임 진단</span></header>
+<div class="row"><input id="search" type="search" placeholder="질의 또는 영상 ID" aria-label="영상 검색"><select id="filter" aria-label="필터"><option value="all">전체 영상</option><option value="invalid">제약 해제 시 무효</option><option value="changed">초반 억제 후 선택한 시각이 바뀜</option><option value="gain">초반 억제 시 tIoU 상승</option><option value="loss">초반 억제 시 tIoU 하락</option></select><select id="sort" aria-label="정렬"><option value="order">Val 순서</option><option value="diff">위치 변화순</option><option value="score">정확도 변화순</option></select><button id="prev">←</button><select id="picker" aria-label="영상 선택"></select><button id="next">→</button><span id="count"></span></div>
+<div id="status" role="status"></div>
+<div id="grid" hidden><section><span class="note" id="info"></span><h2 id="query"></h2><video id="video" controls muted playsinline preload="metadata"></video>
+<h3>정답과 모델이 예측한 구간</h3><div class="note">시각을 누르면 그 구간이 재생됩니다. tIoU는 정답과 예측이 겹치는 정도로, 1이면 정확히 일치합니다.</div><div class="table"><table><thead><tr><th>조건</th><th>구간 (초)</th><th>tIoU</th></tr></thead><tbody id="pred"></tbody></table></div>
+<h3>두 줄의 시간축 읽는 법</h3><div class="legend"><span class="blue">파랑 · 모델이 적은 시각</span>　<span class="green">초록 · 새로 뽑은 프레임의 시각</span><br><span class="orange">주황 · 처음 적은 시각과 그에 따라 뽑은 두 장</span><br>진한 살구색은 영상의 첫 10%, 연한 살구색은 다음 10%입니다. 막대가 겹치면 아래의 순번별 기록에서 확인하세요.</div>
+<details><summary>처음 예측한 답과 시각을 고르도록 한 질문</summary><pre id="prompt"></pre></details>
+<div class="row links"><a id="self" target="_blank" rel="noopener">샘플 링크</a><a id="raw" target="_blank" rel="noopener">원자료 JSON</a><a id="att" download>Attention NPZ</a></div></section>
+<div id="cards"><article><b class="blue">기준 조건</b><select aria-label="기준 조건" id="ref"></select><div id="left"></div></article><article><b class="green">비교 조건</b><select aria-label="비교 조건" id="vs"></select><div id="right"></div></article></div></div></main>
+<script>
+const $=id=>document.getElementById(id),e=(tag,text,cls)=>{let o=document.createElement(tag);o.textContent=text||'';if(cls)o.className=cls;return o};
+const h=new URLSearchParams(location.hash.slice(1)),video=$('video');
+let list,data,r,selection,epoch=0,stop=null;
+video.ontimeupdate=()=>{if(stop!==null&&video.currentTime>=stop){video.pause();stop=null}};
+function cue(text,start,end){let btn=e('button',text,'cue');btn.onclick=()=>{video.pause();stop=end??null;video.currentTime=start;if(stop!==null)video.play()};return btn}
+function track(host,values,count,color,label){
+ host.append(e('div',label,'note'));let box=e('div','','band');
+ values.forEach((x,i)=>{const mark=e('i');mark.style.left=100*x/r.D+'%';mark.style.width=i<count?'4px':'2px';mark.style.background=i<count?'#c45617':color;mark.style.zIndex=i<count?2:1;mark.title=x.toFixed(3)+'초';box.append(mark)});host.append(box)
+}
+function render(id,target){
+ const k=$(id).value,q=r.conditions[k],m=q.mapping,host=$(target);host.replaceChildren();
+ host.append(e('div','모델이 쓴 원문 · 목표 '+q.k+'개 · 숫자를 10으로 나누면 초 단위','note'),e('pre',q.text||'빈 출력'));
+ if(q.error){host.append(e('p','위치 집계에서 제외 · '+({syntax:'자릿수나 구분자가 다릅니다.',count:'시각 개수가 다릅니다.',truncated:'출력이 중간에 끝났습니다.',range:'영상 길이를 벗어났습니다.'}[q.error]||q.error),'orange'));return}
+ const ratio=(xs,p)=>{const n=xs.filter(z=>z/r.D<p).length;return n+'/'+xs.length+' ('+(100*n/xs.length).toFixed(1)+'%)'};
+ host.append(e('div','처음 고른 시각 '+m.seconds[0].toFixed(1)+'초 · 시각마다 두 장씩 추가','value'));
+ for(const v of [.1,.2])host.append(e('div','첫 '+(v*100)+'% 안 · 시각 '+ratio(m.seconds,v)+' · 프레임 '+ratio(m.pair_pts.flat(),v),'note'));
+ track(host,m.seconds,1,'#175b9f','모델이 고른 시각');track(host,m.pair_pts.flat(),2,'#07705e','새로 뽑은 프레임의 시각');
+ let axis=e('div','','axis');for(const s of ['0','영상 시간 (초)',r.D.toFixed(2)])axis.append(e('span',s));host.append(axis);
+ if(q.attention){let a=q.attention,lab=q.region===null?'무개입':'억제 구간 '+(r.regions.centers[r.regions.starts[q.region]].toFixed(2))+'초부터 '+r.regions.blocks+'개 시점';host.append(e('div',lab+' · 영상 가중치 중 첫 10%의 몫 '+(a.visual_share[0]*100).toFixed(1)+'%','note'))}
+ if(r.finals[k])host.append(e('div','최종 답 · '+r.finals[k].answer.answer,'value'));
+ let more=e('details'),table=e('table'),head=table.createTHead().insertRow(),body=table.createTBody();
+ more.append(e('summary','모델이 쓴 순서대로 두 프레임의 시각 확인'));['순번','선택 (초)','두 프레임 (초)','오차 (초)'].forEach(x=>head.append(e('th',x)));
+ m.seconds.forEach((s,i)=>{let tr=body.insertRow();tr.insertCell().textContent=(i+1)+(m.repeated.includes(i)?' 반복':'');tr.insertCell().append(cue(s.toFixed(1),s));let td=tr.insertCell();for(let v of m.pair_pts[i])td.append(cue(v.toFixed(3),v));tr.insertCell().textContent=Math.abs(m.centers[i]-s).toFixed(3)});
+ let wrap=e('div','','table');wrap.append(table);more.append(wrap);host.append(more);
+ const input=e('details');input.append(e('summary','이 조건의 프롬프트'),e('pre',r.prompts[k.startsWith('sample')?'K':k.split('_')[1]].request_prompt));host.append(input)
+}
+function show(){
+ if(!r)return;render('ref','left');render('vs','right');
+ const hash=new URLSearchParams({sample:r.sample_key,ref:$('ref').value,vs:$('vs').value});
+ history.replaceState(null,'','#'+hash);$('self').href=location.href;window.dispatchEvent(new Event('rollout:context'));
+}
+async function load(){
+ let n=++epoch;selection=$('picker').value;let item=list.find(x=>x.key===selection);$('grid').style.display='none';
+ if(!item){$('status').textContent='해당 영상이 없습니다.';return}
+ $('status').textContent='원자료를 읽고 있습니다.';
+ let url=data.run+'/predictions/'+item.key+'.json';const z=await (await fetch(url)).json();if(n!==epoch)return;r=z;
+ $('info').textContent=r.video_id+' · '+r.D.toFixed(2)+'초 · 원본 '+r.source_fps.toFixed(2)+' FPS · 균일 2 FPS '+r.N+'장 · 기본 시각 개수 '+r.K;
+ $('query').textContent=r.query;video.src=item.video;stop=null;$('raw').href=url;$('att').href=data.run+'/attention/'+item.key+'.npz';
+ $('prompt').textContent=r.initial.answer+'\n\n'+r.prompts.K.request_prompt;$('pred').replaceChildren();
+ function add(name,span,score){let tr=$('pred').insertRow();tr.insertCell().textContent=name;let td=tr.insertCell();if(span)td.append(cue(span.map(x=>x.toFixed(2)).join(' – '),...span));else td.textContent='무효';tr.insertCell().textContent=score===null?'—':score.toFixed(3)}
+ add('정답',item.gt,null);add('균일 2 FPS',r.initial.interval,item.scores.initial);
+ for(const k of ['uniform','real_K','early_K','random1_K','random2_K','random3_K'])add(data.names[k],r.finals[k].answer.interval,item.scores[k]);
+ $('grid').hidden=false;$('grid').style.display='grid';$('status').textContent='';show();document.body.dataset.sample=r.sample_key;
+}
+function filter(){
+ const f=$('filter').value,q=$('search').value.toLowerCase(),sort=$('sort').value;
+ list=data.rows.filter(z=>(f==='all'||z[f])&&(z.key+z.id+z.query).toLowerCase().includes(q));
+ if(sort!=='order')list.sort((a,b)=>Math.abs(b[sort])-Math.abs(a[sort]));
+ $('picker').replaceChildren(...list.map(x=>new Option(x.id+' · '+x.query,x.key)));if(list.some(x=>x.key===selection))$('picker').value=selection;
+ $('count').textContent=list.length+' / '+data.rows.length;load();
+}
+(async()=>{data=await(await fetch($('source').dataset.url)).json();
+ for(const id of ['ref','vs']){let x=$(id);for(let k of Object.keys(data.names))if(k!=='uniform')x.add(new Option(data.names[k],k));x.value=h.get(id)|| (id==='ref'?'real_K':'early_K');if(!x.value)x.selectedIndex=0;x.onchange=show}
+ selection=h.get('sample');$('picker').onchange=load;$('search').oninput=filter;$('filter').onchange=$('sort').onchange=filter;
+ for(const [btn,d] of [['prev',-1],['next',1]])$(btn).onclick=()=>{if(list.length){$('picker').selectedIndex=($('picker').selectedIndex+d+list.length)%list.length;load()}};
+ filter()
+})().catch(err=>{$('status').textContent=String(err)});
+</script></body></html>

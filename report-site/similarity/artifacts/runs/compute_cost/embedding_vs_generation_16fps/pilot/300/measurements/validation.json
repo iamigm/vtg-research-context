@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "samples": 300,
+  "records": 900,
+  "checks": [
+    "exact pilot membership",
+    "16fps source-index sampling, no frame cap",
+    "matched frames across three methods; Instruct temporal padding only",
+    "positive finite measured timings",
+    "no competing GPU processes",
+    "component FLOPs sum",
+    "independent similarity metric and generation IoU recomputation"
+  ]
+}

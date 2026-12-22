@@ -1,0 +1,1 @@
+{"completed":320,"elapsed":807.3900696821511,"epoch":5,"epoch_step":64,"eta_seconds":0.0,"grad_norm":1.1626566648483276,"loss":0.28414906468242407,"lr":2e-05,"peak_gib":35.502646923065186,"queries":1280,"resumed_from":0,"run_id":"charades-holdout-94c05d46d910","stage":"train GT-SFT","timestamp":"2026-12-22T05:30:40.260704+09:00","total":320,"total_queries":1280}

@@ -1,0 +1,458 @@
+{
+  "aliases": {},
+  "default": "allocation_sweep/pilot/900/REPORT.md",
+  "entries": [
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/300/APPENDIX.md",
+      "id": "budget_comparison/pilot/300/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/300/APPENDIX.pdf",
+      "queries": 300,
+      "report": "budget_comparison/pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/300/REPORT.md",
+      "id": "budget_comparison/pilot/300/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/300/REPORT.pdf",
+      "queries": 300,
+      "report": "budget_comparison/pilot/300/REPORT.md",
+      "scope": "pilot · 300 queries",
+      "scope_key": "pilot/300",
+      "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/600/APPENDIX.md",
+      "id": "budget_comparison/pilot/600/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/600/APPENDIX.pdf",
+      "queries": 600,
+      "report": "budget_comparison/pilot/600/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/600/REPORT.md",
+      "id": "budget_comparison/pilot/600/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/600/REPORT.pdf",
+      "queries": 600,
+      "report": "budget_comparison/pilot/600/REPORT.md",
+      "scope": "pilot · 600 queries",
+      "scope_key": "pilot/600",
+      "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/APPENDIX.md",
+      "id": "allocation_sweep/pilot/900/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/APPENDIX.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Appendix · 정답 장면 전체와 시작·끝 중 어디에 집중하는 편이 나을까?"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/A_high.md",
+      "id": "allocation_sweep/pilot/900/A_high.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/A_high.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "A 방식 · 한 장당 목표 100,352픽셀에서 위치별 차이"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/A_low.md",
+      "id": "allocation_sweep/pilot/900/A_low.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/A_low.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "A 방식 · 한 장당 목표 50,176픽셀에서 위치별 차이"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/B_high.md",
+      "id": "allocation_sweep/pilot/900/B_high.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/B_high.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "B 방식 · 한 장당 목표 100,352픽셀에서 위치별 차이"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/B_low.md",
+      "id": "allocation_sweep/pilot/900/B_low.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/B_low.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "B 방식 · 한 장당 목표 50,176픽셀에서 위치별 차이"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/REPORT.md",
+      "id": "allocation_sweep/pilot/900/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/REPORT.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "정답 장면 전체와 시작·끝 중 어디에 집중하는 편이 나을까?"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/900/SPEC.md",
+      "id": "allocation_sweep/pilot/900/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/SPEC.pdf",
+      "queries": 900,
+      "report": "allocation_sweep/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "실험 설계 · 행동 전체와 시작·끝에 화면을 배분하는 실험 설계"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/900/APPENDIX.md",
+      "id": "budget_comparison/pilot/900/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/APPENDIX.pdf",
+      "queries": 900,
+      "report": "budget_comparison/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/900/REPORT.md",
+      "id": "budget_comparison/pilot/900/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/REPORT.pdf",
+      "queries": 900,
+      "report": "budget_comparison/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/900/SPEC.md",
+      "id": "budget_comparison/pilot/900/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/SPEC.pdf",
+      "queries": 900,
+      "report": "budget_comparison/pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "실험 설계 · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?"
+    },
+    {
+      "analysis": "allocation_sweep",
+      "analysis_path": [
+        "allocation_sweep"
+      ],
+      "href": "allocation_sweep/pilot/overview/REPORT.md",
+      "id": "allocation_sweep/pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "allocation_sweep/pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "전체 장면과 시작·끝 중 어디에 더 배정할까 · pilot"
+    },
+    {
+      "analysis": "budget_comparison",
+      "analysis_path": [
+        "budget_comparison"
+      ],
+      "href": "budget_comparison/pilot/overview/REPORT.md",
+      "id": "budget_comparison/pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "budget_comparison/pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "화면 크기를 맞춘 뒤 정답 위치에 집중하면 도움이 될까 · pilot"
+    }
+  ],
+  "family": "sampling/spatial_allocation",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "budget_comparison/pilot/300/APPENDIX.md"
+                    ],
+                    "entries": [
+                      "budget_comparison/pilot/300/APPENDIX.md",
+                      "budget_comparison/pilot/300/REPORT.md"
+                    ],
+                    "id": "pilot/300::budget_comparison",
+                    "kind": "analysis",
+                    "label": "공간 예산 비교",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "report": "budget_comparison/pilot/300/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "pilot/300::",
+                "kind": "analysis",
+                "label": "Spatial–temporal allocation",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "pilot/300",
+            "kind": "scope",
+            "label": "pilot · 300 queries",
+            "queries": 300
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "budget_comparison/pilot/600/APPENDIX.md"
+                    ],
+                    "entries": [
+                      "budget_comparison/pilot/600/APPENDIX.md",
+                      "budget_comparison/pilot/600/REPORT.md"
+                    ],
+                    "id": "pilot/600::budget_comparison",
+                    "kind": "analysis",
+                    "label": "공간 예산 비교",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "report": "budget_comparison/pilot/600/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "pilot/600::",
+                "kind": "analysis",
+                "label": "Spatial–temporal allocation",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "pilot/600",
+            "kind": "scope",
+            "label": "pilot · 600 queries",
+            "queries": 600
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "allocation_sweep/pilot/900/APPENDIX.md",
+                      "allocation_sweep/pilot/900/A_high.md",
+                      "allocation_sweep/pilot/900/A_low.md",
+                      "allocation_sweep/pilot/900/B_high.md",
+                      "allocation_sweep/pilot/900/B_low.md",
+                      "allocation_sweep/pilot/900/SPEC.md"
+                    ],
+                    "entries": [
+                      "allocation_sweep/pilot/900/APPENDIX.md",
+                      "allocation_sweep/pilot/900/A_high.md",
+                      "allocation_sweep/pilot/900/A_low.md",
+                      "allocation_sweep/pilot/900/B_high.md",
+                      "allocation_sweep/pilot/900/B_low.md",
+                      "allocation_sweep/pilot/900/REPORT.md",
+                      "allocation_sweep/pilot/900/SPEC.md"
+                    ],
+                    "id": "pilot/900::allocation_sweep",
+                    "kind": "analysis",
+                    "label": "공간·시간 배정",
+                    "path": [
+                      "allocation_sweep"
+                    ],
+                    "report": "allocation_sweep/pilot/900/REPORT.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [
+                      "budget_comparison/pilot/900/APPENDIX.md",
+                      "budget_comparison/pilot/900/SPEC.md"
+                    ],
+                    "entries": [
+                      "budget_comparison/pilot/900/APPENDIX.md",
+                      "budget_comparison/pilot/900/REPORT.md",
+                      "budget_comparison/pilot/900/SPEC.md"
+                    ],
+                    "id": "pilot/900::budget_comparison",
+                    "kind": "analysis",
+                    "label": "공간 예산 비교",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "report": "budget_comparison/pilot/900/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "pilot/900::",
+                "kind": "analysis",
+                "label": "Spatial–temporal allocation",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "pilot/900",
+            "kind": "scope",
+            "label": "pilot · 900 queries",
+            "queries": 900
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "allocation_sweep/pilot/overview/REPORT.md"
+                    ],
+                    "id": "pilot/overview::allocation_sweep",
+                    "kind": "analysis",
+                    "label": "공간·시간 배정",
+                    "path": [
+                      "allocation_sweep"
+                    ],
+                    "report": "allocation_sweep/pilot/overview/REPORT.md",
+                    "result": null
+                  },
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "budget_comparison/pilot/overview/REPORT.md"
+                    ],
+                    "id": "pilot/overview::budget_comparison",
+                    "kind": "analysis",
+                    "label": "공간 예산 비교",
+                    "path": [
+                      "budget_comparison"
+                    ],
+                    "report": "budget_comparison/pilot/overview/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "Spatial–temporal allocation",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Spatial–temporal allocation"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Spatial–temporal allocation"
+}

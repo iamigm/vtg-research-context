@@ -1,0 +1,412 @@
+{
+  "n_queries": 30,
+  "unique_videos": 30,
+  "performance": {
+    "baseline": {
+      "mIoU": {
+        "value": 0.40852385077185194,
+        "delta": 0.0,
+        "delta_ci95": null
+      },
+      "R@.3": {
+        "value": 0.5,
+        "delta": 0.0,
+        "delta_ci95": null
+      },
+      "R@.5": {
+        "value": 0.43333333333333335,
+        "delta": 0.0,
+        "delta_ci95": null
+      },
+      "R@.7": {
+        "value": 0.26666666666666666,
+        "delta": 0.0,
+        "delta_ci95": null
+      }
+    },
+    "conditioned_branches": {
+      "mIoU": {
+        "value": 0.40852385077185194,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.3": {
+        "value": 0.5,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.5": {
+        "value": 0.43333333333333335,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.7": {
+        "value": 0.26666666666666666,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "conditioned_paraphrases": {
+      "mIoU": {
+        "value": 0.39987065211865325,
+        "delta": -0.008653198653198645,
+        "delta_ci95": [
+          -0.02777777777777778,
+          0.0012121212121212273
+        ]
+      },
+      "R@.3": {
+        "value": 0.5,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.5": {
+        "value": 0.43333333333333335,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.7": {
+        "value": 0.26666666666666666,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "unconditioned_branches": {
+      "mIoU": {
+        "value": 0.40852385077185194,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.3": {
+        "value": 0.5,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.5": {
+        "value": 0.43333333333333335,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "R@.7": {
+        "value": 0.26666666666666666,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "consistency": {
+    "conditioned_branches": {
+      "C": null,
+      "n_C": 0,
+      "n_missing_C": 30,
+      "A": 0.9846938775510204,
+      "error_auroc": null,
+      "error_count": 0,
+      "correct_count": 0,
+      "C_error": null,
+      "C_correct": null,
+      "A_error": 1.0,
+      "K_distribution": {
+        "0": 2,
+        "1": 28
+      },
+      "baseline_retained": 28,
+      "n_generated": 30,
+      "n_valid": 28,
+      "n_invalid": 2
+    },
+    "conditioned_paraphrases": {
+      "C": 0.8818741067544895,
+      "n_C": 11,
+      "n_missing_C": 19,
+      "A": 0.8472939286110995,
+      "error_auroc": 0.375,
+      "error_count": 4,
+      "correct_count": 7,
+      "C_error": 0.9103194103194103,
+      "C_correct": 0.8656196475745347,
+      "A_error": 0.7515716509769226,
+      "K_distribution": {
+        "0": 2,
+        "1": 17,
+        "2": 2,
+        "3": 9
+      },
+      "baseline_retained": 25,
+      "n_generated": 52,
+      "n_valid": 48,
+      "n_invalid": 4
+    },
+    "unconditioned_branches": {
+      "C": null,
+      "n_C": 0,
+      "n_missing_C": 30,
+      "A": 0.9505980639990136,
+      "error_auroc": null,
+      "error_count": 0,
+      "correct_count": 0,
+      "C_error": null,
+      "C_correct": null,
+      "A_error": 0.9363544813695871,
+      "K_distribution": {
+        "0": 2,
+        "1": 28
+      },
+      "baseline_retained": 28,
+      "n_generated": 30,
+      "n_valid": 28,
+      "n_invalid": 2
+    }
+  },
+  "paired_consistency": [
+    {
+      "arm": "conditioned_branches",
+      "n": 0,
+      "delta": null,
+      "ci95": null
+    },
+    {
+      "arm": "unconditioned_branches",
+      "n": 0,
+      "delta": null,
+      "ci95": null
+    }
+  ],
+  "scope": "pilot",
+  "planned_queries": 30,
+  "complete": true,
+  "source_sha256": {
+    "/home/irteam/experiments/zero-shot/artifacts/common/cohorts/nested_pilot_v1/pilot_300/samples.json": "b4232e420a9f9f1a5a4f07fc8f84dde2f372be29935f6dc1dc152a3a9e3d0fdf",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00027.json": "b0fcb00a93c2e3e4819774f8b1130e4be9882839c26832003edae9b79a1d7945",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00103.json": "d3dda8b840fc4fdb26b41bd30aef558a688082f24dea54bbc6a1484180a8ab72",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00109.json": "9136061c4afedaf42f9ec06080380c858e92a9ad79092afdf2dcf3281944bd72",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00123.json": "df231793c07e00815fd49acd1928d3824458bb2090f3354abcac10607571f17e",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00131.json": "93cce68bf6d0a9e4e3deec14d4f51548c3b5dffa421ba2fd72a9cf2322711d2d",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00178.json": "bc4e642aa1a5686b94b1989414ffa10069af64bd2fb485fbfa5fc6db97f7d619",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00188.json": "df009b2b2227b18d173445e600d672260256bb8ba3225ea03187be4053866731",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00285.json": "0db620959c6946ba7fccd0d0b04926cfaf7ae40b85e0e14fb14de79b6191dddc",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00293.json": "04f74d22a81eb7a56c9a3cdf6d2e9f19fec92c82f39dec8e0fdcfc84dccbae6b",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00323.json": "b9f690aecba29ab67eae9c7a3f85a0da6c0add3c111e329b2baa11233ffe393d",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00054.json": "6ea59a172bc8626de468adb0097bcf3ef2fa270b7135f7bc8dcc191d00024575",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00205.json": "db52e8fb79814520eb4ef40c9ad5b2480f32fa60bc5162aab5668609a0a434c1",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00218.json": "6094fd897593359f4589e20e56a5b79f061526d620aa52fb9bbbb1ccf07dd9c7",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00245.json": "b87660778dfb0a79d15486db51cb15b4a356f6dbd2434c81b055cc08d72179df",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00261.json": "3e4ee59a55ae8cde00b030a31c30a9aa1c88dd1aec46dad745ee02fe745a1d9b",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00263.json": "406c3e04150e0d6a4a818f4b810fb09b80d5d16e7efbb7196e6b96bb959016e7",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00356.json": "591705f322d4fe90bc080a26fb29519623184840407313f33cdaf8b81d2ffe55",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00376.json": "dd82b0c083a3468d0cba836bb2e0929ab1a9f5493f67127d9316ca7070daed06",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00386.json": "01059fceba9f33fa9a6164036753dbdfd4c3dd9be787fb741c0074ce9a4e54bd",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00459.json": "0477f32e159e53700e461d08191bd9bf06fb151484162d71622c7bab0a5a3881",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00014.json": "cdacb0df6ba6e2273098a8b3996e670233e327b39af3ecccf3e618287fa04bb9",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00052.json": "fb06fea1c381c20fc7566a2209a82fd0ee660ca3885614bda7f1f6e0ff4219ff",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00055.json": "595144b0f409d72aaae511067d99beb10e64f1ddcfd0975771e5673323bf43d6",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00062.json": "48aad5f10442b91cd9e9637b99f76fda7082b68684ca066fa3fc50cdaaed3b16",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00066.json": "1b78808b8871c7a9d04f88b483b6cca974bdf5dd130cfe24d660f889bd0431ec",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00089.json": "55c03ea622fab15148cd23f847ebfabdca0ba5a09ad56662b2d4cc0f55d4ba24",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00094.json": "f856e2f17b0ebac3e5eaa90d35c9e594eb3fbdca949919be88c109ee8aec35da",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00115.json": "71f6bf3eb833138dd4d66111a1890329238aa16a0e21b9434cbe1e2d1ff4f98d",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00143.json": "7920a6760df0b8dcd207b50f30f3944611c49fe8f0f878e75f7828e9ec8bdcf1",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00147.json": "c78c728b06eb7f8a1e180569f492b4925d849d02b1421bb166508e3a59a03f7a",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/config.json": "90f44a282d4d9c63db044da950318b760617bdb4296764bb19b82b15193e82ed",
+    "/home/irteam/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/selection.json": "b60ee28d6d172f247218c63baebc6ee0096c5097d0b0ee7b7dcf31c748a42b66"
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 42,
+    "unit": "dataset-stratified paired video cluster"
+  },
+  "count_matched": {
+    "n_queries": 0,
+    "unique_videos": 0,
+    "performance": {
+      "baseline": {
+        "mIoU": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.3": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.5": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.7": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        }
+      },
+      "conditioned_branches": {
+        "mIoU": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.3": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.5": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.7": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        }
+      },
+      "conditioned_paraphrases": {
+        "mIoU": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.3": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.5": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.7": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        }
+      },
+      "unconditioned_branches": {
+        "mIoU": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.3": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.5": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        },
+        "R@.7": {
+          "value": null,
+          "delta": null,
+          "delta_ci95": null
+        }
+      }
+    },
+    "consistency": {
+      "conditioned_branches": {
+        "C": null,
+        "n_C": 0,
+        "n_missing_C": 0,
+        "A": null,
+        "error_auroc": null,
+        "error_count": 0,
+        "correct_count": 0,
+        "C_error": null,
+        "C_correct": null,
+        "A_error": null,
+        "K_distribution": {},
+        "baseline_retained": 0,
+        "n_generated": 0,
+        "n_valid": 0,
+        "n_invalid": 0
+      },
+      "conditioned_paraphrases": {
+        "C": null,
+        "n_C": 0,
+        "n_missing_C": 0,
+        "A": null,
+        "error_auroc": null,
+        "error_count": 0,
+        "correct_count": 0,
+        "C_error": null,
+        "C_correct": null,
+        "A_error": null,
+        "K_distribution": {},
+        "baseline_retained": 0,
+        "n_generated": 0,
+        "n_valid": 0,
+        "n_invalid": 0
+      },
+      "unconditioned_branches": {
+        "C": null,
+        "n_C": 0,
+        "n_missing_C": 0,
+        "A": null,
+        "error_auroc": null,
+        "error_count": 0,
+        "correct_count": 0,
+        "C_error": null,
+        "C_correct": null,
+        "A_error": null,
+        "K_distribution": {},
+        "baseline_retained": 0,
+        "n_generated": 0,
+        "n_valid": 0,
+        "n_invalid": 0
+      }
+    },
+    "paired_consistency": [
+      {
+        "arm": "conditioned_branches",
+        "n": 0,
+        "delta": null,
+        "ci95": null
+      },
+      {
+        "arm": "unconditioned_branches",
+        "n": 0,
+        "delta": null,
+        "ci95": null
+      }
+    ]
+  }
+}

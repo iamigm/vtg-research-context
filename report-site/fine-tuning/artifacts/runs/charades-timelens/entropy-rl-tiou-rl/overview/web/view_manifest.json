@@ -1,0 +1,77 @@
+{
+  "aliases": {
+    "pilot/256/detail.html": "pilot/256/REPORT.md"
+  },
+  "default": "pilot/256/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/256/APPENDIX.md",
+      "id": "pilot/256/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.pdf",
+      "queries": 256,
+      "report": "pilot/256/REPORT.md",
+      "scope": "pilot · 256 queries",
+      "scope_key": "pilot/256",
+      "title": "Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 부록 · Test pilot 256 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/256/REPORT.md",
+      "id": "pilot/256/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.pdf",
+      "queries": 256,
+      "report": "pilot/256/REPORT.md",
+      "scope": "pilot · 256 queries",
+      "scope_key": "pilot/256",
+      "title": "Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 · Test pilot 256 query"
+    }
+  ],
+  "family": "charades-timelens/entropy-rl-tiou-rl",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/256/APPENDIX.md"
+                ],
+                "entries": [
+                  "pilot/256/APPENDIX.md",
+                  "pilot/256/REPORT.md"
+                ],
+                "id": "pilot/256::",
+                "kind": "analysis",
+                "label": "Entropy RL · tIoU RL",
+                "path": [],
+                "report": "pilot/256/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/256",
+            "kind": "scope",
+            "label": "pilot · 256 queries",
+            "queries": 256
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Entropy RL · tIoU RL"
+  },
+  "project": "fine-tuning",
+  "report_only_appendix": true,
+  "schema_version": 1,
+  "title": "Entropy RL · tIoU RL"
+}

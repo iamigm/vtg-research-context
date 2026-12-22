@@ -1,23 +1,35 @@
-# Appendix · Rollout reconsideration · pilot300
+# Appendix · 완성한 답을 다시 검토한 효과 · pilot 300 query
+
+**영상 속 행동의 시작과 끝을 한 번 답한 뒤 후보들을 다시 검토하면 더 정확해질까?** Charades-TimeLens, ActivityNet-TimeLens, QVHighlights-TimeLens에서 각각 100개씩 뽑은 300개 질문으로 비교했다. 각 질문에서 모델은 문장에 나온 행동이 영상의 몇 초부터 몇 초까지인지 답했다. 평균 겹침 점수(mIoU)는 0부터 1까지이고 높을수록 좋다.
+
+**첫 답의 평균 점수는 0.4870점, 후보를 최대 8개 모아 한 번 다시 답한 점수는 0.4957점이었다.** 최대 32개를 모아 모델이 장면과 시간 경계를 채점하면 0.4907점이었다. 같은 후보 범위에서 모델을 다시 호출하지 않고 후보끼리의 겹침과 생성 확률로 고르면 0.5051점이었다.
+
+한 질문의 답 후보 중 처음 8개 또는 32개를 모았다. 이 범위를 pool8, pool32라고 쓴다. 단순히 한 번 다시 답하는 방식(direct), 모델이 확인할 후보를 스스로 고르는 방식(agent), 장면과 경계를 채점하는 방식(verifier), 두 후보씩 대결시키는 방식(tts)을 비교했다.
+
+이 부록은 후보를 만드는 과정과 결과를 해석하는 데 필요한 세부 조건을 다룬다. 후보를 최대 32개 모았을 때, 모델이 검사 순서를 직접 정하면 0.4828점, 장면과 경계를 채점하면 0.4907점, 최대 8개를 두 개씩 겨루면 0.4782점이었다. 세 값은 같은 질문을 쓴 각 방법의 평균이다. 재검토 비용이 큰 방법일수록 정확하다는 경향은 보이지 않았다.
 
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
+표의 한 행이 질문 한 개에 해당하는지, 같은 질문에서 새로 만든 여러 답에 해당하는지 확인해야 한다. 질문 수와 후보 수는 서로 다른 분모다.
 
 <!-- report-part:1:begin -->
 <!-- rollout-methods:begin -->
 
-## Autoregressive decoding — 시간 구간 답변은 어떻게 만들어지는가
+## 시간 구간을 숫자로 쓰는 과정
 
-모델은 start와 end를 한 번에 독립적으로 고르지 않는다. 응답을 앞에서부터 token 하나씩 생성한다. 앞에서 선택한 token들이 다음 token의 확률을 바꾼다. 이 생성 방식을 **autoregressive decoding**이라고 한다.
+여기서 토큰은 모델이 한 번에 쓰는 문자나 단어 조각이다. 예를 들어 종료 시각이 ‘1’로 시작하면 다음 한 글자에 따라 1초대가 될 수도, 10초 이상이 될 수도 있다.
 
-예를 들어 start의 첫 token이 `1`이어도, 뒤에 `.`이 오면 1초대가 되고 `4`가 오면 14초 또는 그 뒤로 더 이어지는 숫자가 될 수 있다. 그 start를 생성한 뒤에 end를 쓰므로, start를 바꿔 생성한 답의 end도 새 조건에서 계산해야 한다.
+모델은 시작 시각을 먼저 쓰고 그 뒤에 종료 시각을 쓴다. 앞에서 어떤 토큰을 썼느냐에 따라 다음에 쓸 토큰의 확률이 바뀐다. 이 방식을 자기회귀 생성(autoregressive decoding)이라고 한다.
 
-각 step에서 확률이 가장 높은 token을 고르면 **greedy decoding**이다. 어떤 위치에서 다른 token을 강제로 선택하고 그 뒤를 greedy로 완성하면 그 선택이 어떤 다른 interval로 이어지는지 볼 수 있다. 이때 같은 interval을 얻어도 실제 token 순서가 다르면 모델이 따라간 경로는 다르다.
+가령 시작 시각의 첫 글자가 `1`일 때 다음 글자가 `.`이면 1초대가 된다. `4`라면 14초이거나 더 긴 숫자의 일부일 수 있다. 시작 시각이 달라졌다면 뒤에 오는 종료 시각도 다시 생성해야 한다.
+
+매번 확률이 가장 높은 토큰을 고르면 greedy 방식이다. 한 자리에서만 다른 토큰을 강제로 넣고 나머지는 다시 greedy로 쓰면 그 선택으로 시간이 얼마나 바뀌는지 알 수 있다. 숫자로 읽은 구간이 같아도 실제로 쓴 토큰이 다르면 서로 다른 생성 경로다.
 
 아래는 이 설명의 정확한 기호와 계산식이다. 뒤의 방법별 토글도 실제 실행 코드에 대응한다. 논문 알고리즘을 변형한 부분은 해당 토글에 적었으며, snake_case 문자열은 저장된 실험 식별자다.
 
-### Notation — 기호가 가리키는 값
+### 수식에 나오는 기호
+
+표에서 입력과 이미 쓴 답을 먼저 구분한다. 같은 숫자를 쓰더라도 앞에서 생성한 문장이 다르면 다음 숫자의 확률이 달라진다.
 
 | 기호·용어 | 이 문서에서의 의미 |
 |---|---|
@@ -56,7 +68,9 @@ $$
 
 일반 timestamp 응답에는 seconds 형식을 요청했지만 별도 형식으로 강제 변환한 뒤 token distribution을 측정하지 않았다. parsing에서 `MM:SS`·`HH:MM:SS` 예외를 처리하는 계열도, 분포는 실제로 생성된 원래 token prefix에서 계산한다. 동일 시각의 표기만 같다고 context를 합치지 않는다. JSON proposal은 별도의 prompt를 추가한 model operation이므로 원래 timestamp 응답과 context 및 distribution이 다르다.
 
-### Probability normalization — 어떤 집합 안에서의 확률인가
+### 어느 후보를 분모에 넣은 확률인가
+
+전체 어휘에서의 확률과 몇 개 후보만 남겨 다시 합계를 1로 맞춘 확률은 크기가 다르다. 예를 들어 두 후보에 각각 0.10과 0.05를 줬다면 그 둘만 비교한 첫 후보의 몫은 0.10 ÷ 0.15, 약 67%다.
 
 다음 세 값은 분모가 다르다. 전체 vocabulary에서 한 token이 나올 확률, 두 응답만 비교한 조건부 확률, 유한한 interval 후보 목록 안에서의 조건부 확률을 섞지 않는다.
 
@@ -75,7 +89,9 @@ q_i=\frac{\exp(\ell_i-\ell_{\max})}{\sum_{j\in\mathcal C}\exp(\ell_j-\ell_{\max}
 \ell_{\max}=\max_{j\in\mathcal C}\ell_j.
 $$
 
-### Evaluation and cost — 성능과 계산량
+### 정답과의 겹침 및 계산 비용
+
+정답을 아는 채점자가 가장 좋은 후보를 골랐을 때의 점수와 실제로 모델이 선택한 답의 점수를 나란히 본다. 계산량에는 후보를 만들어 놓고 버린 비용도 포함될 수 있다.
 
 query 수를 $N$, 해당 query의 평가 IoU를 $u_n$이라고 하면 $\mathrm{mIoU}=N^{-1}\sum_n u_n$, $R@\tau=N^{-1}\sum_n\mathbf1[u_n\ge\tau]$이며 $\tau\in\{0.3,0.5,0.7\}$이다. mIoU와 R은 높을수록 좋다. 둘 다 기본 범위는 0–1이며, 기존 표에서 %로 표시한 값은 100을 곱한 값이다. $\Delta R$의 pp는 $100(R_{\mathrm{method}}-R_{\mathrm{reference}})$다. 실패 응답의 처리와 interval 유효성은 각 계열의 실제 정책을 아래에 따로 명시한다.
 
@@ -83,7 +99,9 @@ query 수를 $N$, 해당 query의 평가 IoU를 $u_n$이라고 하면 $\mathrm{m
 
 후보 수, node expansion 수, model operation 수, decoder input token 수는 서로 다른 예산이다. token 수에는 새 prompt 처리·prefix replay·생성 token의 실제 입력 처리를 구분해 기록하고, 영상 prefill은 별도로 표시한다. 같은 token 상한이 같은 FLOPs나 latency를 보장하지 않는다. exact cache reuse로 실제 실행이 줄어든 경우에도, 각 방법을 독립 배치할 때 필요한 비용과 실제 실행 비용을 구분한다.
 
-## Shared pipeline — 기존 rollout 후보를 재검토하는 실험
+## 다시 영상을 볼 후보를 추린 방법
+
+처음 만든 후보를 전부 다시 평가하는 대신 중복되는 구간을 걸러냈다. 후보를 모을 수 있는 최대 개수와 실제로 다시 평가한 개수가 다를 수 있다.
 
 고정 pilot300·600·900은 같은 질문 순서의 중첩 cohort로 관리한다. 각 범위의 완료 여부는 보고서 상단의 상태를 따른다. 같은 Qwen3-VL-8B-Instruct와 기존 frame·input hash를 재사용한다. 앞선 deterministic rollout에서 이미 완성한 8개 또는 32개 경로를 읽고, 그 후보를 근거로 **새 model context에서 추가 추론**한다. 원래 token tree를 다시 열어 미탐색 prefix를 확장한 실험은 아니다.
 
@@ -101,7 +119,9 @@ $$
 
 agent·verifier·test-time scaling은 서로 배타적인 이론 분류가 아니다. 여기서는 아래와 같이 **실제 수행 절차와 계산량 배분**으로 구분했다. direct regeneration은 추가 review를 하지 않는 control이다.
 
-## Review procedures — 방법별 수행과 예산
+## 무엇을 다시 검토하고 몇 번 계산했나
+
+후보에 점수를 매기는 단계와 최종 시각을 답하는 단계를 나누어 본다. 좋은 후보를 고르고도 마지막에 다른 시각을 답할 수 있기 때문이다.
 <details id="method-direct-regeneration">
 <summary>Direct regeneration — 후보 목록만 주고 답을 다시 생성</summary>
 
@@ -191,9 +211,11 @@ $$
 <!-- rollout-methods:end -->
 <!-- report-part:1:end -->
 <!-- report-part:6:begin -->
-## Clustering sensitivity
+## 다른 장면으로 바뀌었다고 보는 기준을 바꾸면
 
-semantic gold가 아닌 temporal proxy의 threshold 민감도다. 분모는 두 응답이 모두 valid인 query다.
+두 예측이 시간상 덜 겹치면 서로 다른 장면을 가리킬 수 있다. 실제 영상 속 행동이 달라졌는지는 이 수치로 확정할 수 없다.
+
+두 답이 모두 유효한 질문만 비교했다. 시간대가 바뀌었다고 분류하는 기준을 0.3, 0.5, 0.7로 바꿔 분류가 얼마나 달라지는지 확인한다.
 
 | method | n | switch @.3 | switch @.5 | switch @.7 |
 |---|---:|---:|---:|---:|
@@ -217,7 +239,9 @@ semantic gold가 아닌 temporal proxy의 threshold 민감도다. 분모는 두 
 
 <!-- report-part:6:end -->
 <!-- report-part:7:begin -->
-## Model selection와 final regeneration
+## 고른 후보와 마지막에 다시 쓴 답이 같았나
+
+selected는 모델이 골랐던 후보이고 final은 마지막에 실제로 출력한 답이다. 두 열의 차이는 답을 다시 쓰면서 얻거나 잃은 점수다.
 
 verifier/TTS가 실제로 선택한 기존 candidate의 IoU와 final regeneration의 IoU를 구분한다. agent의 inspection 대상은 선택 결과로 간주하지 않는다.
 
@@ -232,7 +256,9 @@ verifier/TTS가 실제로 선택한 기존 candidate의 IoU와 final regeneratio
 
 <!-- report-part:7:end -->
 <!-- report-part:8:begin -->
-## event change와 boundary refinement
+## 다른 시간대로 옮긴 경우와 비슷한 시간대에서 경계를 고친 경우
+
+처음과 나중에 예측한 구간의 겹침을 기준으로 두 경우를 나눴다. 장면에 붙인 별도의 정답 표시는 없다.
 
 temporal clustering은 semantic event identity gold가 아닌 proxy다. switch는 valid 두 응답의 cluster 변경, event recovery는 greedy IoU<0.1에서 switch 후 IoU≥0.5가 된 경우다. same-cluster boundary 지표는 greedy IoU≥0.5인 paired-valid query에 조건부이며 분모를 별도로 표시한다. endpoint MAE는 두 endpoint의 절대오차 평균(seconds), 낮을수록 좋다.
 
@@ -258,7 +284,9 @@ temporal clustering은 semantic event identity gold가 아닌 proxy다. switch�
 
 <!-- report-part:8:end -->
 <!-- report-part:9:begin -->
-## token distribution과 path probability
+## 숫자별 확률과 완성한 답의 확률
+
+중간 숫자 한 개의 확률과 전체 답이 생성될 확률은 서로 다른 값이다. 최종적으로 영상에 맞는 답인지 판단할 때는 GT와의 겹침을 사용한다.
 
 같은 token prefix를 review context에서 재평가했다. 아래 positive log-odds Δ는 원래 선택에 비해 대체 token을 더 선호하게 됐다는 뜻이다. GT에 가까운지와는 별도다. JS divergence는 전체 어휘 분포 차이이며0이면 같다.
 

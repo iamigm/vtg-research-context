@@ -2,13 +2,19 @@
 <!-- report-part:0:begin -->
 # Span 전용 LM head와 zero-shot 비교 · pilot300 (300질문)
 
+**시간만 답하게 하면 정답 구간을 더 잘 찾을까?**
+
+세 데이터셋에서 질문 100개씩을 뽑아 Qwen2.5와 Qwen3에 같은 300개를 제시했다. 원래처럼 자유롭게 답할 때와 숫자·기호 등 526개 후보 중에서만 고를 때를 비교했다. 모델을 다시 학습하지 않았다.
+
+효과는 모델과 데이터셋에 따라 달랐다. 예측과 정답의 겹침 점수(IoU)가 0.5 이상인 답은 Qwen2.5의 QVHighlights 100개에서 24개에서 46개로 늘었다. Qwen3의 Charades 100개에서는 49개에서 39개로 줄었다. 아래 표는 각 조건의 100개 질문을 따로 센다.
+
 **Qwen2.5는 QVHighlights에서 가장 크게 개선됐고, Qwen3는 Charades에서 뚜렷하게 악화됐다.** Qwen2.5의 ActivityNet도 평균 성능이 올랐지만, Charades에서는 지표별 방향이 달랐다. Qwen3는 세 벤치마크 모두 평균 성능이 낮아졌으며, ActivityNet·QVHighlights의 변화 구간은 0을 포함한다.
 
 완료 상태: **600/600 모델·query 쌍**. 모델 2종 × 벤치마크 3종 × 100 query이며 고유 query는 300개다. 아래 정량 결과는 저장된 예측으로 계산했고, 공식 TimeLens evaluator의 12개 평가군과 일치한다.
 
 <!-- report-part:0:end -->
 <!-- report-part:1:begin -->
-## 비교 대상과 실험 조건
+## 모델이 쓸 수 있는 표현만 어떻게 바꿨나
 
 **표본 선정:** 별도의 기존 TimeLens pilot manifest를 찾지 못해, 통합된 9,404개 zero-shot 결과에서 벤치마크별 `random.Random(42).sample(..., 100)`으로 추출했다. 각 벤치마크에서 seed를 다시 42로 설정했다. 기존 일반 벤치마크 300개 목록과는 다르다. 이 새 고정 목록을 모든 비교군에 동일하게 적용했다. [샘플 목록](../../../../../artifacts/common/predictions/legacy/cohorts/pilot_300/samples.json)과 [선정 기록](../../../../../artifacts/common/predictions/legacy/cohorts/pilot_300/selection.json)에 정확한 ID·출처 해시를 남겼다.
 
@@ -37,9 +43,11 @@ Please find the visual event described by the sentence '{query}', determining it
 
 <!-- report-part:1:end -->
 <!-- report-part:2:begin -->
-## 정량 결과
+## 같은 질문 100개에서 두 방식은 얼마나 맞혔나
 
 모든 성능 값은 %. 각 행은 100 query다. 기준선과 제한 head를 같은 샘플에서 비교했다.
+
+위아래 두 행이 같은 100개 질문에 대한 결과다. 예를 들어 R@1@0.5가 42라면, 질문당 첫 번째 예측 하나를 채점했을 때 100개 중 42개가 겹침 점수 0.5 이상이었다는 뜻이다.
 
 | 모델 | 벤치마크 | 설정 | R@1@0.3 | R@1@0.5 | R@1@0.7 | mIoU |
 |---|---|---|---:|---:|---:|---:|
@@ -60,9 +68,11 @@ Please find the visual event described by the sentence '{query}', determining it
 
 <!-- report-part:2:end -->
 <!-- report-part:3:begin -->
-## Paired 변화와 불확실성
+## 틀린 답을 고친 경우와 맞던 답을 놓친 경우
 
 변화량은 제한 head − zero-shot이며 단위는 %p다. 95% 구간은 영상 단위 paired bootstrap 2,000회, seed 42로 계산했다. 같은 영상의 여러 query를 함께 재표집한다. 아래 구간은 각 비교의 탐색적 추정이며 다중비교 보정은 하지 않았다. 실패↔성공은 IoU 0.5 기준이다.
+
+두 방식의 정답 수가 같아도 정답을 맞힌 질문은 다를 수 있다. 바뀐 질문 수는 실패→성공과 성공→실패를 함께 읽는다. 예측 구간이 완전히 같았는지는 마지막 열을 본다.
 
 | 모델 | 벤치마크 | ΔR@1@0.5 [95% 구간] | ΔmIoU [95% 구간] | 실패→성공 | 성공→실패 | 예측 구간 동일 |
 |---|---|---:|---:|---:|---:|---:|

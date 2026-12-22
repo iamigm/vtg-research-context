@@ -1,8 +1,8 @@
 # 실험별 정량 결과표
 
-2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,290개를 아래에 연결했다. 현재 확인한 압축 표 39개를 더하면 총 1,329개다.
+2026-12-22 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,370개를 아래에 연결했다. 현재 확인한 압축 표 40개를 더하면 총 1,410개다.
 
-[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 39개 · 이전 사본 0개 · 사본 없음 0개
+[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 40개 · 이전 사본 0개 · 사본 없음 0개
 
 이전 사본과 사본이 없는 표는 현재 합계에서 제외했다. 행 수는 열 이름과 빈 줄을 제외한 레코드 수다. 질의 하나에 여러 조건이나 토큰이 대응할 수 있어 표본 수와 다를 수 있다.
 
@@ -1320,3 +1320,88 @@
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [compute_cost.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/compute_cost.csv) | 7,200 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [metrics.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/metrics.csv) | 360 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [spatial_inputs.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/spatial_inputs.csv) | 1,800 | 14 |
+
+## fine-tuning · 80개
+
+| 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
+| --- | --- | ---: | ---: |
+| fine-tuning/artifacts/common/charades_timelens | [exposure.csv](../evidence/experiments/fine-tuning/artifacts/common/charades_timelens/exposure.csv) | 3,363 | 13 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [argmax_ties.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/argmax_ties.csv) | 4 | 10 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [branch.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/branch.csv) | 12 | 10 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [branch_contrast.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/branch_contrast.csv) | 5 | 6 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [forced.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/forced.csv) | 8 | 6 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [forced_paired.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/forced_paired.csv) | 8 | 8 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [free.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/free.csv) | 4 | 19 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [mechanism.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/mechanism.csv) | 4 | 12 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [paired.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/paired.csv) | 4 | 11 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [patch.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/patch.csv) | 24 | 9 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [rollout.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/rollout.csv) | 2 | 24 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [timing.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/timing.csv) | 13 | 4 |
+| fine-tuning/artifacts/common/split_sources/charades-sta | [training.csv](../evidence/experiments/fine-tuning/artifacts/common/split_sources/charades-sta/metrics/training.csv) | 3 | 13 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/paired.csv) | 11 | 12 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [queries.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/queries.csv) | 256 | 43 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [sampling_queries.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/sampling_queries.csv) | 1,792 | 33 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [sampling_summary.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/sampling_summary.csv) | 7 | 36 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [test.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/test.csv) | 7 | 15 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/training.csv) | 10 | 15 |
+| charades-timelens/entropy-rl-tiou-rl/pilot/256 | [val.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/val.csv) | 10 | 16 |
+| charades-timelens/observation-bias/pilot/96 | [conditions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/conditions.csv) | 14 | 34 |
+| charades-timelens/observation-bias/pilot/96 | [contrasts.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/contrasts.csv) | 115 | 10 |
+| charades-timelens/observation-bias/pilot/96 | [distribution.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/distribution.csv) | 260 | 5 |
+| charades-timelens/observation-bias/pilot/96 | [diversity.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/diversity.csv) | 96 | 12 |
+| charades-timelens/observation-bias/pilot/96 | [grounding.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/grounding.csv) | 672 | 15 |
+| charades-timelens/observation-bias/pilot/96 | [ordinal.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/ordinal.csv) | 190 | 4 |
+| charades-timelens/observation-bias/pilot/96 | [per_video.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/per_video.csv) | 1,344 | 30 |
+| charades-timelens/observation-bias/pilot/96 | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/performance.csv) | 5 | 6 |
+| charades-timelens/observation-bias/pilot/96 | [raw_lists.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/raw_lists.csv) | 2,016 | 32 |
+| charades-timelens/observation-bias/pilot/96 | [scores.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/scores.csv) | 480 | 9 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [generation_cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/generation_cost.csv) | 28 | 10 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [greedy_totals.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/greedy_totals.csv) | 3 | 15 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [gt_focus_contrasts.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/gt_focus_contrasts.csv) | 63 | 9 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [gt_focus_matrix.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/gt_focus_matrix.csv) | 60 | 8 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [gt_focus_queries.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/gt_focus_queries.csv) | 608 | 22 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [gt_quarters.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/gt_quarters.csv) | 12 | 6 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [sampling_queries.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/sampling_queries.csv) | 4,512 | 33 |
+| charades-timelens/zero-shot-gt-sft/pilot/256 | [sampling_summary.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/sampling_summary.csv) | 27 | 36 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test | [actions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/actions.csv) | 5 | 23 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline | [cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline/cost.csv) | 10 | 15 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline/paired.csv) | 7 | 28 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline/performance.csv) | 9 | 51 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline | [wide.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/baseline/wide.csv) | 256 | 132 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [cells.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/cells.csv) | 50 | 16 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [conditional_effects.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/conditional_effects.csv) | 24 | 10 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [models.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/models.csv) | 14 | 18 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [overall.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/overall.csv) | 12 | 9 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/performance.csv) | 7 | 21 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [quintile_contrast.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/quintile_contrast.csv) | 2 | 6 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [quintiles.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/quintiles.csv) | 10 | 78 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [transitions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/transitions.csv) | 17 | 20 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence | [wide.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/confidence/wide.csv) | 256 | 101 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test | [cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/cost.csv) | 16 | 15 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test | [decisions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/decisions.csv) | 3 | 11 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/paired.csv) | 18 | 28 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/performance.csv) | 15 | 50 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test | [wide.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/test/wide.csv) | 256 | 172 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [actions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/actions.csv) | 5 | 23 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline | [cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline/cost.csv) | 10 | 15 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline | [curves.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline/curves.csv) | 6 | 7 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline/paired.csv) | 7 | 28 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline/performance.csv) | 9 | 51 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline | [wide.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/baseline/wide.csv) | 96 | 132 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [cells.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/cells.csv) | 50 | 16 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [conditional_effects.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/conditional_effects.csv) | 24 | 10 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [models.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/models.csv) | 14 | 18 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [overall.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/overall.csv) | 12 | 9 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/performance.csv) | 7 | 21 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [quintile_contrast.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/quintile_contrast.csv) | 2 | 6 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [quintiles.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/quintiles.csv) | 10 | 78 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [transitions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/transitions.csv) | 17 | 20 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence | [wide.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/confidence/wide.csv) | 96 | 101 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/cost.csv) | 15 | 15 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [curves.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/curves.csv) | 21 | 15 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [decisions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/decisions.csv) | 2 | 11 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [gt_sft_training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/gt_sft_training.csv) | 5 | 9 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/paired.csv) | 16 | 28 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/performance.csv) | 13 | 50 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [policy_training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/policy_training.csv) | 35 | 7 |
+| charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val | [wide.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/val/wide.csv) | 96 | 170 |

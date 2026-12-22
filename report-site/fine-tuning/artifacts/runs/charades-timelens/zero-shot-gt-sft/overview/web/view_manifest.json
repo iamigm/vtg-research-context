@@ -1,0 +1,92 @@
+{
+  "aliases": {
+    "pilot/256/detail.html": "pilot/256/REPORT.md"
+  },
+  "default": "pilot/256/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/256/APPENDIX.md",
+      "id": "pilot/256/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.pdf",
+      "queries": 256,
+      "report": "pilot/256/REPORT.md",
+      "scope": "pilot · 256 queries",
+      "scope_key": "pilot/256",
+      "title": "Zero-shot · GT-SFT 부록 · Charades-TimeLens pilot · Test 256 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/256/REPORT.md",
+      "id": "pilot/256/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.pdf",
+      "queries": 256,
+      "report": "pilot/256/REPORT.md",
+      "scope": "pilot · 256 queries",
+      "scope_key": "pilot/256",
+      "title": "Zero-shot · GT-SFT · Charades-TimeLens pilot · Test 256 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/256/SPECIFICATION.md",
+      "id": "pilot/256/SPECIFICATION.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.pdf",
+      "queries": 256,
+      "report": "pilot/256/REPORT.md",
+      "scope": "pilot · 256 queries",
+      "scope_key": "pilot/256",
+      "title": "Charades-TimeLens 자체 분할 실험 명세서"
+    }
+  ],
+  "family": "charades-timelens/zero-shot-gt-sft",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/256/APPENDIX.md",
+                  "pilot/256/SPECIFICATION.md"
+                ],
+                "entries": [
+                  "pilot/256/APPENDIX.md",
+                  "pilot/256/REPORT.md",
+                  "pilot/256/SPECIFICATION.md"
+                ],
+                "id": "pilot/256::",
+                "kind": "analysis",
+                "label": "Zero-shot · GT-SFT",
+                "path": [],
+                "report": "pilot/256/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/256",
+            "kind": "scope",
+            "label": "pilot · 256 queries",
+            "queries": 256
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Zero-shot · GT-SFT"
+  },
+  "project": "fine-tuning",
+  "report_only_appendix": true,
+  "schema_version": 1,
+  "title": "Zero-shot · GT-SFT"
+}

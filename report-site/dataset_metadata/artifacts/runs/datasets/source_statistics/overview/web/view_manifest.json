@@ -1,0 +1,94 @@
+{
+  "aliases": {
+    "full/all_sources/20261101/report.html": "full/all_sources/20261101/REPORT.md"
+  },
+  "default": "full/all_sources/20261101/REPORT.md",
+  "entries": [
+    {
+      "analysis": "20261101",
+      "analysis_path": [
+        "20261101"
+      ],
+      "href": "full/all_sources/20261101/APPENDIX.md",
+      "id": "full/all_sources/20261101/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/dataset_metadata/results/datasets/source_statistics/full/all_sources/20261101/APPENDIX.pdf",
+      "queries": 0,
+      "report": "full/all_sources/20261101/REPORT.md",
+      "scope": "full · source-specific populations",
+      "scope_key": "full/all_sources",
+      "title": "Appendix · 세 데이터셋은 영상 길이와 질문 수가 얼마나 다를까?"
+    },
+    {
+      "analysis": "20261101",
+      "analysis_path": [
+        "20261101"
+      ],
+      "href": "full/all_sources/20261101/REPORT.md",
+      "id": "full/all_sources/20261101/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/dataset_metadata/results/datasets/source_statistics/full/all_sources/20261101/REPORT.pdf",
+      "queries": 0,
+      "report": "full/all_sources/20261101/REPORT.md",
+      "scope": "full · source-specific populations",
+      "scope_key": "full/all_sources",
+      "title": "세 데이터셋은 영상 길이와 질문 수가 얼마나 다를까?"
+    }
+  ],
+  "family": "datasets/source_statistics",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [
+                      "full/all_sources/20261101/APPENDIX.md"
+                    ],
+                    "entries": [
+                      "full/all_sources/20261101/APPENDIX.md",
+                      "full/all_sources/20261101/REPORT.md"
+                    ],
+                    "id": "full/all_sources::20261101",
+                    "kind": "analysis",
+                    "label": "20261101",
+                    "path": [
+                      "20261101"
+                    ],
+                    "report": "full/all_sources/20261101/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [],
+                "id": "full/all_sources::",
+                "kind": "analysis",
+                "label": "Dataset metadata",
+                "path": [],
+                "report": null,
+                "result": null
+              }
+            ],
+            "id": "full/all_sources",
+            "kind": "scope",
+            "label": "full · source-specific populations",
+            "queries": 0
+          }
+        ],
+        "id": "full",
+        "kind": "mode",
+        "label": "full"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Dataset metadata"
+  },
+  "project": "dataset_metadata",
+  "schema_version": 1,
+  "title": "Dataset metadata"
+}

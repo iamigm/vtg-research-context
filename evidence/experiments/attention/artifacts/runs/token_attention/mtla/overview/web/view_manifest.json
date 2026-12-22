@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "MTLA attention 통합 실험 결과",
+      "title": "질문을 읽을 때와 답을 쓸 때 어디에 주목할까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -102,7 +102,7 @@
     {
       "id": "pilot/300/dynamics/FINDINGS.md",
       "href": "pilot/300/dynamics/FINDINGS.md",
-      "title": "실제 답변 생성의 토큰별 attention 변화",
+      "title": "답을 한 글자씩 만들어 갈 때 주목하는 장면도 바뀔까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -116,7 +116,7 @@
     {
       "id": "pilot/300/generation/FINDINGS.md",
       "href": "pilot/300/generation/FINDINGS.md",
-      "title": "같은 100개 샘플: 입력 query와 실제 생성 답변 attention 비교",
+      "title": "답을 쓸 때도 질문에서 찾던 장면을 볼까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -130,7 +130,7 @@
     {
       "id": "pilot/300/query/FINDINGS.md",
       "href": "pilot/300/query/FINDINGS.md",
-      "title": "데이터셋별 100개 attention–GT 분석",
+      "title": "질문을 읽을 때부터 찾는 장면에 주목할까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -159,7 +159,7 @@
     {
       "id": "pilot/300/generation/distribution_analysis/REPORT.md",
       "href": "pilot/300/generation/distribution_analysis/REPORT.md",
-      "title": "Query–generated answer attention 분포 비교",
+      "title": "질문을 읽을 때와 답을 쓸 때 같은 곳을 볼까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -174,7 +174,7 @@
     {
       "id": "pilot/300/generation/head_analysis/APPENDIX.md",
       "href": "pilot/300/generation/head_analysis/APPENDIX.md",
-      "title": "Appendix · 레이어·head별 영상 초반 편향",
+      "title": "Appendix · 어떤 계산 단계에서 영상 앞부분에 특히 큰 가중치를 줄까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -189,7 +189,7 @@
     {
       "id": "pilot/300/generation/head_analysis/REPORT.md",
       "href": "pilot/300/generation/head_analysis/REPORT.md",
-      "title": "레이어·head별 영상 초반 편향",
+      "title": "어떤 계산 단계에서 영상 앞부분에 특히 큰 가중치를 줄까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -204,7 +204,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · token_attention/mtla",
+      "title": "질문을 읽을 때와 답을 쓸 때의 차이 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

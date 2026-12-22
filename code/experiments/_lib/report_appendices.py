@@ -130,6 +130,14 @@ def compact_tables(text, kind):
 
 def split_report(path):
     path = Path(str(Path(path).absolute()).replace('/home1/irteam/', '/home/irteam/'))
+    # A reviewed pair already has an editorial section order. Re-splitting by
+    # the old heading vocabulary would drop notes outside numbered parts.
+    header = HEADER.search(path.read_text())
+    if header:
+        from reviewed_reports import checked_partition
+        reviewed = checked_partition(path, header)
+        if reviewed:
+            return reviewed
     rule = policy(path)
     if rule is None: return None
     source = read_source(path)

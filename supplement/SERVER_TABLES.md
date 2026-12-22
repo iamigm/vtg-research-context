@@ -1,8 +1,8 @@
-# 서버 CSV 39개
+# 서버 CSV 40개
 
-현재 확인 39개 · 이전 사본 0개 · 사본 없음 0개
+현재 확인 40개 · 이전 사본 0개 · 사본 없음 0개
 
-보관한 표는 총 1,100,079행이다. 원본 225,775,282바이트를 32,708,985바이트로 무손실 압축했다. 행 수는 헤더와 빈 줄을 제외한 CSV 레코드 수다.
+보관한 표는 총 1,118,343행이다. 원본 228,796,870바이트를 32,892,586바이트로 무손실 압축했다. 행 수는 헤더와 빈 줄을 제외한 CSV 레코드 수다.
 
 ## 일괄 복원
 
@@ -55,3 +55,4 @@ python3 supplement/restore_csv.py restored-tables
 | [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/endpoint_gt_entropy/per_step.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/endpoint_gt_entropy/per_step.csv.gz) | 확인 | 5,905 | 20 | 1,251,913 | 169,837 |
 | [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/prefix_entropy/per_step.csv.gz) | 확인 | 10,659 | 20 | 2,530,994 | 368,301 |
 | [`experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv`](server-tables/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/confidence_error/metrics/per_query.csv.gz) | 확인 | 18,591 | 21 | 5,057,289 | 1,253,502 |
+| [`experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/requests.csv`](server-tables/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/requests.csv.gz) | 확인 | 18,264 | 18 | 3,021,588 | 183,601 |

@@ -96,11 +96,23 @@ def check_downloads(page, directory, name):
     src = Path(directory).resolve()/name
     project = ROOT/src.relative_to(ROOT).parts[0]
     web = project/'artifacts/runs'/src.parent.relative_to(project/'results')/'web'
-    for fmt, path in [('pdf',web/src.with_suffix('.pdf').name),('md',src)]:
-        control = page.locator('#download-'+fmt)
-        with page.expect_download() as event:
-            control.click()
-        item = event.value
-        assert item.suggested_filename.endswith('-'+path.name)
-        assert item.path().read_bytes()==path.read_bytes(), path
-        item.delete()
+    report = page.locator('#report')
+    actions = page.locator('.viewer-controls .report-downloads')
+    actions.wait_for(state='visible')
+    assert report.locator('.report-downloads').count() == 0
+    original_top = report.evaluate('r=>r.scrollTop')
+    before = actions.bounding_box()
+    report.evaluate('r=>r.scrollTop=r.scrollHeight')
+    try:
+        assert abs(actions.bounding_box()['y']-before['y']) < 1
+        for fmt, path in [('pdf',web/src.with_suffix('.pdf').name),('md',src)]:
+            control = page.locator('#download-'+fmt)
+            assert control.evaluate("a=>{const r=a.getBoundingClientRect();return r.top>=0 && r.bottom<=innerHeight && r.left>=0 && r.right<=innerWidth}")
+            with page.expect_download() as event:
+                control.click()
+            item = event.value
+            assert item.suggested_filename.endswith('-'+path.name)
+            assert item.path().read_bytes()==path.read_bytes(), path
+            item.delete()
+    finally:
+        report.evaluate('(r, top)=>r.scrollTop=top', original_top)

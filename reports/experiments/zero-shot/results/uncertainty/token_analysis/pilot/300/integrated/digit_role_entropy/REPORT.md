@@ -1,6 +1,18 @@
 # 자릿수·토큰 역할별 entropy: 반대쪽 시각 GT 고정
 
-이 보고서의 entropy와 후보 확률은 top-30 재정규화 기준이다. 각 step에서 M = Σ(top-30) pᵢ, qᵢ = pᵢ/M, H₃₀ = −Σ qᵢ ln qᵢ로 계산한다. 단위는 nat, 범위는 0–ln(30) ≈ 3.401197이며 높을수록 top-30 내부 분포가 고르다. raw와 processed는 각각 자신의 top-30을 사용한다. top-30 밖의 질량은 조건부 분포에서 제외한다. 정답 가능성은 기존 문법·반올림·IoU 판정을 뜻하며 모델의 최종 정답 확률과 다르다. 원본 응답·판정·전체 vocabulary 분포 계측값은 보존하고 보고서의 파생 지표만 재계산했다.
+**똑같이 일의 자리를 쓸 때도 실수하는 순간에 더 망설일까?**
+
+질문 300개에 대한 두 모델의 답 중 초 단위로 분석 가능한 594개를 골랐다. 시작과 종료를 따로 보고 정답의 자릿수, 모델이 쓴 자릿수, 지금 쓰는 자리까지 같은 경우끼리 비교했다.
+
+예를 들어 Qwen3가 Charades에서 두 자리 종료 시각을 두 자리로 쓴 경우를 보자. 일의 자리에서 정답을 완성할 여지가 남은 42건의 평균 불확실성은 1.252 nat, 처음 실패한 14건은 1.493 nat였다. 이 사례는 아래 표 한 행에 해당한다.
+
+**불확실성의 계산 방법**
+
+모델이 다음에 쓸 수 있는 단위를 토큰(token)이라고 한다. 여기서는 확률이 높은 토큰 30개만 남긴다. 이들의 원래 확률 합 M으로 각 확률을 나눠 합이 1이 되게 한다. 이때 qᵢ = pᵢ/M이고, 불확실성은 H₃₀ = −Σ qᵢ ln qᵢ다.
+
+한 후보에 확률이 모두 몰리면 0이고, 30개가 똑같으면 ln(30) ≈ 3.401197 nat이다. raw는 출력 규칙을 적용하기 전, processed는 적용한 뒤의 확률이다. 각각의 상위 30개를 다시 고른다. 이 값은 후보 사이에서 얼마나 망설였는지를 나타낸다.
+
+정답으로 완성할 수 있는지는 지금까지 쓴 부분에 허용된 형식으로 뒷부분을 이어 쓸 수 있는지를 따로 검사한다. 실제로 모델이 그 답을 낼 확률은 이 판정으로 알 수 없다. 원래 답과 전체 어휘로 측정한 기록은 보존했다.
 
 
 기존 594개 응답의 시작·종료 1188개 endpoint를 재분석했다. 기존 분석에서 제외한 MM:SS 형식 6개 응답은 그대로 제외한다. 모델 추론 없이 저장된 entropy와 endpoint 독립 판정을 재사용했다.
@@ -13,52 +25,54 @@
 
 여러 역할을 한 토큰이 동시에 포함하면 entropy를 역할별로 복제하지 않고 `multi_role`로 분리했다. 해당 step은 0개다. 단일 역할 그림에서는 제외하고 원시 CSV에는 보존했다.
 
-## GT와 생성 자릿수가 같은 경우
+## 정답과 모델이 쓴 숫자의 자릿수가 같을 때
 
-### end · 1자리
+### 종료 시각 · 1자리
 
-![end 1 digits](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt1_pred1.png)
+![end 1 digits](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt1_pred1.png)
 
-### end · 2자리
+### 종료 시각 · 2자리
 
-![end 2 digits](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt2_pred2.png)
+![end 2 digits](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt2_pred2.png)
 
-### end · 3자리
+### 종료 시각 · 3자리
 
-![end 3 digits](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt3_pred3.png)
+![end 3 digits](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt3_pred3.png)
 
-### start · 1자리
+### 시작 시각 · 1자리
 
-![start 1 digits](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt1_pred1.png)
+![start 1 digits](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt1_pred1.png)
 
-### start · 2자리
+### 시작 시각 · 2자리
 
-![start 2 digits](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt2_pred2.png)
+![start 2 digits](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt2_pred2.png)
 
-### start · 3자리
+### 시작 시각 · 3자리
 
-![start 3 digits](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt3_pred3.png)
+![start 3 digits](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt3_pred3.png)
 
-## GT와 생성 자릿수가 다른 경우
+## 정답과 모델이 쓴 숫자의 자릿수가 다를 때
 
 | 평가 대상 | GT 자릿수 | 생성 자릿수 | endpoint N (두 모델 합산) | 그림 |
 |---|---:|---:|---:|---|
-| end | 1 | 2 | 29 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt1_pred2.png) |
-| end | 1 | 3 | 2 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt1_pred3.png) |
-| end | 2 | 1 | 18 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt2_pred1.png) |
-| end | 2 | 3 | 15 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt2_pred3.png) |
-| end | 3 | 1 | 4 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt3_pred1.png) |
-| end | 3 | 2 | 28 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt3_pred2.png) |
-| start | 1 | 2 | 28 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt1_pred2.png) |
-| start | 1 | 3 | 4 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt1_pred3.png) |
-| start | 2 | 1 | 14 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt2_pred1.png) |
-| start | 2 | 3 | 16 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt2_pred3.png) |
-| start | 3 | 1 | 2 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt3_pred1.png) |
-| start | 3 | 2 | 9 | [보기](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt3_pred2.png) |
+| end | 1 | 2 | 29 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt1_pred2.png) |
+| end | 1 | 3 | 2 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt1_pred3.png) |
+| end | 2 | 1 | 18 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt2_pred1.png) |
+| end | 2 | 3 | 15 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt2_pred3.png) |
+| end | 3 | 1 | 4 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt3_pred1.png) |
+| end | 3 | 2 | 28 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/end_gt3_pred2.png) |
+| start | 1 | 2 | 28 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt1_pred2.png) |
+| start | 1 | 3 | 4 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt1_pred3.png) |
+| start | 2 | 1 | 14 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt2_pred1.png) |
+| start | 2 | 3 | 16 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt2_pred3.png) |
+| start | 3 | 1 | 2 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt3_pred1.png) |
+| start | 3 | 2 | 9 | [보기](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/start_gt3_pred2.png) |
 
-## 같은 역할 내 최초 실패 vs 가능성 유지
+## 같은 자리에서 계속 맞힐 수 있던 경우와 처음 실패한 경우
 
 아래는 두 상태에 각각 최소 5개 관측이 있는 셀이다. 평균은 동일 역할의 서로 다른 query 간 요약이며, 한 응답의 여러 생성 step을 평균한 값이 아니다. 이 수량 기준은 유의성 검정이 아니다. 나머지 희소 셀을 포함한 전체 통계는 CSV에 보존했다.
+
+2/2는 정답과 모델이 모두 두 자리 정수부를 썼다는 뜻이다. 각 집단의 건수와 평균 불확실성(H)을 나란히 적었다. 마지막 차이가 양수면 처음 틀린 단계의 평균이 더 크다.
 
 | 모델 | 벤치마크 | 대상 | GT/생성 자릿수 | 역할 | 유지 N / 평균 H | 최초실패 N / 평균 H | 차이 H |
 |---|---|---|---|---|---|---|---:|
@@ -86,4 +100,4 @@
 
 이 분석은 위치/자릿수 혼합을 줄였지만 GT 구간 길이·영상 내용·이미 생성된 prefix까지 통제한 인과 실험은 아니다. 종료 분포는 여전히 실제 생성한 시작 시각에 조건화되어 있고, GT 고정은 평가에만 적용했다. 기존의 초 단위/소수 한 자리 prefix 가능성 판정 범위와 Decord 한계도 유지된다.
 
-[모든 step·역할 CSV](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv) · [모든 역할별 통계 CSV](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/role_statistics.csv) · [유지/최초실패 비교 CSV](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/first_loss_vs_retained.csv) · [endpoint 자릿수 CSV](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_endpoint_digits.csv) · [집계 및 그림 목록 JSON](../../../../../../../../../../../home1/irteam/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/summary.json)
+[모든 step·역할 CSV](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv) · [모든 역할별 통계 CSV](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/role_statistics.csv) · [유지/최초실패 비교 CSV](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/first_loss_vs_retained.csv) · [endpoint 자릿수 CSV](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_endpoint_digits.csv) · [집계 및 그림 목록 JSON](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/summary.json)

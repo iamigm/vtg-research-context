@@ -1,10 +1,12 @@
 # Oracle switch · pilot3
 
-**측정 완료 3/3 query · 상태 `complete`**
+원래 답이 틀린 영상에서 픽셀의 색 값을 조금 바꾸면 모델이 정답에 가까운 숫자를 스스로 고를까? 세 데이터셋에서 한 질문씩, 원래 예측이 정답과 전혀 겹치지 않지만 기존 후보 중에는 완전히 일치한 답이 있는 **3개 사례**를 골랐다.
 
-선택된 기존 greedy·oracle 결과와 새 RGB perturbation 측정을 구분한다. 대기 중인 query의 곡선과 새 decoding 결과는 아직 없다.
+세 사례 모두 영상 전체에 변화를 줬을 때 목표 숫자에 도달했다. 처음 전환을 관측한 변경량에서 최종 예측은 QVHighlights 5–10초, ActivityNet 75–79초, Charades 22–29초였다. Charades의 정답은 21–29초였다. 여기서 전환은 처음 두 답이 달라진 자리에서 원하는 숫자를 고르는 일이다. 이후 숫자까지 모두 맞히거나 정답 장면에 더 가까워지는지는 따로 확인해야 한다.
 
-## 선택된 사례
+## 색 값을 바꾸기 전의 답과 목표 후보
+
+모델이 매번 가장 확률이 높은 다음 글자나 숫자 단위(token)를 골라 끝까지 쓴 첫 답을 greedy라고 부른다. 표의 **oracle**은 정답을 알고 나서 후보 중 가장 많이 겹치는 구간을 고른 점수다. 후보 안에 얼마나 좋은 답이 있었는지 보여 준다. 실제로 모델이 정답을 모른 채 고른 점수와 구분해야 한다. 첫 표는 사례를 고를 때 사용한 기존 점수다.
 
 | Dataset | Query | Greedy span | Greedy IoU | Oracle span | Oracle IoU | ΔIoU | 최초 분기 | Source rank |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +16,9 @@
 
 ΔIoU=저장된 oracle IoU−저장된 greedy IoU이며 새 perturbation의 효과가 아니다. Dataset별 1 query씩 총 3 query다. 완료 수는 실제 새 query 측정 완료 수이며 trial·방향·생성 응답 수와 구분한다.
 
-## 측정 대상과 해석
+## 어떤 색을 얼마나 바꿨나
+
+모델의 원래 숫자보다 목표 숫자가 더 유리해지도록 각 픽셀의 색 값을 늘릴지 줄일지 정했다. 원하는 숫자는 정답을 보고 골랐으므로 실제 평가에서 그대로 쓸 수 없는 진단이다.
 
 이 pilot은 기존 deterministic rollout에서 dataset별 oracle−greedy IoU 차이가 큰 query를 한 개씩 고른 **총 3 query의 진단 실험**이다. Oracle은 저장된 후보 중 GT IoU가 가장 높은 결과다. GT를 사용해 고른 극단 사례이며 dataset 평균 성능이나 일반적인 전환 성공률을 추정하는 표본이 아니다.
 
@@ -43,13 +47,15 @@
 
 Branch reached 경계 아래·위 입력 변경량에서 같은 greedy decoding 결과를 비교하고, 경계 위 변경량에서 반복 계측·반대 방향 control을 확인한다. 경계를 못 찾은 방향도 최대 시험 ε에서 같은 greedy decoding을 실행하며 입력 변경 조건을 시험 최대 변경량으로 표시한다. 미관측 결과는 실패로 세지 않는다. 전환을 못 찾은 방향은 해당 변경 범위·고정 방향·시험한 ε 범위에서의 음성 결과다. 자연스러운 영상 수정의 효과, 다른 방향의 불가능성, 전역 최소 perturbation을 주장하지 않는다.
 
-## PNG 비교의 의미
+## 변경 전후 이미지를 비교할 때의 주의점
 
 원본 입력과 실제 변경 입력의 ×1 PNG는 float RGB를 8-bit 표시값으로 반올림한 것이다. 미세한 float 변경은 이 반올림 뒤 같아 보이거나 완전히 같은 PNG가 될 수 있다. PNG 일치 여부와 실제 float RGB의 최대 변경량을 함께 표시하며, PNG가 같다는 이유만으로 모델 입력이 같다고 판단하지 않는다.
 
 확대 이미지는 x_display=clip(x+G(x′−x),0,1)로 변경 차이만 G배 확대해 원본 위에 표시한 것이다. **표시용 확대이며 모델에 넣은 영상이 아니다.** 표시 배율 G와 확대 후 clipping 비율을 따로 명시한다. 실제 ×1 이미지를 일부러 다르게 만들지 않으며 수치·응답·원자료는 변경하지 않는다.
 
 ## QVHighlights · qvhighlights-timelens_00229
+
+영상 전체의 색 값을 바꾼 실험에서 전환 경계 바로 아래와 위의 예측은 6–10초에서 5–10초로 바뀌었다. 아래 표의 다른 두 조건은 변경 범위를 더 좁힌 경우다.
 
 A blonde woman in beige suite and white blouse is talking in front of a camera
 
@@ -95,6 +101,8 @@ Opposite control: ε₂₅₅=-0.0938, margin 6.1250, target top1=False.
 
 ## ActivityNet · activitynet-timelens_00812
 
+영상 전체의 색 값을 바꾼 실험에서 전환 경계 바로 아래와 위의 예측은 1–10초에서 75–79초로 바뀌었다. 아래 표의 다른 두 조건은 변경 범위를 더 좁힌 경우다.
+
 She shows off the contact in her eye
 
 저장된 oracle continuation과 최초 분기를 비교합니다.
@@ -138,6 +146,8 @@ Opposite control: ε₂₅₅=-0.0078, margin 1.3750, target top1=False.
 [Query 원자료](../../../../../artifacts/runs/rollout/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json)
 
 ## Charades · charades-timelens_00810
+
+영상 전체의 색 값을 바꾼 실험에서 전환 경계 바로 아래와 위의 예측은 0–6초에서 22–29초로 바뀌었다. 아래 표의 다른 두 조건은 변경 범위를 더 좁힌 경우다.
 
 A person is standing and eating some food
 

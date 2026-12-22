@@ -1,23 +1,35 @@
-# Appendix · TimeLens stochastic rollout: top-k vs top-p
+# Appendix · 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query
+
+**같은 장면의 시작과 끝을 여러 번 무작위로 답하게 하면 평균적으로 더 정확할까?** Charades-TimeLens, ActivityNet-TimeLens, QVHighlights-TimeLens에서 각각 100개씩 뽑은 300개 질문으로 비교했다. 같은 질문에 모델 2개, 방식 2개, 각각 5회로 총 6,000개 응답을 만들었다. 각 질문에서 모델은 문장에 나온 행동이 영상의 몇 초부터 몇 초까지인지 답했다. 이 보고서의 점수는 100점으로 환산했다.
+
+**무작위로 만든 다섯 답의 평균은 기존 한 번의 답보다 낮았다.** 세 데이터셋의 평균 점수를 100점으로 환산하면 Qwen3의 변화는 top-k에서 -3.28점, top-p에서 -2.20점이었다. Qwen2.5에서는 두 설정 모두 -7.87점이었다.
+
+다음 토큰의 후보를 확률 순위로 제한하는 top-k와, 누적 확률이 정한 값에 도달할 때까지만 남기는 top-p를 따로 시험했다. 남은 후보에서 확률에 따라 하나를 뽑는 과정을 답변 끝까지 반복했다. 같은 질문에 대해 이렇게 답을 다섯 번 만들었다.
+
+이 부록은 후보를 만드는 과정과 결과를 해석하는 데 필요한 세부 조건을 다룬다. 예를 들어 Charades-TimeLens 100개 질문에서 Qwen3에 top-p를 적용하면 평균 점수는 47.53점에서 44.49점으로 내려갔다. 다섯 답 중 하나라도 IoU 0.5를 넘거나 같았던 질문은 59.00%였다. 이 비율은 좋은 답을 매번 알아볼 수 있다고 가정한 상한이다.
 
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
+표의 한 행이 질문 한 개에 해당하는지, 같은 질문에서 새로 만든 여러 답에 해당하는지 확인해야 한다. 질문 수와 후보 수는 서로 다른 분모다.
 
 <!-- report-part:1:begin -->
 <!-- rollout-methods:begin -->
 
-## Autoregressive decoding — 시간 구간 답변은 어떻게 만들어지는가
+## 시간 구간을 숫자로 쓰는 과정
 
-모델은 start와 end를 한 번에 독립적으로 고르지 않는다. 응답을 앞에서부터 token 하나씩 생성한다. 앞에서 선택한 token들이 다음 token의 확률을 바꾼다. 이 생성 방식을 **autoregressive decoding**이라고 한다.
+여기서 토큰은 모델이 한 번에 쓰는 문자나 단어 조각이다. 예를 들어 종료 시각이 ‘1’로 시작하면 다음 한 글자에 따라 1초대가 될 수도, 10초 이상이 될 수도 있다.
 
-예를 들어 start의 첫 token이 `1`이어도, 뒤에 `.`이 오면 1초대가 되고 `4`가 오면 14초 또는 그 뒤로 더 이어지는 숫자가 될 수 있다. 그 start를 생성한 뒤에 end를 쓰므로, start를 바꿔 생성한 답의 end도 새 조건에서 계산해야 한다.
+모델은 시작 시각을 먼저 쓰고 그 뒤에 종료 시각을 쓴다. 앞에서 어떤 토큰을 썼느냐에 따라 다음에 쓸 토큰의 확률이 바뀐다. 이 방식을 자기회귀 생성(autoregressive decoding)이라고 한다.
 
-각 step에서 확률이 가장 높은 token을 고르면 **greedy decoding**이다. 어떤 위치에서 다른 token을 강제로 선택하고 그 뒤를 greedy로 완성하면 그 선택이 어떤 다른 interval로 이어지는지 볼 수 있다. 이때 같은 interval을 얻어도 실제 token 순서가 다르면 모델이 따라간 경로는 다르다.
+가령 시작 시각의 첫 글자가 `1`일 때 다음 글자가 `.`이면 1초대가 된다. `4`라면 14초이거나 더 긴 숫자의 일부일 수 있다. 시작 시각이 달라졌다면 뒤에 오는 종료 시각도 다시 생성해야 한다.
+
+매번 확률이 가장 높은 토큰을 고르면 greedy 방식이다. 한 자리에서만 다른 토큰을 강제로 넣고 나머지는 다시 greedy로 쓰면 그 선택으로 시간이 얼마나 바뀌는지 알 수 있다. 숫자로 읽은 구간이 같아도 실제로 쓴 토큰이 다르면 서로 다른 생성 경로다.
 
 아래는 이 설명의 정확한 기호와 계산식이다. 뒤의 방법별 토글도 실제 실행 코드에 대응한다. 논문 알고리즘을 변형한 부분은 해당 토글에 적었으며, snake_case 문자열은 저장된 실험 식별자다.
 
-### Notation — 기호가 가리키는 값
+### 수식에 나오는 기호
+
+표에서 입력과 이미 쓴 답을 먼저 구분한다. 같은 숫자를 쓰더라도 앞에서 생성한 문장이 다르면 다음 숫자의 확률이 달라진다.
 
 | 기호·용어 | 이 문서에서의 의미 |
 |---|---|
@@ -56,7 +68,9 @@ $$
 
 일반 timestamp 응답에는 seconds 형식을 요청했지만 별도 형식으로 강제 변환한 뒤 token distribution을 측정하지 않았다. parsing에서 `MM:SS`·`HH:MM:SS` 예외를 처리하는 계열도, 분포는 실제로 생성된 원래 token prefix에서 계산한다. 동일 시각의 표기만 같다고 context를 합치지 않는다. JSON proposal은 별도의 prompt를 추가한 model operation이므로 원래 timestamp 응답과 context 및 distribution이 다르다.
 
-### Probability normalization — 어떤 집합 안에서의 확률인가
+### 어느 후보를 분모에 넣은 확률인가
+
+전체 어휘에서의 확률과 몇 개 후보만 남겨 다시 합계를 1로 맞춘 확률은 크기가 다르다. 예를 들어 두 후보에 각각 0.10과 0.05를 줬다면 그 둘만 비교한 첫 후보의 몫은 0.10 ÷ 0.15, 약 67%다.
 
 다음 세 값은 분모가 다르다. 전체 vocabulary에서 한 token이 나올 확률, 두 응답만 비교한 조건부 확률, 유한한 interval 후보 목록 안에서의 조건부 확률을 섞지 않는다.
 
@@ -75,7 +89,9 @@ q_i=\frac{\exp(\ell_i-\ell_{\max})}{\sum_{j\in\mathcal C}\exp(\ell_j-\ell_{\max}
 \ell_{\max}=\max_{j\in\mathcal C}\ell_j.
 $$
 
-### Evaluation and cost — 성능과 계산량
+### 정답과의 겹침 및 계산 비용
+
+정답을 아는 채점자가 가장 좋은 후보를 골랐을 때의 점수와 실제로 모델이 선택한 답의 점수를 나란히 본다. 계산량에는 후보를 만들어 놓고 버린 비용도 포함될 수 있다.
 
 query 수를 $N$, 해당 query의 평가 IoU를 $u_n$이라고 하면 $\mathrm{mIoU}=N^{-1}\sum_n u_n$, $R@\tau=N^{-1}\sum_n\mathbf1[u_n\ge\tau]$이며 $\tau\in\{0.3,0.5,0.7\}$이다. mIoU와 R은 높을수록 좋다. 둘 다 기본 범위는 0–1이며, 기존 표에서 %로 표시한 값은 100을 곱한 값이다. $\Delta R$의 pp는 $100(R_{\mathrm{method}}-R_{\mathrm{reference}})$다. 실패 응답의 처리와 interval 유효성은 각 계열의 실제 정책을 아래에 따로 명시한다.
 
@@ -83,7 +99,9 @@ query 수를 $N$, 해당 query의 평가 IoU를 $u_n$이라고 하면 $\mathrm{m
 
 후보 수, node expansion 수, model operation 수, decoder input token 수는 서로 다른 예산이다. token 수에는 새 prompt 처리·prefix replay·생성 token의 실제 입력 처리를 구분해 기록하고, 영상 prefill은 별도로 표시한다. 같은 token 상한이 같은 FLOPs나 latency를 보장하지 않는다. exact cache reuse로 실제 실행이 줄어든 경우에도, 각 방법을 독립 배치할 때 필요한 비용과 실제 실행 비용을 구분한다.
 
-## Shared pipeline — 실제 sampling을 사용했던 초기 실험
+## 무작위로 다섯 답을 만드는 과정
+
+후보를 남기는 단계와 그중 실제로 토큰을 뽑는 단계는 별개다. 다음 숫자를 뽑을 때마다 이미 생성한 문장을 반영해 확률을 다시 계산한다.
 
 이 계열은 pilot300 query×모델 2개×sampler 2개×5회, 총 6,000개 응답을 실제 stochastic decoding한 초기 비교다. 후속 deterministic rollout과 다르게 같은 경로가 여러 번 나올 수 있고, 중복을 막거나 without-replacement sampling을 하지 않았다. baseline과 input hash를 대조했으며 이 입력 설정을 후속 fixed spatial resolution 실험과 자동으로 동일시하지 않는다.
 
@@ -108,7 +126,9 @@ Qwen3-VL-8B-Instruct는 $T=0.7,\lambda=1.5$, Qwen2.5-VL-7B-Instruct는 $T=1,\lam
 
 원래 evaluation은 TimeLens `extract_time`의 첫 interval을 **정수 seconds로 round한 뒤** IoU를 계산했다. parsing 실패 시 영상 길이 밖의 fallback interval을 기록해 0점 처리했다. 이 rounding은 후속 deterministic/reconsideration의 rounding 없는 evaluation과 다르며, 문서화 과정에서 소급해 바꾸지 않았다. rollout 성능은 query마다 5개 응답을 동일 가중 평균한 뒤 query 평균을 낸다. any-of-5 oracle은 GT로 5개 중 최선을 고른 상한이다.
 
-## Sampling methods — truncation 방법만 분리한 비교
+## 순위로 제한할 때와 누적 확률로 제한할 때의 차이
+
+top-k는 남길 후보 수를 정한다. top-p는 확보할 누적 확률을 정하므로 후보 수가 달라질 수 있다. Qwen2.5에서 p가 1이면 누적 확률 기준으로 후보를 줄이지 않는다.
 <details id="method-top-k-sampling">
 <summary>Top-k sampling — 확률 상위 k개 안에서 추출</summary>
 

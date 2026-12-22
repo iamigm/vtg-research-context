@@ -1,0 +1,30 @@
+
+#board{margin-top:0}
+#comparison #board :is(.pick-method, #all-scores button){word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+#board .group-caption{display:block;color:var(--ui-muted);font-size:11px;font-weight:600;line-height:1.4;margin-bottom:2px}
+#board tbody tr.group-start:not(:first-child)>*{border-top:2px solid var(--ui-line)}
+#comparison #board .controls-toggle input{height:15px;width:15px;margin:0;accent-color:var(--ui-accent)}
+#board .board-actions select{width:285px}
+@media(max-width:760px){#board .board-actions label:first-child{flex-basis:100%}}
+
+#comparison .rgb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0;min-width:0}
+#comparison #observation .rgb-frame{border:none;border-radius:5px;overflow:hidden;height:auto;min-width:0;padding:0;background:var(--ui-surface);font-size:12px;line-height:1.8;white-space:normal}
+.rgb-frame canvas{width:100%;height:auto;display:block}
+#comparison #observation .sampling button[aria-pressed=true]{outline:2px solid #17283d;outline-offset:2px;z-index:1}
+#comparison .pair-detail{margin-top:7px}
+#comparison .observation-label span{white-space:normal}
+#comparison .observation-line{overflow-wrap:anywhere}
+#comparison .answer>*,#comparison .lane>*{white-space:normal;overflow-wrap:anywhere;min-width:0}
+#comparison .lane .track{overflow:visible}
+#comparison #scores tr :first-child{white-space:normal;line-height:1.28}
+@media(max-width:800px){
+ #layout aside{display:contents}
+ #layout .overview{display:contents}
+ #layout .pair{order:0;margin-bottom:0}
+ #layout .selection{order:1}
+ #layout #detail,#layout #empty{order:2}
+ #layout #scores,#layout .overview>.row{order:3}
+ #layout .pair label{display:grid;gap:2px}
+ #layout .pair .key{display:inline}
+ #layout .pair{align-items:end}
+}

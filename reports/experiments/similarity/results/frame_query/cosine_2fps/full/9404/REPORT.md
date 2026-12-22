@@ -1,6 +1,14 @@
 <!-- report-appendix:APPENDIX.md parts=10 -->
 <!-- report-part:0:begin -->
-# Frame–query similarity: full 9,404 · 전체 full9404 (9,404질문)
+# 질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?
+
+full · 9,404개 질문
+
+TimeLens의 전체 질문 9,404개에서 같은 화면을 CLIP과 Qwen Embedding으로 각각 정렬했다. 예를 들어 문을 여는 장면을 찾을 때 그 행동이 담긴 화면이 위쪽에 오는지 본다.
+
+**정답 화면을 앞쪽에 모은 정도(mAP)는 CLIP 0.4508, Qwen 0.5103였다.** 첫 정답 화면의 순위도 중앙값으로 보면 CLIP은 2위, Qwen은 1위였다. 어느 화면부터 볼지에 관한 결과다. 행동의 시작과 끝을 맞힌 비율로 해석할 수 없다.
+
+영상에서 초당 약 두 장씩 화면을 뽑고 각 화면과 질문을 숫자 벡터로 바꿨다. 두 벡터의 방향이 비슷할수록 높은 점수(cosine similarity)를 매겼다. 질문마다 같은 영상의 화면만 서로 비교했다. 정답 행동이 담긴 화면이 순위 앞쪽에 모일수록 평균 정밀도(mAP)가 높다. 첫 정답 순위가 1이면 가장 높은 점수를 받은 화면에 찾는 장면이 있었다는 뜻이다.
 
 완료: 2026-10-30T10:20:49.509605+09:00
 
@@ -38,9 +46,11 @@
 
 <!-- report-part:2:end -->
 <!-- report-part:3:begin -->
-## 순위 성능
+## 정답 장면은 몇 번째에 나왔나
 
-| Dataset | Model | N / valid | mAP ↑ | MRR ↑ | Median first GT rank ↓ | Mean first GT rank ↓ | Mean first GT percentile ↓ |
+첫 정답 순위는 작을수록 좋다. MRR은 이 순위의 역수를 질문별로 평균한다. 첫 정답이 두 번째라면 그 질문은 1/2점을 받는다.
+
+| 데이터셋 | 모델 | 질문 수 / 유효 수 | mAP ↑ | MRR ↑ | Median first GT rank ↓ | Mean first GT rank ↓ | Mean first GT percentile ↓ |
 |---|---|---:|---:|---:|---:|---:|---:|
 | all | clip | 9404 / 9404 | 0.4508 | 0.5594 | 2.0 | 12.13 | 0.0731 |
 | all | qwen | 9404 / 9404 | 0.5103 | 0.6247 | 1.0 | 9.61 | 0.0599 |
@@ -53,7 +63,9 @@
 
 <!-- report-part:3:end -->
 <!-- report-part:4:begin -->
-## GT mass·uniform baseline·lift
+## 정답 장면에 점수가 얼마나 모였나
+
+예를 들어 정답 화면이 전체의 10%인데 점수의 20%를 받았다면 균일 배분 대비 배율(lift)은 2다. 전체 배율은 각 질문의 배율을 평균하므로 두 평균을 나눈 수와 다를 수 있다.
 
 Temperature는 calibration된 확률이 아니다. 같은 τ라도 모델별 score scale 차이가 남는다. 주 지표는 순위 기반 mAP이며, 아래 τ=.07은 시각화 기본값으로 사전 고정했다.
 

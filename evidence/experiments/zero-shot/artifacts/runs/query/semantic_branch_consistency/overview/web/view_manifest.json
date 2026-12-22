@@ -20,7 +20,7 @@
     {
       "id": "pilot/30/APPENDIX.md",
       "href": "pilot/30/APPENDIX.md",
-      "title": "Appendix · Semantic branch consistency · pilot30",
+      "title": "Appendix · 질문을 다르게 해석했을 때 나온 답으로 첫 예측의 오류를 찾을 수 있을까?",
       "kind": "md",
       "scope_key": "pilot/30",
       "scope": "pilot · 30 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/30/REPORT.md",
       "href": "pilot/30/REPORT.md",
-      "title": "Semantic branch consistency · pilot30",
+      "title": "질문을 다르게 해석했을 때 나온 답으로 첫 예측의 오류를 찾을 수 있을까?",
       "kind": "md",
       "scope_key": "pilot/30",
       "scope": "pilot · 30 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · query/semantic_branch_consistency/pilot",
+      "title": "질문의 다른 해석과 예측 오류 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

@@ -20,7 +20,7 @@
     {
       "id": "full/9404/APPENDIX.md",
       "href": "full/9404/APPENDIX.md",
-      "title": "Appendix · Frame–query similarity: full 9,404",
+      "title": "Appendix · 질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
       "kind": "md",
       "scope_key": "full/9404",
       "scope": "full · 9,404 queries",
@@ -32,7 +32,7 @@
     {
       "id": "full/9404/REPORT.md",
       "href": "full/9404/REPORT.md",
-      "title": "Frame–query similarity: full 9,404",
+      "title": "질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
       "kind": "md",
       "scope_key": "full/9404",
       "scope": "full · 9,404 queries",
@@ -56,7 +56,7 @@
     {
       "id": "pilot/300/APPENDIX.md",
       "href": "pilot/300/APPENDIX.md",
-      "title": "Appendix · Frame–query similarity: pilot 300",
+      "title": "Appendix · 질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -68,7 +68,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "Frame–query similarity: pilot 300",
+      "title": "질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -80,7 +80,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · frame_query/cosine_2fps",
+      "title": "장면과 질문의 유사도로 화면 찾기 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

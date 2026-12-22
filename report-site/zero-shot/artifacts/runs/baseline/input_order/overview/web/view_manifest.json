@@ -1,0 +1,91 @@
+{
+  "aliases": {
+    "overview/consistency/report.html": "overview/consistency/REPORT.md"
+  },
+  "default": "overview/consistency/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "overview/REPORT.md",
+      "id": "overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/baseline/input_order/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "overview/REPORT.md",
+      "scope": "family overview",
+      "scope_key": "overview",
+      "title": "영상부터 보여 줄까, 질문부터 읽힐까?"
+    },
+    {
+      "analysis": "consistency",
+      "analysis_path": [
+        "consistency"
+      ],
+      "href": "overview/consistency/REPORT.md",
+      "id": "overview/consistency/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/baseline/input_order/overview/consistency/REPORT.pdf",
+      "queries": 0,
+      "report": "overview/consistency/REPORT.md",
+      "scope": "family overview",
+      "scope_key": "overview",
+      "title": "같은 질문을 먼저 읽히면 예측 구간도 바뀔까?"
+    }
+  ],
+  "family": "baseline/input_order",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [],
+                    "documents": [],
+                    "entries": [
+                      "overview/consistency/REPORT.md"
+                    ],
+                    "id": "overview::consistency",
+                    "kind": "analysis",
+                    "label": "Input order consistency",
+                    "path": [
+                      "consistency"
+                    ],
+                    "report": "overview/consistency/REPORT.md",
+                    "result": null
+                  }
+                ],
+                "documents": [],
+                "entries": [
+                  "overview/REPORT.md"
+                ],
+                "id": "overview::",
+                "kind": "analysis",
+                "label": "Input-order consistency",
+                "path": [],
+                "report": "overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "overview",
+            "kind": "scope",
+            "label": "family overview",
+            "queries": 0
+          }
+        ],
+        "id": "overview",
+        "kind": "mode",
+        "label": "overview"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Input-order consistency"
+  },
+  "project": "zero-shot",
+  "schema_version": 1,
+  "title": "Input-order consistency"
+}

@@ -8,7 +8,7 @@
     {
       "id": "pilot/300/FINAL_REPORT.md",
       "href": "pilot/300/FINAL_REPORT.md",
-      "title": "Thinking pilot 300 × input order 2종 — 최종 요약",
+      "title": "질문부터 읽히면 오래 생각한 만큼 더 정확해질까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "Qwen3-VL-8B-Thinking pilot input-order attention",
+      "title": "답을 만드는 동안 모델이 무엇을 참고했는지 기록하는 방법",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/300/SCHEMA.md",
       "href": "pilot/300/SCHEMA.md",
-      "title": "저장 구조",
+      "title": "한 질문의 두 실행을 어떻게 대조할까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · input_order/timelens_thinking",
+      "title": "input order와 추론 길이 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

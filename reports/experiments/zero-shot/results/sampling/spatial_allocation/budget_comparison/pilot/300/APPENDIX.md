@@ -1,15 +1,22 @@
-# Appendix · 중첩 pilot 300개 · pilot300 (300질문)
+# Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?
+
+pilot · 300개 질문
+
+Charades, ActivityNet, QVHighlights에서 각각 100개씩, 총 300개 질문을 사용했다. 정답 구간에서 초당 뽑는 장수를 바깥보다 여덟 배로 설정하고 영상 전체에 고르게 뽑는 방식과 비교했다.
+
+**ActivityNet의 100개 질문에서 화면당 목표가 100,352픽셀일 때** 전체에 고르게 뽑은 평균 점수는 44.33점, 정답 구간에 집중하면 54.27점이었다. 반올림 전 값으로 계산한 차이는 9.93점이다. 세 데이터셋 전체의 평균과 구별해야 한다. 아래 교차표에서는 영상 길이와 영상에서 정답이 차지하는 시간 비율을 함께 고정한다. 적은 질문으로 계산한 큰 차이는 전체 결과로 일반화하기 어렵다.
+
+프레임은 동영상에서 뽑은 화면 한 장이다. 여기서 low와 high는 한 장에 쓸 픽셀 수의 목표로 각각 50,176과 100,352다. Uniform은 영상 전체에서 고르게 뽑고, GT는 정답 구간을 미리 알려 주고 그쪽에 집중한다. Random은 대조용으로 위치를 무작위로 정한다. **정답 위치를 알고 골랐을 때의 효과**이므로 모델이 스스로 그 장면을 찾을 수 있다는 뜻은 아니다.
 
 [핵심 보고서](REPORT.md)
 
-상세 설계·조건별 결과·검증 내용이다. 실행 범위와 지표 정의는 핵심 보고서와 함께 확인한다.
 
 <!-- report-part:1:begin -->
 ## Charades — 100개 질문: 실제 점수와 변화
 
 <!-- report-part:1:end -->
 <!-- report-part:2:begin -->
-### low
+### 한 장당 목표 50,176픽셀 (low)
 
 | 조건 | mIoU % (Uniform 대비 pp) | IoU≥0.3 성공률 % (Uniform 대비 pp) | IoU≥0.5 성공률 % (Uniform 대비 pp) | IoU≥0.7 성공률 % (Uniform 대비 pp) |
 | --- | --- | --- | --- | --- |
@@ -184,7 +191,7 @@
 
 <!-- report-part:12:end -->
 <!-- report-part:13:begin -->
-### high
+### 한 장당 목표 100,352픽셀 (high)
 
 | 조건 | mIoU % (Uniform 대비 pp) | IoU≥0.3 성공률 % (Uniform 대비 pp) | IoU≥0.5 성공률 % (Uniform 대비 pp) | IoU≥0.7 성공률 % (Uniform 대비 pp) |
 | --- | --- | --- | --- | --- |
@@ -397,7 +404,7 @@ GT advantage change는 (high의 GT−Uniform)−(low의 GT−Uniform)입니다. 
 
 <!-- report-part:25:end -->
 <!-- report-part:26:begin -->
-### low
+### 한 장당 목표 50,176픽셀 (low)
 
 | 조건 | mIoU % (Uniform 대비 pp) | IoU≥0.3 성공률 % (Uniform 대비 pp) | IoU≥0.5 성공률 % (Uniform 대비 pp) | IoU≥0.7 성공률 % (Uniform 대비 pp) |
 | --- | --- | --- | --- | --- |
@@ -572,7 +579,7 @@ GT advantage change는 (high의 GT−Uniform)−(low의 GT−Uniform)입니다. 
 
 <!-- report-part:36:end -->
 <!-- report-part:37:begin -->
-### high
+### 한 장당 목표 100,352픽셀 (high)
 
 | 조건 | mIoU % (Uniform 대비 pp) | IoU≥0.3 성공률 % (Uniform 대비 pp) | IoU≥0.5 성공률 % (Uniform 대비 pp) | IoU≥0.7 성공률 % (Uniform 대비 pp) |
 | --- | --- | --- | --- | --- |
@@ -785,7 +792,7 @@ GT advantage change는 (high의 GT−Uniform)−(low의 GT−Uniform)입니다. 
 
 <!-- report-part:49:end -->
 <!-- report-part:50:begin -->
-### low
+### 한 장당 목표 50,176픽셀 (low)
 
 | 조건 | mIoU % (Uniform 대비 pp) | IoU≥0.3 성공률 % (Uniform 대비 pp) | IoU≥0.5 성공률 % (Uniform 대비 pp) | IoU≥0.7 성공률 % (Uniform 대비 pp) |
 | --- | --- | --- | --- | --- |
@@ -960,7 +967,7 @@ GT advantage change는 (high의 GT−Uniform)−(low의 GT−Uniform)입니다. 
 
 <!-- report-part:60:end -->
 <!-- report-part:61:begin -->
-### high
+### 한 장당 목표 100,352픽셀 (high)
 
 | 조건 | mIoU % (Uniform 대비 pp) | IoU≥0.3 성공률 % (Uniform 대비 pp) | IoU≥0.5 성공률 % (Uniform 대비 pp) | IoU≥0.7 성공률 % (Uniform 대비 pp) |
 | --- | --- | --- | --- | --- |

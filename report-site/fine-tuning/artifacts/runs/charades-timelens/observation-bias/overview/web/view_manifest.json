@@ -1,0 +1,77 @@
+{
+  "aliases": {
+    "pilot/96/detail.html": "pilot/96/REPORT.md"
+  },
+  "default": "pilot/96/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/96/APPENDIX.md",
+      "id": "pilot/96/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.pdf",
+      "queries": 96,
+      "report": "pilot/96/REPORT.md",
+      "scope": "pilot · 96 queries",
+      "scope_key": "pilot/96",
+      "title": "Observation Bias · 조건별 수치와 검증 방법"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/96/REPORT.md",
+      "id": "pilot/96/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.pdf",
+      "queries": 96,
+      "report": "pilot/96/REPORT.md",
+      "scope": "pilot · 96 queries",
+      "scope_key": "pilot/96",
+      "title": "Observation Bias · 모델은 왜 영상 앞부분을 다시 볼까?"
+    }
+  ],
+  "family": "charades-timelens/observation-bias",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/96/APPENDIX.md"
+                ],
+                "entries": [
+                  "pilot/96/APPENDIX.md",
+                  "pilot/96/REPORT.md"
+                ],
+                "id": "pilot/96::",
+                "kind": "analysis",
+                "label": "Observation Bias",
+                "path": [],
+                "report": "pilot/96/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/96",
+            "kind": "scope",
+            "label": "pilot · 96 queries",
+            "queries": 96
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Observation Bias"
+  },
+  "project": "fine-tuning",
+  "report_only_appendix": true,
+  "schema_version": 1,
+  "title": "Observation Bias"
+}

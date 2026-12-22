@@ -2,7 +2,19 @@
 <!-- report-part:0:begin -->
 # 정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries
 
-이 보고서의 entropy와 후보 확률은 top-30 재정규화 기준이다. 각 step에서 M = Σ(top-30) pᵢ, qᵢ = pᵢ/M, H₃₀ = −Σ qᵢ ln qᵢ로 계산한다. 단위는 nat, 범위는 0–ln(30) ≈ 3.401197이며 높을수록 top-30 내부 분포가 고르다. raw와 processed는 각각 자신의 top-30을 사용한다. top-30 밖의 질량은 조건부 분포에서 제외한다. 정답 가능성은 기존 문법·반올림·IoU 판정을 뜻하며 모델의 최종 정답 확률과 다르다. 원본 응답·판정·전체 vocabulary 분포 계측값은 보존하고 보고서의 파생 지표만 재계산했다.
+**아직 정답을 쓸 수 있는 순간에도 모델이 망설이면 나중에 틀릴까?**
+
+질문 300개에서 두 모델이 숫자를 하나 쓴 뒤에도 정답 시각을 완성할 수 있었던 순간 1,353개를 골랐다. 예를 들어 정답이 23초일 때 첫 숫자 2를 쓴 순간이다. 화면에서는 이 숫자를 파란색으로 표시한다.
+
+Qwen3의 시작 시각을 예로 들면, 다음 후보에 확률이 많이 분산됐던 단계의 후속 실패율은 46.8%, 나머지는 46.3%였다. 질문마다 해당 단계의 실패율을 먼저 구한 뒤 평균했다. 종료 시각에서는 두 집단의 순서가 바뀐다. 망설였다는 사실만으로 뒤의 실패를 단정하기 어렵다.
+
+**불확실성의 계산 방법**
+
+모델이 다음에 쓸 수 있는 단위를 토큰(token)이라고 한다. 여기서는 확률이 높은 토큰 30개만 남긴다. 이들의 원래 확률 합 M으로 각 확률을 나눠 합이 1이 되게 한다. 이때 qᵢ = pᵢ/M이고, 불확실성은 H₃₀ = −Σ qᵢ ln qᵢ다.
+
+한 후보에 확률이 모두 몰리면 0이고, 30개가 똑같으면 ln(30) ≈ 3.401197 nat이다. raw는 출력 규칙을 적용하기 전, processed는 적용한 뒤의 확률이다. 각각의 상위 30개를 다시 고른다. 이 값은 후보 사이에서 얼마나 망설였는지를 나타낸다.
+
+정답으로 완성할 수 있는지는 지금까지 쓴 부분에 허용된 형식으로 뒷부분을 이어 쓸 수 있는지를 따로 검사한다. 실제로 모델이 그 답을 낼 확률은 이 판정으로 알 수 없다. 원래 답과 전체 어휘로 측정한 기록은 보존했다.
 
 
 동일 pilot 300개 × 두 모델. 지원 표기 594개 응답 중 파란 숫자 **1353개**를 분석했다. 첫 숫자를 포함하며 저장된 raw top-30 확률로 entropy를 다시 계산했다. 새 추론은 없다.
@@ -11,7 +23,7 @@
 
 <!-- report-part:0:end -->
 <!-- report-part:1:begin -->
-## A와 B의 정의
+## 정답을 완성할 수 있는 후보와 없는 후보
 
 후보 토큰을 현재 prefix에 붙였을 때, 기존과 동일한 비음수 정수 또는 소수 한 자리 문법에서 Python round(float(value)) 결과가 GT인 완성이 존재하면 정답 가능 후보다. 정수부 선행 0은 허용하지 않는다. 확실한 숫자·소수점·종료 후보만 판정하고 나머지 형식 또는 텍스트 토큰은 미확인으로 둔다. 이 가능성은 문법상 존재 여부이며 모델이 실제로 그 완성을 생성할 확률은 아니다.
 
@@ -27,7 +39,7 @@ A는 top-30 재정규화 확률 q 중 정답 가능 후보의 합, B는 정답 �
 
 <!-- report-part:1:end -->
 <!-- report-part:6:begin -->
-## 관측 결과와 해석
+## 모델별로 어느 순간에 실패했나
 
 - qwen25: 높은 entropy의 파란 단계 156개. 정답 가능 우세 30개, 오류 후보 우세 44개, 정답 가능 확률이 중간인 단계 82개, 그룹 확정 불가 0개.
   - 시작 시각, 나머지: 서로 다른 샘플 172개, 샘플 평균 후속 실패율 64.0%.
@@ -48,7 +60,7 @@ observed_safe_entropy는 top-30 내 확인된 정답 가능 후보만 조건부 
 
 <!-- report-part:6:end -->
 <!-- report-part:7:begin -->
-## 원자료
+## 계산에 사용한 기록
 
 [단계별 수치](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/per_blue_step.csv) · [후보 축](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/candidate_axis.csv) · [후속 결과 축](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/future_axis.csv) · [위치 축](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/position_axis.csv) · [세 축 교차](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/three_axis_cross.csv) · [후보×후속](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/candidate_future.csv) · [자릿수 통제](../../../../../../../artifacts/runs/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/metrics/length_control.csv)
 <!-- report-part:7:end -->

@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/APPENDIX.md",
       "href": "pilot/300/APPENDIX.md",
-      "title": "Appendix · TimeLens stochastic rollout: top-k vs top-p",
+      "title": "Appendix · 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "TimeLens stochastic rollout: top-k vs top-p",
+      "title": "무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · rollout/stochastic/pilot",
+      "title": "무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

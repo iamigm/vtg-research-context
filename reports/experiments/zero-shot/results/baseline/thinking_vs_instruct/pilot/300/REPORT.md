@@ -1,4 +1,14 @@
-# Qwen3-VL-8B Thinking vs Instruct — 동일 pilot 비교 · pilot300 (300질문)
+# 생각을 길게 적는 모델이 더 정확할까?
+
+pilot · 300개 질문
+
+같은 300개 질문으로 바로 답하는 Instruct와 중간 추론을 적는 Thinking을 비교했다. 각 모델에 영상을 먼저 주거나 질문을 먼저 줬다.
+
+**두 모델의 차이는 입력 순서에 따라 달랐다.** 영상을 먼저 주면 평균 겹침 점수는 Instruct 48.22점, Thinking 48.62점이었다. 질문을 먼저 주면 각각 35.88점, 47.91점이었다. 답을 생성하는 규칙과 최대 길이도 달라서 추론 길이만의 효과를 분리할 수 없다.
+
+표에서 video_query는 영상을 먼저, query_video는 질문을 먼저 제시한 경우다. 같은 질문에 순서만 바꿔 두 번 답했으므로 응답 수가 질문 수의 두 배다.
+
+정답 구간(GT)은 사람이 표시한 행동의 시작부터 끝까지다. 예측과 정답이 겹친 시간을 두 구간 중 어느 하나에라도 포함된 시간으로 나누면 IoU가 된다. 예를 들어 정답이 2~6초이고 예측이 4~8초라면 2초가 겹치고 두 구간을 합하면 6초다. 이때 IoU는 2/6로 약 0.33이다. mIoU는 질문마다 계산한 IoU의 평균이다. R@0.5는 IoU가 0.5 이상인 질문의 비율이다. 두 값 모두 높을수록 좋다.
 
 기존 결과를 사용한 300개 샘플 × 2개 input order의 대응 비교다. GPU 추론은 추가로 실행하지 않았다.
 
@@ -32,7 +42,9 @@
 
 최종 답변의 원문을 같은 extract_time으로 파싱하고 첫 예측 구간 대 단일 GT의 IoU를 계산했다. 반올림·영상 길이 clipping을 하지 않았으며 파싱 실패는 0점으로 포함했다. 과거 Instruct 보고서는 반올림한 timestamp로 채점했기 때문에 수치가 조금 다를 수 있다. ../../../../../artifacts/runs/baseline/thinking_vs_instruct/pilot/300/metrics/summary.json에는 동일 반올림 규칙을 적용한 두 모델 수치도 제공한다. CI는 샘플 쌍 bootstrap 20,000회이며 seed 변동성을 포함하지 않는다.
 
-## 생성량
+## 답을 쓰기까지 얼마나 많은 글을 만들었나
+
+토큰은 모델이 처리하는 텍스트의 단위다. 길이가 늘어난 것만으로 실행 시간이 같은 비율로 늘었다고 볼 수 없다.
 
 | 순서 | Instruct 평균 생성 토큰 | Thinking 평균 생성 토큰 | 배율 |
 |---|---:|---:|---:|
@@ -47,7 +59,7 @@
 - 원본 결과를 변경하지 않고 파생 JSON/보고서와 참조 파일 hash만 저장했다.
 - 기존 Instruct attention은 선택 layer/토큰 집계 방식이 달라 이번 비교에서 attention 수치를 직접 대조하지 않았다.
 
-- Greedy Instruct vs sampled Thinking: checkpoint and decoding-policy effects are confounded.
-- Token budgets differ: 512 vs 16384.
-- One rollout per model/order; bootstrap does not account for generation-seed variation.
-- No model runtime or attention-pattern comparison: capture protocols differ.
+- Instruct는 매번 가장 확률 높은 출력을 골랐고 Thinking은 확률에 따라 뽑았다. 모델 자체의 차이와 생성 방식의 차이가 함께 들어 있다.
+- 최대 생성 길이는 Instruct 512토큰, Thinking 16,384토큰으로 달랐다.
+- 모델과 순서마다 한 번씩만 생성했다. 신뢰구간은 질문을 바꿔 뽑을 때의 변동만 반영하며 생성 난수를 바꿨을 때의 변동은 포함하지 않는다.
+- 기록 방식이 달라 실행 시간과 가중치 분포는 모델끼리 비교하지 않았다.

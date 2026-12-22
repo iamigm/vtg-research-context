@@ -1,4 +1,10 @@
-# Failure analysis · pilot900
+# 장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query
+
+**탐색하면서 좋은 답을 어디서 잃었을까?** 900개 질문에서 실제로 만든 후보를 단계별로 대조했다. 처음 제안한 구간 중 정답에 가장 가까운 것을 골랐을 때의 평균 점수는 0.7204점이었다. 영상 길이를 검사한 뒤에는 0.6983점, 모델이 장면에 맞다고 판단한 후보만 남기면 0.6523점이었다. 검사하는 과정에서도 좋은 후보가 사라졌다.
+
+단, 원래 한 번만 답한 기준 방법에는 새 후보와 다른 영상 길이 제한을 적용했다. 새 제한을 기준 답에도 적용하면 900개 중 79개가 탈락하고 평균 점수는 0.5193점에서 0.4638점으로 바뀐다. 재실행 없이 저장된 답만 다시 채점한 결과다.
+
+**점수를 읽는 법**　문장에서 설명한 행동의 정답 구간을 GT라고 한다. 예측과 정답이 겹친 시간을 둘 중 하나에라도 속한 시간으로 나누면 IoU다. 예를 들어 정답은 2–6초이고 예측은 2–4초라면 2초가 겹치고 전체는 4초여서 IoU는 0.5다. 질문별 IoU를 평균한 값이 mIoU다. R@0.5는 IoU가 0.5 이상인 질문의 비율이다. R@0.3과 R@0.7도 같은 방식으로 기준만 바꾼다. 모두 높을수록 정확하다.
 
 기존 고정 900 query의 완료된 원자료를 CPU로 분석했다. 새로운 GPU 추론·prompt 변경·응답 수정은 하지 않았다. 결과의 분모는 query 또는 명시한 조건 내 candidate/비교 수이며, 같은 query의 여러 방법을 독립 query로 합산하지 않는다.
 
@@ -6,14 +12,18 @@
 
 GPU worker 두 개는900개 추론을 완료했지만 attached worker를 처리하는 supervisor가 `returncode` 속성을 참조해 최종 보고가 중단됐다. `poll()` 반환값으로 처리하도록 고치고 정상/실패 종료 회귀 검증을 수행했다. 추론 원자료와 search 정책은 변경하지 않았다.
 
-## 1. Duration 기준의 불일치
+## 1. 같은 답도 영상 길이 제한에 따라 점수가 바뀐다
+
+원래 기준 답은 영상 길이를 약간 넘어도 채점했다. 새 후보는 길이 제한에서 걸러냈다. 같은 제한을 기준 답에도 적용해 차이가 얼마나 줄어드는지 계산했다.
 
 기존 greedy mIoU 0.5193. 새 후보와 같은 duration admissibility(0≤start<end≤duration+.001)를 기존 greedy에도 사후 적용해 실패를0점 처리하면 0.4638다. 이는 정책 영향을 분리하는 진단이며 원래 benchmark 점수를 대체하지 않는다.
 기존 greedy가 이 기준에서 제외되는 query는 79/900. 영상 길이 초과가≤.05초 5개, ≤.1초 14개, ≤.5초 74개, ≤1초 75개다(누적 수). 작은 초과는 timestamp 반올림 규모와 맞지만 반올림이 원인이라는 직접 검증은 아니다.
 
 이 불일치는 baseline 대비 손실의 일부를 만든다. 다만 출력 단계의 기준을 바꾸면 당시 수행하지 않은 평가·탐색도 달라지므로, 원자료만으로 전체 알고리즘의 수정 후 성능을 재구성할 수 없다. 새 policy로 재실행해야 한다.
 
-## 2. Proposal 자체와 gate
+## 2. 괜찮은 답이 있었지만 검사 단계에서 빠졌나
+
+처음 제안한 모든 구간에서 영상 길이 검사를 통과한 것만 남기고, 이어서 모델이 장면에 맞다고 판단한 구간만 남겼다. 각 단계의 최고 점수는 정답을 보고 골랐을 때 가능한 상한이다.
 
 | 단계 | oracle mIoU | R@.5 정보를 잃은 query |
 |---|---:|---:|
@@ -35,7 +45,9 @@ Semantic 요청에 완성된 JSON array로 응답한 query는 389/900다. JSON �
 | old8_leading | 0.7153 | 77.11% |
 | old8_semantic | 0.6817 | 72.00% |
 
-## 3. 어느 단계에서 좋은 후보를 잃었는가
+## 3. 후보를 거를 때와 마지막에 고를 때 각각 얼마를 잃었나
+
+왼쪽부터 전체 후보, 유효 구간, 검사 통과 후보, 최종 비교 대상, 실제 선택한 답 순이다. 마지막 열의 분모는 비교 대상 중 IoU 0.5 이상이 하나라도 있었던 질문 수다.
 
 각 method의 실제 생성된 후보에서 최대 IoU를 구하고, duration → critic/blocked → 최종 비교 pool → 실제 선택 순서로 평균을 계산했다. 각 차이는 해당 기록에서의 oracle 손실 분해이며 gate를 없애 재탐색했을 때의 인과효과는 아니다. commit 대조군의 pool 손실에는 사건 고정 제약도 포함된다.
 
@@ -50,7 +62,9 @@ Semantic 요청에 완성된 JSON array로 응답한 query는 389/900다. JSON �
 | submodular_coverage@8192 | 0.7285 | 0.7114 | 0.6557 | 0.4878 | 0.3961 | 108/469 |
 | token_seed_best_first@8192 | 0.6736 | 0.6396 | 0.5814 | 0.4700 | 0.4350 | 43/450 |
 
-## 4. 최종 pool의 동일 구간 중복
+## 4. 마지막 비교에 같은 구간이 여러 번 들어간 경우
+
+후보마다 문장이 조금 달라도 시작과 끝이 같으면 사실상 같은 선택지다. 목록 크기와 실제로 비교할 수 있는 고유 구간 수를 나눠 본다.
 
 현재 final selector는 context/token 경로가 다르면 같은 interval도 별도 후보로 받아들인다. Soft IoU diversity penalty만 적용하므로 동일한 interval이 최대4개의 비교 자리를 차지할 수 있다. 아래 dedup은 정확히 같은 interval을 하나로 묶고, 기존 visual value와 동일한 selection rule로4개를 다시 구성한 CPU 진단이다. 새 pool의 oracle은 실제 model selection 성능이 아니라 상한이며, 새로운 pairwise inference를 수행하지 않았다.
 
@@ -65,7 +79,9 @@ Semantic 요청에 완성된 JSON array로 응답한 query는 389/900다. JSON �
 | submodular_coverage@8192 | 665/858 | 180/858 | 2.43/3.97 | 0.4878 | 0.5591 |
 | token_seed_best_first@8192 | 782/807 | 408/807 | 1.64/4.00 | 0.4700 | 0.5520 |
 
-## 5. Visual score와 pairwise 선택의 진단
+## 5. 장면 채점과 두 답의 대결은 더 좋은 쪽을 골랐나
+
+올바른 후보가 목록에 있어도 낮은 점수를 주거나 비교에서 탈락시키면 최종 답에는 남지 않는다.
 
 초기 valid 후보의 query 내부에서 IoU 차이≥.1인 65288쌍 중 visual value 순위가 GT IoU 순위와 맞는 비율은 57.64%다(tie=.5). 사건이 포함된다는 판단과구간이 정확하다는 판단은 다른 목표이므로, 이 수치를 사건 판별의 semantic accuracy로 해석하지 않는다.
 여러 방법·예산에서 재사용한 동일 model comparison을 query별로 중복 제거하면 10963쌍이다. Presentation order를 바꿨을 때 판단이 불일치한 비율 68.32%. GT IoU 차이≥.1인 4892쌍에서 더 높은 IoU 후보를 고른 비율 60.30%다.
@@ -78,7 +94,9 @@ Semantic 요청에 완성된 JSON array로 응답한 query는 389/900다. JSON �
 | boundary_fit | 8294 | 1.0000 | 0.00% |
 | final_pairwise | 17392 | 1.0000 | 0.00% |
 
-## 6. 탐색과 refinement가 실제로 한 일
+## 6. 새 구간을 찾았나, 기존 경계만 다듬었나
+
+후보를 새로 생성한 횟수와 그 후보가 실제 최종 비교까지 도달한 횟수는 구분한다.
 
 동일 parent interval을 다시 생성한 비율은 generated-valid node가 분모다. 반복 interval은 해당 query·method의 초기 후보 및 앞선 node와 같은 구간을 뜻한다. 서로 다른 token/context 경로일 수 있으므로 동일 model evaluation과 동일시하지 않는다. cut-off 폐기는 token cap에서 생성은 끝났지만 후속 assessment/prior가 끝나지 않아 atomic tree commit을 하지 못한 경우다.
 
@@ -102,7 +120,9 @@ Semantic 요청에 완성된 JSON array로 응답한 query는 389/900다. JSON �
 Nucleus와 typicality 최종 interval은4096 cap에서 900/900,8192 cap에서 900/900 query가 같았다. 초기 eligible finite-list prior의 top1 probability≥.95는 228/862, median top1=0.6284368924657872. 두 방식의 초기 .95 support 집합이 동일한 경우 862/862, nucleus support 크기 평균 3.01다. 이번 구현은 support 안의 방문 순서를 같은 q/(1+visits)로 정하므로 support가 같으면 이 단계에서 차이를 만들지 못한다. 이는 token-level nucleus와 typical sampling 일반의 동등성을 뜻하지 않는다.
 원래 leading digit의 stepwise probability와 같은 경로를 batched teacher forcing한 probability 차이는 평균 0.001715, 최대 0.0769341였다. 입력 hash·greedy replay와 함께 implementation drift를 점검한 진단이며 batch/stepwise 수치 차이를 완전히 배제한 검증은 아니다.
 
-## 8. GT 기준 회복과 손상
+## 8. 첫 답에서 틀린 질문을 몇 개 고치고 맞힌 질문을 몇 개 놓쳤나
+
+회복과 손상의 분모가 다르다. 회복은 처음 틀린 질문을, 손상은 처음 맞힌 질문을 기준으로 본다.
 
 회복 분모는 기존 greedy IoU<.1, 손상 분모는 기존 greedy IoU≥.5다. 전체 query의 성능과 함께 해석한다.
 
@@ -117,7 +137,9 @@ Nucleus와 typicality 최종 interval은4096 cap에서 900/900,8192 cap에서 90
 | commit_then_refine@8192 | 21/174 | 223/491 | 192/833 | 1.0416666666666667 |
 | token_seed_best_first@8192 | 19/174 | 143/491 | 173/807 | 1.0625 |
 
-## 핵심 사례: 정수 prefix의 내부 대안을 놓침
+## 첫 숫자가 같은 다른 시각을 놓친 실제 사례
+
+첫 숫자만 바꿔 보는 방식은 같은 숫자로 시작하는 대안을 놓칠 수 있다. 이 사례는 그런 실패가 가능하다는 예시다. 빈도는 앞의 전체 표에서 확인한다.
 
 qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을 선택한 직후 P('.')=0.4031, P('4')=0.3139, P('1')=0.1680, P('2')=0.0481였다. 이번 leading-digit proposal은 가장 높은 decimal point를 따라 [1.0, 10.0]로 완성했다. 그 뒤 정수 자리의1·4·2 대안을 체계적으로 열지 않았다.
 기존32개에는 이미 candidate#14=[116.0, 145.0], IoU=0.9355가 있었다. 이번 seed는 첫8개만 사용했고 해당 좋은 경로를 초기 pool에 포함하지 않았다. 새 semantic proposal 원문은 `The event happens in 147.0 - 150.0 seconds.`였고 요청한 JSON array가 아니었다. 모든 방법이 최종 유효 응답을 내지 못했다.
@@ -140,7 +162,7 @@ qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을
 
 ## 사례
 
-### duration
+### 영상 길이 초과 사례
 
 ```json
 {
@@ -237,7 +259,7 @@ qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을
 }
 ```
 
-### duplicate_pool
+### 최종 비교에서 구간이 겹쳐 들어간 사례
 
 ```json
 {
@@ -625,7 +647,7 @@ qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을
 }
 ```
 
-### selection
+### 최종 선택에서 놓친 사례
 
 ```json
 {
@@ -863,7 +885,7 @@ qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을
 }
 ```
 
-### prune
+### 도중에 제거한 후보 사례
 
 ```json
 {
@@ -991,7 +1013,7 @@ qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을
 }
 ```
 
-### new_candidate_unused
+### 새로 생성하고도 사용하지 않은 후보 사례
 
 ```json
 {
@@ -1450,7 +1472,7 @@ qvhighlights-timelens_00507의 GT는 [115, 146]다. start의 첫 token으로1을
 }
 ```
 
-### requested_reference
+### 비교를 위해 지정한 사례
 
 ```json
 {

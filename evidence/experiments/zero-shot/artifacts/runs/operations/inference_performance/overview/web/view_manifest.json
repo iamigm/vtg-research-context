@@ -8,7 +8,7 @@
     {
       "id": "full/9404/CACHE_REPORT.md",
       "href": "full/9404/CACHE_REPORT.md",
-      "title": "영상 전처리 캐시와 입력 공급 개선 · 전체 full9404 추론 진단",
+      "title": "같은 영상을 여러 번 준비하지 않아도 입력이 같을까?",
       "kind": "md",
       "scope_key": "full/9404",
       "scope": "full · 9,404 queries",
@@ -20,7 +20,7 @@
     {
       "id": "full/9404/PIPELINE_REVIEW.md",
       "href": "full/9404/PIPELINE_REVIEW.md",
-      "title": "worker 증설 이후 GPU 사용률 하락 원인과 개선안 · 전체 full9404 추론 진단",
+      "title": "영상을 준비하는 작업을 늘렸는데도 GPU가 가끔 쉬는 이유는?",
       "kind": "md",
       "scope_key": "full/9404",
       "scope": "full · 9,404 queries",
@@ -32,7 +32,7 @@
     {
       "id": "full/9404/REPORT.md",
       "href": "full/9404/REPORT.md",
-      "title": "전체 벤치마크 추론 병목 조사 · 전체 full9404 추론 진단",
+      "title": "영상 질문에 답하는 동안 어디에서 시간을 썼을까?",
       "kind": "md",
       "scope_key": "full/9404",
       "scope": "full · 9,404 queries",

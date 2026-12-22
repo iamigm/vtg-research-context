@@ -1,12 +1,22 @@
 <!-- report-appendix:APPENDIX.md parts=15 -->
 <!-- report-part:0:begin -->
-# 세 세팅의 zero-shot failure 분석 · pilot200 (200질문)
+# 시간을 글자로 적어 주면 장면을 더 잘 찾을까?
+
+pilot · 200개 질문
+
+사람이 특정 행동을 하는 장면의 시작과 끝을 찾게 했다. Charades-TimeLens와 QVHighlights-TimeLens에서 각각 100개씩, 같은 질문 200개를 세 가지 방식으로 풀었다. 모델을 새로 학습하지 않았다.
+
+**Qwen2.5에 시각을 글자로 보여 주는 입력 방식을 적용하자 두 데이터셋에서 모두 점수가 내렸다.** 정답과 예측이 겹친 정도를 100점 만점으로 평균한 점수는 Charades에서 41.2점에서 26.0점으로, QVHighlights에서 37.2점에서 14.8점으로 바뀌었다. 서로 다른 장면을 보여 주는 빈도도 초당 두 장에서 한 장으로 줄었기 때문에 시간 표기만의 효과로 볼 수 없다.
+
+정답 구간(GT)은 사람이 표시한 행동의 시작부터 끝까지다. 예측과 정답이 겹친 시간을 두 구간 중 어느 하나에라도 포함된 시간으로 나누면 IoU가 된다. 예를 들어 정답이 2~6초이고 예측이 4~8초라면 2초가 겹치고 두 구간을 합하면 6초다. 이때 IoU는 2/6로 약 0.33이다. mIoU는 질문마다 계산한 IoU의 평균이다. R@0.5는 IoU가 0.5 이상인 질문의 비율이다. 두 값 모두 높을수록 좋다.
 
 **Qwen2.5 기본 / Qwen2.5 + TimeLens-7B식 입력 / Qwen3 기본**을 비교한다. 데이터셋별 같은 100 query이며 전수평가는 아니다. Qwen3의 별도 입력 변환 실험은 삭제했다.
 
 <!-- report-part:0:end -->
 <!-- report-part:1:begin -->
-## 정확한 입력 세팅
+## 모델마다 어떤 화면과 시간 표시를 받았나
+
+같은 이미지를 복제하면 모델에 넣는 장수는 유지해도 서로 다른 장면의 수는 줄어든다. 표에서 ‘서로 다른 프레임 빈도’를 먼저 비교한다.
 
 | 항목 | Qwen2.5 기본 | Qwen2.5 + TimeLens-7B식 입력 | Qwen3 기본 |
 |---|---|---|---|
@@ -25,7 +35,7 @@
 <!-- report-part:2:begin -->
 ## 성능
 
-| 세팅 | 데이터셋 | n | R@1@0.3 | R@1@0.5 | R@1@0.7 | mIoU |
+| 입력 방식 | 데이터셋 | n | R@1@0.3 | R@1@0.5 | R@1@0.7 | mIoU |
 |---|---|---:|---:|---:|---:|---:|
 | Qwen2.5 native | charades-timelens | 100 | 62.0 | 39.0 | 21.0 | 41.2 |
 | Qwen2.5 native | qvhighlights-timelens | 100 | 47.0 | 36.0 | 18.0 | 37.2 |
@@ -38,7 +48,9 @@
 
 <!-- report-part:2:end -->
 <!-- report-part:3:begin -->
-## Qwen2.5 입력 변환의 영향
+## 입력만 바꾼 Qwen2.5에서 누가 이득을 봤나
+
+두 조건에서 같은 질문의 결과를 짝지었다. 한쪽에서만 성공한 사례를 보면 평균이 달라진 이유를 알 수 있다.
 
 | 데이터셋 | 실패→성공 | 성공→실패 | R@1@0.5 변화 | 95% paired bootstrap 구간 | 무겹침 실패 변화 |
 |---|---:|---:|---:|---|---|
@@ -57,7 +69,7 @@
 - 공식 evaluator와 Qwen2.5 변환 결과의 IoU 차이는 0이다. [결과](../../../../../artifacts/runs/failure_modes/input_settings/pilot/200/validation/validation.json). 기존 두 native 모델의 검증은 baseline 디렉터리에 보존되어 있다.
 - 기본 입력 두 모델 및 Qwen2.5 변환의 원시 예측은 수정하지 않았다. [보존 hash와 삭제 내역](../../../../../artifacts/common/configs/removed_qwen3_variant.json).
 
-[세 세팅 전체 query 표](report.html) · [세 세팅 CSV](../../../../../artifacts/runs/failure_modes/input_settings/pilot/200/metrics/setting_case_metrics.csv) · [성능 비교 그림](../../../../../artifacts/runs/failure_modes/input_settings/pilot/200/figures/summary.png) · [입력 세팅 전문](../../../../../README.md).
+[세 입력 방식 전체 query 표](report.html) · [세 입력 방식 CSV](../../../../../artifacts/runs/failure_modes/input_settings/pilot/200/metrics/setting_case_metrics.csv) · [성능 비교 그림](../../../../../artifacts/runs/failure_modes/input_settings/pilot/200/figures/summary.png) · [입력 세팅 전문](../../../../../README.md).
 <!-- report-part:14:end -->
 ## Appendix
 

@@ -8,7 +8,7 @@
     {
       "id": "pilot/300/APPENDIX.md",
       "href": "pilot/300/APPENDIX.md",
-      "title": "Appendix · spatial resolution 통제 zero-shot FPS sweep · pilot · 300 queries",
+      "title": "Appendix · 화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -20,7 +20,7 @@
     {
       "id": "pilot/300/AXES.md",
       "href": "pilot/300/AXES.md",
-      "title": "FPS sweep: 영상 길이·GT 비율별 비교 · pilot · 300 queries",
+      "title": "화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -32,7 +32,7 @@
     {
       "id": "pilot/300/REPORT.md",
       "href": "pilot/300/REPORT.md",
-      "title": "spatial resolution 통제 zero-shot FPS sweep · pilot · 300 queries",
+      "title": "화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -44,7 +44,7 @@
     {
       "id": "pilot/300/SPATIAL_AUDIT.md",
       "href": "pilot/300/SPATIAL_AUDIT.md",
-      "title": "폐기한 2fps→8fps 실험의 실제 spatial resolution 감사",
+      "title": "이전 실험에서 초당 화면 수만 바뀌었을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -56,7 +56,7 @@
     {
       "id": "pilot/300/SPEC.md",
       "href": "pilot/300/SPEC.md",
-      "title": "spatial resolution 통제 zero-shot FPS sweep",
+      "title": "실험 설계 · 화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -68,7 +68,7 @@
     {
       "id": "pilot/overview/REPORT.md",
       "href": "pilot/overview/REPORT.md",
-      "title": "Pilot overview · sampling/fps_spatial_control/pilot",
+      "title": "초당 화면 수와 구간 예측 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

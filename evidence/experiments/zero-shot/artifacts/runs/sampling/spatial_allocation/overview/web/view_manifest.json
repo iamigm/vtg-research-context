@@ -8,7 +8,7 @@
     {
       "id": "budget_comparison/pilot/300/APPENDIX.md",
       "href": "budget_comparison/pilot/300/APPENDIX.md",
-      "title": "Appendix · 중첩 pilot 300개",
+      "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -22,7 +22,7 @@
     {
       "id": "budget_comparison/pilot/300/REPORT.md",
       "href": "budget_comparison/pilot/300/REPORT.md",
-      "title": "중첩 pilot 300개",
+      "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/300",
       "scope": "pilot · 300 queries",
@@ -36,7 +36,7 @@
     {
       "id": "budget_comparison/pilot/600/APPENDIX.md",
       "href": "budget_comparison/pilot/600/APPENDIX.md",
-      "title": "Appendix · 중첩 pilot 600개",
+      "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -50,7 +50,7 @@
     {
       "id": "budget_comparison/pilot/600/REPORT.md",
       "href": "budget_comparison/pilot/600/REPORT.md",
-      "title": "중첩 pilot 600개",
+      "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/600",
       "scope": "pilot · 600 queries",
@@ -64,7 +64,7 @@
     {
       "id": "allocation_sweep/pilot/900/APPENDIX.md",
       "href": "allocation_sweep/pilot/900/APPENDIX.md",
-      "title": "Appendix · 두 공간 예산의 전체·경계 집중: pilot900",
+      "title": "Appendix · 정답 장면 전체와 시작·끝 중 어디에 집중하는 편이 나을까?",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -78,7 +78,7 @@
     {
       "id": "allocation_sweep/pilot/900/A_high.md",
       "href": "allocation_sweep/pilot/900/A_high.md",
-      "title": "A / high: 상세 비교",
+      "title": "A 방식 · 한 장당 목표 100,352픽셀에서 위치별 차이",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -92,7 +92,7 @@
     {
       "id": "allocation_sweep/pilot/900/A_low.md",
       "href": "allocation_sweep/pilot/900/A_low.md",
-      "title": "A / low: 상세 비교",
+      "title": "A 방식 · 한 장당 목표 50,176픽셀에서 위치별 차이",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -106,7 +106,7 @@
     {
       "id": "allocation_sweep/pilot/900/B_high.md",
       "href": "allocation_sweep/pilot/900/B_high.md",
-      "title": "B / high: 상세 비교",
+      "title": "B 방식 · 한 장당 목표 100,352픽셀에서 위치별 차이",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -120,7 +120,7 @@
     {
       "id": "allocation_sweep/pilot/900/B_low.md",
       "href": "allocation_sweep/pilot/900/B_low.md",
-      "title": "B / low: 상세 비교",
+      "title": "B 방식 · 한 장당 목표 50,176픽셀에서 위치별 차이",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -134,7 +134,7 @@
     {
       "id": "allocation_sweep/pilot/900/REPORT.md",
       "href": "allocation_sweep/pilot/900/REPORT.md",
-      "title": "두 공간 예산의 전체·경계 집중: pilot900",
+      "title": "정답 장면 전체와 시작·끝 중 어디에 집중하는 편이 나을까?",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -148,7 +148,7 @@
     {
       "id": "allocation_sweep/pilot/900/SPEC.md",
       "href": "allocation_sweep/pilot/900/SPEC.md",
-      "title": "공간 통제 전체 sweep — pilot900",
+      "title": "실험 설계 · 행동 전체와 시작·끝에 화면을 배분하는 실험 설계",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -162,7 +162,7 @@
     {
       "id": "budget_comparison/pilot/900/APPENDIX.md",
       "href": "budget_comparison/pilot/900/APPENDIX.md",
-      "title": "Appendix · spatial resolution를 맞췄을 때 사건 전체 집중의 효과",
+      "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -176,7 +176,7 @@
     {
       "id": "budget_comparison/pilot/900/REPORT.md",
       "href": "budget_comparison/pilot/900/REPORT.md",
-      "title": "spatial resolution를 맞췄을 때 사건 전체 집중의 효과",
+      "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -190,7 +190,7 @@
     {
       "id": "budget_comparison/pilot/900/SPEC.md",
       "href": "budget_comparison/pilot/900/SPEC.md",
-      "title": "공간 예산 통제 실험",
+      "title": "실험 설계 · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
       "kind": "md",
       "scope_key": "pilot/900",
       "scope": "pilot · 900 queries",
@@ -204,7 +204,7 @@
     {
       "id": "allocation_sweep/pilot/overview/REPORT.md",
       "href": "allocation_sweep/pilot/overview/REPORT.md",
-      "title": "Pilot overview · sampling/spatial_allocation/allocation_sweep/pilot",
+      "title": "전체 장면과 시작·끝 중 어디에 더 배정할까 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",
@@ -218,7 +218,7 @@
     {
       "id": "budget_comparison/pilot/overview/REPORT.md",
       "href": "budget_comparison/pilot/overview/REPORT.md",
-      "title": "Pilot overview · sampling/spatial_allocation/budget_comparison/pilot",
+      "title": "화면 크기를 맞춘 뒤 정답 위치에 집중하면 도움이 될까 · pilot",
       "kind": "md",
       "scope_key": "pilot/overview",
       "scope": "pilot overview",

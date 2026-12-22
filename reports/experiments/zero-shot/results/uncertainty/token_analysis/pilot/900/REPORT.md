@@ -1,15 +1,23 @@
 # Token uncertainty · decoding 경로별 비교 · pilot · 900 queries
+
+**같은 질문에서 숫자 하나를 바꾸면 뒤에 쓴 답은 어떻게 달라질까?**
+
+Qwen3에 질문 900개를 제시하고, 시각을 쓰는 도중 다른 후보를 선택한 뒤 모델이 답을 마치게 했다. 원래 답과 이렇게 갈라져 나온 답을 합해 27,460개 경로가 있다.
+
+먼저 첫 답을 고른 뒤 같은 질문의 다른 경로를 열면, 분기한 숫자 이후 시각이 얼마나 달라졌는지 확인할 수 있다. 각 경로에는 이미 정해 둔 앞부분과 모델이 뒤이어 직접 선택한 부분이 함께 있다.
 <!-- token-unified-report -->
 
-## 범위와 사용 방법
+## 같은 질문에서 다른 답이 나온 과정
 
-고정 pilot 900 queries에 저장된 Qwen3 deterministic rollout의 27,460개 경로를 확인한다. 왼쪽에서 sample을 선택하고 decoding 경로를 바꾸면 전체 응답의 step별 entropy 곡선·token distribution·영상 예측 구간이 함께 바뀐다. 각 token을 눌러 해당 step의 분포를 읽고, 부모 또는 같은 실행의 greedy 경로를 겹쳐 비교한다.
+결과 화면 왼쪽에서 질문을 고른 뒤 답변 경로를 바꿔 본다. 영상에 표시한 예측 구간과 각 단계의 후보 확률이 함께 바뀐다. 같은 질문에서 매번 가장 확률이 큰 후보를 고른 기본 경로(greedy)를 기준으로 비교할 수 있다.
 
-pilot300·600·900은 각자 별도의 sample viewer를 갖는다. 앞선 고정 cohort가 다음 cohort의 정확한 prefix이며 원자료는 canonical pilot900에서 참조한다. full9404에는 pilot 경로를 연결하거나 pilot 결과를 합산하지 않는다. 서로 겹치는 pilot 단계를 독립 표본처럼 더하지 않는다.
+질문 300개와 600개는 각각 900개 목록의 앞부분이다. 세 화면 모두 같은 원자료에서 해당 질문만 불러온다. 전체 평가 9,404개와 표본을 합산하지 않는다.
 
-이 scope는 deterministic 경로만 제공하며, 기존 Token uncertainty greedy는 pilot300 및 full9404의 원래 scope에 보존한다. deterministic 입력은 Qwen3-VL-8B-Instruct, 2 FPS, spatial target 100,352 pixels, video_query다. 기존 Token uncertainty 입력과 다르므로 같은 분포로 합치지 않는다.
+모델은 Qwen3-VL-8B-Instruct다. 영상은 초당 2장, 목표 면적은 100,352픽셀이며 영상 뒤에 질문을 넣었다(video_query). 이 화면에는 정해진 후보로 분기한 기록만 담았다. 질문 300개와 전체 9,404개의 기본 응답은 입력 조건이 달라 별도로 둔다.
 
-## 화면과 비교 기준
+## 어디까지 같은 답이었는지 찾는 법
+
+부모 경로는 다른 후보를 선택하기 직전까지 같은 답을 썼던 원래 경로다. 분기 전에는 두 줄이 겹치고 그 뒤에는 서로 다른 앞부분을 바탕으로 다음 글자를 선택한다.
 
 | 자료 | 읽는 방법 |
 |---|---|
@@ -31,6 +39,6 @@ pilot300·600·900은 각자 별도의 sample viewer를 갖는다. 앞선 고정
 
 지원하는 endpoint 판정은 음이 아닌 정수 또는 소수 한 자리의 초 표기다. clock 등 다른 표기도 전체 entropy와 token distribution은 볼 수 있으나 자릿수 최초 오류 판정은 붙이지 않는다. 저장 경로에는 raw 분포만 사용하며 기존 greedy의 processed 분포·후보 정답 가능성 label을 재사용하지 않는다.
 
-## 결과와 appendix
+## 개별 답과 세부 분석 열기
 
 [pilot sample viewer](report.html) · [자료·정량 appendix](APPENDIX.md)

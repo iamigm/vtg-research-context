@@ -1,0 +1,60 @@
+{
+  "aliases": {
+    "full/9404/report.html": "full/9404/final_report.md"
+  },
+  "default": "full/9404/final_report.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "full/9404/final_report.md",
+      "id": "full/9404/final_report.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/attention/results/input_order/timelens_instruct/full/9404/final_report.pdf",
+      "queries": 9404,
+      "report": "full/9404/final_report.md",
+      "scope": "full · 9,404 queries",
+      "scope_key": "full/9404",
+      "title": "영상을 먼저 보여 줄 때와 질문부터 읽힐 때 무엇이 달라질까?"
+    }
+  ],
+  "family": "input_order/timelens_instruct",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "full/9404/final_report.md"
+                ],
+                "id": "full/9404::",
+                "kind": "analysis",
+                "label": "TimeLens Instruct attention",
+                "path": [],
+                "report": "full/9404/final_report.md",
+                "result": null
+              }
+            ],
+            "id": "full/9404",
+            "kind": "scope",
+            "label": "full · 9,404 queries",
+            "queries": 9404
+          }
+        ],
+        "id": "full",
+        "kind": "mode",
+        "label": "full"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "TimeLens Instruct attention"
+  },
+  "project": "attention",
+  "schema_version": 1,
+  "title": "TimeLens Instruct attention"
+}
