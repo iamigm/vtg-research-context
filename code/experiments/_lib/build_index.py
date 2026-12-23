@@ -154,26 +154,37 @@ def tuning_rows(members,topic):
     val_ids={m['id'] for m in bundle['val']['methods']}
     assert data['order']==[s['sample_key'] for s in cohort['test']]
     methods=[m for m in data['methods'] if m['primary']]
+    test_ids={m['id'] for m in methods}
+    val_only=[m for m in bundle['val']['methods'] if m['primary'] and m['id'] not in test_ids and m.get('family') in by_family and not m.get('baseline')]
+    if val_only:
+        assert bundle['val']['order']==[s['sample_key'] for s in cohort['val']]
     split_counts=''.join(f'<span>{label} <b>{len(cohort[key]):,}</b></span>'
                          for key,label in [('train','Train'),('val','Val'),('test','Test')])
+    count_label=f'{len(methods)}개 방법' + (f' · Val 중간 결과 {len(val_only)}개' if val_only else '')
     header=(f'<header class="topic-heading"><h2>{escape(cohort["dataset"])} <small>pilot</small></h2>'
             f'<div class="split-counts">{split_counts} <span>query</span></div>'
-            f'<span class="topic-count">{len(methods)}개 방법</span></header>')
+            f'<span class="topic-count">{count_label}</span></header>')
     sections={}
-    for m in methods:
+    for m in methods+val_only:
         ident=m['id']
+        interim=ident not in test_ids
         family=by_family.get(m.get('family','zero-shot-gt-sft'),base)
         baseline=m.get('baseline',False)
         prefix=m['group']+' · ' if baseline and m['label'].startswith(m['group']+' · ') else ''
         name=(f'<span class="sr-only">{escape(prefix)}</span>' if prefix else '')+escape(m['label'][len(prefix):])
         section=('Baseline · '+m['group']) if baseline else '후속 실험'
+        if interim:section='진행 중 · Val '+str(len(cohort['val']))+'개 중간 결과'
         rows=sections.setdefault(section,[])
         href=base['href']
         target=href if ident=='B' else href+'#ref=B&amp;vs='+ident
         report=family['href']+'?view=pilot/'+str(n)+'/REPORT.md'
+        if interim:
+            target+='&amp;split=val'
+            report=family['href']+'?view=pilot/'+str(len(cohort['val']))+'/REPORT.md'
         search=escape(('Fine-tuning '+topic+' '+section+' '+family['title']+' '+m['label']+' '+ident).lower(),quote=True)
-        role='Val · Test' if ident in val_ids else 'Test'
-        rows.append(f'<article data-search="{search}" data-method="{ident}"><div class="family-name"><h4><a href="{target}" target="_blank" rel="noopener">{name}</a></h4><p class="run">{role}</p></div><a class="method-report" href="{report}" target="_blank" rel="noopener">보고서</a><label class="compare-choice"><input type="checkbox" name="compare" data-cohort="{href}" data-method="{ident}" value="{target}"> 비교</label></article>')
+        role='Val' if interim else ('Val · Test' if ident in val_ids else 'Test')
+        supported='val' if interim else ('val,test' if ident in val_ids else 'test')
+        rows.append(f'<article data-search="{search}" data-method="{ident}"><div class="family-name"><h4><a href="{target}" target="_blank" rel="noopener">{name}</a></h4><p class="run">{role}</p></div><a class="method-report" href="{report}" target="_blank" rel="noopener">보고서</a><label class="compare-choice"><input type="checkbox" name="compare" data-cohort="{href}" data-method="{ident}" data-splits="{supported}" value="{target}"> 비교</label></article>')
     groups=[]
     for section,rows in sections.items():
         name=escape(section.removeprefix('Baseline · '))
@@ -184,7 +195,7 @@ def tuning_rows(members,topic):
     members=sorted(members,key=lambda f:order.index(f['family']) if f['family'] in order else len(order))
     reports=''.join(f'<a href="{f["href"]}" target="_blank" rel="noopener">{escape(f["title"])}</a>' for f in members)
     links=f'<nav class="tuning-links" aria-label="실험 계열별 상세 결과">상세 결과 {reports}</nav>'
-    return len(methods),f'<section data-topic data-tuning>{header}{"".join(groups)}{links}</section>'
+    return len(methods)+len(val_only),f'<section data-topic data-tuning>{header}{"".join(groups)}{links}</section>'
 
 def _document(families, projects):
     from family_catalog import catalog_project

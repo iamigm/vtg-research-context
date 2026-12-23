@@ -6,9 +6,9 @@
 
 ### fine-tuning/charades-timelens
 
-[APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
+[APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
 
-현재 관련 코드 135개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 202개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -73,6 +73,12 @@
 - [fine-tuning/_lib/image_reasoning_frozen/campaign.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/campaign.py)
 - [fine-tuning/_lib/image_reasoning_frozen/core.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/core.py)
 - [fine-tuning/_lib/image_reasoning_frozen/engine.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/engine.py)
+- [fine-tuning/_lib/image_reasoning_frozen/interim.css](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.css)
+- [fine-tuning/_lib/image_reasoning_frozen/interim.js](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.js)
+- [fine-tuning/_lib/image_reasoning_frozen/interim.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.py)
+- [fine-tuning/_lib/image_reasoning_frozen/interim_board.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_board.py)
+- [fine-tuning/_lib/image_reasoning_frozen/interim_figures.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_figures.py)
+- [fine-tuning/_lib/image_reasoning_frozen/interim_view.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_view.py)
 - [fine-tuning/_lib/image_reasoning_frozen/launch.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/launch.py)
 - [fine-tuning/_lib/image_reasoning_frozen/policy.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/policy.py)
 - [fine-tuning/_lib/image_reasoning_frozen/report.py](../code/experiments/fine-tuning/_lib/image_reasoning_frozen/report.py)
@@ -102,6 +108,29 @@
 - [fine-tuning/_lib/presentation/report.py](../code/experiments/fine-tuning/_lib/presentation/report.py)
 - [fine-tuning/_lib/presentation/sampling_report.py](../code/experiments/fine-tuning/_lib/presentation/sampling_report.py)
 - [fine-tuning/_lib/presentation/wording.py](../code/experiments/fine-tuning/_lib/presentation/wording.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/__init__.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/__init__.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/benchmark.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/benchmark.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/board.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/board.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/branch.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/branch_report.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch_report.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/campaign.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/campaign.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/core.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/core.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/engine.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/engine.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/launch.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/launch.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/outcomes.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/outcomes.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/pipeline.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/pipeline.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/policy.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/policy.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/proposals.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/proposals.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/publisher.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/publisher.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/qa.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/qa.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/report.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/report.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/smoke.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/smoke.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/train.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/train.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/view.css](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.css)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/view.js](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.js)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/view.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/view_smoke.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view_smoke.py)
+- [fine-tuning/_lib/proposal_guided_image_reasoning/vision.py](../code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/vision.py)
 - [fine-tuning/_lib/voi/__init__.py](../code/experiments/fine-tuning/_lib/voi/__init__.py)
 - [fine-tuning/_lib/voi/answers.py](../code/experiments/fine-tuning/_lib/voi/answers.py)
 - [fine-tuning/_lib/voi/campaign.py](../code/experiments/fine-tuning/_lib/voi/campaign.py)
@@ -120,7 +149,11 @@
 - [fine-tuning/_lib/voi/view.py](../code/experiments/fine-tuning/_lib/voi/view.py)
 - [fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html)
 - [fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html)
+- [fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html)
+- [fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/detail.html](../code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/detail.html)
 - [fine-tuning/results/charades-timelens/observation-bias/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/observation-bias/viewer.html)
 - [fine-tuning/results/charades-timelens/observation-bias/pilot/96/detail.html](../code/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/detail.html)
+- [fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html)
+- [fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/detail.html)
 - [fine-tuning/results/charades-timelens/zero-shot-gt-sft/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/viewer.html)
 - [fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html)

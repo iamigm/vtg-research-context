@@ -33,20 +33,36 @@ HTML="""<!doctype html>
 <label id="rollout-label" hidden>생성 경로 <select id="rollout"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
 </nav></header>
 <div id="note" class="small"></div>
-<div class="tools">
-<input id="search" type="search" placeholder="질문 또는 영상 ID 검색" aria-label="질문 또는 영상 ID 검색">
-<select id="filter" aria-label="조건별 필터"><option value="all">모든 영상</option>
-<option value="correct">한 방법 이상 오답 교정</option><option value="damage">한 방법 이상 정답 훼손</option>
-<option value="better">Pre가 Post보다 높음</option><option value="worse">Post가 Pre보다 높음</option>
-<option value="equal">두 방법의 점수 같음</option><option value="invalid">최종 구간 해석 실패</option></select>
-<select id="sort" aria-label="정렬"><option value="order">고정 목록 순서</option><option value="gap">Pre와 Post의 차이 큰 순</option><option value="id">영상 ID 순</option></select>
-<button id="prev" aria-label="이전 질문">←</button><select id="picker" aria-label="질문 선택"></select><button id="next" aria-label="다음 질문">→</button><span id="count"></span>
-</div><p id="status" role="status">관측 기록을 읽고 있습니다…</p>
+<div id="sample-layout">
+<aside class="panel selection" aria-label="샘플 탐색">
+<div class="finder">
+<input id="search" type="search" aria-label="질문, 영상 ID 또는 샘플 번호 검색" placeholder="query, video ID 검색" autocomplete="off">
+<select id="sort" aria-label="정렬"><option value="order">평가 순서</option><option value="desc">상승 폭 순</option><option value="asc">하락 폭 순</option><option value="gap">차이 큰 순</option><option value="id">video ID 순</option></select>
+<button id="reset" title="검색, 정렬, 필터 초기화">초기화</button>
+</div>
+<div class="filters">
+<div id="sample-quick" role="group" aria-label="두 조건의 tIoU 변화"></div>
+<select id="filter" aria-label="상세 필터">
+<option value="all">상세 필터</option>
+<option value="better" hidden>상승</option><option value="worse" hidden>하락</option><option value="equal" hidden>동률</option>
+<option value="correct">@0.5 교정</option><option value="damage">@0.5 훼손</option>
+<option value="invalid">무효 응답</option><option value="over">영상 길이 초과</option>
+<option value="initialCorrect">첫 예측 대비 교정</option><option value="initialDamage">첫 예측 대비 훼손</option>
+</select></div>
+<div class="row list-head"><span id="count" aria-live="polite"></span><span>ΔtIoU · 비교 − 기준</span></div>
+<div id="samples" role="group" aria-label="query 목록"></div>
+<div class="pager">
+<select id="picker" aria-label="질문 선택"></select>
+<button id="prev" aria-label="이전 질문">←</button><strong id="position" aria-live="polite"></strong><button id="next" aria-label="다음 질문">→</button>
+</div>
+</aside>
+<div id="sample-content">
+<p id="status" role="status">관측 기록을 읽고 있습니다…</p>
 <div id="record" hidden><section id="summary" class="panel">
 <div><span id="id" class="small"></span><h2 id="query"></h2><video id="video" controls muted playsinline preload="metadata"></video><p id="budget" class="small note"></p><div id="sources"></div></div>
 <div><h3>같은 질문에 어떤 구간을 답했나?</h3><p class="small">가로축은 영상 시간(초)입니다. 각 줄을 누르면 해당 구간이 재생됩니다. tIoU는 두 구간이 겹친 길이를 두 구간을 합친 길이로 나눈 값입니다. 1이면 정답과 완전히 일치합니다.</p>
-<div id="lanes"></div><div class="legend"><b class="g">초록 막대와 옅은 배경 · 정답</b><b class="b">파란 막대 · 예측</b><b class="r">보라색 점 · 모델이 고른 시각</b><b class="a">주황색 선 · 추가 화면</b><b>검은 선 · 재생 위치</b></div>
-<p class="small note">겹치는 시각은 아래에서 회차별로 확인할 수 있습니다. 교정·훼손 필터는 초기 답과 두 정책의 최종 답을 비교합니다. 정답 기준은 tIoU 0.5 이상입니다.</p></div>
+<div id="score"></div><div id="lanes"></div><div class="legend"><b class="g">초록 막대와 옅은 배경 · 정답</b><b class="b">파란 막대 · 예측</b><b class="r">보라색 점 · 모델이 고른 시각</b><b class="a">주황색 선 · 추가 화면</b><b>검은 선 · 재생 위치</b></div>
+<p class="small note">겹치는 시각은 아래에서 회차별로 확인할 수 있습니다. 교정·훼손은 기준과 비교의 최종 답을 tIoU 0.5에서 대조합니다. ‘첫 예측 대비’는 첫 답과 비교 열의 최종 답을 대조합니다.</p></div>
 </section>
 <details class="panel"><summary>첫 예측의 생성 원문과 2 FPS 입력 프레임</summary><div id="baseline"></div></details>
 <section><h3>무엇을 다시 보고 답을 어떻게 바꿨나?</h3>
@@ -54,7 +70,7 @@ HTML="""<!doctype html>
 <p class="small note">점수 변화는 마지막 답과 첫 답의 tIoU 차이입니다. <span class="plus">초록색은 상승</span>, <span class="minus">주황색은 하락</span>, 회색은 동점입니다.</p></section>
 <div id="rounds"></div></div>
 <details class="panel"><summary>통계표와 샘플별 결과 내려받기</summary><div id="downloads" class="links"></div></details>
-</main><dialog id="preview"><div class="row"><b id="photo"></b><form method="dialog"><button>닫기</button></form></div>
+</div></div></main><dialog id="preview"><div class="row"><b id="photo"></b><form method="dialog"><button>닫기</button></form></div>
 <img id="full" alt=""><div class="links" id="actions"></div></dialog></body></html>
 """
 
@@ -162,8 +178,10 @@ def render(split,best):
                 p={a:group_path(scope,a,epoch,key).relative_to(RUN).as_posix() for a in ARMS}
                 scores=[list(xs) for xs in zip(*([r['final']['iou'] for r in g['rollouts']] for g in groups),strict=True)]
                 invalid=[any(r['final']['failure'] for r in rows) for rows in zip(*(g['rollouts'] for g in groups),strict=True)]
+                over=[any(max(r['final']['interval'] or [0])>g['duration'] for r in rows)
+                      for rows in zip(*(g['rollouts'] for g in groups),strict=True)]
                 items.append(dict(key=key,id=g['video_id'],query=g['query'],media=public[g['video_id']],groups=p,
-                                  scores=scores,base=g['initial']['iou'],invalid=invalid))
+                                  scores=scores,base=g['initial']['iou'],invalid=invalid,over=over))
             data['splits'][scope]['best' if epoch is None else str(epoch)]=items
     for p in sorted((RUN/'metrics').rglob('*.csv')):
         data['csv'].append(dict(path=p.relative_to(RUN).as_posix(),label=CSV_NAMES.get(p.stem,p.stem)+' CSV'))
@@ -187,12 +205,38 @@ def render(split,best):
     return data,public,entries,len(images)
 
 
+def check_navigation(scope,count):
+    rows=scope.locator('#samples .sample')
+    picker=scope.locator('#picker')
+    check(rows.count()==count and picker.locator('option').count()==count,'sample count')
+    desktop=scope.locator('body').evaluate('(body)=>innerWidth>950')
+    check(scope.locator('#samples').is_visible()==desktop and picker.is_visible()!=desktop,'sample navigation layout')
+    if desktop:
+        check(scope.locator('.selection').bounding_box()['x']<scope.locator('#sample-content').bounding_box()['x'],'left sample panel')
+    for i in (count-1,0):
+        row=rows.nth(i)
+        key=row.get_attribute('data-key')
+        if desktop:
+            row.click()
+        else:
+            picker.select_option(key)
+        scope.locator('body[data-sample="'+key+'"]').wait_for()
+        check(picker.input_value()==key and row.get_attribute('aria-current')=='true','active sample')
+        check(scope.locator('#position').inner_text()==f'{i+1} / {count}','sample position')
+        check(scope.locator('#prev').is_disabled()==(i==0) and scope.locator('#next').is_disabled()==(i==count-1),'sample boundaries')
+    scope.locator('#search').fill('___no_such_query___')
+    check(rows.count()==0 and picker.is_disabled() and scope.locator('#record').is_hidden(),'empty search')
+    scope.locator('#reset').click()
+    scope.locator('body[data-sample="'+key+'"]').wait_for()
+    check(rows.count()==count,'reset search')
+
+
 def check_detail(page,scope,data,outer=True):
     """Exercise a sample link, frame click, split switch, and all four Train trajectories."""
     from baseline_validate import fits
     scope.locator('body[data-split=test][data-sample]').wait_for()
     count=len(data['splits']['test']['best'])
-    check(scope.locator('#picker option').count()==count,'Test index')
+    check_navigation(scope,count)
     check(scope.locator('#rounds .card').count()==8,'full walk')
     check(scope.locator('#lanes .track').count()==4,'Test methods')
     check(scope.locator('#turn1 .card.B .verdict').count()==1,'hypothesis verdict')
@@ -334,6 +378,8 @@ def publish():
     with (COM/'publication.lock').open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
         registry=read(REGISTRY)
+        from .interim_board import remove_interim
+        remove_interim(registry, entries[0]['run_id'])
         # Do not replace registered source runs or reorder future additions on a report refresh.
         for item in entries:
             current=next((m for m in registry['methods'] if m['id']==item['id']),None)

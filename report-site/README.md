@@ -54,12 +54,25 @@
 | Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 부록 · Test pilot 256 query | [MD](fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) | [PDF](pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.pdf) |
 | Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 · Test pilot 256 query | [MD](fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.pdf) |
 
+## fine-tuning/results/charades-timelens/image-reasoning-frozen
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Image Reasoning · Frozen &#124; Val 96개 중간 보고서 부록 | [MD](fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md) | [PDF](pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.pdf) |
+| Image Reasoning · Frozen &#124; Charades-TimeLens pilot · Val 96개 중간 보고서 | [MD](fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.pdf) |
+
 ## fine-tuning/results/charades-timelens/observation-bias
 
 | 문서 | 원본 | 인쇄본 |
 |---|---|---|
 | Observation Bias · 조건별 수치와 검증 방법 | [MD](fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) | [PDF](pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.pdf) |
 | Observation Bias · 모델은 왜 영상 앞부분을 다시 볼까? | [MD](fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.pdf) |
+
+## fine-tuning/results/charades-timelens/proposal-guided-image-reasoning
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Proposal-Guided Image Reasoning | [MD](fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.pdf) |
 
 ## fine-tuning/results/charades-timelens/zero-shot-gt-sft
 

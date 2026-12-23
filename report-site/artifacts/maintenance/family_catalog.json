@@ -126,6 +126,24 @@
     {
       "default": "pilot/96/REPORT.md",
       "entry_count": 3,
+      "family": "image-reasoning-frozen",
+      "href": "fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html",
+      "html_count": 1,
+      "manifest": "fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "fine-tuning",
+      "project_label": "Fine-tuning",
+      "scopes": [
+        "pilot · 96 queries"
+      ],
+      "search": "Image Reasoning · Frozen · Charades-TimeLens · 중간 결과 · pilot Val 96 query pilot/96/detail.html pilot · 96 queries Image Reasoning · Frozen | Val 96개 중간 보고서 부록 pilot/96/APPENDIX.md pilot · 96 queries Image Reasoning · Frozen | Charades-TimeLens pilot · Val 96개 중간 보고서 pilot/96/REPORT.md pilot · 96 queries",
+      "title": "Image Reasoning · Frozen",
+      "topic": "charades-timelens",
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+    },
+    {
+      "default": "pilot/96/REPORT.md",
+      "entry_count": 3,
       "family": "observation-bias",
       "href": "fine-tuning/results/charades-timelens/observation-bias/viewer.html",
       "html_count": 1,
@@ -138,6 +156,24 @@
       ],
       "search": "Observation Bias · Charades-TimeLens Val pilot 96 query pilot/96/detail.html pilot · 96 queries Observation Bias · 조건별 수치와 검증 방법 pilot/96/APPENDIX.md pilot · 96 queries Observation Bias · 모델은 왜 영상 앞부분을 다시 볼까? pilot/96/REPORT.md pilot · 96 queries",
       "title": "Observation Bias",
+      "topic": "charades-timelens",
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+    },
+    {
+      "default": "pilot/256/REPORT.md",
+      "entry_count": 2,
+      "family": "proposal-guided-image-reasoning",
+      "href": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html",
+      "html_count": 1,
+      "manifest": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "fine-tuning",
+      "project_label": "Fine-tuning",
+      "scopes": [
+        "pilot · 256 queries"
+      ],
+      "search": "Proposal-Guided Image Reasoning · Charades-TimeLens · pilot 256 query pilot/256/detail.html pilot · 256 queries Proposal-Guided Image Reasoning pilot/256/REPORT.md pilot · 256 queries",
+      "title": "Proposal-Guided Image Reasoning",
       "topic": "charades-timelens",
       "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
     },

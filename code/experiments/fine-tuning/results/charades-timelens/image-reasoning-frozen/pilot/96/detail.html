@@ -1,0 +1,54 @@
+<!doctype html>
+<html data-experiment-detail lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Reasoning · Frozen · Charades-TimeLens · 중간 결과 · pilot Val 96 query</title>
+<link rel="stylesheet" href="../../../../../artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/web/view.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script><script defer src="../../../../../artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/web/view.js"></script></head>
+<body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div><main id="source" data-url="../../../../../artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/web/sources.json">
+<header>
+<div class="title"><b class="flag">중간 결과</b><h1>Image Reasoning · Frozen</h1><span>Charades-TimeLens · pilot</span></div>
+<nav><label>표본 <select id="split"><option value="val">Val 96 query</option><option value="train">Train 256 query</option></select></label></nav>
+</header>
+<section class="pairing" aria-label="같은 영상의 두 경로 비교">
+<div class="choice-row"><div id="left-box" class="choice"><label>기준 <select id="left"></select></label><label hidden>경로 <select id="left-rollout" aria-label="기준 생성 경로"></select></label></div>
+<button id="swap" aria-label="기준과 비교 바꾸기" title="기준과 비교 바꾸기">⇄</button>
+<div id="right-box" class="choice"><label>비교 <select id="right"></select></label><label hidden>경로 <select id="right-rollout" aria-label="비교 생성 경로"></select></label></div></div>
+<div class="extras"><div id="quick"></div><p id="note" class="small"></p></div>
+</section>
+<div id="sample-layout">
+<aside class="panel selection" aria-label="샘플 탐색">
+<div class="finder">
+<input id="search" type="search" aria-label="질문, 영상 ID 또는 샘플 번호 검색" placeholder="query, video ID 검색" autocomplete="off">
+<select id="sort" aria-label="정렬"><option value="order">평가 순서</option><option value="desc">상승 폭 순</option><option value="asc">하락 폭 순</option><option value="gap">차이 큰 순</option><option value="id">video ID 순</option></select>
+<button id="reset" title="검색, 정렬, 필터 초기화">초기화</button>
+</div>
+<div class="filters">
+<div id="sample-quick" role="group" aria-label="두 조건의 tIoU 변화"></div>
+<select id="filter" aria-label="상세 필터">
+<option value="all">상세 필터</option>
+<option value="better" hidden>상승</option><option value="worse" hidden>하락</option><option value="equal" hidden>동률</option>
+<option value="correct">@0.5 교정</option><option value="damage">@0.5 훼손</option>
+<option value="invalid">무효 응답</option><option value="over">영상 길이 초과</option>
+<option value="initialCorrect">첫 예측 대비 교정</option><option value="initialDamage">첫 예측 대비 훼손</option>
+</select></div>
+<div class="row list-head"><span id="count" aria-live="polite"></span><span>ΔtIoU · 비교 − 기준</span></div>
+<div id="samples" role="group" aria-label="query 목록"></div>
+<div class="pager">
+<select id="picker" aria-label="질문 선택"></select>
+<button id="prev" aria-label="이전 질문">←</button><strong id="position" aria-live="polite"></strong><button id="next" aria-label="다음 질문">→</button>
+</div>
+</aside>
+<div id="sample-content">
+<p id="status" role="status">관측 기록을 읽고 있습니다…</p>
+<div id="record" hidden><section id="summary" class="panel">
+<div><span id="id" class="small"></span><h2 id="query"></h2><video id="video" controls muted playsinline preload="metadata"></video><p id="budget" class="small note"></p><div id="sources"></div></div>
+<div><h3>같은 질문에 어떤 구간을 답했나?</h3><p class="small">가로축은 영상 시간(초)입니다. 각 줄을 누르면 해당 구간이 재생됩니다. tIoU는 두 구간이 겹친 길이를 두 구간을 합친 길이로 나눈 값입니다. 1이면 정답과 완전히 일치합니다.</p>
+<div id="score"></div><div id="lanes"></div><div class="legend"><b class="g">초록 막대와 옅은 배경 · 정답</b><b class="b">파란 막대 · 예측</b><b class="r">보라색 점 · 모델이 고른 시각</b><b class="a">주황색 선 · 추가 화면</b><b>검은 선 · 재생 위치</b></div>
+<p class="small note">겹치는 시각은 아래에서 회차별로 확인할 수 있습니다. 교정·훼손은 기준과 비교의 최종 답을 tIoU 0.5에서 대조합니다. ‘첫 예측 대비’는 첫 답과 비교 열의 최종 답을 대조합니다.</p></div>
+</section>
+<details class="panel"><summary>첫 예측의 생성 원문과 2 FPS 입력 프레임</summary><div id="baseline"></div></details>
+<section><h3>무엇을 다시 보고 답을 어떻게 바꿨나?</h3>
+<p class="small">Post-observation은 화면만 보고 답할 질문을 만들고, Pre-observation은 확인할 가설을 세웁니다. 동결된 모델이 새 화면만 보고 각각 답하거나 검증합니다. 사진 아래 숫자는 원본 영상의 시각입니다. 관측 정책과 최종 답을 내는 모델에는 두 장씩 묶은 평균 시각을 표시합니다. 사진을 누르면 크게 볼 수 있습니다.</p>
+<p class="small note">아래 카드의 변화는 최종 tIoU에서 첫 예측의 tIoU를 뺀 값입니다. <span class="plus">초록색은 상승</span>, <span class="minus">주황색은 하락</span>, 회색은 동점입니다.</p></section>
+<div id="rounds"></div></div>
+<details class="panel"><summary>통계표와 샘플별 결과 내려받기</summary><div id="downloads" class="links"></div></details>
+</div></div></main><dialog id="preview"><div class="row"><b id="photo"></b><form method="dialog"><button>닫기</button></form></div>
+<img id="full" alt=""><div class="links" id="actions"></div></dialog></body></html>

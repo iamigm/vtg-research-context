@@ -15,7 +15,11 @@
   function updateSelection() {
     choices.forEach(choice => {
       choice.checked = selected.includes(choice.value);
-      choice.disabled = selected.length === 2 && !choice.checked;
+      const other=choices.find(x=>x.value===selected[0]);
+      const conflict=other && choice.dataset.cohort && other.dataset.cohort===choice.dataset.cohort &&
+        choice.dataset.splits && other.dataset.splits && !choice.dataset.splits.split(',').some(s=>other.dataset.splits.split(',').includes(s));
+      choice.disabled = (selected.length === 2 && !choice.checked) || !!conflict;
+      if(choice.dataset.cohort)choice.closest('label').title=conflict?'두 방법이 함께 평가된 분할이 없습니다.':'';
     });
     $('selection-status').textContent = selected.length === 2
       ? '2개 선택됨 · 두 계열을 함께 열 수 있습니다'
@@ -29,7 +33,9 @@
       const [a,b]=selected.map(id=>choices.find(choice=>choice.value===id).dataset);
       if(a.cohort && a.cohort===b.cohort){
         url.href=new URL(a.cohort,location.href).href;
-        url.hash=new URLSearchParams({ref:a.method,vs:b.method}).toString();
+        const pair=new URLSearchParams({ref:a.method,vs:b.method});
+        if(a.splits==='val'||b.splits==='val')pair.set('split','val');
+        url.hash=pair.toString();
       }
       link.textContent=a.cohort&&a.cohort===b.cohort?'두 방법 비교':'두 계열 비교';
       link.href = url;

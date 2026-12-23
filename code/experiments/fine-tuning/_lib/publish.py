@@ -86,21 +86,24 @@ def _measure(a):
     return [float(np.mean(x)*100) for x in (a,a>=.3,a>=.5,a>=.7)]
 
 
-def _pairs(scores,keys):
+def _pairs(scores,keys,draw_counts=None):
     """Paired resampling with fixed video order and seed, also for arbitrary UI pairs."""
     widths,output = {},[]
+    draw_counts=draw_counts or {}
     for left,right in itertools.combinations(scores,2):
         common = [k for k in keys if k in scores[left] and k in scores[right]]
         n = len(common)
         require(n>0,f"empty comparison {left} / {right}")
         a,b = [np.array([scores[m][k] for k in common],dtype=float) for m in (left,right)]
-        if n not in widths:
-            widths[n] = boot_weights(n)
-        lo,hi = np.percentile((widths[n]@(b-a))*(100/n),[2.5,97.5])
+        draws=max(draw_counts.get(k,2000) for k in (left,right))
+        if (n,draws) not in widths:
+            widths[n,draws]=boot_weights(n,draws=draws)
+        lo,hi = np.percentile((widths[n,draws]@(b-a))*(100/n),[2.5,97.5])
         aa,bb = _measure(a),_measure(b)
         for u,v,base,test,ci in ((left,right,aa,bb,[lo,hi]),(right,left,bb,aa,[-hi,-lo])):
             output.append(dict(left=u,right=v,n=n,values=[[f"{x:.2f}" for x in side] for side in (base,test)],
                                delta=[f"{y-x:+.2f}" for x,y in zip(base,test)],ci=[f"{x:.2f}" for x in ci]))
+            if draws!=2000:output[-1]["bootstrap_draws"]=draws
     return output
 
 
@@ -124,8 +127,12 @@ def followups(run,scope,sample,check_input,register):
         run_cfg=read(folder/'metadata/run.json')
         require(all(run_cfg[k]==cfg[k] for k in ('split_sha256','model','revision')),'split or base model mismatch')
         require(run_cfg['run_id']==item['run_id'],'different training run')
-        if item.get('format') in ('image_reasoning','frozen_reasoner'):
-            if item['format']=='frozen_reasoner':
+        if item.get('format') in ('image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning'):
+            if item['format']=='proposal_guided_image_reasoning':
+                from proposal_guided_image_reasoning.board import checked_projection
+            elif item['format']=='frozen_reasoner_val':
+                from image_reasoning_frozen.interim_board import checked_projection
+            elif item['format']=='frozen_reasoner':
                 from image_reasoning_frozen.view import checked_projection
             else:
                 from image_reasoning.view import checked_projection
@@ -213,11 +220,13 @@ def _registry(run,location,scope,samples):
         source(source_id,path)
         methods[name]=dict(id=name,label=item['label'],source=source_id,group=group(name) if name in BASELINES else ("추가 대조군" if item.get("control") else "후속 실험"),
                            tag=item.get('tag'),condition=item.get('condition'),run_id=item['run_id'],primary=True,
-                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner') else None,
+                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning') else None,
                            family=Path(item['run']).parts[-3],control=item.get('control',False))
         if item.get('format')=='image_reasoning' and item.get('control'):
             methods[name]['group']='Zero-shot'
             methods[name]['baseline']=True
+        if item.get('bootstrap_draws'):
+            methods[name]['bootstrap_draws']=int(item['bootstrap_draws'])
         scores[name]=values
     followups(run,scope,sample,check_input,register)
     ordered=[methods[k] for k in display_order(methods)]
@@ -226,7 +235,7 @@ def _registry(run,location,scope,samples):
     # A fresh baseline which actually differs from the prior result stays with Zero-shot.
     ordered.sort(key=lambda m:0 if m['group']=='Zero-shot' else 1 if m['baseline'] else 2)
     return dict(scope=scope,queries=n,default=["B","GT-SFT-B"],order=list(sample),files=files,
-                methods=ordered,pairs=_pairs(scores,sample),
+                methods=ordered,pairs=_pairs(scores,sample,{m["id"]:m.get("bootstrap_draws",2000) for m in ordered}),
                 media=_media(samples,location),inputs=href(COM/"inputs",location),
                 checked_inputs=len(meta_paths))
 
@@ -268,6 +277,10 @@ def render(run,location,split):
             .replace('구간 비교</title>','Fine-tuning 비교</title>'))
     js = (SHARED_TOOLS/"baseline_view.js").read_text()
     js = js[:js.index("async function loadMethod")] + (LIB/"compare.js").read_text() + "\n" + js[js.index("function setPair"):]
+    if any(m.get('bootstrap_draws') for d in registry.values() for m in d['methods']):
+        html=html.replace("95% 구간은 영상 단위 paired bootstrap 2,000회로 계산했습니다.",
+           "95% 구간은 영상 단위 paired bootstrap으로 계산합니다. Free Image Reasoning이나 Proposal-Guided Image Reasoning이 포함된 비교는 5,000회, 그 밖의 비교는 2,000회를 사용합니다.")
+        js=js.replace('paired bootstrap 2,000회 · seed 42','paired bootstrap "+(stats.bootstrap_draws||2000).toLocaleString("en-US")+"회 · seed 42')
     substitutions = [
       ('if(!h.has("ref")&&!h.has("vs"))setPair(0,1);',
        'if((!h.has("ref")&&!h.has("vs"))||[h.get("ref"),h.get("vs")].some(x=>["S","V","E","Pa","E_shuffle"].includes(x)))setPair(byId("B"),byId("GT-SFT-B"));'),

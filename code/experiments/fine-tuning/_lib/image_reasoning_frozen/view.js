@@ -108,6 +108,123 @@ function lane(name,span,iou,turns=[]){
  line.append(el("b",name,"name"),track,el("span",span?span.map(v=>f(v,1)).join(" – "):"해석 실패"),el("span",iou===null?"—":f(iou)));
  $("lanes").append(line);
 }
+// The final and interim views share one list and selection state. Each view
+// supplies the two displayed trajectory scores, never a hidden checkpoint.
+const sampleTabs={all:"전체",better:"상승",worse:"하락",equal:"동률"};
+const sampleTests={
+ all:()=>true,better:r=>r.diff>0,worse:r=>r.diff<0,equal:r=>r.diff===0,
+ correct:r=>r.a<.5&&r.b>=.5,damage:r=>r.a>=.5&&r.b<.5,
+ initialCorrect:r=>r.item.base<.5&&r.b>=.5,initialDamage:r=>r.item.base>=.5&&r.b<.5,
+ invalid:r=>r.invalid,over:r=>r.over
+};
+const sampleOrders={order:(a,b)=>a.i-b.i,desc:(a,b)=>b.diff-a.diff,
+ asc:(a,b)=>a.diff-b.diff,gap:(a,b)=>Math.abs(b.diff)-Math.abs(a.diff),
+ id:(a,b)=>a.item.id.localeCompare(b.item.id)};
+const searchOptions=Array.from($("filter").options,option=>[option,option.textContent]);
+const tinyDelta=(a,b)=>Math.abs(b-a)<=1e-10?0:b-a;
+let sampleRows=[];
+function saveNavigation(hash){
+ for(const [name,id,def] of [["q","search",""],["filter","filter","all"],["sort","sort","order"]]){
+  if($(id).value!==def)hash.set(name,$(id).value);
+ }
+ history.replaceState(null,"","#"+hash);
+}
+function resetSearch(first=false){
+ $("search").value=first?h.get("q")||"":"";
+ $("filter").value=first&&Object.hasOwn(sampleTests,h.get("filter"))?h.get("filter"):"all";
+ $("sort").value=first&&Object.hasOwn(sampleOrders,h.get("sort"))?h.get("sort"):"order";
+}
+function initNavigation(){
+ for(const [key,label] of Object.entries(sampleTabs)){
+   const btn=el("button",label);
+   btn.dataset.key=key;
+   btn.append(el("b","",key==="better"?"plus":key==="worse"?"minus":""));
+   btn.onclick=()=>{$("filter").value=key;refreshSamples()};
+   $("sample-quick").append(btn);
+ }
+ $("reset").onclick=()=>{resetSearch();selected=null;refreshSamples()};
+ $("search").oninput=$("sort").onchange=$("filter").onchange=()=>refreshSamples();
+ $("picker").onchange=()=>moveSample($("picker").selectedIndex);
+ $("prev").onclick=()=>moveSample($("picker").selectedIndex-1);
+ $("next").onclick=()=>moveSample($("picker").selectedIndex+1);
+ $("samples").onkeydown=e=>{
+   const at=$("picker").selectedIndex;
+   const n=({ArrowUp:at-1,ArrowDown:at+1,Home:0,End:subset.length-1})[e.key];
+   if(!Number.isInteger(n))return;
+   e.preventDefault();moveSample(n,true);
+ };
+}
+function setSampleRows(items,score,preserve){
+ sampleRows=items.map((item,i)=>{
+   const {a,b,invalid,over}=score(item);
+   return {item,i,a,b,invalid,over,diff:tinyDelta(a,b),words:[item.key,item.id,item.query].join(" ").toLowerCase()};
+ });
+ const test=$("filter").value;
+ if(preserve&&selected&&sampleRows.some(r=>r.item.key===selected&&!sampleTests[test](r)))$("filter").value="all";
+ const counts=Object.fromEntries(Object.keys(sampleTests).map(k=>[k,sampleRows.filter(sampleTests[k]).length]));
+ for(const [option,title] of searchOptions){
+   const key=option.value;
+   option.textContent=Object.hasOwn(sampleTabs,key)?"상세 필터":title+" "+counts[key];
+ }
+ for(const btn of $("sample-quick").children)btn.querySelector("b").textContent=counts[btn.dataset.key];
+ $("sort").options[0].textContent=scope()==="train"?"고정 순서":"평가 순서";
+ refreshSamples();
+}
+function refreshSamples(){
+ const q=$("search").value.trim().toLowerCase(),key=$("filter").value;
+ const visible=sampleRows.filter(r=>sampleTests[key](r)&&r.words.includes(q)).sort(sampleOrders[$("sort").value]);
+ const list=$("samples");
+ subset=visible.map(r=>r.item);
+ $("count").textContent="query "+subset.length+" / "+sampleRows.length;
+ for(const b of $("sample-quick").children)b.setAttribute("aria-pressed",String(b.dataset.key===key));
+ list.replaceChildren(...visible.map(({item,diff},i)=>{
+   const b=el("button",undefined,"sample"),top=el("span",undefined,"row");
+   b.dataset.key=item.key;
+   top.append(el("b",item.id),delta(diff));
+   b.append(top,el("span",item.query,"snippet"));
+   b.title=item.query;
+   b.onclick=()=>moveSample(i);
+   return b;
+ }));
+ $("picker").replaceChildren(...subset.map(x=>new Option(x.id+" · "+x.query,x.key)));
+ moveSample(Math.max(0,subset.findIndex(x=>x.key===selected)));
+}
+function moveSample(i,focus=false){
+ if(subset.length&&(i<0||i>=subset.length))return;
+ const list=$("samples"),row=list.children[i],n=subset.length;
+ $("picker").selectedIndex=n?i:-1;
+ $("picker").disabled=!n;
+ $("prev").disabled=!n||i===0;
+ $("next").disabled=!n||i===n-1;
+ $("position").textContent=(n?i+1:0)+" / "+n;
+ for(const b of list.children){
+   b.setAttribute("aria-current",String(b===row));
+   b.tabIndex=b===row?0:-1;
+ }
+ if(row){
+   const a=row.getBoundingClientRect(),b=list.getBoundingClientRect();
+   if(a.top<b.top)list.scrollTop+=a.top-b.top;
+   else if(a.bottom>b.bottom)list.scrollTop+=a.bottom-b.bottom;
+   if(focus)row.focus({preventScroll:true});
+   if(selected!==subset[i].key&&$("sample-layout").getBoundingClientRect().top< -10)
+     $("sample-layout").scrollIntoView({block:"start"});
+ }
+ load();
+}
+function noSamples(){
+ video.pause();$("record").hidden=true;
+ $("status").textContent="현재 검색 조건에 맞는 영상이 없습니다.";
+ const hash=currentView();
+ saveNavigation(hash);
+ window.dispatchEvent(new Event("rollout:context"));
+}
+
+function currentView(){
+ const hash=new URLSearchParams({split:scope()});
+ if(scope()!=="test")hash.set("epoch",epoch());
+ if(scope()==="train")hash.set("rollout",pick()+1);
+ return hash;
+}
 function show(groups,item){
  const g=active=groups.A;
  const init=g.initial_input, k=pick();
@@ -120,11 +237,13 @@ function show(groups,item){
  $("lanes").replaceChildren(head);lane("정답",g.gt,null);
  function pred(m,p,turns){lane(methodName(m),p.failure?null:p.interval,p.iou,turns)}
  pred("initial",g.initial);
+ const [a,b]=item.scores[k];
+ $("score").replaceChildren(el("b","Pre − Post"),delta(tinyDelta(a,b)),el("span","기준 Post · 비교 Pre","small"));
  const final=el("div",undefined,"round");
  final.append(el("b","마지막에 원본 모델이 내놓은 답","round-title"));
  for(const a of modes){
    const z=groups[a],r=z.rollouts[k],card=header(z,a);
-   pred(a,r.final,r.rounds);
+   lane(a==="A"?"기준 · Post":"비교 · Pre",r.final.failure?null:r.final.interval,r.final.iou,r.rounds);
    card.append(prediction("최종 예측",r.final,g.initial.iou));
    if(scope()==="train"){
      const t=el("p","최종 보상 "+f(z.rewards[k])+" · advantage "+f(z.advantages[k]));
@@ -143,10 +262,8 @@ function show(groups,item){
    $("rounds").append(row);
  }
  $("rounds").append(final);
- const hash=new URLSearchParams({sample:g.sample_key,split:scope()});
- if(scope()!=="test")hash.set("epoch",epoch());
- if(scope()==="train")hash.set("rollout",k+1);
- history.replaceState(null,"","#"+hash);
+ const hash=currentView();hash.set("sample",g.sample_key);
+ saveNavigation(hash);
  $("sources").replaceChildren(link("현재 샘플 링크","../../viewer.html#"+hash),link("원본 영상",item.media));
  if(scope()!=="train"){
    const sel=scope()==="val"?db.best:null;
@@ -161,9 +278,8 @@ function err(e){$("status").textContent="기록을 열 수 없습니다. "+e.mes
 async function load(){
  const id=++rev;delete document.body.dataset.sample;
  const item=subset.find(x=>x.key===$("picker").value);
- $("prev").disabled=$("next").disabled=!item||subset.length<2;
- $("count").textContent=(item?($("picker").selectedIndex+1)+" / ":"")+subset.length+"개";
- if(!item){video.pause();$("record").hidden=true;$("status").textContent="현재 검색 조건에 맞는 영상이 없습니다.";return}
+ if(!item){noSamples();return}
+ if(selected!==item.key){video.pause();stop=null}
  selected=item.key;$("status").textContent="관측 기록을 읽고 있습니다…";
  try{
    const rows=await Promise.all(modes.map(a=>get(rawURL(item.groups[a]))));
@@ -172,26 +288,11 @@ async function load(){
    show(Object.fromEntries(modes.map((a,i)=>[a,rows[i]])),item);
  }catch(e){if(id===rev){$("record").hidden=true;err(e)}}
 }
-function filter(){
- const rows=db.splits[scope()][epoch()], k=pick();
- const q=$("search").value.toLowerCase().trim(), test=$("filter").value;
- const diff=x=>x.scores[k][1]-x.scores[k][0];
- subset=rows.filter(x=>{
-   if(!(x.key+" "+x.id+" "+x.query).toLowerCase().includes(q))return false;
-   const scores=x.scores[k];
-   if(test==="correct")return x.base<.5&&scores.some(y=>y>=.5);
-   if(test==="damage")return x.base>=.5&&scores.some(y=>y<.5);
-   if(test==="better")return diff(x)>0;
-   if(test==="worse")return diff(x)<0;
-   if(test==="equal")return !diff(x);
-   if(test==="invalid")return x.invalid[k];
-   return true;
- });
- if($("sort").value==="gap")subset.sort((a,b)=>Math.abs(diff(b))-Math.abs(diff(a)));
- if($("sort").value==="id")subset.sort((a,b)=>a.id.localeCompare(b.id));
- $("picker").replaceChildren(...subset.map(x=>new Option(x.id+" · "+x.query,x.key)));
- if(subset.some(x=>x.key===selected))$("picker").value=selected;
- load();
+function filter(preserve=false){
+ const k=pick();
+ setSampleRows(db.splits[scope()][epoch()],x=>({
+   a:x.scores[k][0],b:x.scores[k][1],invalid:x.invalid[k],over:x.over?.[k]
+ }),preserve);
 }
 function changeSplit(first=false){
  const name=scope(), train=name==="train";
@@ -202,7 +303,7 @@ function changeSplit(first=false){
  $("rollout").value=first&&["1","2","3","4"].includes(h.get("rollout"))?h.get("rollout"):"1";
  const info=modes.map(a=>db.labels[a]+" "+(db.best[a]?"epoch "+db.best[a]:"학습 전")).join(" · ");
  $("note").textContent=train?"같은 질문에서 정책별로 독립 생성한 네 경로입니다. 같은 번호가 같은 선택을 뜻하지는 않습니다.":name==="test"?"Val mIoU로 선택한 가중치 · "+info:"학습 전과 매 epoch 종료 후 동일한 검증 영상에서 greedy로 생성했습니다.";
- if(!first){$("search").value="";$("filter").value="all";$("sort").value="order"}
+ resetSearch(first);
  filter();
 }
 (async()=>{
@@ -210,10 +311,7 @@ function changeSplit(first=false){
  for(const f of db.csv)$("downloads").append(link(f.label,rawURL(f.path)));
  $("split").value=["val","train"].includes(h.get("split"))?h.get("split"):"test";
  $("split").onchange=()=>changeSplit();
- for(const id of ["epoch","rollout","sort","filter"])$(id).onchange=filter;
- $("picker").onchange=load;$("search").oninput=filter;
- for(const [btn,d] of [["prev",-1],["next",1]])$(btn).onclick=()=>{if(subset.length){
-   $("picker").selectedIndex=($("picker").selectedIndex+d+subset.length)%subset.length;load()
- }};
+ initNavigation();
+ for(const id of ["epoch","rollout"])$(id).onchange=()=>filter(true);
  changeSplit(true);
 })().catch(err);

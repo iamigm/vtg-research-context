@@ -1,6 +1,6 @@
 # 실험별 정량 결과표
 
-2026-12-23 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,372개를 아래에 연결했다. 현재 확인한 압축 표 40개를 더하면 총 1,412개다.
+2026-12-23 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,390개를 아래에 연결했다. 현재 확인한 압축 표 40개를 더하면 총 1,430개다.
 
 [압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 40개 · 이전 사본 0개 · 사본 없음 0개
 
@@ -1321,7 +1321,7 @@
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [metrics.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/metrics.csv) | 360 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [spatial_inputs.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/spatial_inputs.csv) | 1,800 | 14 |
 
-## fine-tuning · 82개
+## fine-tuning · 100개
 
 | 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
 | --- | --- | ---: | ---: |
@@ -1345,6 +1345,14 @@
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [test.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/test.csv) | 7 | 15 |
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/training.csv) | 10 | 15 |
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [val.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/val.csv) | 10 | 16 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [behavior.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/behavior.csv) | 8 | 42 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/cost.csv) | 8 | 25 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/paired.csv) | 110 | 20 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/performance.csv) | 11 | 14 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [positions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/positions.csv) | 40 | 15 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [samples.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/samples.csv) | 480 | 26 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [train.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/train.csv) | 3 | 37 |
+| charades-timelens/image-reasoning-frozen/pilot/96 | [turns.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/turns.csv) | 1,440 | 18 |
 | charades-timelens/image-reasoning/pilot/256/training_profile | [replay.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/replay.csv) | 3 | 13 |
 | charades-timelens/image-reasoning/pilot/256/training_profile | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/training_profile/metrics/training.csv) | 9 | 16 |
 | charades-timelens/observation-bias/pilot/96 | [conditions.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/conditions.csv) | 14 | 34 |
@@ -1357,6 +1365,16 @@
 | charades-timelens/observation-bias/pilot/96 | [performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/performance.csv) | 5 | 6 |
 | charades-timelens/observation-bias/pilot/96 | [raw_lists.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/raw_lists.csv) | 2,016 | 32 |
 | charades-timelens/observation-bias/pilot/96 | [scores.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metrics/scores.csv) | 480 | 9 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [profile.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/profile.csv) | 80 | 15 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [throughput.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/throughput.csv) | 10 | 10 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [train_proposal_performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_performance.csv) | 10 | 18 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [train_proposal_samples.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_samples.csv) | 1,024 | 56 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [train_proposal_strata.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_strata.csv) | 30 | 27 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/training.csv) | 4 | 51 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [val_proposal_performance.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_performance.csv) | 10 | 18 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [val_proposal_samples.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_samples.csv) | 384 | 56 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [val_proposal_strata.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_strata.csv) | 30 | 27 |
+| charades-timelens/proposal-guided-image-reasoning/pilot/256 | [validation.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/validation.csv) | 6 | 47 |
 | charades-timelens/zero-shot-gt-sft/pilot/256 | [generation_cost.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/generation_cost.csv) | 28 | 10 |
 | charades-timelens/zero-shot-gt-sft/pilot/256 | [greedy_totals.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/greedy_totals.csv) | 3 | 15 |
 | charades-timelens/zero-shot-gt-sft/pilot/256 | [gt_focus_contrasts.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/metrics/gt_focus_contrasts.csv) | 63 | 9 |

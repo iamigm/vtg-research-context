@@ -6141,3 +6141,75 @@
 - code/experiments/fine-tuning/_lib/publish.py
 
 결과표 1372개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-23T09:00:00.001114+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1114개 코드·의존성 파일. 이전 commit: eda3cf1dcf937757afef148eedc2ad72402a394a.
+
+추가 54 / 변경 9 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.css
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.js
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_board.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_figures.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_view.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/__init__.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/benchmark.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/board.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch_report.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/campaign.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/core.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/engine.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/launch.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/outcomes.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/pipeline.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/policy.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/proposals.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/publisher.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/qa.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/report.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/smoke.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/train.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.css
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.js
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view_smoke.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/vision.py
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/behavior.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/cost.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/paired.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/performance.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/positions.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/samples.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/train.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/turns.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/profile.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/throughput.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_performance.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_samples.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_strata.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/training.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_performance.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_samples.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_strata.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/validation.csv
+- code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md
+- reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/detail.html
+- code/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/detail.html
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/index_compare.js
+- reports/experiments/fine-tuning/README.md
+- code/experiments/fine-tuning/_lib/publish.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/report.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.css
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.js
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.py
+
+결과표 1390개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

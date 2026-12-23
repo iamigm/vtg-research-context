@@ -36,7 +36,8 @@ PROJECT_FAMILY_NAMES = {
                  'entropy-rl-tiou-rl':'Entropy RL · tIoU RL',
                  'observation-bias':'Observation Bias',
                  'image-reasoning':'Image Reasoning',
-                 'image-reasoning-frozen':'Image Reasoning · Frozen'},
+                 'image-reasoning-frozen':'Image Reasoning · Frozen',
+                 'proposal-guided-image-reasoning':'Proposal-Guided Image Reasoning'},
 }
 
 def directory_key(title):
