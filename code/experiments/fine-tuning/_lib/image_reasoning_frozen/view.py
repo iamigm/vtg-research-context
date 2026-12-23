@@ -60,8 +60,8 @@ HTML="""<!doctype html>
 <p id="status" role="status">관측 기록을 읽고 있습니다…</p>
 <div id="record" hidden><section id="summary" class="panel">
 <div><span id="id" class="small"></span><h2 id="query"></h2><video id="video" controls muted playsinline preload="metadata"></video><p id="budget" class="small note"></p><div id="sources"></div></div>
-<div><h3>같은 질문에 어떤 구간을 답했나?</h3><p class="small">가로축은 영상 시간(초)입니다. 각 줄을 누르면 해당 구간이 재생됩니다. tIoU는 두 구간이 겹친 길이를 두 구간을 합친 길이로 나눈 값입니다. 1이면 정답과 완전히 일치합니다.</p>
-<div id="score"></div><div id="lanes"></div><div class="legend"><b class="g">초록 막대와 옅은 배경 · 정답</b><b class="b">파란 막대 · 예측</b><b class="r">보라색 점 · 모델이 고른 시각</b><b class="a">주황색 선 · 추가 화면</b><b>검은 선 · 재생 위치</b></div>
+<div><h3>같은 질문에 어떤 구간을 답했나?</h3><p class="small">가로축은 영상 시간(초)입니다. 각 줄을 누르면 해당 구간이 재생됩니다. tIoU는 두 구간이 겹친 길이를 두 구간을 합친 길이로 나눈 값입니다. 1이면 GT와 완전히 일치합니다.</p>
+<div id="score"></div><div id="lanes"></div><div class="legend"><b class="g">초록 막대와 옅은 배경 · GT</b><b class="b">파란 막대 · 예측</b><b class="r">보라색 점 · 모델이 고른 시각</b><b class="a">주황색 선 · 추가 화면</b><b>검은 선 · 재생 위치</b></div>
 <p class="small note">겹치는 시각은 아래에서 회차별로 확인할 수 있습니다. 교정·훼손은 기준과 비교의 최종 답을 tIoU 0.5에서 대조합니다. ‘첫 예측 대비’는 첫 답과 비교 열의 최종 답을 대조합니다.</p></div>
 </section>
 <details class="panel"><summary>첫 예측의 생성 원문과 2 FPS 입력 프레임</summary><div id="baseline"></div></details>

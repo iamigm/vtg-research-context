@@ -6,7 +6,7 @@ from itertools import permutations
 import csv
 import hashlib
 import json
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit, parse_qs, urlencode
 
 import publish as pub
 # Reuse the installed local Chromium, fonts, media range test and UTF-8 checks.
@@ -35,7 +35,9 @@ def check(browser,entry,bundle,assets,label,directory,split,route=None):
     assert link.count()==1 and link.get_attribute("target")=="_blank"
     assert page.locator('details[data-project="fine-tuning"]').count()==1
     assert page.locator('details[data-project="fine-tuning"] .family-name a[href="'+href+'"]').count()==1
-    assert page.locator('[data-tuning] article .family-name a').all_text_contents()==[m['label'] for m in registry['methods'] if m['primary']]
+    assert entry["family"]==pub.COMPARISON
+    names=page.locator('[data-tuning] article[data-method] .family-name a')
+    assert all('/method-comparison/' not in url for url in names.evaluate_all("links=>links.map(a=>a.href)"))
     assert page.locator('article .family-name a:not([target="_blank"][rel~="noopener"])').count()==0
     page.locator("#project").select_option("fine-tuning")
     assert link.is_visible()
@@ -44,8 +46,8 @@ def check(browser,entry,bundle,assets,label,directory,split,route=None):
     assert link.locator("xpath=ancestor::article").evaluate("e=>!e.hidden")
     page.locator("#search").fill("")
     if label=="desktop":
-        for sel in ('[value="'+href+'"]',':not([value="'+href+'"])'):
-            page.locator('input[name="compare"]'+sel).first.evaluate("e=>e.click()")
+        for key in ("B","GT-SFT-B"):
+            page.locator('input[data-method="'+key+'"]').evaluate("e=>e.click()")
         tray = page.locator("#open-comparison")
         assert tray.get_attribute("target")=="_blank" and pub.ROOT.name in tray.get_attribute("href")
         page.locator("#clear-selection").evaluate("e=>e.click()")
@@ -92,7 +94,8 @@ def check(browser,entry,bundle,assets,label,directory,split,route=None):
     assert [left,right]==["B","GT-SFT-B"]
     expected_methods=[m for m in registry["methods"] if m["primary"]]
     assert frame.locator("#methods-table tbody tr").count()==len(expected_methods)
-    assert frame.locator("#board").evaluate("b=>b.nextElementSibling.id==='layout'")
+    assert frame.locator("#aggregate").evaluate("b=>!b.open&&b.nextElementSibling.id==='layout'")
+    frame.locator("#aggregate>summary").click()
     assert frame.locator("#board-ref option").evaluate_all("o=>o.map(x=>x.value)")==methods
     assert frame.locator("#methods-table tbody tr").evaluate_all("o=>o.map(x=>x.dataset.method)")==[m["id"] for m in expected_methods]
     frame.locator("#show-controls").check()
@@ -126,6 +129,7 @@ def check(browser,entry,bundle,assets,label,directory,split,route=None):
     frame.locator('#methods-table tr[data-method="GT-SFT-B"] button').click()
     verify_table(left,right)
     selected(first)
+    frame.locator("#aggregate>summary").click()
     panel.evaluate('document.querySelector("#detail-frame").contentWindow.scrollTo(0,0)')
     fits(panel)
     fits(frame)
@@ -228,9 +232,7 @@ def check(browser,entry,bundle,assets,label,directory,split,route=None):
     frame.locator('body[data-ready=true][data-split="test"]').wait_for()
     selected(first)
     verify_table(left,right)
-    docs = ["REPORT.md","SPECIFICATION.md"]
-    if (directory/"APPENDIX.md").is_file():
-        docs.append("APPENDIX.md")
+    docs = [name for name in ("REPORT.md","SPECIFICATION.md","APPENDIX.md") if (directory/name).is_file()]
     panel.locator("#tab-report").click()
     figures = 0
     for name in docs:
@@ -275,10 +277,12 @@ def verify_method_pairs(browser,bundle):
     page=context.new_page()
     page.goto(pub.BASE)
     page.locator("#project").select_option("fine-tuning")
-    links=page.locator("[data-tuning] article")
+    links=page.locator("[data-tuning] article[data-method]")
     ids=links.evaluate_all("rows=>rows.map(r=>r.dataset.method)")
     methods=[m for m in bundle["test"]["methods"] if m["primary"]]
-    assert ids==[m["id"] for m in methods]
+    selected=[m["id"] for m in methods]
+    interim=[m["id"] for m in bundle["val"]["methods"] if m["primary"] and m["id"] not in selected and not m["baseline"]]
+    assert ids==selected+interim
     assert [i for i in ids if i in pub.BASELINES][:5]==["B","U","untrained","GT-SFT-B","GT-SFT-U"]
     target=context.new_page()
     checks={}
@@ -290,11 +294,16 @@ def verify_method_pairs(browser,bundle):
                 page.locator(f'[data-tuning] input[data-method="{key}"]').check()
             tray=page.locator("#open-comparison")
             url=tray.get_attribute("href")
-            assert tray.get_attribute("target")=="_blank" and url.endswith("#ref="+a+"&vs="+b)
+            parts=urlsplit(url)
+            h=parse_qs(parts.fragment)
+            assert tray.get_attribute("target")=="_blank" and "/method-comparison/" in parts.path
+            assert h.get("ref")==[a] and h.get("vs")==[b]
+            if a in interim or b in interim:
+                assert h.get("split")==["val"]
             page.locator("#clear-selection").click()
-            target.goto(url+("&split=val" if scope=="val" else ""))
+            target.goto(parts._replace(fragment=urlencode(dict(ref=a,vs=b,split=scope))).geturl())
             frame=target.frame_locator("#detail-frame")
-            frame.locator(f'body[data-split="{scope}"] #board[data-pair="{a}/{b}"]').wait_for(timeout=18000)
+            frame.locator(f'body[data-split="{scope}"] #board[data-pair="{a}/{b}"]').wait_for(state="attached",timeout=18000)
             frame.locator("#observation[data-ready]").wait_for()
             assert frame.locator(".sample").count()==registry["queries"]
             assert frame.locator("#scores tbody tr").last.locator("td").all_inner_texts()==comparison(registry,a,b)["delta"]

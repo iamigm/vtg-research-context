@@ -101,6 +101,7 @@ def add_navigation(path, text):
         text = re.sub(r'<html\b', '<html data-experiment-detail', text, count=1, flags=re.I)
     if not re.search(r'<meta\b[^>]*name=[\'"]viewport[\'"]', text, re.I):
         text = re.sub(r'(<html\b[^>]*>)', r'\1<meta name="viewport" content="width=device-width,initial-scale=1">', text, count=1, flags=re.I)
+    text = re.sub(r'<link\b[^>]*data-pane-resize[^>]*>|<script\b[^>]*data-pane-resize[^>]*>.*?</script>', '', text, flags=re.I | re.S)
     theme = os.path.relpath(ROOT / '_lib/experiment_theme.css', path.parent)
     link = f'<link data-experiment-theme rel="stylesheet" href="{theme}">'
     # Last stylesheet wins over each detail viewer's original visual skin.
@@ -110,6 +111,9 @@ def add_navigation(path, text):
     history_js = os.path.relpath(ROOT / '_lib/history_controls.js', path.parent)
     text = re.sub(r'<script\b[^>]*data-experiment-history[^>]*>.*?</script>', '', text, flags=re.I | re.S)
     text = text.replace(link, link + f'<script data-experiment-history defer src="{history_js}"></script>', 1)
+    if 'fine-tuning' in path.parts and ('id="layout"' in text or 'id="sample-layout"' in text):
+        pane = os.path.relpath(ROOT / 'fine-tuning/_lib/sample_pane',path.parent)
+        text = text.replace(link,link+f'<link data-pane-resize rel="stylesheet" href="{pane}.css"><script data-pane-resize defer src="{pane}.js"></script>',1)
     nav = '<div data-experiment-home>' + history_controls(os.path.relpath(ROOT / 'index.html', path.parent), '페이지 새로고침') + '</div>'
     if 'data-experiment-home' in text:
         return re.sub(r'<(nav|div)\b[^>]*data-experiment-home[^>]*>.*?</\1>', lambda m: nav, text, count=1, flags=re.S)
@@ -145,6 +149,7 @@ def tuning_rows(members,topic):
     """One shared comparison target per split, with direct links to each method and its report."""
     by_family={f['family']:f for f in members}
     base=by_family['zero-shot-gt-sft']
+    comparison=by_family.get('method-comparison')
     project=ROOT/base['project']
     cohort=json.loads((project/'artifacts/common/charades_timelens/split_manifest.json').read_text())
     n=len(cohort['test'])
@@ -173,16 +178,24 @@ def tuning_rows(members,topic):
         prefix=m['group']+' · ' if baseline and m['label'].startswith(m['group']+' · ') else ''
         name=(f'<span class="sr-only">{escape(prefix)}</span>' if prefix else '')+escape(m['label'][len(prefix):])
         section=('Baseline · '+m['group']) if baseline else '후속 실험'
-        if interim:section='진행 중 · Val '+str(len(cohort['val']))+'개 중간 결과'
+        if interim:section='Val 전용 ('+str(len(cohort['val']))+'개)'
+        if interim and family['family']=='image-reasoning-frozen':
+            epoch=int(ident.rsplit('-',1)[-1])
+            name=('Pre-observation' if '-pre-' in ident else 'Post-observation')+(' (학습 전)' if not epoch else f' (epoch {epoch})')
         rows=sections.setdefault(section,[])
-        href=base['href']
-        target=href if ident=='B' else href+'#ref=B&amp;vs='+ident
-        report=family['href']+'?view=pilot/'+str(n)+'/REPORT.md'
-        if interim:
-            target+='&amp;split=val'
-            report=family['href']+'?view=pilot/'+str(len(cohort['val']))+'/REPORT.md'
+        href=(comparison or base)['href']
+        fragment='method='+ident
+        if family['family']=='proposal-guided-image-reasoning':
+            fragment='split=val&amp;method='+ident
+        elif family['family']=='free-single-grid':
+            fragment='split=val&amp;method='+m['policy']
+        elif family['family']=='image-reasoning-frozen':
+            code=('B' if '-pre-' in ident else 'A')+ident.rsplit('-',1)[-1]
+            fragment='split=val&amp;left='+('A1' if code=='A0' else 'A0')+'&amp;right='+code
+        target=family['href']+'#'+fragment
+        report=family['href']+'?view=pilot/'+str(len(cohort['val']) if interim else n)+'/REPORT.md'
         search=escape(('Fine-tuning '+topic+' '+section+' '+family['title']+' '+m['label']+' '+ident).lower(),quote=True)
-        role='Val' if interim else ('Val · Test' if ident in val_ids else 'Test')
+        role='Val' if interim else ('Val / Test' if ident in val_ids else 'Test')
         supported='val' if interim else ('val,test' if ident in val_ids else 'test')
         rows.append(f'<article data-search="{search}" data-method="{ident}"><div class="family-name"><h4><a href="{target}" target="_blank" rel="noopener">{name}</a></h4><p class="run">{role}</p></div><a class="method-report" href="{report}" target="_blank" rel="noopener">보고서</a><label class="compare-choice"><input type="checkbox" name="compare" data-cohort="{href}" data-method="{ident}" data-splits="{supported}" value="{target}"> 비교</label></article>')
     groups=[]
@@ -190,12 +203,25 @@ def tuning_rows(members,topic):
         name=escape(section.removeprefix('Baseline · '))
         kind='<small>Baseline</small>' if section.startswith('Baseline · ') else ''
         groups.append(f'<section class="method-section"><h3 class="method-group">{name}{kind}</h3>{"".join(rows)}</section>')
-    # Family links follow the same baseline-first order as the registered methods.
-    order=list(dict.fromkeys([base['family'],*[m.get('family') for m in methods if m.get('family')]]))
-    members=sorted(members,key=lambda f:order.index(f['family']) if f['family'] in order else len(order))
-    reports=''.join(f'<a href="{f["href"]}" target="_blank" rel="noopener">{escape(f["title"])}</a>' for f in members)
-    links=f'<nav class="tuning-links" aria-label="실험 계열별 상세 결과">상세 결과 {reports}</nav>'
-    return len(methods)+len(val_only),f'<section data-topic data-tuning>{header}{"".join(groups)}{links}</section>'
+    used={base['family'],'method-comparison',*(m.get('family') for m in methods+val_only)}
+    # A partial run is browsable, but only sealed full splits can be compared.
+    partial=''
+    active=by_family.get('free-single-grid')
+    if active and active['family'] not in used:
+        used.add(active['family'])
+        partial=(f'<article class="compare-launch" data-search="fine-tuning charades-timelens free single grid 진행 결과">'
+                 f'<div class="family-name"><h3><a href="{active["href"]}" target="_blank" rel="noopener">{escape(active["title"])}</a></h3>'
+                 f'<p>완료된 평가 배치까지 확인할 수 있습니다.</p></div>'
+                 f'<a class="method-report" href="{active["href"]}?view=pilot/{n}/REPORT.md" target="_blank" rel="noopener">보고서</a></article>')
+    diagnostics=''.join(f'<a href="{f["href"]}" target="_blank" rel="noopener">{escape(f["title"])}</a>' for f in members if f['family'] not in used)
+    links=f'<nav class="tuning-links" aria-label="별도 진단">진단 {diagnostics}</nav>' if diagnostics else ''
+    board=''
+    if comparison:
+        board=(f'<article class="compare-launch" data-search="fine-tuning charades-timelens method comparison 방법 비교 전체 방법 비교">'
+               f'<div class="family-name"><h3><a href="{comparison["href"]}" target="_blank" rel="noopener">Method Comparison</a></h3>'
+               f'<p>같은 영상에서 두 방법의 예측과 관측 과정을 비교합니다.</p></div>'
+               f'<a class="method-report" href="{comparison["href"]}?view=pilot/{n}/REPORT.md" target="_blank" rel="noopener">보고서</a></article>')
+    return len(methods)+len(val_only),f'<section data-topic data-tuning>{header}{board}{"".join(groups)}{partial}{links}</section>'
 
 def _document(families, projects):
     from family_catalog import catalog_project
@@ -271,7 +297,8 @@ def _build_locked(project):
     from family_catalog import catalog_project
     projects = {catalog_project(k):v for k,v in projects.items() if k in active}
     document = _document(families, projects)
-    if any(f'href="{f["href"]}"' not in document for f in families):
+    # A direct method link may carry sample or method state in its fragment.
+    if any(not re.search(r'href="'+re.escape(f['href'])+r'(?:#[^"]*)?"',document) for f in families):
         raise ValueError('Published index is missing a family link')
     meta.update(project_order=list(projects), families=families)
     write_group({catalog: json.dumps(meta, ensure_ascii=False, indent=2) + '\n', target: document})

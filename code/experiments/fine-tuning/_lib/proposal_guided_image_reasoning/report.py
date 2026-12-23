@@ -80,10 +80,10 @@ def verification():
         cols.append([NAMES[g['arm']],g['video_id'],v,f"{q['before']:.4f}",f"{q['after']:.4f}",f"{q['reward']:+.4f}",
                      f"{left['advantages'][0]:+.4f}",f"{right['advantages'][0]:+.4f}"])
     return '\n\n'.join(['## 학습 전에 무엇을 검증했나?',
-        'Train 영상 2개에서 두 방법의 학습용 경로 16개와 greedy 평가 경로 4개를 만들었습니다. 이 과정에서는 가중치를 갱신하지 않았습니다. 아래는 영상과 방법마다 첫 번째 학습용 경로의 실제 기록입니다. CE는 정답 시각의 정수부 숫자에 모델이 준 확률의 음의 자연로그 평균이며 단위는 nat입니다.',
+        'Train 영상 2개에서 두 방법의 학습용 경로 16개와 greedy 평가 경로 4개를 만들었습니다. 이 과정에서는 가중치를 갱신하지 않았습니다. 아래는 영상과 방법마다 첫 번째 학습용 경로의 실제 기록입니다. CE는 GT 시각의 정수부 숫자에 모델이 준 확률의 음의 자연로그 평균이며 단위는 nat입니다.',
         table(['방법','영상','회차','문답 전 CE','문답 후 CE','감소량','질문 가중치','시각 가중치'],cols),
-        '선택한 한 회차의 질문에만 CE 감소량을 −1에서 1 사이로 제한해 절반을 더했습니다. 표의 마지막 열은 원래 경로 가중치입니다. 토큰 위치를 대조해 나머지 질문과 모든 시각이 원래 값을 유지하는지 확인했습니다. 이미지, 입력 지시문, 모델이 읽어 준 답, 처음과 마지막 구간, 정답 토큰에는 정책 손실이 없습니다.',
-        f"정답을 채점할 때는 현재 회차까지 본 프레임으로 같은 입력을 만들고 현재 질문과 답만 더했습니다. 공유한 KV cache로 계산한 CE와 전체 입력을 다시 계산한 CE 사이의 최대 절댓값 차이는 위 네 경로에서 {max(errs):.4f} nat였습니다. BF16 계산 순서에 민감한 작은 보상 차이는 해석에 주의해야 합니다."])
+        '선택한 한 회차의 질문에만 CE 감소량을 −1에서 1 사이로 제한해 절반을 더했습니다. 표의 마지막 열은 원래 경로 가중치입니다. 토큰 위치를 대조해 나머지 질문과 모든 시각이 원래 값을 유지하는지 확인했습니다. 이미지, 입력 지시문, 모델이 읽어 준 답, 처음과 마지막 구간, GT 토큰에는 정책 손실이 없습니다.',
+        f"GT를 채점할 때는 현재 회차까지 본 프레임으로 같은 입력을 만들고 현재 질문과 답만 더했습니다. 공유한 KV cache로 계산한 CE와 전체 입력을 다시 계산한 CE 사이의 최대 절댓값 차이는 위 네 경로에서 {max(errs):.4f} nat였습니다. BF16 계산 순서에 민감한 작은 보상 차이는 해석에 주의해야 합니다."])
     
 def overview(counts):
     lines=[]
@@ -93,14 +93,14 @@ def overview(counts):
         rows=[t['analysis']['8'] for t in z]
         a,b,c=[100*avg(q[key] for q in rows) for key in ('initial_iou','oracle_all','oracle_2')]
         same=sum(t['reference']['identical_greedy'] for t in z)
-        lines.append(f"{split.title()} {n}개에서 첫 답의 mIoU는 {a:.2f}점입니다. 첫 답과 추가 경로 8개 중 정답과 가장 많이 겹치는 구간을 고르면 {b:.2f}점, 첫 답과 실제로 선정한 후보 두 개 중 고르면 {c:.2f}점입니다. 전체 경로에서 후보 두 개로 줄이는 과정에서 상한이 {b-c:.2f}점 낮아졌습니다. 기존 Zero-shot과 첫 답의 token이 같은 영상은 {same}/{n}개입니다.")
-    if lines:lines=['## 후보만 보면 얼마나 개선할 여지가 있나?', '정답을 알고 영상마다 가장 좋은 답을 골랐을 때의 점수를 상한이라고 부릅니다. 아래 숫자로 학습 효과를 판단할 수는 없습니다.']+lines
+        lines.append(f"{split.title()} {n}개에서 첫 답의 mIoU는 {a:.2f}점입니다. 첫 답과 추가 경로 8개 중 GT와 가장 많이 겹치는 구간을 고르면 {b:.2f}점, 첫 답과 실제로 선정한 후보 두 개 중 고르면 {c:.2f}점입니다. 전체 경로에서 후보 두 개로 줄이는 과정에서 상한이 {b-c:.2f}점 낮아졌습니다. 기존 Zero-shot과 첫 답의 token이 같은 영상은 {same}/{n}개입니다.")
+    if lines:lines=['## 후보만 보면 얼마나 개선할 여지가 있나?', 'GT를 알고 영상마다 가장 좋은 답을 골랐을 때의 점수를 상한이라고 부릅니다. 아래 숫자로 학습 효과를 판단할 수는 없습니다.']+lines
     return '\n\n'.join(lines)
 
 def main(final=False):
     counts={s:len(list((RUN/'proposals'/s).glob('*.json'))) for s in ('train','val','test')}
     lines=['# Proposal-Guided Image Reasoning',
-        f"Charades-TimeLens · pilot · Train 256 / Val 96 / Test 256 query · {stamp()[:19].replace('T',' ')} KST",
+        f"Charades-TimeLens pilot (Train 256 / Val 96 / Test 256 query)  {stamp()[:19].replace('T',' ')} KST",
         '모델이 영상에서 사건이 일어난 구간을 처음 예측한 뒤, 다른 후보 구간을 함께 보여 주면 더 유용한 질문을 하고 더 정확한 시점을 찾을 수 있는지 확인합니다. Free는 첫 예측을 보고 세 번 질문합니다. Guided는 첫 예측과 다른 후보도 받아 같은 횟수로 질문합니다. 두 방식 모두 추가로 확인할 시각을 직접 정합니다.',
         f"대안 구간 생성은 Train {counts['train']}/256개, Val {counts['val']}/96개까지 저장했습니다. "+('두 방식의 Test 평가를 완료했습니다.' if final else '실험 진행 중입니다. 아직 두 방식의 최종 성능을 비교할 수 없습니다.')]
     if (MOD/'outcomes.py').exists():
@@ -116,7 +116,7 @@ def main(final=False):
                 rows=[read(branch_path(scope,k)) for k in keys(scope) if branch_path(scope,k).exists()]
                 lines.append(section(rows,scope))
     lines+=['## 실험 조건과 재현 방법',
-       'Qwen3-VL-8B-Instruct · NVIDIA H200 1장 · BF16 · FlashAttention 2 · seed 42. 입력은 영상 다음에 query입니다. 영상 전체에서 초당 2장에 맞춰 뽑은 뒤 추가로 약 50%를 세 번에 나눕니다. 모델은 인접 프레임 두 장을 묶어 처리해 추가 장수를 짝수로 맞춥니다. 이미 사용한 프레임은 다시 뽑지 않습니다.',
+       'Qwen3-VL-8B-Instruct를 NVIDIA H200 한 장에서 BF16과 FlashAttention 2로 실행했습니다. Seed는 42입니다. 입력은 영상 다음에 query입니다. 영상 전체에서 초당 2장에 맞춰 뽑은 뒤 추가로 약 50%를 세 번에 나눕니다. 모델은 인접 프레임 두 장을 묶어 처리해 추가 장수를 짝수로 맞춥니다. 이미 사용한 프레임은 다시 뽑지 않습니다.',
        '학습은 두 방법 모두 동일한 초기 LoRA로 각각 시작합니다. decoder의 q_proj와 v_proj만 rank 8, alpha 16, dropout 0으로 학습합니다. AdamW 학습률은 0.00001, GRPO clip은 0.2입니다. query당 4개 경로, 업데이트당 4개 query, 3 epoch로 방법당 총 192회 갱신합니다. 질문은 최대 36 token, 시각은 12 token, 이미지 답변은 48 token, 최종 구간은 64 token입니다.',
        'Val에서는 학습 전과 매 epoch의 mIoU를 비교해 가장 높은 시점을 택합니다. 동점이면 이른 시점을 선택합니다. Guided의 K와 M은 같은 가중치에서 다섯 조합을 평가합니다. 최고점과 0.5%p 이내인 조합 중 실제 Val 추론 시간에 Train 16개에서 측정한 해당 K의 독립 실행 시간을 더한 값이 가장 작은 조합을 고릅니다. 선택을 잠근 후에만 Test를 엽니다.',
        f"모델 revision은 `{REV}`이며 고정 split의 SHA-256은 `{sha(MANIFEST)}`입니다. 아래 명령은 중단되면 저장한 optimizer 상태와 완료된 평가 파일에서 재개합니다. 마지막 명령은 보고서만 갱신합니다.",

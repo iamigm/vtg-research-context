@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 509" role="img">
+<title>Charades-TimeLens Test의 방법별 mIoU</title>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="#263746" font-family="sans-serif" font-size="14">
+<text x="16" y="24" font-weight="bold">평가 방법</text>
+<rect x="327" y="12" width="14" height="14" fill="#276e8f"/>
+<text x="349" y="24">파란 막대와 숫자는 Test 256개 영상의 mIoU (점)</text>
+<path d="M330.0,40 V438" stroke="#dbe3e8"/>
+<text x="330.0" y="458" text-anchor="middle">0</text>
+<path d="M422.0,40 V438" stroke="#dbe3e8"/>
+<text x="422.0" y="458" text-anchor="middle">20</text>
+<path d="M514.0,40 V438" stroke="#dbe3e8"/>
+<text x="514.0" y="458" text-anchor="middle">40</text>
+<path d="M606.0,40 V438" stroke="#dbe3e8"/>
+<text x="606.0" y="458" text-anchor="middle">60</text>
+<path d="M698.0,40 V438" stroke="#dbe3e8"/>
+<text x="698.0" y="458" text-anchor="middle">80</text>
+<path d="M790.0,40 V438" stroke="#dbe3e8"/>
+<text x="790.0" y="458" text-anchor="middle">100</text>
+<text x="16" y="60">Zero-shot uniform 2 FPS</text>
+<rect x="330" y="44" width="221.904" height="21" rx="2" fill="#276e8f"/>
+<text x="559.904" y="60">48.24</text>
+<text x="16" y="96">Zero-shot uniform 추가 (평균 ≈3 FPS)</text>
+<rect x="330" y="80" width="225.90599999999998" height="21" rx="2" fill="#276e8f"/>
+<text x="563.906" y="96">49.11</text>
+<text x="16" y="132">Zero-shot 모델이 추가 시각 선택</text>
+<rect x="330" y="116" width="211.738" height="21" rx="2" fill="#276e8f"/>
+<text x="549.738" y="132">46.03</text>
+<text x="16" y="168">GT-SFT uniform 2 FPS</text>
+<rect x="330" y="152" width="241.54599999999996" height="21" rx="2" fill="#276e8f"/>
+<text x="579.5459999999999" y="168">52.51</text>
+<text x="16" y="204">GT-SFT uniform 추가 (평균 ≈3 FPS)</text>
+<rect x="330" y="188" width="235.51999999999998" height="21" rx="2" fill="#276e8f"/>
+<text x="573.52" y="204">51.20</text>
+<text x="16" y="240">Entropy RL</text>
+<rect x="330" y="224" width="212.65799999999996" height="21" rx="2" fill="#276e8f"/>
+<text x="550.6579999999999" y="240">46.23</text>
+<text x="16" y="276">tIoU RL</text>
+<rect x="330" y="260" width="210.956" height="21" rx="2" fill="#276e8f"/>
+<text x="548.956" y="276">45.86</text>
+<text x="16" y="312">Free Image Reasoning</text>
+<rect x="330" y="296" width="140.53" height="21" rx="2" fill="#276e8f"/>
+<text x="478.53" y="312">30.55</text>
+<text x="16" y="348">Proposal-Guided Image Reasoning</text>
+<rect x="330" y="332" width="132.802" height="21" rx="2" fill="#276e8f"/>
+<text x="470.802" y="348">28.87</text>
+<text x="16" y="384">Free Single</text>
+<rect x="330" y="368" width="216.93599999999998" height="21" rx="2" fill="#276e8f"/>
+<text x="554.9359999999999" y="384">47.16</text>
+<text x="16" y="420">Free Grid</text>
+<rect x="330" y="404" width="209.11599999999999" height="21" rx="2" fill="#276e8f"/>
+<text x="547.116" y="420">45.46</text>
+<text x="560" y="484" text-anchor="middle">mIoU (점, 0–100)</text>
+</g></svg>

@@ -177,13 +177,13 @@ def generate(run,out):
     def example(k,method,tag):
         q=max((z for z in records if z['method']==k and z['split']=='test'),key=lambda x:tag*x['delta'])
         refid='initial' if voi else 'B'
-        return f"[{q['video_id']} · {q['delta']*100:+.1f}점](detail.html#ref={refid}&vs={method}&sample={q['sample_key']})"
+        return f"[{q['video_id']} · {q['delta']*100:+.1f}점](../../../method-comparison/viewer.html#ref={refid}&vs={method}&sample={q['sample_key']})"
     overview=['## Test 256개 영상에서 무엇이 달라졌나',
         "tIoU는 예측과 GT 구간이 겹치는 길이를 두 구간의 합집합 길이로 나눈 값이다. 1에 가까울수록 정확하다. mIoU는 전체 tIoU 평균에 100을 곱한 점수이고, R@τ는 반올림 전 tIoU가 τ 이상인 영상의 비율(%)이다.",
         f"영상 길이의 중앙값은 {np.median(D):.1f}초이고 범위는 {D.min():.1f}–{D.max():.1f}초다. 한 영상에 query 하나를 고정했다. 아래 모든 행은 같은 256개 영상에서 나온 결과다. "
         "막대의 길이는 변화한 영상 수를 보여 준다. 변화 폭이 큰 몇 건이 평균을 움직일 수 있어 평균 점수도 함께 확인해야 한다.",
         changes,
-        f"uniform 2 FPS에서 GT-SFT는 Zero-shot보다 {s['gain']}건에서 개선되고 {s['loss']}건에서 악화됐다. tIoU 0.5를 기준으로 보면 정답으로 바뀐 영상은 **{s['corrected']}개**, 오답으로 바뀐 영상은 **{s['damaged']}개**다. "
+        f"uniform 2 FPS에서 GT-SFT는 Zero-shot보다 {s['gain']}건에서 개선되고 {s['loss']}건에서 악화됐다. tIoU 0.5를 기준으로 보면 기준을 새로 충족한 영상은 **{s['corrected']}개**, 오답으로 바뀐 영상은 **{s['damaged']}개**다. "
         f"Zero-shot에서 uniform 추가를 적용했을 때는 {u['gain']}건 개선, {u['tie']}건 동률, {u['loss']}건 악화였다. 같은 기준에서 교정 {u['corrected']}건과 훼손 {u['damaged']}건이 동시에 발생했다.",
         "같은 모델에서 프레임을 더한 효과가 가장 크게 엇갈린 두 영상이다. 링크에서 GT와 예측 경계를 재생하고 입력 이미지를 직접 확인할 수 있다. "
         +" · ".join(example('U','uniform' if voi else 'U',tag) for tag in (1,-1)),
@@ -197,7 +197,7 @@ def generate(run,out):
         f"파란 막대는 프레임을, 초록 막대는 영상을 센다. GT를 포착한 영상만 놓고 보면 GT 안에서 새로 뽑은 프레임은 uniform 추가가 영상당 평균 {u['in_gt']/u['hit']:.1f}장, Entropy RL이 {e['in_gt']/e['hit']:.1f}장, tIoU RL이 {t['in_gt']/t['hit']:.1f}장이다. 두 정책에서 GT 내부 프레임이 소수의 영상에 몰려서, 전체 장수는 비슷해도 포착한 영상 수에는 큰 차이가 났다. 이 분포만으로 성능 하락의 원인을 확정할 수는 없다.",
         table(['방식','새 프레임 수','GT 내부 장수 (%)','영상별 평균 %','GT 포착 영상 / 256','mIoU 점'],[
             [z['label'],f"{z['new']:,}",f"{z['in_gt']:,} ({pct(z):.1f}%)" if z['new'] else '—',f"{z['per_video_pct']:.1f}" if z['new'] else '—',z['hit'] if z['new'] else '—',f"{z['miou']:.2f}"] for z in a.values() if z['added']]),
-        "GT 내부 비율은 원본 프레임 표시 시각(PTS)이 GT 시작과 끝 사이에 있는 새 프레임 수를 전체 새 프레임 수로 나눈 값이다. 영상별 평균은 각 영상에서 계산한 비율에 같은 가중치를 준다. GT 포착 영상 수는 한 장 이상 들어간 영상만 한 번씩 센다. GT를 포착해도 정답 경계를 정확히 예측한다는 보장은 없다.",
+        "GT 내부 비율은 원본 프레임 표시 시각(PTS)이 GT 시작과 끝 사이에 있는 새 프레임 수를 전체 새 프레임 수로 나눈 값이다. 영상별 평균은 각 영상에서 계산한 비율에 같은 가중치를 준다. GT 포착 영상 수는 한 장 이상 들어간 영상만 한 번씩 센다. GT를 포착해도 GT 경계를 정확히 예측한다는 보장은 없다.",
         f"Entropy RL과 tIoU RL은 각각 {e['requests']:,}개 시각을 요청했다. 같은 영상에서 반복한 요청은 각각 {e['repeated']}회와 {t['repeated']}회였다. 요청 시각과 실제 선택된 두 프레임의 평균 PTS 사이의 절대 차이는 평균 {e['offset_s']:.3f}초와 {t['offset_s']:.3f}초였다. 같은 시각을 재요청해도 이미 사용한 프레임은 다시 추출하지 않았다."]
     if not voi:
         overview.append(f"Zero-shot과 GT-SFT의 uniform 추가 입력은 동일하므로 장수를 합산하지 않는다. 사분구간 실험은 영상의 한 구간에만 프레임을 더한 Zero-shot 대조군이다. 재사용 조건은 uniform 추가와 같은 위치에 기존 이미지를 {a['P']['reused']:,}장 다시 넣어서 새 원본 프레임은 0장이다. 이 조건의 GT 비율은 정의되지 않는다.")

@@ -121,11 +121,29 @@
       "search": "Charades-TimeLens · pilot 256 query · 프레임 선택 보상 비교 pilot/256/detail.html pilot · 256 queries Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 부록 · Test pilot 256 query pilot/256/APPENDIX.md pilot · 256 queries Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 · Test pilot 256 query pilot/256/REPORT.md pilot · 256 queries",
       "title": "Entropy RL · tIoU RL",
       "topic": "charades-timelens",
-      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
+    },
+    {
+      "default": "pilot/256/REPORT.md",
+      "entry_count": 2,
+      "family": "free-single-grid",
+      "href": "fine-tuning/results/charades-timelens/free-single-grid/viewer.html",
+      "html_count": 1,
+      "manifest": "fine-tuning/artifacts/runs/charades-timelens/free-single-grid/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "fine-tuning",
+      "project_label": "Fine-tuning",
+      "scopes": [
+        "pilot · 256 queries"
+      ],
+      "search": "Free Single Grid · Charades-TimeLens · pilot 256 query pilot/256/detail.html pilot · 256 queries Free Single Grid pilot/256/REPORT.md pilot · 256 queries",
+      "title": "Free Single Grid",
+      "topic": "charades-timelens",
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
     },
     {
       "default": "pilot/96/REPORT.md",
-      "entry_count": 3,
+      "entry_count": 2,
       "family": "image-reasoning-frozen",
       "href": "fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html",
       "html_count": 1,
@@ -136,10 +154,28 @@
       "scopes": [
         "pilot · 96 queries"
       ],
-      "search": "Image Reasoning · Frozen · Charades-TimeLens · 중간 결과 · pilot Val 96 query pilot/96/detail.html pilot · 96 queries Image Reasoning · Frozen | Val 96개 중간 보고서 부록 pilot/96/APPENDIX.md pilot · 96 queries Image Reasoning · Frozen | Charades-TimeLens pilot · Val 96개 중간 보고서 pilot/96/REPORT.md pilot · 96 queries",
+      "search": "Image Reasoning · Frozen · Charades-TimeLens · pilot Val 96 query pilot/96/detail.html pilot · 96 queries Image Reasoning Frozen / Pre-observation pilot/96/REPORT.md pilot · 96 queries",
       "title": "Image Reasoning · Frozen",
       "topic": "charades-timelens",
-      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
+    },
+    {
+      "default": "pilot/256/REPORT.md",
+      "entry_count": 2,
+      "family": "method-comparison",
+      "href": "fine-tuning/results/charades-timelens/method-comparison/viewer.html",
+      "html_count": 1,
+      "manifest": "fine-tuning/artifacts/runs/charades-timelens/method-comparison/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "fine-tuning",
+      "project_label": "Fine-tuning",
+      "scopes": [
+        "pilot · 256 queries"
+      ],
+      "search": "Charades-TimeLens · pilot 256 query · Method Comparison pilot/256/detail.html pilot · 256 queries Method Comparison pilot/256/REPORT.md pilot · 256 queries",
+      "title": "Method Comparison",
+      "topic": "charades-timelens",
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
     },
     {
       "default": "pilot/96/REPORT.md",
@@ -157,7 +193,7 @@
       "search": "Observation Bias · Charades-TimeLens Val pilot 96 query pilot/96/detail.html pilot · 96 queries Observation Bias · 조건별 수치와 검증 방법 pilot/96/APPENDIX.md pilot · 96 queries Observation Bias · 모델은 왜 영상 앞부분을 다시 볼까? pilot/96/REPORT.md pilot · 96 queries",
       "title": "Observation Bias",
       "topic": "charades-timelens",
-      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
     },
     {
       "default": "pilot/256/REPORT.md",
@@ -175,7 +211,7 @@
       "search": "Proposal-Guided Image Reasoning · Charades-TimeLens · pilot 256 query pilot/256/detail.html pilot · 256 queries Proposal-Guided Image Reasoning pilot/256/REPORT.md pilot · 256 queries",
       "title": "Proposal-Guided Image Reasoning",
       "topic": "charades-timelens",
-      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
     },
     {
       "default": "pilot/256/REPORT.md",
@@ -190,10 +226,10 @@
       "scopes": [
         "pilot · 256 queries"
       ],
-      "search": "Charades-TimeLens · pilot 256 query · Fine-tuning 비교 pilot/256/detail.html pilot · 256 queries Zero-shot · GT-SFT 부록 · Charades-TimeLens pilot · Test 256 query pilot/256/APPENDIX.md pilot · 256 queries Zero-shot · GT-SFT · Charades-TimeLens pilot · Test 256 query pilot/256/REPORT.md pilot · 256 queries Charades-TimeLens 자체 분할 실험 명세서 pilot/256/SPECIFICATION.md pilot · 256 queries",
+      "search": "Charades-TimeLens · pilot 256 query · Zero-shot / GT-SFT pilot/256/detail.html pilot · 256 queries Zero-shot · GT-SFT 부록 · Charades-TimeLens pilot · Test 256 query pilot/256/APPENDIX.md pilot · 256 queries Zero-shot · GT-SFT · Charades-TimeLens pilot · Test 256 query pilot/256/REPORT.md pilot · 256 queries Charades-TimeLens 자체 분할 실험 명세서 pilot/256/SPECIFICATION.md pilot · 256 queries",
       "title": "Zero-shot · GT-SFT",
       "topic": "charades-timelens",
-      "topic_title": "Charades-TimeLens · pilot  |  Train 256 · Val 96 · Test 256 query"
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
     },
     {
       "default": "pilot/300/REPORT.md",

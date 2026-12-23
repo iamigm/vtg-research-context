@@ -1,18 +1,13 @@
 <!doctype html>
 <html data-experiment-detail lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proposal-Guided Image Reasoning · Charades-TimeLens · pilot 256 query</title>
-<link rel="stylesheet" href="../../../../../artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/web/view.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script><script defer src="../../../../../artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/web/view.js"></script></head>
+<link rel="stylesheet" href="../../../../../artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/web/view.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><link data-pane-resize rel="stylesheet" href="../../../../../_lib/sample_pane.css"><script data-pane-resize defer src="../../../../../_lib/sample_pane.js"></script><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script><script defer src="../../../../../artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/web/view.js"></script></head>
 <body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div><main id="source" data-url="../../../../../artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/web/sources.json">
 <header>
-<div class="title"><b id="state" class="flag">집계 중</b><h1>Proposal-Guided Image Reasoning</h1><span>Charades-TimeLens · pilot</span></div>
-<nav><label>표본 <select id="split"><option value="val">Val 96 query</option><option value="train">Train 256 query</option></select></label></nav>
+<div class="title"><h1>Proposal-Guided Image Reasoning</h1><span>Charades-TimeLens pilot</span><b id="state" class="flag"></b></div>
+<nav><label>데이터 <select id="split"></select></label><label hidden>Rollout <select id="rollout" aria-label="학습 경로"></select></label></nav>
 </header>
-<section class="pairing" aria-label="같은 영상의 두 경로 비교">
-<div class="choice-row"><div id="left-box" class="choice"><label>기준 <select id="left"></select></label><label hidden>경로 <select id="left-rollout" aria-label="기준 생성 경로"></select></label></div>
-<button id="swap" aria-label="기준과 비교 바꾸기" title="기준과 비교 바꾸기">⇄</button>
-<div id="right-box" class="choice"><label>비교 <select id="right"></select></label><label hidden>경로 <select id="right-rollout" aria-label="비교 생성 경로"></select></label></div></div>
-<div class="extras"><div id="quick"></div><p id="note" class="small"></p></div>
-<div id="updates" aria-live="polite"></div></section>
+<div id="updates" aria-live="polite"></div>
 <div id="sample-layout">
 <aside class="panel selection" aria-label="샘플 탐색">
 <div class="finder">
@@ -27,9 +22,9 @@
 <option value="better" hidden>상승</option><option value="worse" hidden>하락</option><option value="equal" hidden>동률</option>
 <option value="correct">@0.5 교정</option><option value="damage">@0.5 훼손</option>
 <option value="invalid">무효 응답</option><option value="over">영상 길이 초과</option>
-<option value="initialCorrect">첫 예측 대비 교정</option><option value="initialDamage">첫 예측 대비 훼손</option>
+
 </select></div>
-<div class="row list-head"><span id="count" aria-live="polite"></span><span>ΔtIoU · 비교 − 기준</span></div>
+<div class="row list-head"><span id="count" aria-live="polite"></span><span>첫 예측 대비 ΔtIoU</span></div>
 <div id="samples" role="group" aria-label="query 목록"></div>
 <div class="pager">
 <select id="picker" aria-label="질문 선택"></select>
@@ -38,25 +33,35 @@
 </aside>
 <div id="sample-content">
 <p id="status" role="status">관측 기록을 읽고 있습니다…</p>
-<div id="record" hidden><section id="summary" class="panel">
-<div><span id="id" class="small"></span><h2 id="query"></h2><video id="video" controls muted playsinline preload="metadata"></video><p id="budget" class="small note"></p><div id="sources"></div></div>
-<div><h3>같은 질문에 어떤 구간을 답했나?</h3><p class="small">가로축은 영상 시간(초)입니다. 각 줄을 누르면 해당 구간이 재생됩니다. tIoU는 두 구간이 겹친 길이를 두 구간을 합친 길이로 나눈 값입니다. 1이면 정답과 완전히 일치합니다.</p>
-<div id="score"></div><div id="lanes"></div><div class="legend"><b class="g">초록 막대와 옅은 배경 · 정답</b><b class="b">파란 막대 · 예측</b><b class="r">보라색 점 · 모델이 고른 시각</b><b class="a">주황색 선 · 추가 화면</b><b>검은 선 · 재생 위치</b></div>
-<p class="small note">겹치는 시각은 아래에서 회차별로 확인할 수 있습니다. 교정·훼손은 두 열의 tIoU가 0.5 기준을 넘는지 비교합니다. ‘첫 예측 대비’는 첫 답과 비교 열의 최종 답을 대조합니다.</p></div>
+
+<div id="record" hidden>
+<section id="summary" class="panel">
+<div class="input-video">
+<span id="id" class="small"></span><h2 id="query"></h2>
+<video id="video" controls muted playsinline preload="metadata"></video>
+<p id="budget" class="small note"></p><div id="sources"></div>
+<p class="definition">Free는 질문과 관측 시각을 직접 만듭니다. Proposal-Guided는 첫 예측에서 파생된 다른 구간도 참고합니다.</p>
+</div>
+<div class="predictions">
+<h3>GT와 epoch별 예측</h3>
+<p id="note" class="small"></p>
+<div id="lanes"></div>
+<details id="variants" hidden><summary>제안 수와 분기 수를 바꾼 추가 결과</summary><div id="extra-lanes"></div></details>
+<div class="legend"><b class="g">초록 막대와 배경은 GT</b><b class="b">파란 막대는 예측</b><b>검은 선은 재생 위치</b></div>
+<p class="small">tIoU는 예측과 GT의 교집합 길이를 합집합 길이로 나눈 값입니다. 1이면 두 구간이 일치합니다.</p>
+</div>
 </section>
+<div id="inspect" class="panel"><strong id="focused"></strong><span id="score"></span><nav><button id="to-tokens">토큰 분포 ↓</button><button id="to-dialogue">관측 대화 ↓</button></nav></div>
 <details class="panel"><summary>첫 예측의 생성 원문과 2 FPS 입력 프레임</summary><div id="baseline"></div></details>
-<section class="panel" id="branches">
-<div class="row"><h3>첫 예측의 숫자를 바꾸면 어느 구간이 나올까?</h3>
-<label>추가 생성 예산과 후보 수 <select id="km" aria-label="분기 예산 K와 추가 구간 수 M"></select></label></div>
-<p class="small">K는 첫 예측과 다른 숫자나 소수점으로 시작한 추가 생성 경로의 예산입니다. M은 여기에서 고른 추가 구간의 최대 개수입니다. 아래 설정을 바꿔도 이미 학습하거나 평가한 모델의 입력은 그대로입니다.</p>
+<section class="panel" id="branches" aria-labelledby="bx-title">
+<strong id="branch-run" class="run-name"></strong><div class="row"><h3 id="bx-title">Proposal-Guided는 첫 예측에서 어떻게 다른 구간을 찾았나?</h3>
+<label>분기 설정 <select id="km" aria-label="추가 생성 경로 수와 최대 제안 수"></select></label></div>
+<p id="bx-intro" class="small"></p>
 <div id="diagnosis"></div>
-<div id="disagreement"></div>
 <div id="choices"></div>
 <div id="tokens"></div>
 </section>
-<section id="dialogue" hidden><h3>세 차례에 걸쳐 무엇을 묻고 확인했나?</h3>
-<p class="small">Free는 첫 예측을 보고 이미지에서 확인할 질문과 관측 시각을 고릅니다. Guided는 추가 후보 구간도 함께 봅니다. 각 사진 아래는 원본 프레임의 실제 시각입니다. 모델은 인접한 두 장을 묶어서 두 시각의 평균을 받습니다.</p>
-<p class="small">카드의 변화는 최종 예측 tIoU에서 첫 예측 tIoU를 뺀 값입니다. <span class="plus">초록은 상승</span>, <span class="minus">주황은 하락</span>, 회색은 동률입니다.</p></section>
+<section id="dialogue" hidden><h3>세 번의 관측과 최종 예측</h3><p class="small">각 회차에서 질문과 시각을 고른 뒤, 새로 본 이미지와 답변이 다음 회차로 어떻게 이어졌는지 확인할 수 있습니다.</p></section>
 <div id="rounds"></div></div>
 <details class="panel"><summary>통계표와 샘플별 결과 내려받기</summary><div id="downloads" class="links"></div></details>
 </div></div></main><dialog id="preview"><div class="row"><b id="photo"></b><form method="dialog"><button>닫기</button></form></div>

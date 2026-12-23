@@ -20,6 +20,7 @@ FAMILY='proposal-guided-image-reasoning'
 TITLE='Proposal-Guided Image Reasoning'
 BASE=ART/'runs/charades-timelens/zero-shot-gt-sft/pilot/256'
 BOARD=ROOT/'results'/BASE.relative_to(ART/'runs')
+COMPARE=ROOT/'results/charades-timelens/method-comparison/pilot/256'
 IDS={'A':'free-image-reasoning','B':'proposal-guided-image-reasoning'}
 LABEL={'A':'Free Image Reasoning','B':'Proposal-Guided Image Reasoning'}
 COUNTS={'train':256,'val':96,'test':256}
@@ -103,6 +104,7 @@ def summary(scope,tag,path,mtime,size):
             check(r['qa']['turn']==row['qa_turn'] and abs(r['qa']['before']-r['qa']['after']-r['qa']['reward'])<1e-6,key)
         values.append(value)
     return dict(path=ref,scores=values,base=base,epoch=row['epoch'],k=row.get('k'),m=row.get('m'),
+                intervals=[None if r['final']['failure'] else r['final']['interval'] for r in row['rollouts']],
                 over=[max(r['final']['interval'] or [0])>row['duration'] for r in row['rollouts']],
                 failures=[bool(r['final']['failure']) for r in row['rollouts']])
 
@@ -149,7 +151,7 @@ def collect(scope,final):
 def refresh(final=False):
     """Refresh only the small query index, with atomic replacement and browser polling."""
     selection=read(META/'selection.json') if (META/'selection.json').is_file() else {}
-    data=dict(run=shared.href(RUN,OUT),board=shared.href(BOARD.parent.parent/'viewer.html',OUT),
+    data=dict(run=shared.href(RUN,OUT),board=shared.href(COMPARE.parent.parent/'viewer.html',OUT),
               methods={},splits={},counts=COUNTS,final=final,selected={},ids=IDS,
               prompt=read(COM/'protocol.json')['prompt'],csv=[])
     if selection:data['locked']=[selection['B']['k'],selection['B']['m']]
@@ -174,18 +176,17 @@ def refresh(final=False):
 
 def assets():
     from image_reasoning_frozen import view as previous
-    from image_reasoning_frozen.interim_view import CONTROLS
-    html=previous.HTML
-    header=CONTROLS.replace('Image Reasoning · Frozen',TITLE).replace('중간 결과','집계 중')
-    header=header.replace('<b class="flag">','<b id="state" class="flag">')
-    header=header.replace('</section>','<div id="updates" aria-live="polite"></div></section>')
-    html=html[:html.index('<header>')].replace('Image Reasoning · Frozen',TITLE)+header+html[html.index('<div id="sample-layout"'):]
-    html=html[:html.index('<section><h3>무엇을')]+(HERE/'panels.html').read_text()+html[html.index('<div id="rounds">'):]
-    html=html.replace('교정·훼손은 기준과 비교의 최종 답을 tIoU 0.5에서 대조합니다.', '교정·훼손은 두 열의 tIoU가 0.5 기준을 넘는지 비교합니다.')
+    template=previous.HTML
+    html=template[:template.index('<header>')].replace('Image Reasoning · Frozen',TITLE)
+    html+=(HERE/'overview.html').read_text().replace('@navigation@',template[template.index('<div id="sample-layout"'):template.index('<div id="record"')])
+    html=html.replace('ΔtIoU · 비교 − 기준','첫 예측 대비 ΔtIoU')
+    for suffix in ('<option value="initialCorrect">첫 예측 대비 교정</option>','<option value="initialDamage">첫 예측 대비 훼손</option>'):
+        html=html.replace(suffix,'')
+    html+=(HERE/'panels.html').read_text()+template[template.index('<div id="rounds">'):]
     script=(OLD/'view.js').read_text()
     common=script[:script.index('const scope=')]+script[script.index('const rawURL='):script.index('function methodName(')]+script[script.index('function lane('):script.index('function currentView()')]
-    css='\n'.join(p.read_text() for p in (OLD/'view.css',OLD/'interim.css',HERE/'view.css'))
-    write(WEB/'view.js',common+'\n'+(HERE/'view.js').read_text())
+    css='\n'.join(p.read_text() for p in (OLD/'view.css',OLD/'interim.css',HERE/'view.css',HERE/'branch_ui.css',HERE/'dialogue.css'))
+    write(WEB/'view.js',common+'\n'+'\n'.join((HERE/file).read_text() for file in ('dialogue.js','branch_ui.js','view.js')))
     write(WEB/'view.css',css)
     for key,file in [('style','view.css'),('script','view.js'),('data','sources.json')]:
         html=html.replace('@'+key+'@',shared.href(WEB/file,OUT))
@@ -219,7 +220,24 @@ def validate_layout(browser,entry,w,h,final):
         check_navigation(frame,n)
         key=find('#picker').input_value()
         check(key and find('#query').text_content(),'query')
-        if find('#km option').count()>1:
+        if final:
+            for code in ('A0','A1','A2','A3','B0','B1','B2','B3'):
+                find(f'#lanes [data-code="{code}"] .epoch-select').click()
+                wait(f'[data-epoch="{code}"]')
+                check(find('#turn1 .card').count()==1,code)
+                # The shared initial distribution can be identical across epochs.
+                # Check actual source, conversation and selected arm, not just changed text.
+                source=read(WEB/'sources.json')
+                item=next(r for r in source['splits']['val'] if r['key']==key)
+                run=read(RUN/item['groups'][code]['path'])
+                check(find('#branch-run').text_content()==find('#focused').text_content(),code)
+                check(find('#turn1 .card').get_attribute('data-arm')==run['arm'],code)
+                for turn,observation in enumerate(run['rollouts'][0]['rounds'],1):
+                    block=find(f'#turn{turn}')
+                    check(block.locator('.od-answer').text_content()==(observation['answer'] or '출력 없음'),(code,turn))
+                    check(block.locator('img').count()==len(observation['observation']['frame_ids']),(code,turn,'frames'))
+                check(find('#final a[href$=".json"]').last.get_attribute('href').endswith(item['groups'][code]['path']),code)
+            check(find('#lanes [data-code]').count()==8,'Val epochs')
             find('#km').select_option('32-2')
             wait('[data-k="32"]')
         find('#tokens>details:nth-child(2)>summary').click()
@@ -244,12 +262,12 @@ def validate_layout(browser,entry,w,h,final):
             wait('[data-split='+scope+']')
             if final:check(find('#picker option').count()==COUNTS[scope],scope)
             if scope=='train':
-                find('#right-rollout').select_option('4')
-                wait('[data-other="4"]')
-            expected=sum(int(find('#'+side).input_value() in data['methods'][scope]) for side in ('left','right'))
-            check(expected>0 and find('#turn1 .card').count()==find('#final .card').count()==expected,scope)
+                find('#rollout').select_option('4')
+                wait('[data-rollout="4"]')
+            expected=1
+            check(find('#turn1 .card').count()==find('#final .card').count()==expected,scope)
             if scope=='train':check(find('#rounds .ce').count()==expected,'CE before/after')
-            if final:check(expected==2,'both policies')
+            if final:check(find('#lanes [data-code]').count()=={'train':6,'val':8,'test':2}[scope],scope)
             sizes=find('#turn1 img').evaluate_all("""async imgs=>{
                 await Promise.all(imgs.map(i=>{i.loading='eager';return i.decode()}));return imgs.map(i=>i.naturalWidth)
             }""")
@@ -293,6 +311,9 @@ def publish(final=False):
             if final:bundle,entries=board.register()
             families=shared.build_index.build(project='fine-tuning')
             [entry]=[e for e in families if e['project']=='fine-tuning' and e['family']==FAMILY]
+            if final:
+                [comparison]=[e for e in families if e['project']=='fine-tuning' and e['family']=='method-comparison']
+                report_downloads.export(comparison,COMPARE)
             report_downloads.export(entry,OUT)
             check(fetch(shared.BASE)==shared.INDEX.read_bytes(),'index')
             check(fetch(urljoin(shared.BASE,entry['href']))==(OUT.parent.parent/'viewer.html').read_bytes(),'viewer')

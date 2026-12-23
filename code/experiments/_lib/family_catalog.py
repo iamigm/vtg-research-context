@@ -27,12 +27,14 @@ def split_heading(project):
  counts=[len(split[k]) for k in ('train','val','test')]
  samples=[s for k in ('train','val','test') for s in split[k]]
  assert len({s['video_id'] for s in samples})==len({s['sample_key'] for s in samples})==sum(counts)
- return '{} · pilot  |  Train {} · Val {} · Test {} query'.format(split['dataset'],*counts)
+ return '{} · pilot  |  Train {} / Val {} / Test {} query'.format(split['dataset'],*counts)
 
 # TimeLens publishes complete comparisons one at a time. A report produced
 # during an unfinished stage must not appear prematurely as a separate result.
 PROJECT_FAMILY_NAMES = {
- 'fine-tuning': {'zero-shot-gt-sft':'Zero-shot · GT-SFT',
+ 'fine-tuning': {'free-single-grid':'Free Single Grid',
+                 'method-comparison':'Method Comparison',
+                 'zero-shot-gt-sft':'Zero-shot · GT-SFT',
                  'entropy-rl-tiou-rl':'Entropy RL · tIoU RL',
                  'observation-bias':'Observation Bias',
                  'image-reasoning':'Image Reasoning',

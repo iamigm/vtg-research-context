@@ -192,10 +192,10 @@ def generate(run,out,split):
     same=contrast('all','uniform')
     other=contrast('all','other_three')
     lines=[
-        '## 6. 정답 장면이 있는 쪽에 화면을 더 넣으면 유리할까',
+        '## 6. GT 장면이 있는 쪽에 화면을 더 넣으면 유리할까',
         '',
         "영상을 같은 길이로 네 구간으로 나누고, 한 번에 한 구간에만 새 프레임을 넣었다. 네 경우 모두 Zero-shot 모델에 전 구간 추가 방식과 같은 장수의 화면을 넣었다. 프레임을 넣을 위치만 달리해 각 영상에서 네 답을 얻었다.",'',
-        f"**Test {n}개에서 정답 장면의 중간 시각이 첫 구간에 있는 영상은 {counts[0]}개, 두 번째는 {counts[1]}개, 세 번째는 {counts[2]}개, 마지막은 {counts[3]}개였다.** "
+        f"**Test {n}개에서 GT 장면의 중간 시각이 첫 구간에 있는 영상은 {counts[0]}개, 두 번째는 {counts[1]}개, 세 번째는 {counts[2]}개, 마지막은 {counts[3]}개였다.** "
         "영상이 40초라면 첫 10초, 다음 10초 순서로 나눈 셈이다.",
         '',
         '영상 길이 D를 기준으로 L1은 처음 0–25%, L2는 25–50%, L3는 50–75%, L4는 마지막 75–100%다. '
@@ -209,18 +209,18 @@ def generate(run,out,split):
         lines.append(f"| {s.title()} · {z['n']} query | "+' | '.join(f"{v} ({100*v/z['n']:.1f}%)" for v in z['counts'])+' |')
     lines.extend(['',
         picture('gt_distribution','Test 영상별 GT 시점과 구간별 분포'),'',
-        "아래 그림의 행은 정답의 중간 시각이 있는 곳, 열은 프레임을 더한 곳이다. 오른쪽 그림에서 양수는 같은 영상에서 전 구간에 추가했을 때보다 평균 점수가 높았다는 뜻이다.",'',
+        "아래 그림의 행은 GT의 중간 시각이 있는 곳, 열은 프레임을 더한 곳이다. 오른쪽 그림에서 양수는 같은 영상에서 전 구간에 추가했을 때보다 평균 점수가 높았다는 뜻이다.",'',
         picture('gt_focus_effects' ,'GT 중심점별 집중 관찰 mIoU와 균등 추가 관찰 대비 차이'),'',
-        f"정답의 중간 시각이 세 번째 구간인 {counts[2]}개 영상에서 그 구간에만 프레임을 더한 경우와 전 구간에 추가한 경우의 평균 점수 차이는 {effect(contrast('L3','uniform'))}점이었다. "
+        f"GT의 중간 시각이 세 번째 구간인 {counts[2]}개 영상에서 그 구간에만 프레임을 더한 경우와 전 구간에 추가한 경우의 평균 점수 차이는 {effect(contrast('L3','uniform'))}점이었다. "
         f"마지막 구간인 {counts[3]}개 영상에서 같은 방식으로 구한 차이는 {effect(contrast('L4','uniform'))}점이었다. "
         '두 경우 모두 95% 구간에 0이 있어 이점이 있다고 단정하기 어렵다.',
         '',
-        '### 실제로는 알 수 없는 정답 위치를 사용한 사후 분석','',
-        f"영상마다 네 답 중 정답의 중간 시각이 있는 구간에만 새 프레임을 더했을 때의 답을 골랐다. 이렇게 고른 {n}개 답의 Test mIoU는 **{same['center_miou']:.2f}**다. "
+        '### 실제로는 알 수 없는 GT 위치를 사용한 사후 분석','',
+        f"영상마다 네 답 중 GT의 중간 시각이 있는 구간에만 새 프레임을 더했을 때의 답을 골랐다. 이렇게 고른 {n}개 답의 Test mIoU는 **{same['center_miou']:.2f}**다. "
         f"나머지 세 구간의 영상별 평균({other['reference_miou']:.2f})보다 **{effect(other)}점**, "
         f"전 구간에 추가한 조건({same['reference_miou']:.2f}점)보다 **{effect(same)}점** 높았다. 후자의 95% 구간에는 0이 포함됐다.",
         '',
-        '| 정답 장면의 위치 | 영상 수 | 해당 구간에만 추가(점) | 전 구간 추가(점) | 차이(점) [95%] |',
+        '| GT 장면의 위치 | 영상 수 | 해당 구간에만 추가(점) | 전 구간 추가(점) | 차이(점) [95%] |',
         '| --- | ---: | ---: | ---: | ---: |'])
     for group,label in [('one_quarter','한 구간 안에 포함'),('multiple_quarters','여러 구간에 걸침'),('all','Test 전체')]:
         r=contrast(group,'uniform')
@@ -238,7 +238,7 @@ def generate(run,out,split):
     check(report.count(marker)==1 and lines[0] not in report,'GT report insertion point')
     write(p,report.replace(marker,'\n'.join(lines)+marker))
     app=out/'APPENDIX.md'
-    block=['','## 정답 장면과 추가 프레임의 위치를 어떻게 확인했나','',
+    block=['','## GT 장면과 추가 프레임의 위치를 어떻게 확인했나','',
         f"Train {data['train']['over']}개, Val {data['val']['over']}개, Test {d['over']}개에서 GT 종료가 영상 길이를 넘었다. "
         '길이 비중만 영상 안의 GT 길이를 기준으로 계산했다. 중심점과 tIoU에는 원래 GT를 사용했다. '
         '모든 분할에서 영상별 초기 프레임과 추가 프레임 수를 원본 계획과 대조하고, 실제 추가 프레임 시각이 지정한 사분구간 안에 있는지 확인했다.',
@@ -248,7 +248,7 @@ def generate(run,out,split):
     for scope,z in data.items():
         for i,r in enumerate(z['dist']):
             block.append(f"| {scope.title()} | {Q[i]} | {r['center_n']} | {r['mean_duration_pct']:.2f}% | {r['overlap_n']} | {z['fixed'][i]:.2f} |")
-    block.extend(['','마지막 열은 해당 분할의 모든 영상에서 표에 적힌 구간에만 프레임을 더한 평균 점수다. 예를 들어 Test 첫 행은 정답이 첫 구간에 있었던 영상만 골라내지 않고 Test 256개 전체를 사용했다. 겹친 영상 수는 한 영상이 여러 행에 포함될 수 있다. Train과 Val, Test는 각각 따로 집계했다.','',
+    block.extend(['','마지막 열은 해당 분할의 모든 영상에서 표에 적힌 구간에만 프레임을 더한 평균 점수다. 예를 들어 Test 첫 행은 GT가 첫 구간에 있었던 영상만 골라내지 않고 Test 256개 전체를 사용했다. 겹친 영상 수는 한 영상이 여러 행에 포함될 수 있다. Train과 Val, Test는 각각 따로 집계했다.','',
                   'CSV의 B는 초기 관찰, U는 균등 추가 관찰, L1–L4는 시간 순서대로 네 구간에 대한 집중 관찰이다. query별 tIoU와 길이 비중은 0–1 척도이며 집계 mIoU와 차이는 100을 곱한 점수다. '
                   '프로젝트 루트에서 `python3 launch.py report`를 실행하면 고정 GT와 저장된 예측으로 재생성한다.',''])
     write(app,app.read_text().rstrip()+'\n'+'\n'.join(block))

@@ -4,24 +4,16 @@ from .core import RUN, META, read, save, write, group_path
 from .view import HTML, LABEL, BASE, BOARD, cohort, shared, check, inspect, check_navigation
 
 HERE = Path(__file__).resolve().parent
-CONTROLS = """<header>
-<div class="title"><b class="flag">중간 결과</b><h1>Image Reasoning · Frozen</h1><span>Charades-TimeLens · pilot</span></div>
-<nav><label>표본 <select id="split"><option value="val">Val 96 query</option><option value="train">Train 256 query</option></select></label></nav>
-</header>
-<section class="pairing" aria-label="같은 영상의 두 경로 비교">
-<div class="choice-row"><div id="left-box" class="choice"><label>기준 <select id="left"></select></label><label hidden>경로 <select id="left-rollout" aria-label="기준 생성 경로"></select></label></div>
-<button id="swap" aria-label="기준과 비교 바꾸기" title="기준과 비교 바꾸기">⇄</button>
-<div id="right-box" class="choice"><label>비교 <select id="right"></select></label><label hidden>경로 <select id="right-rollout" aria-label="비교 생성 경로"></select></label></div></div>
-<div class="extras"><div id="quick"></div><p id="note" class="small"></p></div>
-</section>
-"""
+CONTROLS = """<header><h1>Image Reasoning Frozen</h1>
+<b>Pre-observation (학습 전)</b><span>Charades-TimeLens pilot / Val 96 query</span></header>"""
 
 def template():
-    # The final and interim views share the original player, timeline, image viewer and gallery.
-    top, tail = HTML.split('<header>', 1)
-    html = top.replace('pilot 256 query','중간 결과 · pilot Val 96 query') + CONTROLS + tail[tail.index('<div id="sample-layout"'):]
-    html = html.replace('점수 변화는 마지막 답과 첫 답의 tIoU 차이입니다.', '아래 카드의 변화는 최종 tIoU에서 첫 예측의 tIoU를 뺀 값입니다.')
-    return html
+    top, tail = HTML.split('<header>',1)
+    html=top.replace('pilot 256 query','pilot Val 96 query')+CONTROLS+tail[tail.index('<div id="sample-layout"'):]
+    html=html.replace('비교 − 기준','최종 − 처음')
+    html=html[:html.index('교정·훼손은')]+'교정과 훼손은 첫 예측과 최종 예측이 tIoU 0.5를 넘나든 경우입니다.'+html[html.index('</p></div>',html.index('교정·훼손은')):]
+    html=html[:html.index('Post-observation')]+ '모델이 가설을 세우고 확인할 시각을 정합니다. 동결된 모델이 추가 화면을 보고 가설을 검증합니다. '+html[html.index('사진 아래 숫자는'):]
+    return html.replace('<option value="initialCorrect">첫 예측 대비 교정</option><option value="initialDamage">첫 예측 대비 훼손</option>','')
 
 def script():
     source=(HERE/'view.js').read_text()
@@ -33,19 +25,20 @@ def script():
     return reusable+'\n'+(HERE/'interim.js').read_text()
 
 def render(split, available, out, run, csv_names):
-    public=shared._media([s for scope in ('val','train') for s in split[scope]],out)
-    data=dict(run=shared.href(RUN,out),labels=LABEL,splits={},methods={},csv=[],
-              board=shared.href(BOARD.parent.parent/'viewer.html',out),
+    assert available=={'val':{'B':[0]}}
+    public=shared._media([s for scope in ('val',) for s in split[scope]],out)
+    data=dict(run=shared.href(RUN,out),labels={"B":LABEL["B"]},splits={},methods={},csv=[],
+              board=shared.href(BOARD.parent.parent.parent/'method-comparison/viewer.html',out),
               registry=shared.href(BASE/'web/registry.json',out),
               question=read(META/'run.json')['prompt'])
     images=set()
-    for scope,n in [('val',96),('train',256)]:
+    for scope,n in [('val',96)]:
         methods={}
         for a,epochs in available[scope].items():
             for e in epochs:
                 tag=a+str(e)
-                methods[tag]=dict(arm=a,epoch=e,name='Post-observation' if a=='A' else 'Pre-observation',
-                       board='frozen-'+('post' if a=='A' else 'pre')+'-val-epoch-'+str(e))
+                methods[tag]=dict(arm=a,epoch=e,name='Pre-observation',
+                       board='frozen-pre-val-epoch-0')
                 if scope=='val':
                     header=read(RUN/f'evaluation/val/{a}/epoch_{e}/complete.json')
                     check(header['queries']==n,tag)
@@ -80,78 +73,3 @@ def render(split, available, out, run, csv_names):
     write(out/'detail.html',html)
     return dict(media=public,images=len(images),comparisons=len(data['methods']['val']))
 
-def _exercise(page,frame,outer):
-    from baseline_validate import fits
-    wait=lambda suffix='':frame.locator('body[data-sample]'+suffix).wait_for()
-    wait('[data-split=val]')
-    check_navigation(frame,96)
-    check(frame.locator('#rounds .card').count()==8 and frame.locator('#lanes .track').count()==4,'turns and comparison')
-    check(frame.locator('#left option').count()>=5,'completed checkpoints')
-    fits(frame)
-    check(frame.locator('#video').evaluate("""async v=>{
-        if(v.readyState<1)await new Promise((ok,fail)=>{v.onloadedmetadata=ok;setTimeout(()=>fail('metadata timeout'),15000)});
-        v.muted=true;await v.play();await new Promise((ok,fail)=>{v.ontimeupdate=ok;setTimeout(()=>fail('video timeout'),9000)});
-        v.pause();return v.videoWidth>0;
-    }"""),'video playback')
-    frame.locator('#right').select_option('B0')
-    wait('[data-right=B0]')
-    check(frame.locator('#turn1 .verdict').count()==1,'Pre verdict')
-    sizes=frame.locator('#rounds img').evaluate_all("async a=>{await Promise.all(a.map(im=>{im.loading='eager';return im.decode()}));return a.map(i=>i.naturalWidth)}")
-    check(sizes and all(sizes),'empty gallery')
-    frame.locator('#turn1 .pair button').first.click()
-    frame.locator('#preview[open] form button').click()
-    frame.locator('#next').click()
-    key=frame.locator('#picker').input_value()
-    wait('[data-sample="'+key+'"]')
-    if outer:
-        page.wait_for_function("key=>location.hash.includes('sample='+key)&&location.hash.includes('right=B0')",arg=key)
-        page.reload()
-        wait('[data-sample="'+key+'"][data-right=B0]')
-    frame.locator('#search').fill(key)
-    wait()
-    check(frame.locator('#picker option').count()==1,'filter')
-    frame.locator('#search').fill('')
-    frame.locator('#swap').click()
-    wait('[data-left=B0]')
-    frame.locator('#filter').select_option('better')
-    wait()
-    check(0<frame.locator('#picker option').count()<96,'score filter')
-    frame.locator('#sort').select_option('gap')
-    wait()
-    frame.locator('#split').select_option('train')
-    wait('[data-split=train]')
-    check_navigation(frame,256)
-    frame.locator('#right').select_option('A3')
-    for number in [2,3,4,1]:
-        frame.locator('#right-rollout').select_option(str(number))
-        wait(f'[data-right=A3][data-other="{number}"]')
-    frame.locator('#left-rollout').select_option('4')
-    wait('[data-rollout="4"]')
-    fits(frame)
-    frame.locator('#split').select_option('val')
-    wait('[data-split=val]')
-    return dict(decoded_images=len(sizes),val=96,train=256,rounds=3,rollouts=4,playback=True,deep_link=outer)
-
-def check_detail(browser,url):
-    """Exercise both layouts on the published family viewer."""
-    from baseline_validate import fits
-    from .core import OUT
-    out=OUT.parent/'96'
-    layouts=[]
-    for mode,w,h in [('desktop',1440,1050),('mobile',390,844)]:
-        page=browser.new_page(viewport=dict(width=w,height=h))
-        issues=[]
-        page.on('pageerror',lambda e:issues.append(str(e)))
-        page.on('response',lambda r:issues.append((r.status,r.url)) if r.status>=400 and 'favicon' not in r.url else None)
-        try:
-            page.goto(url)
-            frame=page.frame_locator('#detail-frame')
-            frame.locator('body[data-sample][data-split=val]').wait_for()
-            frame.locator('#video').evaluate("async v=>{if(v.readyState<2)await new Promise((ok,fail)=>{v.onloadeddata=ok;v.preload='auto';setTimeout(()=>fail('video timeout'),15000)})}")
-            page.screenshot(path=str(out/f'preview_{mode}.png'))
-            layouts.append(dict(width=w,height=h,**_exercise(page,frame,True)))
-            fits(page)
-            check(not issues,issues)
-        finally:
-            page.close()
-    return dict(layouts=layouts,errors=[])

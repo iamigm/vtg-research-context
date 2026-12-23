@@ -169,7 +169,9 @@
       group.querySelectorAll('[data-topic]').forEach(topic => {
         const count = [...topic.querySelectorAll('article')].filter(row => !row.hidden).length;
         topic.hidden = !count;
-        topic.querySelector('.topic-count').textContent = count + (topic.hasAttribute('data-tuning')?'개 방법':'개 실험 계열');
+        const methods = topic.querySelectorAll('article[data-method]:not([hidden])').length;
+        topic.querySelector('.topic-count').textContent = topic.hasAttribute('data-tuning')
+          ? (methods ? methods+'개 방법' : '방법 비교') : count+'개 실험 계열';
       });
       group.hidden = !visible;
       group.open = !!visible && !!(query || project.value);

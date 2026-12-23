@@ -1,0 +1,33 @@
+#source #waiting{padding:18px;font-size:14px;color:#344f62;background:white;border:1px solid #dbe5ed;border-radius:8px}
+#source #updates:not(:empty){display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0}
+#source #updates small{font-size:13px}
+#source .title{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+#source #run{max-width:min(220px,65vw)}
+#source #together-label{font-size:13px;color:#24495f}
+#source #together-label input{width:16px;height:16px;accent-color:#155d91}
+#source #go-talk{font-weight:600}
+#source #rounds{scroll-margin-top:18px}
+#source #lanes .lane.is-active{background:#e2edf9}
+#source #summary .lane .epoch-select{font-family:inherit}
+#source #summary .baseline-diff{padding:4px;font-size:12px}
+#source #rounds .sg-prompt summary{padding:0;margin:0}
+#source #rounds .sg-prompt{border:0;padding:0}
+#source #summary .definition{margin-top:12px}
+#source #exports{font-size:13px}
+#source #exports .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#source #score{display:flex;gap:6px}
+@media(max-width:680px){#source header nav{align-items:flex-start;justify-content:flex-start}#source header label{flex:1 0 auto;display:flex;align-items:center}#source header select{max-width:63vw}#source #summary .lane{font-size:11px}}
+#source>header nav label:before{content:none}
+#source>header nav label{font-size:13px;gap:6px}
+#source>header #run{width:178px;max-width:none}
+#source>header #split{width:143px}
+#source>header #rollout{width:70px}
+@media(max-width:680px){
+ #source>header{flex-direction:column;align-items:stretch;gap:8px}
+ #source>header nav{width:100%;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:6px}
+ #source>header nav label{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:3px;font-size:12px}
+ #source>header nav #split,#source>header nav #run,#source>header nav #rollout{max-width:none;width:100%;font-size:12px}
+ #source>header nav label:last-child{display:flex;align-items:center;gap:6px}
+ #source>header nav label:last-child #rollout{width:70px}
+ #source>header nav label[hidden],#source>header nav[hidden]{display:none!important}
+}

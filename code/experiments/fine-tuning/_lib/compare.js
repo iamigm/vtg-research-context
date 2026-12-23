@@ -1,4 +1,5 @@
 
+const methodMode=$("comparison").dataset.view==="method";
 const fileCache=new Map();
 let view,bundle;
 async function verified(file) {
@@ -29,7 +30,10 @@ async function init(){
   const url=new URL(location.href);
   const next=bundle[$("split").value],h=new URLSearchParams();
   if(next.scope==="val")h.set("split","val");
-  if(pair && pair.every(i=>next.methods.some(m=>m.id===methods[i].id))){
+  if(methodMode){
+   const target=methods[pair[0]].id;
+   h.set("method",next.methods.some(m=>m.id===target)?target:target.startsWith("epoch_")?"GT-SFT-B":"B");
+  }else if(pair && pair.every(i=>next.methods.some(m=>m.id===methods[i].id))){
    h.set("ref",methods[pair[0]].id);h.set("vs",methods[pair[1]].id);
   }
   url.hash=h.toString();
@@ -37,8 +41,9 @@ async function init(){
   window.dispatchEvent(new Event("rollout:context"));
   location.reload();
  };
- methods=data.methods;
- const raw=Object.fromEntries(await Promise.all(Object.entries(data.files).map(async ([id,f])=>
+ methods=data.methods.filter(m=>!methodMode||m.baseline);
+ const used=new Set(methods.map(m=>m.source));
+ const raw=Object.fromEntries(await Promise.all(Object.entries(data.files).filter(([id])=>used.has(id)).map(async ([id,f])=>
    [id,(await verified(f)).trim().split(/\r?\n/).filter(Boolean).map(s=>JSON.parse(s))])));
  const candidates=new Map(),info=new Map(),valid=new Set(data.order);
  for(const m of methods){m.byKey=new Map();m.file=data.files[m.source].path;}
@@ -80,6 +85,10 @@ async function init(){
    if(m.byKey.size!==data.queries)throw Error(m.label+"의 표본이 누락됐습니다.");
  }
  cohort=data.order.map(k=>info.get(k)).filter(Boolean);
+ const choices=[...view.tables,...view.figures];
+ $("downloads").hidden=!choices.length;
+ $("asset-list").replaceChildren(...choices.map(f=>link(f.label,f.path)));
+ if(methodMode)return initBaseline();
  for(const id of [...cols,"board-ref"]){
   const groups=new Map();
   for(const m of methods){
@@ -94,21 +103,18 @@ async function init(){
  $("board-export").onclick=exportBoard;
  $("show-controls").onchange=()=>drawBoard({left:methods[pair[0]].id,right:methods[pair[1]].id});
  $("scope-count").textContent="pilot "+data.queries+" query";
- $("population").textContent=(data.scope==="val"?"Val":"Test")+" · "+data.queries+"개 영상 · 영상당 1 query";
+ $("population").textContent=(data.scope==="val"?"Val":"Test")+" "+data.queries+"개 영상 (영상당 1 query)";
  $("board").hidden=false;
- $("scope").textContent="Qwen3-VL-8B-Instruct · "+Object.keys(data.media).length+"개 영상 · "+methods.length+"개 비교 방법";
- const choices=[...view.tables,...view.figures];
- $("downloads").hidden=!choices.length;
- $("asset-list").replaceChildren(...choices.map(f=>link(f.label,f.path)));
+ $("scope").textContent="Qwen3-VL-8B-Instruct, 영상 "+data.queries+"개 및 "+methods.length+"개 조건";
  $("status").hidden=true;$("layout").hidden=false;
  restore();document.body.dataset.split=data.scope;document.body.dataset.ready="true";
  addEventListener("hashchange",()=>{if(requestedSplit()!==data.scope)location.reload();else restore();});
 }
 function observationName(id){
  if(id==="B")return "uniform 2 FPS";
- if(id==="U")return "uniform 추가 · 평균 약 3 FPS";
- if(id==="P")return "프레임 재사용 · 평균 약 3 FPS";
- if(/^L[1-4]$/.test(id))return id.slice(-1)+"사분구간 증량 · 평균 약 3 FPS";
+ if(id==="U")return "uniform 추가 (평균 약 3 FPS)";
+ if(id==="P")return "프레임 재사용 (평균 약 3 FPS)";
+ if(/^L[1-4]$/.test(id))return id.slice(-1)+"사분구간 증량 (평균 약 3 FPS)";
  return methods.find(m=>m.id===id)?.label||id;
 }
 let boardRows=[];
@@ -134,7 +140,7 @@ function drawBoard(selected){
   tr.dataset.group=m.group;
   if(list.at(-1)?.dataset.group!==m.group){
    tr.classList.add("group-start");
-   th.append(el("span",m.baseline?"Baseline · "+m.group:m.group,"group-caption"));
+   th.append(el("span",m.group,"group-caption"));
   }
   const choose=el("button",m.label,"pick-method");
   choose.type="button";choose.disabled=base;

@@ -93,7 +93,7 @@ def model_table(rows):
 
 def transition_table(data):
     labels = {"all":"전체","I0=0":"유효 I0 = 0","Q5_misses":"Q5 초기 오답"}
-    return table(["B 기준","n","교정 / 초기 오답","훼손 / 초기 정답","정답 순증","ΔR@0.5 %p [95% 구간]"],[
+    return table(["B 기준","n","교정 / 초기 미달","훼손 / 초기 충족","기준 충족 순증","ΔR@0.5 %p [95% 구간]"],[
         [labels.get(r["group"],r["group"]),r["n"],frac(r["corrected"],r["misses"]),
          frac(r["harmed"],r["hits"]),r["net"],ci(r,"r05_delta")] for r in data["transitions"]])
 

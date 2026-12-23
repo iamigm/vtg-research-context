@@ -13,12 +13,14 @@ import publish as shared
 from provenance import ROOT,SHARED,read,write,save,sha
 
 HERE=Path(__file__).resolve().parent
-BOARD="""<section id="board" hidden><div class="row"><strong>방법별 성능 비교 · Test</strong><nav id="csv"></nav></div>
-<a href="../../../zero-shot-gt-sft/viewer.html#ref=entropy-rl&amp;vs=tiou-rl" target="_blank" rel="noopener">전체 방법 비교 · Val / Test</a>
+BOARD="""<section id="board" hidden>
+<div id="voi-navigation"><p id="voi-about" class="small"></p><a id="voi-compare" href="../../../method-comparison/viewer.html" target="_blank" rel="noopener">같은 샘플로 다른 방법과 비교하기 ↗</a></div>
+<details id="voi-statistics"><summary>Test 전체 통계와 CSV</summary>
+<nav id="csv"></nav>
 <table id="all-scores" aria-label="Test 256 query 성능">
 <thead><tr><th>방법</th><th>mIoU</th><th>ΔmIoU</th><th>R@0.3</th><th>R@0.5</th><th>R@0.7</th></tr></thead><tbody></tbody>
 </table>
-<p class="small">방법을 누르면 같은 영상에서 기준과 비교합니다. ΔmIoU는 해당 방법에서 기준을 뺀 점수입니다. R@τ는 tIoU가 τ 이상인 비율(%)입니다.</p></section>"""
+<p class="small" id="voi-legend"></p></details></section>"""
 
 
 def render(d,out):
@@ -40,6 +42,14 @@ def render(d,out):
         path=d['paths'][m]
         data['methods'].append(dict(id=m,label=record['label'],group=('GT-SFT' if m.startswith('sft') else '후속 실험' if m in ('A','B') else 'Zero-shot'),file=h(path,out),sha256=sha(path),
                                     values=[f'{v:.2f}' for v in shared._measure(scores[m])]))
+    write_player(out,web)
+    save(web/'sources.json',data)
+    return data
+
+
+def write_player(out,web):
+    """Build only the player assets so that UI updates leave predictions untouched."""
+    h=shared.href
     html=(shared.baseline_view.HTML.replace('pilot @count@','pilot 256').replace('전체 @count@','전체 256')
           .replace('구간 비교</title>','프레임 선택 보상 비교</title>')
           .replace('<div id="layout" hidden>',BOARD+'<div id="layout" hidden>')
@@ -47,8 +57,12 @@ def render(d,out):
     js=(shared.SHARED_TOOLS/'baseline_view.js').read_text()
     js=js[:js.index('async function init()')]+(HERE/'view.js').read_text()+'\n'+js[js.index('function setPair('):]
     for before,after in [
-        ('if(!h.has("ref")&&!h.has("vs"))setPair(0,1);','if(!h.has("ref")&&!h.has("vs"))setPair(byId("B"),byId("A"));'),
-        ('if(pair[0]!==0||pair[1]!==1){','{'),
+        ('if(!h.has("ref")&&!h.has("vs"))setPair(0,1);','if(selectDetail(h))setPair(byId("initial"),byId(detailPolicy.id));else if(!h.has("ref")&&!h.has("vs"))setPair(byId("B"),byId("A"));'),
+        ('if(pair[0]!==0||pair[1]!==1){','if(detailPolicy)h.set("method",detailPolicy.key);else {'),
+        ('history.replaceState(null,"","#"+h);','updateComparisonLink();history.replaceState(null,"","#"+h);'),
+        ('const label=i?methods[pair[i-1]].label:"GT",','const label=i?(detailPolicy?(i===1?"첫 예측":detailPolicy.name):methods[pair[i-1]].label):"GT",'),
+        ('el("span","IoU")','el("span","tIoU")'),
+        ('"ΔIoU "+sign(r.delta)','(detailPolicy?"첫 예측 대비 tIoU ":"ΔtIoU ")+sign(r.delta)'),
         ('const records=body.trim()', 'let records=body.trim()'),
         ('m.byKey=new Map(records.map', 'if(m.id.startsWith("sft"))records=records.filter(r=>r.tag==="epoch_5"&&r.condition===(m.id==="sft"?"B":"U"));m.byKey=new Map(records.map'),
         ('const table=$("scores").tBodies[0];','board();const table=$("scores").tBodies[0];'),
@@ -62,13 +76,15 @@ def render(d,out):
     css=(shared.SHARED_TOOLS/'baseline_view.css').read_text()+'\n'+(HERE/'view.css').read_text()
     from presentation.player import configure
     html,js,css=configure(html,js,css)
+    # The sample page already shows the first prediction above the timeline.
+    js=js.replace('target.append(frameTimeline(m,methods[pair[i]],o,r,base,i));',
+                  'if(!detailPolicy||i===1)target.append(frameTimeline(m,methods[pair[i]],o,r,base,i));')
+    js=js.replace('target.dataset.ready=r.sample_key;', 'if(detailPolicy)showRequestedTimes(target,r.outputs[1]);target.dataset.ready=r.sample_key;')
     write(web/'compare.js',js)
     write(web/'compare.css',css)
-    save(web/'sources.json',data)
     for original,file in [('baseline.css','compare.css'),('baseline.js','compare.js'),('sources.json','sources.json')]:
         html=html.replace('@'+original+'@',h(web/file,out))
     write(out/'detail.html',html)
-    return data
 
 
 def check_ui(browser,entry,out,data,small=False):
@@ -81,10 +97,21 @@ def check_ui(browser,entry,out,data,small=False):
     context.on('response',lambda r:errors.append([r.status,r.url]) if r.status>=400 and 'favicon' not in r.url else None)
     p=context.new_page()
     p.goto(shared.BASE)
-    link=p.locator('details[data-project="fine-tuning"] .tuning-links a[href="'+entry['href']+'"]')
-    assert link.count()==1 and link.get_attribute('target')=='_blank'
-    p.goto(urljoin(shared.BASE,entry['href']))
+    routes={'entropy-rl':'A','tiou-rl':'B','untrained':'untrained'}
+    for method in routes:
+        link=p.locator('details[data-project="fine-tuning"] a[href="'+entry['href']+'#method='+method+'"]')
+        assert link.count()==1 and link.get_attribute('target')=='_blank'
     frame=p.frame_locator('#detail-frame')
+    for method,code in routes.items():
+        p.goto(urljoin(shared.BASE,entry['href']+'#method='+method))
+        frame.locator('#comparison[data-method="'+method+'"] #observation[data-ready]').wait_for()
+        assert frame.locator('#reference').input_value()=='initial' and frame.locator('#candidate').input_value()==code
+        assert not frame.locator('.overview').is_visible() and not frame.locator('#voi-statistics[open]').count()
+        assert frame.locator('.observation-line').count()==1
+        assert 'vs='+method in frame.locator('#voi-compare').get_attribute('href')
+        fits(frame)
+    p.goto(urljoin(shared.BASE,entry['href']+'#ref=B&vs=A'))
+    frame.locator('#comparison[data-method=""] #observation[data-ready]').wait_for()
     frame.locator('body[data-ready=true]').wait_for()
     assert frame.locator('#candidate').input_value()=='A' and frame.locator('#reference').input_value()=='B'
     order_ids=[m['id'] for m in data['methods']]

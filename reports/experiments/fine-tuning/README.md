@@ -2,6 +2,12 @@
 
 ## Charades-TimeLens
 
+### Method Comparison
+
+[방법 비교](results/charades-timelens/method-comparison/viewer.html)에서 같은 영상에 대한 두 방법의 구간 예측을 대조할 수 있다. 영상 아래에서 각 방법의 예측 과정을 펼치면 실제 입력과 중간 출력이 보인다. 왼쪽 샘플 목록의 경계선을 드래그하거나 키보드 방향키로 폭을 조절한다. 경계선을 두 번 클릭하면 기본 너비로 돌아간다.
+
+[Free와 Proposal-Guided 상세](results/charades-timelens/proposal-guided-image-reasoning/viewer.html#split=val)에서 epoch 행을 누르면 해당 실행의 분기와 관측 대화를 읽을 수 있다. Val은 학습 전과 epoch 1~3을 모두 제공한다. Train은 epoch별 네 경로, Test는 방법별로 평가한 한 경로를 제공한다.
+
 ### Zero-shot · GT-SFT
 
 Qwen3-VL-8B-Instruct 원본과 GT-SFT를 비교한다. 원본 모델의 사분구간별 프레임 증량, GT 분포 및 confidence 분석을 포함한다. seed 42의 고정 목록은 Train 256개, Val 96개, Test 256개다. 한 영상에 한 질의를 쓴다. 원본 Pilot의 적격 영상 88개와 질의를 Val에 유지했다. Test 256개는 과거 전체 집계에 노출된 새 분할의 holdout이다.
@@ -22,7 +28,7 @@ tail -f artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/logs/campaig
 
 ### Entropy RL · tIoU RL
 
-[전체 방법 비교](results/charades-timelens/zero-shot-gt-sft/viewer.html) · [추가 프레임 선택 결과 및 보고서](results/charades-timelens/entropy-rl-tiou-rl/viewer.html)
+[전체 방법 비교](results/charades-timelens/method-comparison/viewer.html) · [추가 프레임 선택 결과 및 보고서](results/charades-timelens/entropy-rl-tiou-rl/viewer.html)
 
 [실험 명세](artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metadata/TimeLens_VoI.md) · [상태](artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metadata/progress.json) · [실행 로그](artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/logs/campaign.log) · [Train 2개 검증](artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/validation/smoke.json)
 
@@ -51,37 +57,22 @@ python3 _lib/observation_bias/launch.py
 
 위 명령은 미완료 영상부터 재개한다. 2개 검증과 Val 전체 추론 후에만 GT를 읽어 평가하며, 원자료가 고정된 뒤에는 `python3 _lib/observation_bias/launch.py --report-only`로 보고서와 결과 화면만 다시 생성한다. [실행 로그](artifacts/runs/charades-timelens/observation-bias/pilot/96/logs/campaign.log)에서 진행 상태를 확인한다. 완료 시 `results/charades-timelens/observation-bias/pilot/96/REPORT.md`와 계열 대표 뷰가 생성된다.
 
-## Image Reasoning · Charades-TimeLens pilot (중단)
+## Image Reasoning (중단)
 
-기존 실험은 중단했다. 아래 명령은 해당 실행의 재현 기록이다. 후속 실험은 Image Reasoning · Frozen을 사용한다.
+[실행 명세](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/protocol.md)와 [로그](artifacts/runs/charades-timelens/image-reasoning/pilot/256/logs/campaign.log)는 과거 실행 기록입니다. 이 실행은 비교 목록에 포함하지 않습니다.
 
-영상에서 질문과 일치하는 장면을 더 정확하게 찾으려면 추가로 볼 화면을 어떻게 골라야 하는지 비교한다. 초당 약 두 장만 보는 Zero-shot, 영상 전체에서 고르게 더 보는 Uniform, 모델이 직접 세 번에 걸쳐 확인 시각을 고르는 세 가지 방법을 같은 질문으로 평가한다. 결과와 보고서는 전체 평가와 게시 검증을 마친 뒤 통합 목록에 추가한다.
+## Image Reasoning Frozen (중단)
 
-[실험 명세](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/protocol.md) · [실행 설정](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/run.json) · [현재 단계](artifacts/runs/charades-timelens/image-reasoning/pilot/256/metadata/progress.json) · [실행 로그](artifacts/runs/charades-timelens/image-reasoning/pilot/256/logs/campaign.log)
+Charades-TimeLens pilot의 Pre-observation 학습 전 Val 96개만 게시합니다. 첫 예측과 가설을 세 번 확인한 후의 예측을 같은 영상에서 비교합니다. Test 결과는 없습니다.
+
+[영상별 결과](results/charades-timelens/image-reasoning-frozen/viewer.html) / [한국어 보고서](results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md)
+
+프로젝트 루트에서 아래 명령으로 이미 저장된 Val 결과와 보고서를 재생성합니다.
 
 ```bash
-cd /home/irteam/experiments/fine-tuning
-python3 _lib/image_reasoning/launch.py
-tail -f artifacts/runs/charades-timelens/image-reasoning/pilot/256/logs/campaign.log
+source env.sh
+CUDA_VISIBLE_DEVICES='' "$PY" -B -m image_reasoning_frozen.interim
 ```
-
-같은 명령으로 중단된 학습과 평가를 재개한다. 이미 실행 중이면 두 번째 작업은 시작하지 않는다. `--smoke-only`는 최초 검증만 수행하고 같은 구현에서 이미 검증을 통과했으면 생략한다. `--report-only`는 채점이 끝난 실행의 보고서와 화면만 다시 만든다. `validation/complete.json`의 `complete=true`가 생성과 검증까지 마쳤음을 나타낸다.
-
-## Image Reasoning · Frozen (중단)
-
-Pre-observation 2 epoch의 Val 평가 도중 중단했습니다. 저장된 원자료, 중간 결과와 가중치는 보존합니다. 아래 실행 방법은 이전 실험의 재현 기록입니다.
-
-Charades-TimeLens pilot Train 256 / Val 96 / Test 256에서 무엇을 확인할지와 언제 볼지만 학습한다. Post-observation은 질문에 답을 얻고 Pre-observation은 가설을 검증한다. 두 정책의 Val 선택을 고정한 후 Test를 한 번 평가한다.
-
-[실험 명세](artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/metadata/protocol.md) · [실행 로그](artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/logs/campaign.log) · [현재 단계](artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/metadata/progress.json)
-
-프로젝트 루트에서 `python3 _lib/image_reasoning_frozen/launch.py`로 시작 또는 재개한다. 채점이 끝나면 입력 검증과 통계 분석, 한국어 보고서, 샘플 화면, 기존 방법과의 비교 등록이 자동으로 이어진다.
-
-### Val 96개 중간 결과
-
-[영상별 비교](results/charades-timelens/image-reasoning-frozen/viewer.html?view=pilot%2F96%2Fdetail.html) · [한국어 보고서](results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) · [부록](results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md)
-
-Post의 학습 전 및 1~3 epoch, Pre의 학습 전 평가를 같은 Val 96개에서 비교한다. Train으로 전환하면 Post 3개 epoch의 경로를 살펴볼 수 있다. 중간 보고서는 해당 시점의 고정 기록이다.
 
 ## Proposal-Guided Image Reasoning
 
@@ -98,3 +89,23 @@ tail -f artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/2
 ```
 
 보고서만 다시 만들려면 실행이 멈춘 상태에서 같은 명령에 `--report-only`를 붙입니다. `--branch-smoke`는 분기 검증과 속도 측정까지, `--phase1-only`는 Train·Val 후보 생성까지, `--smoke-only`는 Phase 2 검증과 batch 측정까지 실행합니다. 각 단계는 원자료의 해시와 진행 기록을 확인하고 완료한 구간은 재사용합니다. 정책 학습 중 중단되면 마지막으로 저장한 optimizer 갱신 이후의 미완료 batch만 같은 seed로 다시 생성합니다.
+
+## Free Single Grid
+
+[샘플별 대화와 한국어 보고서](results/charades-timelens/free-single-grid/viewer.html)를 연 뒤 샘플과 epoch를 선택하면 실제로 입력한 이미지와 모델의 답변을 볼 수 있습니다. 비교 대상은 Single과 Grid입니다. 두 조건 모두 같은 2 FPS 영상과 첫 예측에서 출발해 한 대화 안에서 질문, 시각, 이미지 한 장, 답변을 세 번 누적합니다. Single에는 한 시점의 프레임을, Grid에는 중앙과 주변을 시간순으로 배치한 한 장의 이미지를 줍니다. 동일 영상에서는 두 방법의 이미지 해상도와 토큰 수가 같습니다.
+
+아래 명령은 같은 실행의 마지막으로 완료된 step에서 재개합니다. 실행 중이면 중복 학습을 막습니다. 학습과 별도로 실행되는 CPU 프로세스가 평가 배치가 끝날 때마다 샘플과 지표를 반영합니다. 학습 전 및 매 epoch의 Val이 끝나면 방법별로 가장 높은 Val mIoU의 가중치를 확정합니다. 두 Test 평가가 모두 끝나면 공통 비교 목록에 등록합니다.
+
+```bash
+cd /home/irteam/experiments/fine-tuning
+python3 _lib/free_single_grid/launch.py
+tail -f artifacts/runs/charades-timelens/free-single-grid/pilot/256/logs/campaign.log
+```
+
+별도 학습 없이 저장된 실험의 상태를 검사하려면 다음 명령을 실행합니다.
+
+```bash
+cd /home/irteam/experiments/fine-tuning
+source env.sh
+CUDA_VISIBLE_DEVICES="" "$PY" -B -m free_single_grid.verify_state
+```

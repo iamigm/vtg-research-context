@@ -234,7 +234,7 @@ function show(groups,item){
  if(video.dataset.id!==g.video_id){stop=null;video.pause();video.src=item.media;video.dataset.id=g.video_id}
  const axis=el("div",undefined,"axis");axis.append(el("span","0초"),el("span","영상 시간"),el("span",f(g.duration,1)+"초"));
  const head=el("div",undefined,"lane");head.append(el("b","조건"),axis,el("b","구간 (초)"),el("b","tIoU"));
- $("lanes").replaceChildren(head);lane("정답",g.gt,null);
+ $("lanes").replaceChildren(head);lane("GT",g.gt,null);
  function pred(m,p,turns){lane(methodName(m),p.failure?null:p.interval,p.iou,turns)}
  pred("initial",g.initial);
  const [a,b]=item.scores[k];
@@ -268,7 +268,7 @@ function show(groups,item){
  if(scope()!=="train"){
    const sel=scope()==="val"?db.best:null;
    const eligible=modes.filter(a=>!sel||String(sel[a])===epoch());
-   if(eligible.length)$("sources").append(link("다른 학습 방법과 비교","../../../zero-shot-gt-sft/viewer.html#"+new URLSearchParams({sample:g.sample_key,split:scope(),ref:"B",vs:db.ids[eligible.at(-1)]})));
+   if(eligible.length)$("sources").append(link("다른 학습 방법과 비교","../../../method-comparison/viewer.html#"+new URLSearchParams({sample:g.sample_key,split:scope(),ref:"B",vs:db.ids[eligible.at(-1)]})));
  }
  $("status").textContent="";$("record").hidden=false;
  document.body.dataset.sample=g.sample_key;document.body.dataset.split=scope();document.body.dataset.epoch=epoch();document.body.dataset.rollout=k+1;

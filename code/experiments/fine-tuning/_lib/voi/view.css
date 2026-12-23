@@ -27,3 +27,22 @@
 #observation details{font-size:12px;overflow-wrap:anywhere}
 #observation summary{cursor:pointer;color:var(--ui-accent)}
 @media(max-width:570px){#board{padding:10px}#board p{font-size:11px}#all-scores{font-size:11px}#all-scores :is(th,td){padding:5px 2px}#all-scores th:first-child{max-width:88px}#all-scores small{display:none}#all-scores td{white-space:nowrap}#comparison .samples-track button{width:3px}}
+
+#comparison #board{padding:10px 14px;margin:0 0 12px}
+#comparison #voi-navigation{display:flex;align-items:baseline;justify-content:space-between;gap:5px 14px;flex-wrap:wrap}
+#comparison #voi-about{flex:1 1 540px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+#comparison #voi-compare,#comparison #voi-statistics>summary{font-size:13px;color:var(--ui-accent);font-weight:600}
+#comparison #voi-statistics{margin-top:5px}
+#comparison #voi-statistics>summary{cursor:pointer;width:fit-content}
+#comparison #voi-statistics[open] #csv{margin-top:7px}
+#comparison:not([data-method=""]) #layout .overview[hidden]{display:none!important}
+#comparison:not([data-method=""]) #detail>.row:first-child{flex-wrap:wrap;gap:4px}
+#comparison:not([data-method=""]) #samples{max-height:clamp(190px,calc(100vh - 305px),750px)}
+#comparison .voi-requests{margin-top:9px;line-height:1.6;font-size:13px;color:var(--ui-ink);overflow-wrap:anywhere}
+#comparison .voi-requests p{margin:3px 0 6px}
+@media(max-width:570px){
+ #comparison #board{padding:8px 10px}
+ #comparison #voi-statistics{overflow:auto}
+ #comparison #voi-about{font-size:12px}
+ #comparison #scope{font-size:12px;overflow-wrap:anywhere}
+}

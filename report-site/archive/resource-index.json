@@ -256,33 +256,12 @@
       "state": "stored"
     },
     {
-      "bytes": 2044,
-      "links": 1,
-      "source": "fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/metadata/environment.json",
-      "source_modified_at": "2026-12-22T15:55:58.966603+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 5484,
-      "links": 1,
-      "source": "fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/metadata/protocol.md",
-      "source_modified_at": "2026-12-22T16:02:33.488973+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 4385,
-      "links": 1,
-      "source": "fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/metadata/run.json",
-      "source_modified_at": "2026-12-22T15:55:58.859604+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 2613,
+      "bytes": 1163,
       "links": 1,
       "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/validation/interim.json",
-      "sha256": "2e8040aba29c22166bbe7ab0a907a2841471328399ec1e377843f8785e230b90",
+      "sha256": "d4cb715cfef6542ce984a07dbe71fa81fb041f8cfa769d4c4a3b6b4c871a662d",
       "source": "fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/validation/interim.json",
-      "source_modified_at": "2026-12-22T18:34:36.165810+00:00",
+      "source_modified_at": "2026-12-23T07:12:36.440841+00:00",
       "state": "stored"
     },
     {

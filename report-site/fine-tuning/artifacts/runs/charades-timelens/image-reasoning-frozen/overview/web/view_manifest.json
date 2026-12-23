@@ -7,19 +7,6 @@
     {
       "analysis": "main results",
       "analysis_path": [],
-      "href": "pilot/96/APPENDIX.md",
-      "id": "pilot/96/APPENDIX.md",
-      "kind": "md",
-      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.pdf",
-      "queries": 96,
-      "report": "pilot/96/REPORT.md",
-      "scope": "pilot · 96 queries",
-      "scope_key": "pilot/96",
-      "title": "Image Reasoning · Frozen | Val 96개 중간 보고서 부록"
-    },
-    {
-      "analysis": "main results",
-      "analysis_path": [],
       "href": "pilot/96/REPORT.md",
       "id": "pilot/96/REPORT.md",
       "kind": "md",
@@ -28,7 +15,7 @@
       "report": "pilot/96/REPORT.md",
       "scope": "pilot · 96 queries",
       "scope_key": "pilot/96",
-      "title": "Image Reasoning · Frozen | Charades-TimeLens pilot · Val 96개 중간 보고서"
+      "title": "Image Reasoning Frozen / Pre-observation"
     }
   ],
   "family": "charades-timelens/image-reasoning-frozen",
@@ -40,11 +27,8 @@
             "children": [
               {
                 "children": [],
-                "documents": [
-                  "pilot/96/APPENDIX.md"
-                ],
+                "documents": [],
                 "entries": [
-                  "pilot/96/APPENDIX.md",
                   "pilot/96/REPORT.md"
                 ],
                 "id": "pilot/96::",

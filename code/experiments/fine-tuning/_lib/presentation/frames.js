@@ -12,7 +12,7 @@ async function frameCanvas(key,id,hw,pts,imageRoot){
   if(image.naturalWidth!==hw[1]||image.naturalHeight!==hw[0])throw Error("저장된 입력 이미지 크기 불일치");
   const button=el("button",null,"rgb-frame"),canvas=el("canvas");
   canvas.width=hw[1];canvas.height=hw[0];canvas.getContext("2d").drawImage(image,0,0);
-  button.type="button";button.append(canvas,el("span","원본 "+id+" · "+pts.toFixed(3)+"초"));
+  button.type="button";button.append(canvas,el("span","원본 "+id+" ("+pts.toFixed(3)+"초)"));
   button.onclick=()=>{video.pause();stopAt=pending=null;video.currentTime=pts;};
   return button;
  }
@@ -38,7 +38,7 @@ async function frameCanvas(key,id,hw,pts,imageRoot){
  const context=canvas.getContext("2d"),image=context.createImageData(w,h);
  for(let i=0;i<n;i++){image.data[4*i]=rgb[i];image.data[4*i+1]=rgb[n+i];image.data[4*i+2]=rgb[2*n+i];image.data[4*i+3]=255;}
  context.putImageData(image,0,0);
- button.type="button";button.append(canvas,el("span","원본 "+id+" · "+pts.toFixed(3)+"초"));
+ button.type="button";button.append(canvas,el("span","원본 "+id+" ("+pts.toFixed(3)+"초)"));
  button.onclick=()=>{video.pause();stopAt=pending=null;video.currentTime=pts;};
  return button;
 }
@@ -48,10 +48,22 @@ function frameTimeline(m,method,o,r,base,side){
  const count=m.added.filter(Boolean).length*2,reuse=dup.filter(Boolean).length*2;
  const hit=pts.filter((t,j)=>m.added[j>>1]&&!dup[j>>1]&&t>=r.gt[0]&&t<=r.gt[1]).length;
  const mode=!count?"uniform 2 FPS":reuse?"기본 프레임 재사용":/^L[1-4]$/.test(method.id)?"사분구간 증량":o.timestamps?.length?"모델이 추가 시각 선택":"uniform 추가";
- head.append(el("b",(side?"비교 · ":"기준 · ")+method.label),el("span",mode+" · 실제 평균 "+(ids.length/r.duration).toFixed(2)+" FPS · "+ids.length+"장"));
- line.append(head,el("div","원본 "+Number(base.source_fps).toFixed(2)+" FPS · 입력 "+m.hw[1]+" × "+m.hw[0]+" px · "+m.visual_tokens.toLocaleString()+" visual tokens","small"));
- if(count)line.append(el("div","새로 추출 "+(count-reuse)+"장 · 그중 GT 내부 "+hit+"장 · 재사용 "+reuse+"장","small"));
- if(o.trajectory)line.append(link("이 영상의 전체 관측 과정과 생성 원문",o.trajectory));
+ head.append(el("b",(typeof methodMode!=="undefined"&&methodMode?"":side?"비교  ":"기준  ")+method.label),el("span",mode+", 실제 평균 "+(ids.length/r.duration).toFixed(2)+" FPS ("+ids.length+"장)"));
+ line.append(head,el("div","원본 "+Number(base.source_fps).toFixed(2)+" FPS, 입력 "+m.hw[1]+" × "+m.hw[0]+" px, "+m.visual_tokens.toLocaleString()+" visual tokens","small"));
+ if(count)line.append(el("div","새로 추출 "+(count-reuse)+"장 중 GT 내부 "+hit+"장, 재사용 "+reuse+"장","small"));
+ if(o.trajectory)line.append(link("이 영상의 전체 관측 과정과 생성 원문",typeof traceLink==="function"?traceLink(method,o,r):o.trajectory));
+ if(o.conversation){
+  const c=o.conversation;
+  line.append(el("p","위 FPS와 시간축은 첫 영상만 나타냅니다. 이후 같은 대화에서 이미지 3장을 추가로 봤습니다. 추가 이미지에는 총 "+c.tokens+"개의 시각 토큰을 썼습니다.","small"));
+  const times=el("details",null,"times");
+  times.append(el("summary","세 번의 요청 시각과 실제 이미지 시각"));
+  for(const [j,request] of c.requested.entries()){
+   const format=t=>Number.isFinite(t)?t.toFixed(3)+"초":"없음";
+   times.append(el("p",(j+1)+"회차 요청 "+format(request)+", 중앙 PTS "+format(c.centers[j])+
+      (c.pts[j].length>1?", 전체 PTS "+c.pts[j].map(format).join(", "):"")));
+  }
+  line.append(times);
+ }
  if(o.timestamps?.length){
   const times=el("details",null,"times");
   times.append(el("summary","모델이 요청한 시각과 실제 추출 시각 "+o.timestamps.length+"개 (초)"));
@@ -72,7 +84,7 @@ function frameTimeline(m,method,o,r,base,side){
   if(cursor===i)return;
   cursor=i;
   for(const btn of track.children)btn.setAttribute("aria-pressed",String(btn===track.children[i]));
-  detail.textContent=kind(i)+" · 모델 표기 "+m.time_strings[i]+" · 원본 PTS "+pts.slice(j,j+2).map(t=>t.toFixed(3)).join(" / ")+"초";
+  detail.textContent=kind(i)+", 모델 표기 "+m.time_strings[i]+", 원본 PTS "+pts.slice(j,j+2).map(t=>t.toFixed(3)).join(" / ")+"초";
   gallery.textContent="모델 입력 프레임을 읽는 중…";
   try{
    const frames=await Promise.all(ids.slice(j,j+2).map((id,k)=>frameCanvas(r.sample_key,id,m.hw,pts[j+k],o.image_root)));
@@ -83,7 +95,7 @@ function frameTimeline(m,method,o,r,base,side){
  for(let i=0;i<m.centers.length;i++){
   const btn=el("button",null,dup[i]?"repeat":m.added[i]?"add":"base");
   btn.type="button";btn.style.left=(100*clip(m.centers[i]/r.duration))+"%";
-  btn.title=kind(i)+" · "+m.centers[i].toFixed(3)+"초";btn.setAttribute("aria-label",btn.title);
+  btn.title=kind(i)+" ("+m.centers[i].toFixed(3)+"초)";btn.setAttribute("aria-label",btn.title);
   btn.onclick=()=>{inspect(i);video.pause();stopAt=pending=null;video.currentTime=m.centers[i];};
   track.append(btn);
  }
@@ -123,9 +135,9 @@ async function observe(r){
    if(m.sample_key!==r.sample_key||m.time_strings.length*2!==m.frame_ids.length||m.frame_ids.some((id,j)=>id!==o.frame_ids[j]))throw Error("프레임 정보 불일치");
    target.append(frameTimeline(m,methods[pair[i]],o,r,base,i));
    const measure=document.querySelectorAll("#answers .answer")[i].lastElementChild;
-   if(Number.isFinite(o.H))measure.append(el("small","Token entropy "+o.H.toFixed(4)+" nat · 감소량 "+(o.initial_H-o.H).toFixed(4)+" nat"));
-   else if(Number.isFinite(o.confidence))measure.append(el("small","Confidence "+o.confidence.toFixed(4)+" · "+o.input_tokens.toLocaleString()+" input tokens"));
+   if(Number.isFinite(o.H))measure.append(el("small","Token entropy "+o.H.toFixed(4)+" nat, 감소량 "+(o.initial_H-o.H).toFixed(4)+" nat"));
+   else if(Number.isFinite(o.confidence))measure.append(el("small","Confidence "+o.confidence.toFixed(4)+", "+o.input_tokens.toLocaleString()+" input tokens"));
   });
   target.dataset.ready=r.sample_key;
- }catch(err){if(current===r){target.textContent="입력 시간 확인 실패 · "+err.message;console.error(err);}}
+ }catch(err){if(current===r){target.textContent="입력 시간 확인 실패. "+err.message;console.error(err);}}
 }

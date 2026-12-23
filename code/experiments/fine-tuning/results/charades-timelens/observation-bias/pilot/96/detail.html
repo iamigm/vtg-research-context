@@ -8,7 +8,7 @@
 <div class="row"><input id="search" type="search" placeholder="질의 또는 영상 ID" aria-label="영상 검색"><select id="filter" aria-label="필터"><option value="all">전체 영상</option><option value="invalid">제약 해제 시 무효</option><option value="changed">초반 억제 후 선택한 시각이 바뀜</option><option value="gain">초반 억제 시 tIoU 상승</option><option value="loss">초반 억제 시 tIoU 하락</option></select><select id="sort" aria-label="정렬"><option value="order">Val 순서</option><option value="diff">위치 변화순</option><option value="score">정확도 변화순</option></select><button id="prev">←</button><select id="picker" aria-label="영상 선택"></select><button id="next">→</button><span id="count"></span></div>
 <div id="status" role="status"></div>
 <div id="grid" hidden><section><span class="note" id="info"></span><h2 id="query"></h2><video id="video" controls muted playsinline preload="metadata"></video>
-<h3>정답과 모델이 예측한 구간</h3><div class="note">시각을 누르면 그 구간이 재생됩니다. tIoU는 정답과 예측이 겹치는 정도로, 1이면 정확히 일치합니다.</div><div class="table"><table><thead><tr><th>조건</th><th>구간 (초)</th><th>tIoU</th></tr></thead><tbody id="pred"></tbody></table></div>
+<h3>GT와 모델이 예측한 구간</h3><div class="note">시각을 누르면 그 구간이 재생됩니다. tIoU는 GT와 예측이 겹치는 정도로, 1이면 정확히 일치합니다.</div><div class="table"><table><thead><tr><th>조건</th><th>구간 (초)</th><th>tIoU</th></tr></thead><tbody id="pred"></tbody></table></div>
 <h3>두 줄의 시간축 읽는 법</h3><div class="legend"><span class="blue">파랑 · 모델이 적은 시각</span>　<span class="green">초록 · 새로 뽑은 프레임의 시각</span><br><span class="orange">주황 · 처음 적은 시각과 그에 따라 뽑은 두 장</span><br>진한 살구색은 영상의 첫 10%, 연한 살구색은 다음 10%입니다. 막대가 겹치면 아래의 순번별 기록에서 확인하세요.</div>
 <details><summary>처음 예측한 답과 시각을 고르도록 한 질문</summary><pre id="prompt"></pre></details>
 <div class="row links"><a id="self" target="_blank" rel="noopener">샘플 링크</a><a id="raw" target="_blank" rel="noopener">원자료 JSON</a><a id="att" download>Attention NPZ</a></div></section>
@@ -54,7 +54,7 @@ async function load(){
  $('query').textContent=r.query;video.src=item.video;stop=null;$('raw').href=url;$('att').href=data.run+'/attention/'+item.key+'.npz';
  $('prompt').textContent=r.initial.answer+'\n\n'+r.prompts.K.request_prompt;$('pred').replaceChildren();
  function add(name,span,score){let tr=$('pred').insertRow();tr.insertCell().textContent=name;let td=tr.insertCell();if(span)td.append(cue(span.map(x=>x.toFixed(2)).join(' – '),...span));else td.textContent='무효';tr.insertCell().textContent=score===null?'—':score.toFixed(3)}
- add('정답',item.gt,null);add('균일 2 FPS',r.initial.interval,item.scores.initial);
+ add('GT',item.gt,null);add('균일 2 FPS',r.initial.interval,item.scores.initial);
  for(const k of ['uniform','real_K','early_K','random1_K','random2_K','random3_K'])add(data.names[k],r.finals[k].answer.interval,item.scores[k]);
  $('grid').hidden=false;$('grid').style.display='grid';$('status').textContent='';show();document.body.dataset.sample=r.sample_key;
 }

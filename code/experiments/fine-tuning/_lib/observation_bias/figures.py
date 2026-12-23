@@ -108,7 +108,7 @@ def draw(folder,rows,m,tables):
     ax.grid(axis='x',color=plot.RULE)
     fig.legend(loc='lower center',ncol=3,prop=font,frameon=False,bbox_to_anchor=(.5,.046))
     savefig(fig,'intervention')
-    fig=new(6.5,'정답 구간 예측 성능','처음 2 FPS만 본 경우를 제외한 네 방법은 영상마다 같은 장수를 더 봤다. 마지막 세 방법은 점수가 반올림하면 같다.')
+    fig=new(6.5,'GT 구간 예측 성능','처음 2 FPS만 본 경우를 제외한 네 방법은 영상마다 같은 장수를 더 봤다. 마지막 세 방법은 점수가 반올림하면 같다.')
     ax=fig.add_axes([.09,.245,.862,.51])
     for j,(k,l) in enumerate(zip(['miou','r03','r05','r07'],['mIoU (점)','R@0.3 (%)','R@0.5 (%)','R@0.7 (%)'])):
         a=[100*m['final'][name][k] for name in FINAL]

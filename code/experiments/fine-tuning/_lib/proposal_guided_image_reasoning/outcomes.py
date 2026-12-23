@@ -95,7 +95,7 @@ def learning():
     if not val:return ''
     csvout('validation',val);csvout('training',training)
     lines.append('## 학습한 뒤 Val 96개에서 더 정확해졌나?')
-    lines.append('한 영상에 한 질문이 있습니다. tIoU는 예측과 정답이 겹친 시간을 둘의 합집합 길이로 나눈 값입니다. 구간을 읽지 못한 답은 0점입니다. mIoU는 전체 tIoU의 평균에 100을 곱한 값입니다. R@τ는 반올림 전 tIoU가 τ 이상인 영상의 비율(%)입니다. 모두 높을수록 좋습니다.')
+    lines.append('한 영상에 한 질문이 있습니다. tIoU는 예측과 GT가 겹친 시간을 둘의 합집합 길이로 나눈 값입니다. 구간을 읽지 못한 답은 0점입니다. mIoU는 전체 tIoU의 평균에 100을 곱한 값입니다. R@τ는 반올림 전 tIoU가 τ 이상인 영상의 비율(%)입니다. 모두 높을수록 좋습니다.')
     lines.append(table(['방법','epoch',*M,'추론 (초)','최대 GiB'],[[r['method'],r['epoch'] or '학습 전',*[fmt(r[j]) for j in M],fmt(r['seconds']),fmt(r['peak_gib'])] for r in val]))
     lines.append('표에는 96개가 모두 끝난 시점만 넣었습니다. 평가 시간은 저장된 첫 예측과 후보를 읽은 뒤 세 번 관측하고 최종 답을 내는 비용입니다. Guided는 이 표에서 K=8, M=2를 사용합니다.')
     fig=chart(6.2,'학습 시점별 위치 예측 성능','각 점은 같은 Val 96개에서 얻은 평균입니다. 0은 학습 전입니다.',96,'Val')
@@ -110,8 +110,8 @@ def learning():
     ax.set_xlim(-.1,3.1)
     lines.append(figout(fig,ax,'validation_curve',2))
     if training:
-        lines+=['### 질문에 답을 붙이면 정답 구간을 더 잘 예측했나?',
-            '영상마다 세 번 중 한 회차만 골라 정답 숫자를 맞히기 어려운 정도인 CE를 측정합니다. 현재까지 본 화면과 시각을 고정하고 해당 질문과 답만 덧붙입니다. 표의 CE 감소량은 추가 전 CE에서 추가 후 CE를 뺀 값입니다. 양수일수록 정답의 정수부 숫자에 높은 확률을 준 것입니다. 세 열은 서로 다른 영상의 평균이며 같은 영상의 시간 변화로 해석할 수 없습니다.',
+        lines+=['### 질문에 답을 붙이면 GT 구간을 더 잘 예측했나?',
+            '영상마다 세 번 중 한 회차만 골라 GT 숫자를 맞히기 어려운 정도인 CE를 측정합니다. 현재까지 본 화면과 시각을 고정하고 해당 질문과 답만 덧붙입니다. 표의 CE 감소량은 추가 전 CE에서 추가 후 CE를 뺀 값입니다. 양수일수록 GT의 정수부 숫자에 높은 확률을 준 것입니다. 세 열은 서로 다른 영상의 평균이며 같은 영상의 시간 변화로 해석할 수 없습니다.',
             table(['방법','epoch','학습 시간 (분)','최대 GiB','보상 동률 / 256','평균 보상','1회 CE 감소','2회','3회'],[[r['method'],r['epoch'],fmt(r['step_seconds']/60),fmt(r['peak_gib']),r['tied'],f"{r['mean_tiou']:.3f}",*[f"{r['CE_gain_'+str(j)]:+.4f}" for j in range(1,4)]] for r in training]),
             '각 epoch는 256개 query에서 네 경로씩 생성한 1,024개 응답입니다. 평균 보상은 학습 과정에서 얻은 최종 tIoU입니다. 각 영상의 경로 네 개에서 모집단 표준편차에 0.000001을 더해 표준화합니다. 보상이 모두 같아도 선택 회차의 질문 token에는 CE 감소량을 −1~1로 제한한 값의 절반이 더해집니다. 나머지 질문과 모든 시각에는 표준화한 경로 보상만 적용합니다.',
             table(['방법','epoch','반복 질문 / 후속 질문','생성 token','질문 제한 도달','시각 제한 도달','이미지 답변 제한 도달','최종 답 제한 도달'],[[r['method'],r['epoch'],rate(r['repeat'],2*r['paths']),r['tokens'],rate(r['cut_question'],3*r['paths']),rate(r['cut_timestamp'],3*r['paths']),rate(r['cut_answer'],3*r['paths']),rate(r['cut_final'],r['paths'])] for r in training]),
@@ -180,7 +180,7 @@ def final_test():
     main=[r for r in effects if r['metric']=='mIoU']
     diff=main[-1]
     text='구간이 0을 포함해 개선 방향은 확실하지 않습니다.' if diff['lo']<=0<=diff['hi'] else '구간 전체가 0보다 높습니다.' if diff['lo']>0 else '구간 전체가 0보다 낮습니다.'
-    lines=['## 두 방법 중 어느 쪽이 정답 구간을 더 잘 찾았나?',
+    lines=['## 두 방법 중 어느 쪽이 GT 구간을 더 잘 찾았나?',
        f"같은 Test 영상 256개에서 Free는 {estimates[2,0]:.2f}점, Guided는 {estimates[3,0]:.2f}점입니다. Guided에서 Free를 뺀 차이는 {diff['delta']:+.2f}점이고 영상별 paired bootstrap 95% 신뢰구간은 [{diff['lo']:+.2f}, {diff['hi']:+.2f}]입니다. {text}",
        table(['방법',*M],[[r['method'],*[f"{r[m]:.2f} [{r[m+'_lo']:.2f}, {r[m+'_hi']:.2f}]" for m in M]] for r in stats]),
        '대괄호는 동일한 영상 번호를 네 방법에 함께 적용해 복원 추출을 5,000번 반복한 2.5 및 97.5 백분위입니다. 앞의 두 행은 같은 고정 분할에서 이미 평가한 예측을 재사용했습니다. 서로 다른 seed로 학습했을 때의 변동은 이 신뢰구간에 포함되지 않습니다.',
@@ -232,7 +232,7 @@ def final_test():
     lines+=['## 추가 관측은 어디에서 이루어졌나?',
       table(['방법','요청 안','요청 밖','추가 프레임 안','의견 차이 영역의 요청','해당 영역의 프레임','확인 / 제공 후보 수'],per_method),
       '요청은 모델이 직접 쓴 시각입니다. 추가 프레임은 그 주변에서 실제로 읽어 온 이미지입니다. 안과 밖은 Guided가 받은 후보 중 어느 하나에 포함되는지를 뜻합니다. Free에도 비교용으로 같은 구간을 나중에 대조했습니다. 의견 차이 영역은 첫 답과 유효 분기가 다른 판단을 해 D(t)가 0보다 큰 시간입니다. 후보 안에 실제 프레임이 하나라도 있으면 그 후보를 한 번 확인한 것으로 세고 영상별 평균을 냈습니다.',
-      table(['방법','오답 교정','정답 훼손','첫 10% 요청','첫 20% 요청','첫 10% 프레임','첫 20% 프레임','GT 안의 프레임'],[[r['method'],rate(r['corrected'],r['wrong']),rate(r['damaged'],256-r['wrong']),rate(r['first10_t'],768),rate(r['first20_t'],768),rate(r['first10_pts'],r['new_frames']),rate(r['first20_pts'],r['new_frames']),rate(r['gtframes'],r['new_frames'])] for r in profile]),
+      table(['방법','오답 교정','기존 성공 훼손','첫 10% 요청','첫 20% 요청','첫 10% 프레임','첫 20% 프레임','GT 안의 프레임'],[[r['method'],rate(r['corrected'],r['wrong']),rate(r['damaged'],256-r['wrong']),rate(r['first10_t'],768),rate(r['first20_t'],768),rate(r['first10_pts'],r['new_frames']),rate(r['first20_pts'],r['new_frames']),rate(r['gtframes'],r['new_frames'])] for r in profile]),
       f"교정과 훼손은 첫 예측과 마지막 예측이 tIoU 0.5를 기준으로 반대편으로 이동한 비율입니다. 시간은 각 영상 길이로 나눴습니다. 원본 평균은 {avg(r['source_fps'] for r in rows):.2f} FPS, 처음 균등하게 추출한 실제 입력은 평균 {avg(len(r['initial_input']['frame_ids'])/r['duration'] for r in rows):.2f} FPS입니다. 각 방식은 평균 {profile[0]['new_per_path']:.1f}장을 추가해 전체 영상 기준 {profile[0]['fps_avg']:.2f} FPS가 됐습니다. 실제 입력 FPS는 프레임 수를 영상 길이로 나눈 값입니다. 추가 관측은 비균일하며 한 경로 안에 중복 프레임은 없습니다."]
     strata=[]
     for key in ('quintile','iou_group','proposal_hit'):
@@ -248,7 +248,7 @@ def final_test():
        'Q1은 confidence가 가장 낮은 그룹입니다. 초기 tIoU 구간은 0을 따로 분리하고 경계값은 더 높은 그룹에 배정합니다. 후보 적중은 추가로 보여 준 후보 중 tIoU가 0.5 이상인 것이 있는지 뜻합니다. 영상 난이도가 서로 다를 수 있어 그룹 차이만으로 후보의 인과 효과를 판단할 수 없습니다.']
     for i in dict.fromkeys([int(np.argmax(vals[3]-vals[2])),int(np.argmin(vals[3]-vals[2]))]):
         a,b=[actual[k][i]['rollouts'][0] for k in ARMS]
-        lines.append(f"{link(rows[i],'test')}에서 정답은 {rows[i]['gt']}초입니다. Free는 {a['final']['interval']}초(tIoU {vals[2,i]:.3f}), Guided는 {b['final']['interval']}초(tIoU {vals[3,i]:.3f})를 답했습니다. Guided가 첫 회차에 확인한 질문은 “{b['rounds'][0]['task']}”였습니다.")
+        lines.append(f"{link(rows[i],'test')}에서 GT는 {rows[i]['gt']}초입니다. Free는 {a['final']['interval']}초(tIoU {vals[2,i]:.3f}), Guided는 {b['final']['interval']}초(tIoU {vals[3,i]:.3f})를 답했습니다. Guided가 첫 회차에 확인한 질문은 “{b['rounds'][0]['task']}”였습니다.")
     cost=[]
     for i,r in enumerate(profile):
         prep=avg(t['timing']['preparation']+t['timing']['prefill']+t['timing']['greedy'] for t in rows)

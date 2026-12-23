@@ -11,12 +11,12 @@ from .view import BASE, BOARD, REGISTRY, IDS, check, projection
 
 INTERIM = RUN.parent/'96'
 FORMAT = 'frozen_reasoner_val'
-NAMES = {'A':'Post-observation · 질문 생성', 'B':'Pre-observation · 가설 검증'}
-KEYS = {'A':'post', 'B':'pre'}
+NAMES = {'B':'Pre-observation · 가설 검증'}
+KEYS = {'B':'pre'}
 
 
 def identity(arm, epoch):
-    check(arm in ARMS and type(epoch) is int and epoch in range(4), 'unknown Val checkpoint')
+    check(arm in KEYS and type(epoch) is int and epoch==0, 'unknown Val checkpoint')
     return f'frozen-{KEYS[arm]}-val-epoch-{epoch}'
 
 
@@ -92,7 +92,8 @@ def register(split, available):
     previous = read(BASE/'web/registry.json')['test']
     remove_interim(registry,run_id)
     entries = []
-    for arm in ARMS:
+    # Only the previously published hypothesis check remains available.
+    for arm in ('B',):
         for epoch in sorted(available['val'].get(arm,[])):
             path = comparison_path(arm,epoch)
             write(path,''.join(encode(row)+'\n' for row in verified_rows(arm,epoch,split['val'])))

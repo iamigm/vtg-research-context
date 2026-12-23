@@ -3,7 +3,7 @@
 <head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Charades-TimeLens · pilot 256 query · 프레임 선택 보상 비교</title>
-<link rel="stylesheet" href="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/compare.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script>
+<link rel="stylesheet" href="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/compare.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><link data-pane-resize rel="stylesheet" href="../../../../../_lib/sample_pane.css"><script data-pane-resize defer src="../../../../../_lib/sample_pane.js"></script><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script>
 <script defer src="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/compare.js"></script></head>
 <body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div>
 <main id="comparison" data-sources="../../../../../artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/web/sources.json">
@@ -12,12 +12,14 @@
   <div id="scope"></div>
 </div>
 <p id="status" role="status">평가 결과를 확인하고 있습니다.</p>
-<section id="board" hidden><div class="row"><strong>방법별 성능 비교 · Test</strong><nav id="csv"></nav></div>
-<a href="../../../zero-shot-gt-sft/viewer.html#ref=entropy-rl&amp;vs=tiou-rl" target="_blank" rel="noopener">전체 방법 비교 · Val / Test</a>
+<section id="board" hidden>
+<div id="voi-navigation"><p id="voi-about" class="small"></p><a id="voi-compare" href="../../../method-comparison/viewer.html" target="_blank" rel="noopener">같은 샘플로 다른 방법과 비교하기 ↗</a></div>
+<details id="voi-statistics"><summary>Test 전체 통계와 CSV</summary>
+<nav id="csv"></nav>
 <table id="all-scores" aria-label="Test 256 query 성능">
 <thead><tr><th>방법</th><th>mIoU</th><th>ΔmIoU</th><th>R@0.3</th><th>R@0.5</th><th>R@0.7</th></tr></thead><tbody></tbody>
 </table>
-<p class="small">방법을 누르면 같은 영상에서 기준과 비교합니다. ΔmIoU는 해당 방법에서 기준을 뺀 점수입니다. R@τ는 tIoU가 τ 이상인 비율(%)입니다.</p></section><div id="layout" hidden>
+<p class="small" id="voi-legend"></p></details></section><div id="layout" hidden>
 <aside>
   <section class="overview">
     <div class="pair">

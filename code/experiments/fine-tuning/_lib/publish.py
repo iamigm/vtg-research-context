@@ -23,6 +23,7 @@ import family_catalog
 import baseline_view
 
 FAMILY = "zero-shot-gt-sft"
+COMPARISON = "method-comparison"
 from presentation import LABELS, CORE, BASELINES, group, display_order
 MEDIA = baseline_view.MEDIA
 CATALOG = SHARED / "artifacts/maintenance/family_catalog.json"
@@ -127,8 +128,10 @@ def followups(run,scope,sample,check_input,register):
         run_cfg=read(folder/'metadata/run.json')
         require(all(run_cfg[k]==cfg[k] for k in ('split_sha256','model','revision')),'split or base model mismatch')
         require(run_cfg['run_id']==item['run_id'],'different training run')
-        if item.get('format') in ('image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning'):
-            if item['format']=='proposal_guided_image_reasoning':
+        if item.get('format') in ('image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning','free_single_grid'):
+            if item['format']=='free_single_grid':
+                from free_single_grid.board import checked_projection
+            elif item['format']=='proposal_guided_image_reasoning':
                 from proposal_guided_image_reasoning.board import checked_projection
             elif item['format']=='frozen_reasoner_val':
                 from image_reasoning_frozen.interim_board import checked_projection
@@ -220,7 +223,7 @@ def _registry(run,location,scope,samples):
         source(source_id,path)
         methods[name]=dict(id=name,label=item['label'],source=source_id,group=group(name) if name in BASELINES else ("추가 대조군" if item.get("control") else "후속 실험"),
                            tag=item.get('tag'),condition=item.get('condition'),run_id=item['run_id'],primary=True,
-                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning') else None,
+                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning','free_single_grid') else None,
                            family=Path(item['run']).parts[-3],control=item.get('control',False))
         if item.get('format')=='image_reasoning' and item.get('control'):
             methods[name]['group']='Zero-shot'
@@ -270,7 +273,7 @@ def render(run,location,split):
     web = run/"web"
     html = (baseline_view.HTML.replace("pilot @count@",f"pilot {n}").replace("전체 @count@",f"공통 {n}")
             .replace('<div id="scope"></div>','<div class="split-row"><label>분할 <select id="split" aria-label="분할"></select></label><div id="scope"></div></div>')
-            .replace('<div id="answers"></div>','<div id="answers"></div><div id="observation" aria-live="polite"></div>')
+            .replace('<div id="answers"></div>','<div id="answers"></div><div id="method-traces"></div><div id="observation" aria-live="polite"></div>')
             .replace('</main>','<details id="downloads"><summary>결과표와 그림</summary><div id="asset-list"></div></details></main>'))
     html = (html.replace('<div id="layout" hidden>',(LIB/'presentation/comparison.html').read_text()+'<div id="layout" hidden>')
             .replace('<h1>Charades-TimeLens <span>', '<h1>Charades-TimeLens <span id="scope-count">')
@@ -285,7 +288,11 @@ def render(run,location,split):
       ('if(!h.has("ref")&&!h.has("vs"))setPair(0,1);',
        'if((!h.has("ref")&&!h.has("vs"))||[h.get("ref"),h.get("vs")].some(x=>["S","V","E","Pa","E_shuffle"].includes(x)))setPair(byId("B"),byId("GT-SFT-B"));'),
       ('const table=$("scores").tBodies[0];','drawBoard(stats);const table=$("scores").tBodies[0];'),
-      ('if(pair[0]!==0||pair[1]!==1){','{'),
+      ('if(pair[0]!==0||pair[1]!==1){','if(methodMode)h.set("method",methods[pair[0]].id);else {'),
+      ('el("span",sign(r.delta),"change "+color(r.delta))','el("span",methodMode?score(r.a):sign(r.delta),"change "+(methodMode?"":color(r.delta)))'),
+      ('const flip=filters.correct(r)?','if(methodMode){$("delta").textContent="tIoU "+score(r.a);$("delta").className="";}else {const flip=filters.correct(r)?'),
+      ('$("delta").className=color(r.delta);','$("delta").className=color(r.delta);}'),
+      (' progress();\n}', ' showTraces(r);progress();\n}'),
       ('const h=new URLSearchParams();','const h=new URLSearchParams();if(data.scope==="val")h.set("split","val");'),
       ('"charades-timelens_"+a.id','"charades-timelens_"+data.scope+"_"+a.id'),
       ('const header=["sample_key"','const header=["split","sample_key"'),
@@ -310,15 +317,50 @@ def render(run,location,split):
     style = (SHARED_TOOLS/"baseline_view.css").read_text()+"\n"+(LIB/"compare.css").read_text()
     from presentation.player import configure
     html,js,style=configure(html,js,style)
-    write(web/"compare.js",js)
-    write(web/"compare.css",style)
     save(web/"registry.json",registry)
     source = web/"sources.json"
     save(source,assets)
-    for name,path in (("baseline.js",web/"compare.js"),("baseline.css",web/"compare.css"),("sources.json",source)):
-        html = html.replace("@"+name+"@",href(path,location))
-    write(location/"detail.html",html)
-    save(marker(FAMILY),dict(open_in_new_tab=True,report_only_appendix=True))
+    comparison=location.parents[2]/COMPARISON/"pilot"/str(n)
+    board_web=run.parents[2]/COMPARISON/"pilot"/str(n)/"web"
+    # Both pages have the same depth. The signed method registry stays in one place.
+    require(href(source,location)==href(source,comparison),"registry paths differ")
+    code=(LIB/"baseline_detail.js").read_text()+"\n"+(LIB/"board_details.js").read_text()
+    js=js.replace("async function init(){",code+"\nasync function init(){")
+    js=js.replace('el("span","IoU")','el("span","tIoU")').replace("옅은 띠는 GT입니다.","옅은 녹색은 GT, 진한 막대는 왼쪽 이름과 같은 색의 구간, 검은 선은 재생 위치입니다.")
+    js=js.replace('"교정 @0.5 · "','"교정 @0.5, "').replace('"훼손 @0.5 · "','"훼손 @0.5, "')
+    js=js.replace('r.video_id+" · "+r.sample_key.split("_").pop()+" · "+stamp(d)+"초"','r.video_id+" ("+stamp(d)+"초)"')
+    def output(page,dest,assets,code,css):
+        write(assets/"compare.js",code)
+        write(assets/"compare.css",css)
+        for name,path in (("baseline.js",assets/"compare.js"),("baseline.css",assets/"compare.css"),("sources.json",source)):
+            page=page.replace("@"+name+"@",href(path,dest))
+        write(dest/"detail.html",page)
+    # The baseline entry has one method selector, one timeline and single-method CSV.
+    single=html[:html.index('<section id="board"')]+html[html.index('<div id="layout" hidden>'):]
+    single=single.replace('<main id="comparison"','<main id="comparison" data-view="method"')
+    single=single.replace('Fine-tuning 비교</title>','Zero-shot / GT-SFT</title>')
+    single=single.replace('Charades-TimeLens <span id="scope-count">','<span id="method-title">Zero-shot</span> <span id="scope-count">')
+    single=single.replace('<span class="key ref">기준</span>','<span class="key ref">방법</span>').replace('aria-label="기준 방법"','aria-label="방법과 frame sampling"')
+    single=single.replace('<button id="swap"','<button hidden id="swap"').replace('<label><span class="key test">비교</span>', '<label hidden><span class="key test">비교</span>')
+    single=single.replace('<table id="scores"','<p id="method-note"></p><table id="scores"').replace('pilot 전체 지표와 차이','전체 지표')
+    single=single.replace('<div class="row small"><span>Δ = 비교 − 기준</span><span id="ci"></span></div>','')
+    single=single.replace('IoU 변화로 필터링','tIoU로 필터링').replace('변화 필터','tIoU 필터').replace('>ΔIoU</span>','>tIoU</span>')
+    output(single,location,web,js,style)
+    board=html.replace('<section id="board"','<details id="aggregate"><summary>전체 방법의 성능표와 CSV</summary><section id="board"').replace('<div id="layout" hidden>','</details><div id="layout" hidden>')
+    board=board.replace("Charades-TimeLens <span id=\"scope-count\">","Method Comparison <span id=\"scope-count\">").replace('Fine-tuning 비교</title>','Method Comparison</title>')
+    board=board.replace("결과표와 그림","Zero-shot / GT-SFT 결과표와 그림")
+    if any(m.get('family')=='free-single-grid' for m in registry['test']['methods']):
+        still=LIB/'free_single_grid'
+        js=(still/'dialogue.js').read_text()+'\n'+js
+        style+='\n'+(still/'dialogue.css').read_text()
+        board=board.replace('Free Image Reasoning이나 Proposal-Guided Image Reasoning이 포함된 비교는',
+                            'Free Image Reasoning, Proposal-Guided Image Reasoning, Free Single, Free Grid 중 하나라도 포함된 비교는')
+    dialogue=LIB/"proposal_guided_image_reasoning"
+    output(board,comparison,board_web,(dialogue/"dialogue.js").read_text()+"\n"+js,style+"\n"+(dialogue/"dialogue.css").read_text())
+    from comparison_report import render_report
+    render_report(registry,comparison,board_web,href)
+    for family in (FAMILY,COMPARISON):
+        save(marker(family),dict(open_in_new_tab=True,report_only_appendix=True))
     return registry,assets
 
 
@@ -335,8 +377,11 @@ def generate(run,out,split):
         [entry] = [f for f in families if f["project"]==ROOT.name and f["family"]==FAMILY]
         from report_downloads import export
         export(entry,out)
+        [board] = [f for f in families if f["project"]==ROOT.name and f["family"]==COMPARISON]
+        board_out=out.parents[2]/COMPARISON/"pilot"/out.name
+        export(board,board_out)
         from validate_view import verify
-        result = verify(out,split,entry,registry,assets,unrelated(families))
+        result = verify(board_out,split,board,registry,assets,unrelated(families))
         save(run/"validation/viewer.json",result)
         return result
 

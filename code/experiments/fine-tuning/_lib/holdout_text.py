@@ -41,7 +41,7 @@ def _performance(z,details=False):
             [r["label"],r["miou_n"],r["technical_missing"],ci(r,"r05",False),ci(r,"r07",False),
              frac(r["parse_failed"],r["miou_n"]),r["truncated"],r["nonpositive"],frac(r["failed"],r["miou_n"])]
             for r in z["tables"]["performance"] if r["method"]!="oracle"])
-    return table(["조건","n","mIoU 점 [95%]","R@0.3 %","R@0.5 %","R@0.7 %","parse 실패 %","교정 / B 오답","훼손 / B 정답"],[
+    return table(["조건","n","mIoU 점 [95%]","R@0.3 %","R@0.5 %","R@0.7 %","parse 실패 %","교정 / B 미달","훼손 / B 충족"],[
         [r["label"],r["miou_n"],ci(r,"miou",False),pts(r["r03"],False),pts(r["r05"],False),pts(r["r07"],False),
          pts(r["parse_rate"],False),frac(r["corrected"],r["misses"]),frac(r["harmed"],r["hits"])]
         for r in z["tables"]["performance"] if r["method"] not in ("Pa","E_shuffle","oracle")])
@@ -56,7 +56,7 @@ def _differences(z):
 
 
 def _decisions(z):
-    return table(["답 선택","n","새 답 채택","B 정답 보존","위험 중 보호","교정 기회 중 놓침"],[
+    return table(["답 선택","n","새 답 채택","B 기준 충족 유지","위험 중 보호","교정 기회 중 놓침"],[
         [r["label"],r["n"],frac(r["accepted"],r["n"]),frac(r["preserved"],r["initial_hits"]),
          frac(r["protected"],r["threatened"]),frac(r["missed"],r["opportunities"])]
         for r in z["tables"]["decisions"]])
@@ -92,7 +92,7 @@ def _examples(z):
                 continue
             r = min(pool,key=lambda r:(-r[diff]*sign,r["sample_key"]))
             suffix = f"&ref={ref_id}&vs={vs.replace('sft_','GT-SFT-')}"
-            link = f"[{r['video_id']}](detail.html#sample={quote(r['sample_key'],safe='')}{suffix})"
+            link = f"[{r['video_id']}](../../../method-comparison/viewer.html#sample={quote(r['sample_key'],safe='')}{suffix})"
             def span(prefix):
                 lo,hi = [r.get(prefix+"_"+edge) for edge in ("start","end")]
                 return f"{num(lo,1)}–{num(hi,1)}" if finite(lo) and finite(hi) else "실패"
@@ -219,7 +219,7 @@ def documents(ctx):
         "S+V와 S+E는 같은 두 답 중 하나를 고른다. E는 복제 입력의 대조 점수까지 사용한다.",
         _performance(t),
         "mIoU는 초 단위 교집합 길이를 합집합 길이로 나눈 tIoU의 평균 × 100이다. R@τ는 tIoU ≥ τ인 비율(%)이다. "
-        "교정은 B < 0.5에서 최종 ≥ 0.5, 훼손은 반대이며 각각 공통 표본의 B 오답과 B 정답을 분모로 쓴다. "
+        "교정은 B < 0.5에서 최종 ≥ 0.5, 훼손은 반대이며 각각 공통 표본의 B에서 기준에 미달한 영상 수와 기준을 충족한 영상 수를 분모로 쓴다. "
         "parse 실패는 파서가 구간을 얻지 못한 비율이다. EOS 미도달, parse 실패, 무효 구간은 0점이다. 기술 결측은 비교에서 제외한다.",
         "## 같은 영상에서 비교한 효과",
         diagram(t["figures"],out,"paired_effects","Test 조건별 점수 차이"),
@@ -243,7 +243,7 @@ def documents(ctx):
         _actions(t),
         "조건별로 선택되는 영상 구성이 다르다. 행동별 평균 차이는 같은 영상을 무작위로 각 위치에 배정한 효과로 해석할 수 없다.",
         _decisions(t),
-        "B가 맞고 S가 틀렸을 때 최종 정답이면 위험 중 보호, B가 틀리고 S가 맞았는데 최종 오답이면 놓친 교정이다. "
+        "B가 맞고 S가 틀렸을 때 최종 예측이 기준을 충족하면 위험 중 보호, B가 틀리고 S가 맞았는데 최종 오답이면 놓친 교정이다. "
         "새 답 채택률은 B·S·최종 점수가 모두 있는 영상 중 선택한 행동의 답을 쓴 비율이다.",
         _policy_story(t),
         f"같은 E의 대조 점수 v만 영상 간 순열화한 조건과의 차이는 {ci(diff,'delta')}점이고, "

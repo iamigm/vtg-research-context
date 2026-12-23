@@ -6235,3 +6235,121 @@
 - code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html
 
 결과표 1398개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-23T17:11:52.225422+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1148개 코드·의존성 파일. 이전 commit: 3c05beaf9c3f9ebf5d594aa6584073b08417f9e6.
+
+추가 43 / 변경 63 / 현재 원본에서 사라짐 3. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/fine-tuning/_lib/baseline_detail.js
+- code/experiments/fine-tuning/_lib/board_details.js
+- code/experiments/fine-tuning/_lib/comparison_report.py
+- code/experiments/fine-tuning/_lib/sample_pane.css
+- code/experiments/fine-tuning/_lib/sample_pane.js
+- code/experiments/fine-tuning/_lib/free_single_grid/__init__.py
+- code/experiments/fine-tuning/_lib/free_single_grid/board.py
+- code/experiments/fine-tuning/_lib/free_single_grid/campaign.py
+- code/experiments/fine-tuning/_lib/free_single_grid/core.py
+- code/experiments/fine-tuning/_lib/free_single_grid/dialogue.css
+- code/experiments/fine-tuning/_lib/free_single_grid/dialogue.js
+- code/experiments/fine-tuning/_lib/free_single_grid/engine.py
+- code/experiments/fine-tuning/_lib/free_single_grid/features.py
+- code/experiments/fine-tuning/_lib/free_single_grid/launch.py
+- code/experiments/fine-tuning/_lib/free_single_grid/metrics.py
+- code/experiments/fine-tuning/_lib/free_single_grid/policy.py
+- code/experiments/fine-tuning/_lib/free_single_grid/publisher.py
+- code/experiments/fine-tuning/_lib/free_single_grid/qa.py
+- code/experiments/fine-tuning/_lib/free_single_grid/report.py
+- code/experiments/fine-tuning/_lib/free_single_grid/smoke.py
+- code/experiments/fine-tuning/_lib/free_single_grid/train.py
+- code/experiments/fine-tuning/_lib/free_single_grid/verify_state.py
+- code/experiments/fine-tuning/_lib/free_single_grid/view.css
+- code/experiments/fine-tuning/_lib/free_single_grid/view.js
+- code/experiments/fine-tuning/_lib/free_single_grid/view.py
+- code/experiments/fine-tuning/_lib/free_single_grid/vision.py
+- code/experiments/fine-tuning/_lib/free_single_grid/vision_check.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch_ui.css
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch_ui.js
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/dialogue.css
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/dialogue.js
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metadata/selection.json
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/paired.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/samples.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/summary.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/training.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/zero_shot.csv
+- code/experiments/fine-tuning/results/charades-timelens/free-single-grid/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/detail.html
+- code/experiments/fine-tuning/results/charades-timelens/method-comparison/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/detail.html
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/index_catalog.css
+- code/experiments/_lib/index_catalog.js
+- reports/experiments/fine-tuning/README.md
+- code/experiments/fine-tuning/_lib/compare.css
+- code/experiments/fine-tuning/_lib/compare.js
+- code/experiments/fine-tuning/_lib/confidence_text.py
+- code/experiments/fine-tuning/_lib/documentation.py
+- code/experiments/fine-tuning/_lib/holdout_text.py
+- code/experiments/fine-tuning/_lib/publish.py
+- code/experiments/fine-tuning/_lib/validate_view.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.js
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_board.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_view.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/report.py
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.js
+- code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.py
+- code/experiments/fine-tuning/_lib/observation_bias/figures.py
+- code/experiments/fine-tuning/_lib/observation_bias/report.py
+- code/experiments/fine-tuning/_lib/presentation/baseline.py
+- code/experiments/fine-tuning/_lib/presentation/frames.js
+- code/experiments/fine-tuning/_lib/presentation/gt_focus.py
+- code/experiments/fine-tuning/_lib/presentation/report.py
+- code/experiments/fine-tuning/_lib/presentation/sampling_report.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/board.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/branch_report.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/outcomes.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/report.py
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.css
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.js
+- code/experiments/fine-tuning/_lib/proposal_guided_image_reasoning/view.py
+- code/experiments/fine-tuning/_lib/voi/report.py
+- code/experiments/fine-tuning/_lib/voi/view.css
+- code/experiments/fine-tuning/_lib/voi/view.js
+- code/experiments/fine-tuning/_lib/voi/view.py
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/behavior.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/cost.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/paired.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/performance.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/positions.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/samples.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/turns.csv
+- code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md
+- reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html
+- code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/detail.html
+- code/experiments/fine-tuning/results/charades-timelens/observation-bias/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md
+- reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/detail.html
+- code/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/detail.html
+- code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md
+- reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md
+- reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md
+- code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html
+- 원본 부재: code/experiments/fine-tuning/_lib/image_reasoning_frozen/interim_figures.py
+- 원본 부재: evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/metrics/train.csv
+- 원본 부재: reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md
+
+결과표 1402개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

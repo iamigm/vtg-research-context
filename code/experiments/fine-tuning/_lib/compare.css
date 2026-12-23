@@ -105,3 +105,49 @@
 #methods-table tbody th{background:inherit}
 #methods-table tbody tr.is-ref th{box-shadow:inset 3px 0 var(--ref)}
 #methods-table tbody tr.is-vs th{box-shadow:inset 3px 0 var(--test)}
+
+/* Show the query first. The full score table is optional and follows the selected pair. */
+#comparison #aggregate{background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:9px;margin-bottom:12px}
+#aggregate>summary,.method-trace>summary{cursor:pointer;font-weight:600;font-size:14px;line-height:1.55;padding:10px 13px}
+#aggregate>summary::marker,.method-trace>summary::marker{color:var(--ui-accent)}
+#aggregate #board{border:0;margin:0;border-radius:0 0 9px 9px;overflow-x:auto}
+#comparison #method-traces{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);margin:12px 0;container-type:inline-size}
+#comparison .method-trace{background:var(--ui-surface);border:1px solid var(--ui-line);border-left:3px solid var(--trace-tone);border-radius:8px;min-width:0;overflow-wrap:anywhere}
+.method-trace>summary{background:var(--ui-bg);border-radius:6px}
+.method-trace>summary:hover{background:var(--ui-selection)}
+.method-trace>summary .trace-name{color:var(--trace-tone)}
+.method-trace>summary .trace-kind{display:block;margin:3px 0 0 17px;color:var(--ui-muted);font-size:12px;font-weight:500}
+.method-trace>a{display:inline-block;margin:3px 12px 12px;font-size:13px}
+.trace-content{padding:10px 12px;font-size:13px;line-height:1.65;min-width:0}
+#comparison .trace-caption{padding:0 0 8px}
+.trace-facts{display:grid;grid-template-columns:minmax(78px,22%) minmax(0,1fr);gap:5px 12px;margin:0}
+.trace-facts dt{font-weight:600;color:var(--ui-muted)}
+.trace-facts dd{margin:0}
+#method-traces .trace-header{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:14px}
+#comparison #method-traces .trace-toggle{font-weight:600;color:var(--ui-accent);height:auto;padding:6px 9px}
+#comparison #detail{container-type:inline-size}
+@container (min-width:740px){
+ #comparison #method-traces:has(.method-trace[open]+.method-trace[open]){grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ #method-traces .trace-header{grid-column:1/-1}
+}
+#comparison[data-view=method] .overview .pair{display:block}
+#comparison[data-view=method] .pair label{grid-template-columns:auto minmax(0,1fr);gap:9px}
+#comparison #method-note{font-size:13px;color:var(--ui-muted);margin:6px 0;line-height:1.6}
+#comparison[data-view=method] #scores tbody tr{background:none}
+#comparison[data-view=method] #scores tbody tr>*{color:var(--ui-ink)}
+#comparison[data-view=method] #scores tr :first-child{width:auto}
+#comparison[data-view=method] .filters{justify-content:end}
+#comparison[data-view=method] .filters #filter{width:100%;max-width:none}
+#comparison #method-title{margin:0;color:inherit;font:inherit}
+#comparison .split-row a{font-size:13px}
+#comparison #lanes .axis{min-height:31px}
+#comparison .axis .ticks{flex-wrap:wrap}
+#comparison .axis .ticks::before{content:"영상 시간 (초)";flex-basis:100%;text-align:center}
+#comparison .axis .ticks span{font-size:11px}
+#comparison .trace-content .obs-dialogue :is(button.od-control,button.od-cue,button.od-image,button){height:auto;max-width:100%;white-space:normal}
+@media(max-width:540px){
+ #comparison .trace-content{padding:9px 8px;font-size:12px}
+ #comparison .method-trace>summary{padding:8px 9px;font-size:13px}
+ #comparison .axis .ticks{font-size:10px}
+ #comparison #lanes .lane{grid-template-columns:minmax(64px,23%) minmax(26px,1fr) 73px 37px}
+}

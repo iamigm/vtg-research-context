@@ -54,12 +54,23 @@
 | Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 부록 · Test pilot 256 query | [MD](fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) | [PDF](pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.pdf) |
 | Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 · Test pilot 256 query | [MD](fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.pdf) |
 
+## fine-tuning/results/charades-timelens/free-single-grid
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Free Single Grid | [MD](fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.pdf) |
+
 ## fine-tuning/results/charades-timelens/image-reasoning-frozen
 
 | 문서 | 원본 | 인쇄본 |
 |---|---|---|
-| Image Reasoning · Frozen &#124; Val 96개 중간 보고서 부록 | [MD](fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md) | [PDF](pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.pdf) |
-| Image Reasoning · Frozen &#124; Charades-TimeLens pilot · Val 96개 중간 보고서 | [MD](fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.pdf) |
+| Image Reasoning Frozen / Pre-observation | [MD](fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.pdf) |
+
+## fine-tuning/results/charades-timelens/method-comparison
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Method Comparison | [MD](fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.pdf) |
 
 ## fine-tuning/results/charades-timelens/observation-bias
 

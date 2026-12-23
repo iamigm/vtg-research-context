@@ -6,13 +6,15 @@ from urllib.parse import urlencode, urljoin
 from provenance import ROOT, ART, COM, SHARED, read, save, write, sha, digest, encode
 from image_reasoning_frozen.view import projection as frozen_projection
 from .core import RUN, OUT, META, ARMS, group_path, checkpoint
-from .view import BASE, BOARD, LABEL, IDS, WEB, FAMILY, shared, split_info, check, check_answer, tag_for
+from .view import BASE, BOARD, COMPARE, LABEL, IDS, WEB, FAMILY, shared, split_info, check, check_answer, tag_for
 
 REGISTRY=COM/'fine_tuning_methods.json'
 FORMAT='proposal_guided_image_reasoning'
 
 def snapshot():
     paths=[REGISTRY,BOARD/'detail.html',*(BASE/'web'/f for f in ['compare.css','compare.js','registry.json','sources.json'])]
+    web=BASE.parents[2]/'method-comparison'/'pilot'/BASE.name/'web'
+    paths.extend([COMPARE/'detail.html', COMPARE/'REPORT.md',web/'compare.js',web/'compare.css'])
     return {p:p.read_bytes() if p.is_file() else None for p in paths}
 
 def restore(state):
@@ -99,9 +101,10 @@ def validate(browser,bundle,entries):
         errors=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
         try:
-            url=urljoin(shared.BASE,(BOARD.parent.parent/'viewer.html').relative_to(SHARED).as_posix())
+            url=urljoin(shared.BASE,(COMPARE.parent.parent/'viewer.html').relative_to(SHARED).as_posix())
             page.goto(url+'#ref=B&vs='+IDS['A']+'&split='+scope)
             frame=page.frame_locator('#detail-frame')
+            frame.locator('#aggregate > summary').click()
             frame.locator(f'body[data-split="{scope}"] #board[data-pair="B/{IDS["A"]}"]').wait_for()
             frame.locator('#observation[data-ready] .rgb-grid canvas').nth(3).wait_for()
             check(frame.locator(f'#observation a[href*="{FAMILY}/viewer.html"]').count()==1,'trajectory link')
