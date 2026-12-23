@@ -6353,3 +6353,12 @@
 - 원본 부재: reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/APPENDIX.md
 
 결과표 1402개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-24T00:00:00.002849+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1148개 코드·의존성 파일. 이전 commit: 0db3968ea13152be199bc51ae8f6d529d2e7a5e0.
+
+추가 0 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+
+결과표 1402개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
