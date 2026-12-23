@@ -1,0 +1,25 @@
+﻿method,reference,metric,delta,lo,hi,improved,worse,same
+Uniform Sampling 3 FPS,Zero-shot 2 FPS,mIoU,0.8744251838053086,-0.8720113937795198,2.697183422469629,103,76,77
+Uniform Sampling 3 FPS,Zero-shot 2 FPS,R@0.3,1.953125,-1.5625,5.46875,13,8,235
+Uniform Sampling 3 FPS,Zero-shot 2 FPS,R@0.5,1.953125,-2.34375,6.25,18,13,225
+Uniform Sampling 3 FPS,Zero-shot 2 FPS,R@0.7,1.171875,-2.34375,4.6875,12,9,235
+Free Image Reasoning,Zero-shot 2 FPS,mIoU,-17.69272172628989,-21.32062957540115,-14.013554677549312,52,164,40
+Free Image Reasoning,Zero-shot 2 FPS,R@0.3,-21.875,-28.515625,-15.234375,14,70,172
+Free Image Reasoning,Zero-shot 2 FPS,R@0.5,-25.0,-31.640625,-18.359375,13,77,166
+Free Image Reasoning,Zero-shot 2 FPS,R@0.7,-14.84375,-20.3125,-9.755859375000142,9,47,200
+Free Image Reasoning,Uniform Sampling 3 FPS,mIoU,-18.567146910095193,-22.227225796496338,-14.996598739363858,51,178,27
+Free Image Reasoning,Uniform Sampling 3 FPS,R@0.3,-23.828125,-30.46875,-17.1875,14,75,167
+Free Image Reasoning,Uniform Sampling 3 FPS,R@0.5,-26.953125,-33.59375,-20.703125,11,80,165
+Free Image Reasoning,Uniform Sampling 3 FPS,R@0.7,-16.015625,-21.875,-10.546875,10,51,195
+Proposal-Guided Image Reasoning,Zero-shot 2 FPS,mIoU,-19.368125386070357,-22.98797059247386,-15.697583370711655,48,169,39
+Proposal-Guided Image Reasoning,Zero-shot 2 FPS,R@0.3,-26.5625,-32.8125,-19.921875,11,79,166
+Proposal-Guided Image Reasoning,Zero-shot 2 FPS,R@0.5,-25.390625,-32.03125,-19.140625,12,77,167
+Proposal-Guided Image Reasoning,Zero-shot 2 FPS,R@0.7,-16.015625,-21.484375,-10.546875,6,47,203
+Proposal-Guided Image Reasoning,Uniform Sampling 3 FPS,mIoU,-20.242550569875668,-23.81585930355452,-16.70646728174092,55,177,24
+Proposal-Guided Image Reasoning,Uniform Sampling 3 FPS,R@0.3,-28.515625,-34.765625,-22.265625,9,82,165
+Proposal-Guided Image Reasoning,Uniform Sampling 3 FPS,R@0.5,-27.34375,-33.984375,-21.09375,10,80,166
+Proposal-Guided Image Reasoning,Uniform Sampling 3 FPS,R@0.7,-17.1875,-22.65625,-11.71875,7,51,198
+Proposal-Guided Image Reasoning,Free Image Reasoning,mIoU,-1.6754036597804711,-4.7908643398488975,1.4486468392836542,79,90,87
+Proposal-Guided Image Reasoning,Free Image Reasoning,R@0.3,-4.6875,-10.546875,1.171875,24,36,196
+Proposal-Guided Image Reasoning,Free Image Reasoning,R@0.5,-0.390625,-5.46875,4.6875,21,22,213
+Proposal-Guided Image Reasoning,Free Image Reasoning,R@0.7,-1.171875,-4.6875,2.734375,10,13,233

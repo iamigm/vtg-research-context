@@ -563,8 +563,12 @@
     },
     {
       "assets": [
+        "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.pdf",
+        "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.pdf",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.png",
+        "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.pdf",
+        "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/train_proposal_confidence.pdf",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/train_proposal_confidence.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/train_proposal_oracle.pdf",
@@ -583,9 +587,11 @@
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/val_proposal_strata.csv"
       ],
       "id": "pilot/256/REPORT.md",
-      "images": 6,
+      "images": 8,
       "inline": [
+        "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/validation_curve.png",
+        "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/train_proposal_oracle.png",
         "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/train_proposal_confidence.png",
@@ -595,12 +601,12 @@
       "manifest": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/overview/web/view_manifest.json",
       "md": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md",
       "original": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md",
-      "pages": 21,
+      "pages": 28,
       "pdf": "pdf/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "9d740b2f1f36ca8d0f50af8df068675a434f95aff7d0b0b34d47bffc7d9b23de",
-      "source_modified_at": "2026-12-23T08:21:47.693054+09:00",
-      "source_sha256": "6189f4b7d88787e2694b46431e32710ef9e567450cd453b9429521339a15de3c",
+      "render_key": "51b1a77b892cee3f37fab91bbc34e66a3116917081a224963de817b857d1cfdc",
+      "source_modified_at": "2026-12-23T10:18:04.224973+09:00",
+      "source_sha256": "108b3e47b707a381b553d6f54c6e3beed9e4149c53465383d382cb82cb22dd17",
       "title": "Proposal-Guided Image Reasoning",
       "viewer": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html"
     },
@@ -5477,6 +5483,16 @@
       "sha256": "c3729a5af3d64eba05e6e7405a4947b59f57a33f99164f6ba56a47470b49356f"
     },
     {
+      "bytes": 54310,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.pdf",
+      "sha256": "fcd04891a1ee5efdf5806e0e21f094ee2e502a3850eaf475969ce6c68ba5a899"
+    },
+    {
+      "bytes": 74299,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.png",
+      "sha256": "974f120239aa63c203e04c388b842b064b675185eb9550fc28d73569e3e6c803"
+    },
+    {
       "bytes": 65484,
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.pdf",
       "sha256": "7eefbd140d95ba4a52e178e81145db64ac43a5704fc185d451741b4e64b32d01"
@@ -5485,6 +5501,16 @@
       "bytes": 84332,
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.png",
       "sha256": "b359a2f0af3a20bb8aa37698e32bd27eabeba97015eb79405e940893dcf4fe4c"
+    },
+    {
+      "bytes": 80088,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.pdf",
+      "sha256": "7c90ca30e8bc938a1d96523f67bed63451ccf3c3cf8897dc106bb47abe97010e"
+    },
+    {
+      "bytes": 107592,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.png",
+      "sha256": "29f12849cc22f402569ccfe72f2e98cb8052a5965fed7dc6f1f91900105f0808"
     },
     {
       "bytes": 100433,
@@ -5527,14 +5553,14 @@
       "sha256": "7851e6543b341fba66e85e6b3f96f8e2175f7473f0a091bb856807f51c523097"
     },
     {
-      "bytes": 60251,
+      "bytes": 60453,
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/validation_curve.pdf",
-      "sha256": "952e2076779d64884899d493678c798cc1bb89f5b5199669b2ea79ba07ffffcb"
+      "sha256": "fe693a2e27d182bf2ed9de7ff31de72309be1b2bf65dbbff8dde91893858937f"
     },
     {
-      "bytes": 97446,
+      "bytes": 109374,
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/validation_curve.png",
-      "sha256": "8aa262c0a7da69c1a66cec77799b67b89597f0ee5ece496eb7d718940041f60f"
+      "sha256": "80aa852d32f3e49390c06b7702dbdece01d3db1679d20f163405dab96a1453ce"
     },
     {
       "bytes": 1520,
@@ -5907,9 +5933,9 @@
       "sha256": "bada05d608c9d9e4e9fc7955bbd45d6b50a4c6e3b426ad9e72e36a593faa98ff"
     },
     {
-      "bytes": 41574,
+      "bytes": 51216,
       "path": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md",
-      "sha256": "6189f4b7d88787e2694b46431e32710ef9e567450cd453b9429521339a15de3c"
+      "sha256": "108b3e47b707a381b553d6f54c6e3beed9e4149c53465383d382cb82cb22dd17"
     },
     {
       "bytes": 4864,
@@ -5937,9 +5963,9 @@
       "sha256": "fbf57dcf0a8770043de55949c10e5454d84c8c0c503f65c5f41faf34808bebb7"
     },
     {
-      "bytes": 81065,
+      "bytes": 83116,
       "path": "index.html",
-      "sha256": "1eda07ef32b62d2d2bde9d71484fde4075228cf3e9148f112adf60ecd9a4208b"
+      "sha256": "6599c268bd9e03f5fd7f251c2e9973cd025780ac7da4414cd6c69ac359d517f6"
     },
     {
       "bytes": 449942,
@@ -6062,9 +6088,9 @@
       "sha256": "e364eb9b635b8167f5f13e5aadcab61cede159988bd236e7137c7b388000c244"
     },
     {
-      "bytes": 1649951,
+      "bytes": 1999679,
       "path": "pdf/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.pdf",
-      "sha256": "db2dd4666656232195f74bcad849e366980435faeaddc41585c713b383f12837"
+      "sha256": "46aae6cd84ad505c9f1e79e2bcdf4a9b06ad4ef4e372bca5823080161c76f001"
     },
     {
       "bytes": 3570584,
@@ -9672,7 +9698,15 @@
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/overview/web/view_manifest.json",
-      "sha256": "46c22d538d0fdc267fe9daaaaee17aa56124d93f8035d2ea463f6d4bf2cb7b17"
+      "sha256": "cb0915281d8b8a44895d1fb941719ebbd815c0bd983e9d38c8860e0b859706c2"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.pdf",
+      "sha256": "fcd04891a1ee5efdf5806e0e21f094ee2e502a3850eaf475969ce6c68ba5a899"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/ablation.png",
+      "sha256": "974f120239aa63c203e04c388b842b064b675185eb9550fc28d73569e3e6c803"
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.pdf",
@@ -9681,6 +9715,14 @@
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/proposal_cost.png",
       "sha256": "b359a2f0af3a20bb8aa37698e32bd27eabeba97015eb79405e940893dcf4fe4c"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.pdf",
+      "sha256": "7c90ca30e8bc938a1d96523f67bed63451ccf3c3cf8897dc106bb47abe97010e"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/test_intervals.png",
+      "sha256": "29f12849cc22f402569ccfe72f2e98cb8052a5965fed7dc6f1f91900105f0808"
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/train_proposal_confidence.pdf",
@@ -9716,11 +9758,11 @@
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/validation_curve.pdf",
-      "sha256": "952e2076779d64884899d493678c798cc1bb89f5b5199669b2ea79ba07ffffcb"
+      "sha256": "fe693a2e27d182bf2ed9de7ff31de72309be1b2bf65dbbff8dde91893858937f"
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/figures/validation_curve.png",
-      "sha256": "8aa262c0a7da69c1a66cec77799b67b89597f0ee5ece496eb7d718940041f60f"
+      "sha256": "80aa852d32f3e49390c06b7702dbdece01d3db1679d20f163405dab96a1453ce"
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/train_proposal_performance.csv",
@@ -10020,7 +10062,7 @@
     },
     {
       "path": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md",
-      "sha256": "6189f4b7d88787e2694b46431e32710ef9e567450cd453b9429521339a15de3c"
+      "sha256": "108b3e47b707a381b553d6f54c6e3beed9e4149c53465383d382cb82cb22dd17"
     },
     {
       "path": "fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/viewer.html",
@@ -10044,7 +10086,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "1eda07ef32b62d2d2bde9d71484fde4075228cf3e9148f112adf60ecd9a4208b"
+      "sha256": "6599c268bd9e03f5fd7f251c2e9973cd025780ac7da4414cd6c69ac359d517f6"
     },
     {
       "path": "similarity/artifacts/runs/compute_cost/embedding_vs_generation_16fps/overview/web/view_manifest.json",

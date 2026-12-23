@@ -6213,3 +6213,25 @@
 - code/experiments/fine-tuning/_lib/image_reasoning_frozen/view.py
 
 결과표 1390개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-23T12:00:00.002724+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1114개 코드·의존성 파일. 이전 commit: 6104f9df623c08174071a45d25ec97b2b6e276b9.
+
+추가 9 / 변경 4 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metadata/selection.json
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_behavior.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_latency.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_observation.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_paired.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_samples.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_scores.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/test_strata.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/validation_km.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/training.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/metrics/validation.csv
+- reports/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/detail.html
+
+결과표 1398개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
