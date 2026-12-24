@@ -6411,3 +6411,13 @@
 - code/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/detail.html
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-24T15:00:00.001214+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1170개 코드·의존성 파일. 이전 commit: 3f4076e47bb53e4d29686cadb114235876b8e3ee.
+
+추가 1 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- conversations/01a2a525-52f6-7720-81b9-894a9b136c97.md
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
