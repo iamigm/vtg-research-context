@@ -1,0 +1,61 @@
+{
+  "aliases": {
+    "pilot/256/detail.html": "pilot/256/REPORT.md"
+  },
+  "default": "pilot/256/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/256/REPORT.md",
+      "id": "pilot/256/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.pdf",
+      "queries": 256,
+      "report": "pilot/256/REPORT.md",
+      "scope": "pilot · 256 queries",
+      "scope_key": "pilot/256",
+      "title": "finetuning_Cha-TimeLens_256_BeliefUpdate"
+    }
+  ],
+  "family": "charades-timelens/finetuning-cha-timelens-256-beliefupdate",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/256/REPORT.md"
+                ],
+                "id": "pilot/256::",
+                "kind": "analysis",
+                "label": "finetuning_Cha-TimeLens_256_BeliefUpdate",
+                "path": [],
+                "report": "pilot/256/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/256",
+            "kind": "scope",
+            "label": "pilot · 256 queries",
+            "queries": 256
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "finetuning_Cha-TimeLens_256_BeliefUpdate"
+  },
+  "project": "fine-tuning",
+  "report_only_appendix": true,
+  "schema_version": 1,
+  "title": "finetuning_Cha-TimeLens_256_BeliefUpdate"
+}

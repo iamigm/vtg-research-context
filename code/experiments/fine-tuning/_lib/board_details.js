@@ -39,7 +39,8 @@ async function dialogueForSample(target,m,o,r){
       throw Error("한 대화의 시각 정보와 평가 기록이 다릅니다.");
   if(!target.isConnected||current!==r)return;
   const seek=start=>{video.pause();stopAt=pending=null;video.currentTime=Math.max(0,Math.min(r.duration,start));video.scrollIntoView({block:"center"})};
-  window.renderGridDialogue(target,[{g,n:0,title:m.label+" ("+checkpointName(g.epoch)+")",jsonUrl}],{rawURL,seek});
+  if(m.policy==="BeliefUpdate")window.renderBeliefDialogue(target,g,0,{rawURL,seek});
+  else window.renderGridDialogue(target,[{g,n:0,title:m.label+" ("+checkpointName(g.epoch)+")",jsonUrl}],{rawURL,seek});
   target.dataset.ready=r.sample_key;
   return;
  }

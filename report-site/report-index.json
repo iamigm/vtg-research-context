@@ -24,7 +24,7 @@
       "pages": 3,
       "pdf": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/APPENDIX.pdf",
       "project": "analysis/failure_mode_timestamp/failure_cases",
-      "render_key": "861c88e7b6b05dac4dcbd1ea8d521a1169b93081e6d8e58816b30199dbb8aeee",
+      "render_key": "f0907ab216b139c6400c93db4436327f09d293de8b82e0e3e49fee92af9ac8b3",
       "source_modified_at": "2026-12-22T21:11:06.012866+09:00",
       "source_sha256": "87d1c460c1348529d75a968ac0fe0d72af3b5be0f4692502ad0dd0cacb2cb998",
       "title": "Appendix · 세 가지 영상 입력 방식에서 틀린 사례 비교",
@@ -46,7 +46,7 @@
       "pages": 2,
       "pdf": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/REPORT.pdf",
       "project": "analysis/failure_mode_timestamp/failure_cases",
-      "render_key": "e66ab6758d0739e3307996bc4a21111438c51dea685201fdc5a2a84c8bfa5932",
+      "render_key": "69370fac441c9186adf54144485665aef3fea6efa45d0590041be206f31d6d57",
       "source_modified_at": "2026-12-22T21:11:06.014866+09:00",
       "source_sha256": "bb4c0f6e402d05035f965c8aebc35e97822ff4a523fdc3704b1974cdb6502ee1",
       "title": "시간을 글자로 적어 주면 장면을 더 잘 찾을까?",
@@ -63,7 +63,7 @@
       "pages": 1,
       "pdf": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/overview/REPORT.pdf",
       "project": "analysis/failure_mode_timestamp/failure_cases",
-      "render_key": "b6cad60de93c7658ab940181884701f6df2de0f8a847c59cd49e22d44f5e58b7",
+      "render_key": "e417158ca6eb4134c6301a21dea20a094ea24e2f4cdb6a840b6569dc5b9ce4ae",
       "source_modified_at": "2026-12-22T21:13:04.993334+09:00",
       "source_sha256": "b58fa2cbda6c14d375ba8097a5635eccc37993e1e9cbe98d6af3dcc4aaf19443",
       "title": "세 가지 입력 방식에서 어떤 오류가 생겼나 · pilot",
@@ -84,7 +84,7 @@
       "pages": 1,
       "pdf": "pdf/attention/results/input_order/timelens_instruct/full/9404/final_report.pdf",
       "project": "attention",
-      "render_key": "d5d77467a809b178b41577d6163bba7781635bbc3985820945a56ebe4ff3023d",
+      "render_key": "d99c46d35040d14c08d8243261bcb6000894b998048997f0da5308ba191dd4e1",
       "source_modified_at": "2026-12-22T21:11:06.015866+09:00",
       "source_sha256": "2f8a261e223e91ca68cb8a253d9370f3a2bf35422c839af5d3a76a8e2a2db119",
       "title": "영상을 먼저 보여 줄 때와 질문부터 읽힐 때 무엇이 달라질까?",
@@ -101,7 +101,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/input_order/timelens_thinking/pilot/300/FINAL_REPORT.pdf",
       "project": "attention",
-      "render_key": "38909b0cf944d12ec4bfae75636fad2fb2bfe1ab6fe3f12245e718012bb9067c",
+      "render_key": "007662b5a36dd03ffb7091551091a58142614ae64efa68811dfe6450e20c8346",
       "source_modified_at": "2026-12-22T21:11:06.015866+09:00",
       "source_sha256": "8f4cf44838666d99b48a0bdfadcedce9dd33f7fe375b3a645a0227ff66600f16",
       "title": "질문부터 읽히면 오래 생각한 만큼 더 정확해질까?",
@@ -118,7 +118,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/input_order/timelens_thinking/pilot/300/REPORT.pdf",
       "project": "attention",
-      "render_key": "816e9c3883d6378ddc523c991139882c92d04effddee30859ca4da0f974b31cd",
+      "render_key": "15d5f1872a2280ab608ea236934f2d1619da930f89d021806468c5b6647580a0",
       "source_modified_at": "2026-12-22T21:11:06.015866+09:00",
       "source_sha256": "0b9c159e504731cd7a0d03b610541202b4181801e63f24280cee48aa15c9eb41",
       "title": "답을 만드는 동안 모델이 무엇을 참고했는지 기록하는 방법",
@@ -135,7 +135,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/input_order/timelens_thinking/pilot/300/SCHEMA.pdf",
       "project": "attention",
-      "render_key": "3a16e52e02c79675ceb1b2200acf1f8e00008ec706fd0e8bc906d83ad7cdd352",
+      "render_key": "bfe471df0e8f9e0a6036cf0091972d150669868b5c45434221d1c6c398ad5ee5",
       "source_modified_at": "2026-12-22T21:11:06.015866+09:00",
       "source_sha256": "cf1061ed277b040c0180efae8a8f471124d0daa24264613a30555e74a9db26d3",
       "title": "한 질문의 두 실행을 어떻게 대조할까?",
@@ -152,7 +152,7 @@
       "pages": 1,
       "pdf": "pdf/attention/results/input_order/timelens_thinking/pilot/overview/REPORT.pdf",
       "project": "attention",
-      "render_key": "5e64f8c250b963ae59d3fd417f857db222af16f20b4f1a0c86f73585a1e96431",
+      "render_key": "25d8ea16b3e833042247466d5fac1710b2e8c0dbcffbf6b7712681afccca5b52",
       "source_modified_at": "2026-12-22T21:13:04.994334+09:00",
       "source_sha256": "d8e6b24e356587834fa26bec19b2c8c011b4f0049028d80735f4090135de3d6b",
       "title": "input order와 추론 길이 · pilot",
@@ -172,7 +172,7 @@
       "pages": 1,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/REPORT.pdf",
       "project": "attention",
-      "render_key": "0801b0934fab7096f00b996e50c5a25e018552a00d3f9bfb93aa0ff4b0f895d3",
+      "render_key": "aec5d14e9ce99553a33a91e823862d89d77896e5229795464ba026c95d88c359",
       "source_modified_at": "2026-12-22T21:11:06.016866+09:00",
       "source_sha256": "1ef106201a622cbf8d675947647b882fc156f757c0cef7edbc28388148cf801c",
       "title": "질문을 읽을 때와 답을 쓸 때 어디에 주목할까?",
@@ -195,7 +195,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/dynamics/FINDINGS.pdf",
       "project": "attention",
-      "render_key": "ff2325a209ffa4d3512c540be901765aa6a2cb6d6fbd1302a31bd66f9b7448c0",
+      "render_key": "91afbbda92adcf0dfeff33557ff44b4f7b4d4515cac32246fb785f8ec2e0aef2",
       "source_modified_at": "2026-12-22T21:11:06.016866+09:00",
       "source_sha256": "1f4556eda07ccc3d1b2c34ea1a78bdaef1fe310beaeb50aa677b9580981bd3e2",
       "title": "답을 한 글자씩 만들어 갈 때 주목하는 장면도 바뀔까?",
@@ -223,7 +223,7 @@
       "pages": 3,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/generation/FINDINGS.pdf",
       "project": "attention",
-      "render_key": "03833bdf524ca3186071f644219c9bb93fed9fe79c43ea74580db21a1b3fdf58",
+      "render_key": "061e4e377578a1963166415c37f43a160470c48c8200e95b2e09fd78fd580b34",
       "source_modified_at": "2026-12-22T21:11:06.016866+09:00",
       "source_sha256": "53afe128df50b8c4f3da7cc4d2b557dfd5341aa0258db61c4566274b042b4c51",
       "title": "답을 쓸 때도 질문에서 찾던 장면을 볼까?",
@@ -260,7 +260,7 @@
       "pages": 3,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/query/FINDINGS.pdf",
       "project": "attention",
-      "render_key": "a4029ea62e0a2de80cd48ce01492d84fc104fe9bdb0bfb882e96d76caba2ca9b",
+      "render_key": "0835c5a1ee65dd89f5aef2a1b83927440f89ec76992e14fd38a5749df5e6231c",
       "source_modified_at": "2026-12-22T21:11:06.016866+09:00",
       "source_sha256": "2916bcb6c31297575fa4228d146478cc985f2a48b9c0201aefa029244655b0f5",
       "title": "질문을 읽을 때부터 찾는 장면에 주목할까?",
@@ -284,7 +284,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/generation/distribution_analysis/REPORT.pdf",
       "project": "attention",
-      "render_key": "80e1a3988291f86611ae644c3524abb36918e7cde904b0dbad5f7d99ce7f6716",
+      "render_key": "2572d6e55c20adca9b0465d2be35d68da1a99fbab8987ee1668c2e86aae8c652",
       "source_modified_at": "2026-12-22T21:11:06.017866+09:00",
       "source_sha256": "5790eb4266e2a0690c1912e4a26d9e36465da7f170b0bcefa80a826945047fc4",
       "title": "질문을 읽을 때와 답을 쓸 때 같은 곳을 볼까?",
@@ -301,7 +301,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/APPENDIX.pdf",
       "project": "attention",
-      "render_key": "d1e94d8b7710b1387ac4a900e3b497f1850562b0ac9a2e9b114997cc0e1d8eb3",
+      "render_key": "1dffe3fa108d15af97983d98e3ac26b107e56eee7b83da2231a15a4a8997e682",
       "source_modified_at": "2026-12-22T21:11:06.017866+09:00",
       "source_sha256": "ff23d044f2586a4350f70ac0967c87559176ffd1399659461fa1dae63947b45b",
       "title": "Appendix · 어떤 계산 단계에서 영상 앞부분에 특히 큰 가중치를 줄까?",
@@ -321,7 +321,7 @@
       "pages": 2,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/REPORT.pdf",
       "project": "attention",
-      "render_key": "c9ff0ab0d0834ee761f2cd674eaeaf0e0946ab44369c96b73b9788b864d8380d",
+      "render_key": "49f1ddf2443709b93ce7445a6d782dc9d13d79fbb05a6a4d4d84fb176b1252e7",
       "source_modified_at": "2026-12-22T21:11:06.017866+09:00",
       "source_sha256": "3ac964b741a5a2a3a0f396a66455e5ff02750329ec5f9d7a5e11590b1c9ca8ca",
       "title": "어떤 계산 단계에서 영상 앞부분에 특히 큰 가중치를 줄까?",
@@ -338,7 +338,7 @@
       "pages": 1,
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/overview/REPORT.pdf",
       "project": "attention",
-      "render_key": "8a518d079113d45098e706e8459e51b002b749e6e3296f242ebf683d5bb0373a",
+      "render_key": "01d4b524077b76e6984c94d678184f98b1b308cd57be489de65422f541805f77",
       "source_modified_at": "2026-12-22T21:13:04.994334+09:00",
       "source_sha256": "176d9202ff372b37010ef4e03788d7353fd6132d433c95e49ae4cf27573dd2b8",
       "title": "질문을 읽을 때와 답을 쓸 때의 차이 · pilot",
@@ -355,7 +355,7 @@
       "pages": 4,
       "pdf": "pdf/dataset_metadata/results/datasets/source_statistics/full/all_sources/20261101/APPENDIX.pdf",
       "project": "dataset_metadata",
-      "render_key": "23cdd33fba6dff7737d1332415a2ef666e3b97439153fbcc5da142200fc4db92",
+      "render_key": "89dc6511fad4ea64dac0551238ca9ea726fdd6b847350662df9d20a26038efbb",
       "source_modified_at": "2026-12-22T21:12:18.301549+09:00",
       "source_sha256": "2e94f231fe7d994a37669996d35dcfe8a747cb170a2878503bd6aa6503c9dfdd",
       "title": "Appendix · 세 데이터셋은 영상 길이와 질문 수가 얼마나 다를까?",
@@ -372,7 +372,7 @@
       "pages": 2,
       "pdf": "pdf/dataset_metadata/results/datasets/source_statistics/full/all_sources/20261101/REPORT.pdf",
       "project": "dataset_metadata",
-      "render_key": "6caab574c7672b5d86d7df2ac5acb135bd8bd34055db6e1ab1a58c360e1f5ff2",
+      "render_key": "8292f6b8743ceadfc08fad3e339c231bb29291fbb630e93fb02b77f055af6061",
       "source_modified_at": "2026-12-22T21:12:18.304549+09:00",
       "source_sha256": "c90ee02bef08965996548b5c99525f28260b08b7f6c539c70db611e747f3d0b6",
       "title": "세 데이터셋은 영상 길이와 질문 수가 얼마나 다를까?",
@@ -389,7 +389,7 @@
       "pages": 5,
       "pdf": "pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.pdf",
       "project": "fine-tuning",
-      "render_key": "3e1f0e4863dde1c3221605aa9da980886358f656cf83d7c550d986e1b5385702",
+      "render_key": "d58af1d4f08e8b7b2fe89d9dfb6b9181134c0faaab444fe3acf14f07768b0617",
       "source_modified_at": "2026-12-23T12:54:51.559671+09:00",
       "source_sha256": "d70cf7fa6ff6d590315e7e2efbf39a75c4f4d558719257f746b5263496bd24e5",
       "title": "Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 부록 · Test pilot 256 query",
@@ -433,11 +433,40 @@
       "pages": 8,
       "pdf": "pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "d21ae8f69fb4e2598560f884f6bd8a7abfec4c0a697263109a7f6ea124d422d5",
+      "render_key": "061c9103cbd7697d5fed6912efbd605684a857b96b29a5f5681548d045126f71",
       "source_modified_at": "2026-12-23T12:54:51.559671+09:00",
       "source_sha256": "937e6d5ffb3be1c3afd2b9b5fc9c2e9209ad811cf3d3b6f6cab6b2143d416e91",
       "title": "Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 · Test pilot 256 query",
       "viewer": "fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html"
+    },
+    {
+      "assets": [
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.pdf",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.png",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.pdf",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.png",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/candidates.csv",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/nodes.csv",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/steps.csv",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/summary.csv"
+      ],
+      "id": "pilot/256/REPORT.md",
+      "images": 2,
+      "inline": [
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.png",
+        "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.png"
+      ],
+      "manifest": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/overview/web/view_manifest.json",
+      "md": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md",
+      "original": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md",
+      "pages": 7,
+      "pdf": "pdf/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.pdf",
+      "project": "fine-tuning",
+      "render_key": "815c47ed30e7ec2ab80407096ffc9dc4b080b138e41a6cc013842249ae1ac5ca",
+      "source_modified_at": "2026-12-24T10:35:46.220501+09:00",
+      "source_sha256": "ce0859ea984547d1860a59b4c680431471dab466571d7b4744c6c74e291767f9",
+      "title": "finetuning_Cha-TimeLens_256_BeliefUpdate",
+      "viewer": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html"
     },
     {
       "assets": [
@@ -466,7 +495,7 @@
       "pages": 7,
       "pdf": "pdf/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "29d1911bccf19d74ef72bde77cfabb86c02032b68eb583f73f45c9c763f320f9",
+      "render_key": "a5841dea067862fdec632036458015ad3b6445820834f6a1661c11a85ae2e3c3",
       "source_modified_at": "2026-12-23T17:07:36.762807+09:00",
       "source_sha256": "9e871d674a338f16b549cab64c328e372301c1b401e6a758bb9ef886462ea417",
       "title": "Free Single Grid",
@@ -495,7 +524,7 @@
       "pages": 2,
       "pdf": "pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "a575263cfb6dad300d4fb7f0f82fbcff05a9af58374b7c6d20c609a48f6bb958",
+      "render_key": "c1d9bc265df8739a73e28b34f1691a88f4e01fd84fe94c7236cb94c66695a3bf",
       "source_modified_at": "2026-12-23T16:12:37.047838+09:00",
       "source_sha256": "aa2c2f3528c02d835a43b34ca25596f816c416d9f0f599b1d72abcfb62da9088",
       "title": "Image Reasoning Frozen / Pre-observation",
@@ -516,9 +545,9 @@
       "pages": 3,
       "pdf": "pdf/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "5dc6ffa68cfb4e0234a19cb164f32e42b487c822f2bc3e6470128df6a50a2060",
-      "source_modified_at": "2026-12-23T17:07:42.669779+09:00",
-      "source_sha256": "e52839e7de42eceb56c7926872c522539e189203945ea70ab2d2e5b78d922f08",
+      "render_key": "304117b94f394d43e507677cfa2d3af8089dc486b4590ac671d915ccf459cf54",
+      "source_modified_at": "2026-12-24T10:35:52.687470+09:00",
+      "source_sha256": "157f36852e4129fef4173c4bb4519e202b80b6852976573e9c2480992d8c4c9f",
       "title": "Method Comparison",
       "viewer": "fine-tuning/results/charades-timelens/method-comparison/viewer.html"
     },
@@ -551,7 +580,7 @@
       "pages": 7,
       "pdf": "pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.pdf",
       "project": "fine-tuning",
-      "render_key": "46cf334c6a710ddee50cfe6e58b768bb2a74be11a2daef2ccd51765c32a028d1",
+      "render_key": "90bbeca71464cbc5bef94528e0545254b488ac2f24659d085b2eaf717e674472",
       "source_modified_at": "2026-12-23T12:54:51.558671+09:00",
       "source_sha256": "e76914da826e4b3d43ab1d5a984dc8b83ff07766767d1b7a158bf7f820e5676b",
       "title": "Observation Bias · 조건별 수치와 검증 방법",
@@ -579,7 +608,7 @@
       "pages": 4,
       "pdf": "pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "c0111b808bc30ef14fcf56db036f3bee9f3490d6916a9a8d5a6fb54e20e08eea",
+      "render_key": "b0417ce085dd418c57710984b4664ed6b152237ae7caf78d6889da9968b42025",
       "source_modified_at": "2026-12-23T12:54:51.558671+09:00",
       "source_sha256": "51c7ff6d355c398fa88eece6d3191c1194c5496c8684522a42a06574f8554823",
       "title": "Observation Bias · 모델은 왜 영상 앞부분을 다시 볼까?",
@@ -628,7 +657,7 @@
       "pages": 28,
       "pdf": "pdf/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "88dc34d3b464b4630c4eb4148dc1b6b9482c9e6ef516fece48df45bab19c3120",
+      "render_key": "9cae3112e8357ac2bf95e42ae17a0292dbb2a23e3fd4dfd026d6a25ed3042a47",
       "source_modified_at": "2026-12-23T12:56:47.462193+09:00",
       "source_sha256": "e948994493515bcd705044be4701cb65392bf783786174bcf9813bacc093ddb5",
       "title": "Proposal-Guided Image Reasoning",
@@ -698,7 +727,7 @@
       "pages": 32,
       "pdf": "pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.pdf",
       "project": "fine-tuning",
-      "render_key": "a48fbcc0700f3e2b593d621375d609097ed706c636dc8e2cd128b55254e2cc8b",
+      "render_key": "2e5a563df9ab306f8325dc39948700192c9d721cdc9b28d1db47aa55a6820665",
       "source_modified_at": "2026-12-23T12:54:51.557672+09:00",
       "source_sha256": "c566a950c0b96247178a074321191a2e7aa4c9c5d5a2c995bfc90559f1f0382c",
       "title": "Zero-shot · GT-SFT 부록 · Charades-TimeLens pilot · Test 256 query",
@@ -755,7 +784,7 @@
       "pages": 21,
       "pdf": "pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.pdf",
       "project": "fine-tuning",
-      "render_key": "26a9f2ed1812be9016616a5ef63d44ebee2be1c009aaba9f1f9ad9d6bcc4dea1",
+      "render_key": "85c753a68065001b9a0b7841ca904839f2685812db794c3a77997df5f71bb982",
       "source_modified_at": "2026-12-23T12:54:51.557672+09:00",
       "source_sha256": "27351edbd904e8789eb62bd0ee6d62895fbad056d8e308e710c888c31a270c01",
       "title": "Zero-shot · GT-SFT · Charades-TimeLens pilot · Test 256 query",
@@ -772,7 +801,7 @@
       "pages": 3,
       "pdf": "pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.pdf",
       "project": "fine-tuning",
-      "render_key": "783ea6a89282bb767e2439b0c1db1635b74e06b82ab8e993ccde6fa6690e69d1",
+      "render_key": "c586714c3f1499101df318d8476ed38e0105d4acf41a0bcf759cd4a719e0092d",
       "source_modified_at": "2026-12-23T12:54:51.557672+09:00",
       "source_sha256": "0d92c5cf6ecdb58060a01824ea56715872abfee3aa4851593a67738e15f9d2d1",
       "title": "Charades-TimeLens 자체 분할 실험 명세서",
@@ -789,7 +818,7 @@
       "pages": 2,
       "pdf": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/APPENDIX.pdf",
       "project": "similarity",
-      "render_key": "9c285146a4743a0bf1b17722d3803e0a72647d54b0914f4f59d6291c61ea72e5",
+      "render_key": "9218eb3971171aa12461b063ba646cc5e46eb262bf97ab73970ffce037faafda",
       "source_modified_at": "2026-12-22T21:11:06.018866+09:00",
       "source_sha256": "68f1bebc480f0a0229dfb17d4a7e1135070f5130bea1d9884e2c17d982f270c1",
       "title": "Appendix · 같은 화면을 써도 처리 시간이 왜 다를까?",
@@ -810,7 +839,7 @@
       "pages": 4,
       "pdf": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/REPORT.pdf",
       "project": "similarity",
-      "render_key": "63661458c8d7fd27d1f58c8a75873db0b9c9cae3da6e4cf536de5a6d1a02ea0e",
+      "render_key": "1498e0aefafebee0f4741cc81396d1018133365c13d01783e5c9bfaae7e84eb2",
       "source_modified_at": "2026-12-22T21:11:06.018866+09:00",
       "source_sha256": "a8cd6caea3517f72bcb8f2b60d311c6aee36e40e67997e2dcc354aa6627b8394",
       "title": "같은 화면을 써도 처리 시간이 왜 다를까?",
@@ -827,7 +856,7 @@
       "pages": 1,
       "pdf": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/overview/REPORT.pdf",
       "project": "similarity",
-      "render_key": "9b24b6f62fd2518464b43e167e0c51f63450d625dbeb34bfbbd5c4129e48c000",
+      "render_key": "3f912f150e29eb121ca1067f4d753d39c41939a9cd9a9777284e015c037eee6e",
       "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
       "source_sha256": "c874934f266b691f7bb0097a347bf2d59057aefdb725f87cdb5a2b5233eb59b3",
       "title": "화면 검색과 문장 생성의 계산 비용 · pilot",
@@ -844,7 +873,7 @@
       "pages": 3,
       "pdf": "pdf/similarity/results/frame_query/cosine_2fps/full/9404/APPENDIX.pdf",
       "project": "similarity",
-      "render_key": "9820213068eb8aac21a6c3d25a53c5447a996de4e333103cbef1bf681d1bfe89",
+      "render_key": "de116d21a7c4ce8ad1f5c98d8e39457ebca55e648810217dbb178dae4f4ceeb2",
       "source_modified_at": "2026-12-22T21:11:06.019866+09:00",
       "source_sha256": "fa21f21c99ddd0ed0829dcfccefac002f51938bee0a882e946a0880216cbbac3",
       "title": "Appendix · 질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
@@ -861,7 +890,7 @@
       "pages": 3,
       "pdf": "pdf/similarity/results/frame_query/cosine_2fps/full/9404/REPORT.pdf",
       "project": "similarity",
-      "render_key": "55b8e3cf05148bfd5f5522f83c382cfc66c9a47bcc270770f20bcbc6d431b32f",
+      "render_key": "433dac7a68be195a09a586d8d9bd6229cc70573ec36fdf275219c4f7236b0d72",
       "source_modified_at": "2026-12-22T21:11:06.019866+09:00",
       "source_sha256": "805d1272b5613bfb55303f7bd2f09457c578af65436bb187e19b54b1d8b6cf7e",
       "title": "질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
@@ -878,7 +907,7 @@
       "pages": 3,
       "pdf": "pdf/similarity/results/frame_query/cosine_2fps/pilot/300/APPENDIX.pdf",
       "project": "similarity",
-      "render_key": "12806844ce4cb2d6b8e81a04c8ef2fd1fddfd958e20958a404f64decc88c7395",
+      "render_key": "a070911f6ef7dbd61cd4b26163cc2bbdd8169cfcbe4ff083032ff73fc8d71c93",
       "source_modified_at": "2026-12-22T21:11:06.019866+09:00",
       "source_sha256": "e41b253a0436686197558cdd9dcf9e779807fe2bde784ae45463dca8d29d225c",
       "title": "Appendix · 질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
@@ -895,7 +924,7 @@
       "pages": 3,
       "pdf": "pdf/similarity/results/frame_query/cosine_2fps/pilot/300/REPORT.pdf",
       "project": "similarity",
-      "render_key": "366587ecc68a0f66d60f8bb8572f88d7dc2c4abe4048261e38bdeffafbbf6985",
+      "render_key": "58b00b9880594e0acaad5cf500aed126c3444d62cb4119e59164507c59fdf665",
       "source_modified_at": "2026-12-22T21:11:06.019866+09:00",
       "source_sha256": "be0c280d0feb09c533d263cb5421f83dc71d90328914932d25cd9547030e2511",
       "title": "질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까?",
@@ -912,7 +941,7 @@
       "pages": 1,
       "pdf": "pdf/similarity/results/frame_query/cosine_2fps/pilot/overview/REPORT.pdf",
       "project": "similarity",
-      "render_key": "2ae054a83c42b5ca8f1afb7eba7beba8f6bc4e0a624282ca0ba009a5a657501e",
+      "render_key": "e2a48aa8db716b5205b5b551458a5377724c916760cd151fc9924a6176682c1f",
       "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
       "source_sha256": "178efc5fe83d32ddd9c84a694bfa8c2ca137a32e6908c12dd9b3211fd28062d0",
       "title": "장면과 질문의 유사도로 화면 찾기 · pilot",
@@ -929,7 +958,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/baseline/all_zeroshot/overview/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "246a595a001d2914f5d5b495b12cf2bf8b0441c953783f4c295951224e47e647",
+      "render_key": "0c580fedcd194fc53a379aeee49009c1c069b6cd8016ca118cc5e8b1cde8215f",
       "source_modified_at": "2026-12-22T21:11:06.020866+09:00",
       "source_sha256": "40ad632ef3f6656e199f72afc27a0d953c08ccb82308fd71d6ac59d5386e5fca",
       "title": "Appendix · 답을 만드는 규칙이 다른 실험들",
@@ -949,7 +978,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/baseline/all_zeroshot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "f3be3b56bf6e681becb74d16b4a6bc4c82d67b958a44919eee83fa7ab3b21cd0",
+      "render_key": "36e2aed96359564d149214d30ff5e7a84b3f18b3dea112328c55ded69a2f2b09",
       "source_modified_at": "2026-12-22T21:11:06.020866+09:00",
       "source_sha256": "877080e1709b5f2c165007418e80704187e5fa2f2b208c48b36d5dff84e3ebfc",
       "title": "추가 학습 없이 같은 질문을 풀면 두 모델은 얼마나 다를까?",
@@ -970,7 +999,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/baseline/input_order/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "5090b115ca5bd2ff3471c5a9b7332fb5ad21c68d3cfe21cfa0eeaa7d0d7564d6",
+      "render_key": "756fb45f483812a20b84d9d5877f63c4426b57cd38d0860421b48f85d262730b",
       "source_modified_at": "2026-12-22T21:11:06.020866+09:00",
       "source_sha256": "33cc6c78266a60a504a8ef30858dae964584dcbe63ee2e74fa59b4f20b4215d8",
       "title": "영상부터 보여 줄까, 질문부터 읽힐까?",
@@ -992,7 +1021,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/baseline/input_order/overview/consistency/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "6caff8d41a37075df254561a5d3dc69cce463c24085b784ff6ab12675501167d",
+      "render_key": "c1048dec3189916169ee7c1d432a6787a6110aba781a1520624728f6becc0e27",
       "source_modified_at": "2026-12-22T21:12:18.304549+09:00",
       "source_sha256": "58f3b1c9b9bba5ec58aaf69954b1c4360df67e8bf13c67bacac7b79a8e64b0bb",
       "title": "같은 질문을 먼저 읽히면 예측 구간도 바뀔까?",
@@ -1009,7 +1038,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "cba7d182b4298f87301d56557a66b5613cc81ebcdd5f684a1607dff96b6ebb0a",
+      "render_key": "d6a365a304fd7a61692b4aeec87ffe9c9c73ecd4d249de4b4070c70eefa130d8",
       "source_modified_at": "2026-12-22T21:11:06.021866+09:00",
       "source_sha256": "c28923d24bdd09b8fa086d17288772449acf92565ea1ecc8c2b65db7ae123512",
       "title": "생각을 길게 적는 모델이 더 정확할까?",
@@ -1026,7 +1055,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "79b7e42dc872e617512f05bfd250cbbb78c82e2b266dd63ffffbe0296ceb08cc",
+      "render_key": "aa67e500dcf9c8890cb05bb364c9a9b27920ae5384cb14b3c49ae7621141c25c",
       "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
       "source_sha256": "bd83914ab451f3253f60cfdff582601cd2347cf9ba65058a03ce94cfc7cf6175",
       "title": "바로 답하기와 추론한 뒤 답하기 · pilot",
@@ -1043,7 +1072,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/operations/inference_performance/full/9404/CACHE_REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "3e7e69fe3f8325fe1a1173fec752734fb82dad0cc4361627af9fbb54623bb7d6",
+      "render_key": "7a4b480834bb6cbbd40026ea51d4ea39e787def9d2fae603b1c57ef90229ae93",
       "source_modified_at": "2026-12-22T21:11:06.021866+09:00",
       "source_sha256": "92b4b5c87413bead6a99fc25d0af12b1fa23ad5b4fc8c6a9dbbe74ccf6141ede",
       "title": "같은 영상을 여러 번 준비하지 않아도 입력이 같을까?",
@@ -1062,7 +1091,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/operations/inference_performance/full/9404/PIPELINE_REVIEW.pdf",
       "project": "zero-shot",
-      "render_key": "2eac135745dd3ab14e304b0ad83f10fc33aefcb6c43ba1c8290f20487086ff18",
+      "render_key": "ccb25ab40a060e14dbc18129a5218cafd29eb0f8b3be3d794eb7657b9ec8b69e",
       "source_modified_at": "2026-12-22T21:11:06.021866+09:00",
       "source_sha256": "3fc423b6e4092660fc59fee7ae3ded314cd2c1ac54cd9ac82aa8d7afbcef820f",
       "title": "영상을 준비하는 작업을 늘렸는데도 GPU가 가끔 쉬는 이유는?",
@@ -1079,7 +1108,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/operations/inference_performance/full/9404/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "b99c4a8b86d4cfb804da186f40c6a77c74e42db3b855d7e3b99b5eec2cd7d6f1",
+      "render_key": "53cf310220f6775b66eea6945cdb424585b127cbbb1610a936bf16e7ff1a27ea",
       "source_modified_at": "2026-12-22T21:11:06.021866+09:00",
       "source_sha256": "ae60fee74fa5131dbe545fed3e2347d9198b7b2e05b7b59833258634dd985a75",
       "title": "영상 질문에 답하는 동안 어디에서 시간을 썼을까?",
@@ -1096,7 +1125,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/operations/mmco_diagnosis/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "ef3d7254a1a2db1ecbbc730c97199971d052fd423a76e68f19df80c9d82333e9",
+      "render_key": "de3fd64e2d4f27aa302b1ca1806080d4db4d5bf0d8ed579de2250a990322b465",
       "source_modified_at": "2026-12-22T21:11:06.022866+09:00",
       "source_sha256": "379fa84da72d81f446a6cc472b588e61c5121c8f4332bf898e6b40ff390efd39",
       "title": "영상 읽기 경고가 뜨면 파일이 손상된 걸까?",
@@ -1113,7 +1142,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/operations/mmco_diagnosis/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "004a2d4b1d710655ee0909cf06b5813036d796ffbd4a4a0e1180bec19934c01b",
+      "render_key": "abcd8dbe1d9988a15696bfe2226f16fbe291278cad1d1f305d01ad9987dc2b82",
       "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
       "source_sha256": "45a0c37ab787f1281ea0c760ced744df14c3fc4989234ae833f46109036c22c1",
       "title": "건너뛰어 읽을 때 발생한 영상 경고 · pilot",
@@ -1130,7 +1159,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "709b7e65cda80dc0d0b35db19b001c6489568fbb90e65814373c8434dcb02137",
+      "render_key": "dacf24b3ce67a0920c57fea8cd81e23a16ed05ad1d839a0dd154b69bcbbc6e17",
       "source_modified_at": "2026-12-22T21:11:06.022866+09:00",
       "source_sha256": "84c0b5199fdc32ebdf8af1d583981c73fc9717e8c1c32c126a45b2b9778e8113",
       "title": "사용한 화면만 공용으로 저장하면 용량이 얼마나 줄까?",
@@ -1147,7 +1176,7 @@
       "pages": 17,
       "pdf": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "34c463301b8eb488ebc738906e252f71373135b05ed41e0e7435b67509f157d1",
+      "render_key": "a8b6fc75bfcfecbcea4eded084e08cfc1725b40f005f4e74017111949df1d624",
       "source_modified_at": "2026-12-22T21:11:06.022866+09:00",
       "source_sha256": "89125e67c784f335b9e7b3bd01e7126d5356009cc6b3f1e87ab3274c14a9b061",
       "title": "Appendix · 질문을 다르게 해석했을 때 나온 답으로 첫 예측의 오류를 찾을 수 있을까?",
@@ -1166,7 +1195,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/30/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "29ea9d586fefe9f282232b3d05bcd95bc1555cf5e00882c436a8f7e25bda6dd7",
+      "render_key": "c7429ce3c00b065cdc04df6702c54a9bb68ecc4845da142901a0fe2ceba15f92",
       "source_modified_at": "2026-12-22T21:11:06.023866+09:00",
       "source_sha256": "df85e53da060ed7220906541bdaacebbf39a52552de17d3f00e745144226178b",
       "title": "질문을 다르게 해석했을 때 나온 답으로 첫 예측의 오류를 찾을 수 있을까?",
@@ -1183,7 +1212,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "fdfbb5e9df7fb2a7acf6a23116d7a2d88e0d1022eba4fa93bceff6a0770bbfd1",
+      "render_key": "f8d9a2295870260505d85dfc647f2bb6f309027a659e44b1e1b1c44f038ccff9",
       "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
       "source_sha256": "a95b74b3e4ea639a128ea383466ada753e03e4fc0b2f0ce0da450bc7a34d9409",
       "title": "질문의 다른 해석과 예측 오류 · pilot",
@@ -1202,7 +1231,7 @@
       "pages": 16,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "d5079bc3c86f2502f59b8ec8e34bda8a0562fcfedbb830cfdaae923afb8657c4",
+      "render_key": "b57070131ec583b83c388130c03fd56fe7b9885b3e16623cd3bfa6d3e17e1698",
       "source_modified_at": "2026-12-22T21:12:18.305549+09:00",
       "source_sha256": "3262987633ef536e960f087c9b620f71e315fa2bbe2a6439aa496f579965c350",
       "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 300 query",
@@ -1219,7 +1248,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/END_DECIMAL_CASES.pdf",
       "project": "zero-shot",
-      "render_key": "1832555d83da228008672ed9b024167cb0530afcc3d3185e23b70585133a289c",
+      "render_key": "11fa153bd52b063ea9c3efde8dbd24dab0345b8cbb0b72bbd83e0ce96e59b034",
       "source_modified_at": "2026-12-22T21:11:06.023866+09:00",
       "source_sha256": "af1ba5805b6af9ce362f5e2ed7de50a1aab5200fc2e349893cfd71000a1ab996",
       "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 300 query",
@@ -1236,7 +1265,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "4b047848b11c7d675e44c431ae54554c993fd3f6ef784a8fcea7ee002e8439ad",
+      "render_key": "ce009442135b561e2f42a98fb3b954c2a4dfd49ea7023ba55ddcb44fa69867dd",
       "source_modified_at": "2026-12-22T21:11:06.024866+09:00",
       "source_sha256": "a21b2a8fe94ae0f5170cd2b3765a0bb88366d7dda65aeafa4609519464e9dd51",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300 query",
@@ -1253,7 +1282,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "61a07a40f2542a6f95e5ccf825ad8feca6ba5591e74cd2599658c458a7362cb8",
+      "render_key": "b9e4fa7e744c93ced65dd425b2a632cedc259dffa56835cb3f8d6c66d35e1f7f",
       "source_modified_at": "2026-12-22T21:11:06.024866+09:00",
       "source_sha256": "c31395215202505a870ff9f46e84a531c6b61234c0d518dc52063ec55ae49a69",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · 실험 방법 · pilot 300 query",
@@ -1270,7 +1299,7 @@
       "pages": 30,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "d196dcfcd02fa5383e3a35192ea821c4d6ded5ef860c5e182eb534a95ffa826b",
+      "render_key": "f9f34de39ecb07ac9758e5b44bb21cc64e223a785870e89750b4953855248b4d",
       "source_modified_at": "2026-12-22T21:11:06.024866+09:00",
       "source_sha256": "8dd6df5179542db655417e23514fe39dad2363956a0a1dc8a78f67d6908092df",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 300 query",
@@ -1287,7 +1316,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "50811f1e0a9435c25305c7ec88fbe9a3281a78922558b74dddcecf496451c28d",
+      "render_key": "2501e1beebf4fe417fe5c75881fe25629c420a5ed844b1ab56f1274ae57dd0ce",
       "source_modified_at": "2026-12-22T21:12:18.306549+09:00",
       "source_sha256": "87229f106af78614beb62df18ead0e0f98b5950ab33d51af42262ca6f7cabb61",
       "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 300 query",
@@ -1306,7 +1335,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "b3ef0c8eb9760c26a4099cc56321c3162e6631fee70d7a4bb0d04474f1e131a7",
+      "render_key": "0af64b701fa0f393c7a9681bde43acc852a4015f8cb3999fb59af79550db89d0",
       "source_modified_at": "2026-12-22T21:11:06.025866+09:00",
       "source_sha256": "a8f38c70a2eba7f4b91d49ca8b277a90e7f0028389cc3458690f8c3b4e84696f",
       "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 300 query",
@@ -1323,7 +1352,7 @@
       "pages": 17,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "16277c7307124fc3233e016f4046d6719d941f2211d351c419eeef35e5fa2d34",
+      "render_key": "53ea5ab205eadad12fcee125b4c79ebc6495555b648ca2bf9692b72b4bcc1879",
       "source_modified_at": "2026-12-22T21:11:06.025866+09:00",
       "source_sha256": "2ed3fa2ae94469c22c8c9da937a08172a38c5359638d60346e35722e94284e73",
       "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 300 query",
@@ -1342,7 +1371,7 @@
       "pages": 9,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "4ded33f5d80e57f0f6ee7482d9cc21e7ec3c41f91f68389531aa5469b4ba8f9d",
+      "render_key": "f03df993e418f67933057c3cd8a79fef3b2112bce9e73b230a070d5e7252ad0d",
       "source_modified_at": "2026-12-22T21:12:18.306549+09:00",
       "source_sha256": "98e5ba22697b61aef7472317e86e0d174b7b1a69ad98aa73a6172bc7823a4529",
       "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 300 query",
@@ -1359,7 +1388,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "ccd1f1d8dd422c7e5ae2156dd0be8334dd618bd62ffa8b38312c50401aff6541",
+      "render_key": "322d79360bfdb1b311ff471b086291de73d06e1210eba977685636c270f80786",
       "source_modified_at": "2026-12-22T21:11:06.025866+09:00",
       "source_sha256": "11c1a951ceb929971540e6f2e57b548f68f78ba63e3195e7fcb1152c44b145ab",
       "title": "완성한 답을 다시 검토한 효과 · pilot 300 query",
@@ -1376,7 +1405,7 @@
       "pages": 91,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "daa95052e0818c0d096da53e0b5962f50adfe8162d2e60168b7326a966f72d8c",
+      "render_key": "058f936bfc02482a36b41446f2b7d307b2b8e30a4fb6225bc7fbdd3f80e56a79",
       "source_modified_at": "2026-12-22T21:11:06.026866+09:00",
       "source_sha256": "fd5a7e6ed178e4abe9d488781844f1b229153306a0246f4ad7471e641e07b909",
       "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 300 query",
@@ -1395,7 +1424,7 @@
       "pages": 16,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "8a47c5be922510edd24b85cbba8e5e6691d25e86d50aab69af2402c3e29cc6fd",
+      "render_key": "908f2d9fba9b3f91b2f0744657acb855eb3966b6f75eefb56f51f82d0c2cf218",
       "source_modified_at": "2026-12-22T21:12:18.306549+09:00",
       "source_sha256": "a13d1b49c80dbfe7d9e5c332399961d8aa349e638cced3fbb551fe4f8f2363bd",
       "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 600 query",
@@ -1412,7 +1441,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/END_DECIMAL_CASES.pdf",
       "project": "zero-shot",
-      "render_key": "f699c5e13394a3fc1f30bdd98fce047081eb834909efdb75fd6ef6c8b632fc20",
+      "render_key": "f0b66794503c9efc95e8e8056d2d0d6711760f8ee9eb251b117ed8a08b2f1ee8",
       "source_modified_at": "2026-12-22T21:11:06.026866+09:00",
       "source_sha256": "f5b73a1c7737050eba352701bffdea762e28eed2dc505f62f110d5efcc040359",
       "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 600 query",
@@ -1429,7 +1458,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "ccd1917d502cc1a260783914e5a7cc39552bdd6ae057d5736cd43bf07ea06ead",
+      "render_key": "634913b24bf0978e1ccc7826828452d8271c79b2fae1a7904d9cf26d3b072eff",
       "source_modified_at": "2026-12-22T21:11:06.027866+09:00",
       "source_sha256": "a8f5f04562c3d7afd5ef7b0abd8394c94b754f1ed0ef77eb3a2ec0bccce91086",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 600 query",
@@ -1446,7 +1475,7 @@
       "pages": 30,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "2f43e2f918acbe722b71dd91c10df6bd3ae9b8ad8a35baf678d7b0cbf104d818",
+      "render_key": "c1a080e29498c110258b3e1dfad0bff695465a8a60d91d2ed3f4c9a753894d65",
       "source_modified_at": "2026-12-22T21:11:06.027866+09:00",
       "source_sha256": "be2674553954dd6ec6d6ef4817a531b0eb2a35fcb575c26660ccbbe0632ff3ed",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 600 query",
@@ -1463,7 +1492,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "7915e352c82a1066e5f88a8fea2f715c9d0ab36eca37f5f50da2d2740ea7223e",
+      "render_key": "ef3fb03d49c86056e52601e40fea2baaf093e0cc2d46493601ea6851b18498de",
       "source_modified_at": "2026-12-22T21:12:18.307549+09:00",
       "source_sha256": "a4a6d713bf4ddbddaacbf70918691c32284accfea3c56b77111afd3b98a1a8d9",
       "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 600 query",
@@ -1482,7 +1511,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "d63c9c89e23d55b4adc70020d3210f6ae86db6c0a185416344acf36f02c9b167",
+      "render_key": "b7e2fc4cfbc813c29e464cda5229fa85ae5e287655c8c452a277476ac3d74a87",
       "source_modified_at": "2026-12-22T21:11:06.027866+09:00",
       "source_sha256": "8860c7d77f9b4575364625c391373f9817964c194ee269aacedc01a12e394720",
       "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 600 query",
@@ -1499,7 +1528,7 @@
       "pages": 17,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "385a74bdb454de1de04eac2baa3fb970c2f9adb477ca5472a519ecfd0c39c717",
+      "render_key": "e81e9bfb63d8502d032842be98ff67412a6cff2eaee098ecc1f5f075ab105a82",
       "source_modified_at": "2026-12-22T21:11:06.028866+09:00",
       "source_sha256": "29eac0f57a23512eb7384e884eee6ca627e8315b68a2125ded4f416dc8f93d28",
       "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 600 query",
@@ -1518,7 +1547,7 @@
       "pages": 9,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "26e9dbc788019630308e2b173f9b7c37bc52cd431344d5e7e25ae1f86517f390",
+      "render_key": "514273af4a7b60f7687b475e695a318b0dc70324ba56e6d06cf9bd0915e3a80a",
       "source_modified_at": "2026-12-22T21:12:18.307549+09:00",
       "source_sha256": "c18b0fd94fc0282f5ee384d0d2b57a5198a6c2d9c7c423c9973a4b2aae77dbe7",
       "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 600 query",
@@ -1535,7 +1564,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "073b1b7f0d5c5b066625e7edc7842c7ae6ddc61d0db40938317cf9c04b585b54",
+      "render_key": "b3ce7b27eef0b72a066f766cbe9247d97180095542460728bcbfecf834ffd678",
       "source_modified_at": "2026-12-22T21:11:06.028866+09:00",
       "source_sha256": "e5635986c1aa0165eed6cb9969d650f5bb2ef2d3730cb39ee368809314fcf61f",
       "title": "완성한 답을 다시 검토한 효과 · pilot 600 query",
@@ -1552,7 +1581,7 @@
       "pages": 6,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "29d1cce447122e12dc75057557131c8bdd3e043433a21576a8cb772cf62a3db7",
+      "render_key": "4465bbecbd7e72a6c00c729d9ecff827e33057c6fcb30c0edae452e7189ad2e8",
       "source_modified_at": "2026-12-22T21:11:06.029866+09:00",
       "source_sha256": "82ecc9b8fc3e7dd4095d723e07ec8268ce19100f95e44569fdd95a3e821061bd",
       "title": "완성한 답을 다시 검토한 효과 · 실험 방법 · pilot 600 query",
@@ -1569,7 +1598,7 @@
       "pages": 91,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "213fd69515da06c758fe0390511551ae84151ad9d223c19ca34f89cc0d21a02a",
+      "render_key": "ee56d574a075a44a5e2184dcae61c0031cbc499d80aeab21ce62cbf0be525dfa",
       "source_modified_at": "2026-12-22T21:11:06.029866+09:00",
       "source_sha256": "cbf2512d9d48a1952b4ff231728da5451e902527e57620d2af3bbb9f9a09719c",
       "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 600 query",
@@ -1588,7 +1617,7 @@
       "pages": 16,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "d33cf953bd97bf6d0f730a681a9c4840448865ce876953ff8c1b277d2e1f38bb",
+      "render_key": "eaec05009726aa8bfeb8cd068026f1a71b1482bdaf786f2f30d0379572b77730",
       "source_modified_at": "2026-12-22T21:12:18.308549+09:00",
       "source_sha256": "3e3ece8c86a254e15fdc42ff6409c1ede31d5c8b67624738737c5140d10cb83e",
       "title": "Appendix · 시각의 숫자를 바꿔 만든 후보 비교 · pilot 900 query",
@@ -1610,7 +1639,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/APPENDIX_ENTROPY.pdf",
       "project": "zero-shot",
-      "render_key": "a7401a3fa7bff99a63ab8e5ecafe4d2f0b54f87574995827401ed5af5bf5c790",
+      "render_key": "01f6b04e6ec02c9bb34a10b780e7134aae624d992ac713b5b22af83b0ae31059",
       "source_modified_at": "2026-12-22T21:11:06.030866+09:00",
       "source_sha256": "149740546f9eaee7d0c795f90d1c31e00bef1c307050922eb0a1e767375c4e83",
       "title": "숫자에 대한 확신과 시각 오류의 관계 · pilot 900 query",
@@ -1627,7 +1656,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/END_DECIMAL_CASES.pdf",
       "project": "zero-shot",
-      "render_key": "bb5f92866598368a505e381e802ae836de0fb50435c4080c2433972993d79ff3",
+      "render_key": "d21ae7954692827859ad05e9bc7ac78db38e349a4de039b03a610a1c42ba5127",
       "source_modified_at": "2026-12-22T21:11:06.030866+09:00",
       "source_sha256": "7f1d16636d9abe3731f744311074b80f10c16e633f395ff9ba554845d70eb70b",
       "title": "종료 시각의 소수점을 다른 글자로 바꾼 사례 · pilot 900 query",
@@ -1644,7 +1673,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "6493d542010e5e6c92f54da2ac09fa454785011589bf7d1240d0d02b04a8f668",
+      "render_key": "5e3bc158145d02ce42a835863dc354abf9d087bf4761b42f5f75501a46b4d0a2",
       "source_modified_at": "2026-12-22T21:11:06.030866+09:00",
       "source_sha256": "08c67d2a09532da055441d411d49b2779f040bedd95f363426dfe8f67f2a6a24",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 900 query",
@@ -1661,7 +1690,7 @@
       "pages": 30,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "aac982a46f91431dd1bcff7912d4ca0912d20c6283173b4cdf83bb804f7ad3c5",
+      "render_key": "8102223f7edfe626edbd082b9e3001e6c4361211c0b53cb8978b1fee28f5b45e",
       "source_modified_at": "2026-12-22T21:11:06.030866+09:00",
       "source_sha256": "8f56c59044b1a288c35315c0c26ed3576df54e744214f2e19eebef616c811b7f",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · 조건별 결과 · pilot 900 query",
@@ -1678,7 +1707,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "13b187954b67bb9e0f98f734f77137109e10ab331b8ceb51c88f2e473050570b",
+      "render_key": "6d9e999cf0f54c661c1a8e7d7b0c52f2bd3960429e997f83e5eb7e88acd57115",
       "source_modified_at": "2026-12-22T21:12:18.308549+09:00",
       "source_sha256": "c9665a8777889b06a08ff7da7e3b58138c79752f640d5b3ff2b4de9d00c572d0",
       "title": "Appendix · 첫 답과 가장 정확한 후보의 위치 비교 · pilot 900 query",
@@ -1697,7 +1726,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "c7bd2d49342582b688ce03205f920fd4095affceb2c85a14bb64f0f316178896",
+      "render_key": "349f0abb0823c65b6493e3d499812e30fc0685493f432db3af69d6064e1e5d6c",
       "source_modified_at": "2026-12-22T21:11:06.031866+09:00",
       "source_sha256": "55bf7a247874375599401ec65309c60347deb36943064d982ed6973e08def00d",
       "title": "첫 답과 가장 정확한 후보의 위치 비교 · pilot 900 query",
@@ -1714,7 +1743,7 @@
       "pages": 17,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "fba24d26c1dda256299e287311eed6332453a9975742c0367f65173ce896838a",
+      "render_key": "89e8680396655ca270ef3d8d420e462b65353216dc58e9afe2388f9679f8cfdb",
       "source_modified_at": "2026-12-22T21:11:06.031866+09:00",
       "source_sha256": "325c21b11c5ca10a839084c33b9216212e4cc4da68dd47d2b2cda899d4bb4cc0",
       "title": "첫 답과 가장 정확한 후보의 위치 비교 · 조건별 결과 · pilot 900 query",
@@ -1733,7 +1762,7 @@
       "pages": 9,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "f8b50108d136c2ff5d85835786b6add0db21adb42812734ae3121035a7abc601",
+      "render_key": "9efc5f8403056ecec662e3b137a7768f35db9708b68a9da8828fa44657642c27",
       "source_modified_at": "2026-12-22T21:12:18.309549+09:00",
       "source_sha256": "0a9196793af30f4f7c91d1b517bd4f2e0b72384e653c131b4d363956d4e5dd88",
       "title": "Appendix · 완성한 답을 다시 검토한 효과 · pilot 900 query",
@@ -1750,7 +1779,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "37361c4fce91a7f4f76aa5cd89d1b992f4081b217b3070e27598cf888d33c5ed",
+      "render_key": "a66b693ce1369f8f57e77310a703815390c10bdb7dcf6aec7fb7ea81b4c8a2b7",
       "source_modified_at": "2026-12-22T21:11:06.032866+09:00",
       "source_sha256": "94474148228536b458a5ec0c316e9f365f606897c04637668b472efcb4af2561",
       "title": "완성한 답을 다시 검토한 효과 · pilot 900 query",
@@ -1767,7 +1796,7 @@
       "pages": 6,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "205c4999e82e560f92298b30d61c1a973ff707e958f54c94b7fb5dff6acf7c2c",
+      "render_key": "93e55dffed7be5aea4a5ddd50f513a0fc08dcbd7c2df4391c932fcf9a1db85c4",
       "source_modified_at": "2026-12-22T21:11:06.032866+09:00",
       "source_sha256": "9d7177951d282049f9374c71feb5ed4fa68d882fb284a78685e69c1e85ff2d41",
       "title": "완성한 답을 다시 검토한 효과 · 실험 방법 · pilot 900 query",
@@ -1784,7 +1813,7 @@
       "pages": 91,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "efd0b636a6113ea363b9a5a0b5d0c578085208eecaec7e528b8fb0fc5625eef9",
+      "render_key": "d470a4511f4238604b79f0cb807c4ab10c7eaa867951c7e0b3e1c02700ab69d2",
       "source_modified_at": "2026-12-22T21:11:06.032866+09:00",
       "source_sha256": "e81a8eee34370eccf7386fcb268541935887874e278550c2e4525ac7c6fc1d60",
       "title": "완성한 답을 다시 검토한 효과 · 조건별 결과 · pilot 900 query",
@@ -1801,7 +1830,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "066e8e2f2a40f0b392c9fb6ec91db9ae944693e32537d6652a7bfa231ff9719a",
+      "render_key": "19883cf54ec3371dc105f12186446bdff5c32dbe32cc0605475ddb7495fe45e3",
       "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
       "source_sha256": "bb7a484c1aeba0d8cc031eeea456a129b8216408ce4634e608bcd1bc49770884",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300·600·900 query",
@@ -1818,7 +1847,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/overview/reconsideration/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "e5940b31440bec0bf0d642c5a87dd42e1c9839c728f9cd09cdb78ea23a6b2bbd",
+      "render_key": "d325b7dc0aba29caf3ed68134df8cab97864c4292a994818338f0e74e2d79bfd",
       "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
       "source_sha256": "ba66f43d6cfbc9c52335e02555259c382be5aa2ac55180b90799600fca97dc82",
       "title": "완성한 답을 다시 검토한 효과 · pilot 300·600·900 query",
@@ -1835,7 +1864,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.pdf",
       "project": "zero-shot",
-      "render_key": "baacc2d63186bea8600806bd965803bb89cf1c4577652f9af37e9aa7f3a51d69",
+      "render_key": "034c8eb7fe6ba009f046278931ee14eea7adc53a5754d8d5a62ad9cb4f061783",
       "source_modified_at": "2026-12-22T21:11:06.033866+09:00",
       "source_sha256": "3b7281a932a5f962ee773c9ce20f30628bdd63f44590922a3e2a88a7772c3b4b",
       "title": "시각을 쓰던 중간에 되돌아가는 후속 실험 설계 · pilot 600 query",
@@ -1852,7 +1881,7 @@
       "pages": 24,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "ed964602cb1cf6e67d51257ce373f4093b74ee0ace33860257d95913c9272f85",
+      "render_key": "f75c94c58bbc363b4f4d0f012f4562d48382c7af173113b71f7a2a7bd4ec7162",
       "source_modified_at": "2026-12-22T21:12:18.309549+09:00",
       "source_sha256": "620d6e897f1c863cceb22554d8fa83c46f4306443d6f275b5f62673a635ba0d7",
       "title": "Appendix · 여러 장면 후보를 탐색한 효과 · pilot 300 query",
@@ -1869,7 +1898,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "1cc1b57742404b2cf6619e2991a562b20784970d3b3cae5a8062ca12cb2e6e96",
+      "render_key": "e2d4439a3f16380d9a1878bf6756151609afdcceb1f5ff9f391f3e194b0b80dc",
       "source_modified_at": "2026-12-22T21:11:06.034866+09:00",
       "source_sha256": "bc111f196835066920238f03dcc88886f1b827f58af4b86ed8ef3a2a54dc5f6f",
       "title": "여러 장면 후보를 탐색한 효과 · pilot 300 query",
@@ -1886,7 +1915,7 @@
       "pages": 163,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/300/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "aafcc2e6a0cc8f4b4d179b03ee39519209dbc2737c639436cfb11343db622753",
+      "render_key": "3f9f276ddce51ad35fd7f3c5155f085229409c198e8dc8a0b7cdba232327b859",
       "source_modified_at": "2026-12-22T21:11:06.035866+09:00",
       "source_sha256": "acfeb8eefc797b9d72f8babc03eba7c22cacdb0e1d81ecc1f669ecc032c2a39c",
       "title": "여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 300 query",
@@ -1903,7 +1932,7 @@
       "pages": 24,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "fc9dfe5adb67fdf35066e60f5510b15d06bc577c2e9ff4f0a81ec6ca5fc8e64a",
+      "render_key": "58258b3ff796b32d7fdb0467c62746696fc9c59f0948d1dc0c7f0d49da14bdc1",
       "source_modified_at": "2026-12-22T21:12:18.310549+09:00",
       "source_sha256": "67711f66a8d362befb53921448a7c0e629af08142f158822e8b25b3181f8a37d",
       "title": "Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query",
@@ -1920,7 +1949,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/600/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "0659254bac6a91e1b623a2e051e7efd0a1ee83cdf0a5b1d46d94e183b74c1e91",
+      "render_key": "d9cd8b92832ce0eaaa97a5c6bef1f9f062a03cd986a20a4fe1c8f06cef615c5e",
       "source_modified_at": "2026-12-22T21:11:06.036866+09:00",
       "source_sha256": "8c62485a75df7bf78b77e46699fb0243f5f68244a193041a87365ddc027b1d05",
       "title": "여러 장면 후보를 탐색한 효과 · pilot 600 query",
@@ -1937,7 +1966,7 @@
       "pages": 163,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/600/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "fccad9cc3a2b0c8e0ef53321b6a76f3dd4b011b67480dd06ebd08d80ea635590",
+      "render_key": "464815a3dcf83212368a5d06e006bf1c55406e018013e9b1c5864e5a8bfb6f04",
       "source_modified_at": "2026-12-22T21:11:06.036866+09:00",
       "source_sha256": "a8f89652a12437ee2925c5f6dc8ac1e381c1a75734a44ce4bd8579bf55ba2d1f",
       "title": "여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 600 query",
@@ -1954,7 +1983,7 @@
       "pages": 24,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "4b1cc80320c0abac6e542b9c78bf7eb93b5a3c5c32746a66bdf48989822eae06",
+      "render_key": "4c9fb1391850208cdc573a1fe278242dfc6b2372ab65d2aedf67dbde8fb92715",
       "source_modified_at": "2026-12-22T21:12:18.311549+09:00",
       "source_sha256": "41163df54690fb15384726bbe84b4b5c00e1d1c4d947f2e1756d438ea619aefb",
       "title": "Appendix · 여러 장면 후보를 탐색한 효과 · pilot 900 query",
@@ -1971,7 +2000,7 @@
       "pages": 36,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/FINDINGS.pdf",
       "project": "zero-shot",
-      "render_key": "f1d4bb3d5480633d12d1a4aceeccf5a3d8ba96705b0b0d98bd4e499f20a82d11",
+      "render_key": "30751de5e6b79cb42bd131091dff3e601b7b5a917e29a4a5eab31d691849f5c3",
       "source_modified_at": "2026-12-22T21:11:06.037866+09:00",
       "source_sha256": "d57046340622837c90c3c03cb74d2bf96775a936dcd52739d0e84c75cd2b2a78",
       "title": "장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query",
@@ -1988,7 +2017,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "c4ab6a9ea9e56690b9148c297064031813ee19288fd3e6bd4d93158031d84649",
+      "render_key": "4a511e588f26f70cdd7397c65421d6750634e8fe99a72b5ad3bcf67a3881b7c3",
       "source_modified_at": "2026-12-22T21:11:06.037866+09:00",
       "source_sha256": "df517c573dc80c9ffb8472b3358c2f8c5c7989ad5157953aa27801bb6e9f1448",
       "title": "여러 장면 후보를 탐색한 효과 · pilot 900 query",
@@ -2005,7 +2034,7 @@
       "pages": 19,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "86c481b5b4ace3c4887abcc2a970f302dd77923125018dc34f876b0ccb63e669",
+      "render_key": "4b368c5ead6fbc35744ecb0be7f21e04d1f632ed90df44005bff73f237c2ca72",
       "source_modified_at": "2026-12-22T21:11:06.038866+09:00",
       "source_sha256": "53fb0e6c9a03cf82c5a2bdb5deaf42e5b7bb09829379013ae04675814f8e0b9b",
       "title": "여러 장면 후보를 탐색한 효과 · 실험 방법 · pilot 900 query",
@@ -2022,7 +2051,7 @@
       "pages": 163,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/STRATA.pdf",
       "project": "zero-shot",
-      "render_key": "225aa2086d1f078bbdd8a5003b35b17a3f67094e3f7ffb7cba487aac9bce3a71",
+      "render_key": "73a39cd501503f1cb8d64594855bdfc217b443bed82f7cb94a09d5a8099abb46",
       "source_modified_at": "2026-12-22T21:11:06.038866+09:00",
       "source_sha256": "1cfb0c561e2271f303f535c32e8383c1d7fef86941fca984a9967419984432df",
       "title": "여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 900 query",
@@ -2039,7 +2068,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "bad3e5dfecb1599f2bbe8629b8ea39580d74e7ad4f9abfa423b0ff9fdc53c71c",
+      "render_key": "1d89e8cf98f35a34e15741f15e26308d7cb5302aa09b0abdc73850481ecade9a",
       "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
       "source_sha256": "adff6ef13a4204edb2791f4faf509a08a09144474db72a4855375a05c09597b9",
       "title": "여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query",
@@ -2056,7 +2085,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/3/chefer_maps/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "2e5160aa6c4628bd6ce3819863fee35586b85edd5071ee9bdb7be2763b44c94c",
+      "render_key": "ab83a5871fafd995cc8a8062b4e53ba2ff108a54e8a1c37d495ebc3168ab895d",
       "source_modified_at": "2026-12-22T21:11:06.039866+09:00",
       "source_sha256": "2a106329630e5aa2475ed8acc5ae1c6c886179ea934e37b7a2d17c5565c499bb",
       "title": "Chefer decoder maps · pilot3",
@@ -2073,7 +2102,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "742e4e0becf019b79659c318761b55437612241018a09b8a32ea5c262c44239e",
+      "render_key": "9e62d4c1cc72f98f43204cb293f3e1a3db77cdd7dee63ba5bb1e2147fbd6731f",
       "source_modified_at": "2026-12-22T21:11:06.039866+09:00",
       "source_sha256": "596b4031955cfa2f085cb0d1604b69c5cec49423f91af2efb6718ae0a1f6e581",
       "title": "Greedy attribution · 상세 정의와 층화 결과",
@@ -2090,7 +2119,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "7df22888b183199480d62cbdce49e22a434534310508fa5bea3cdbd464d823ff",
+      "render_key": "b4d34401723316fa7c3241763024d85387941fd299c582af0c5c71faffd4b45e",
       "source_modified_at": "2026-12-22T21:11:06.040866+09:00",
       "source_sha256": "f4cc5586a32c12582ccb2a2c51b1474b18c7f9018e05210ff57727fea4c9bda8",
       "title": "Greedy attribution · pilot300",
@@ -2107,7 +2136,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "436c6dff72c26e6cccf25392678a4e8dc24631ce6bf05c9ae476cd3191ec391e",
+      "render_key": "1a2738ffa664b8a7bd79d97b83554bdb27077f9baedd41455c0b29752dd926f1",
       "source_modified_at": "2026-12-22T21:11:06.040866+09:00",
       "source_sha256": "58b406e2d6abfa37ebfea16cf4f7045c680fb27a8383e9db9f7264d0116c95d6",
       "title": "Greedy attribution · 상세 정의와 층화 결과",
@@ -2124,7 +2153,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/600/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "854101efdfa95c0e3d35ae39eab7d8802532ea7adee223e4fec78bd8ebbaa955",
+      "render_key": "74c74ea1176a190edfce59c5afb79e1233b84a780c6f2185d387f6b0cc134ac7",
       "source_modified_at": "2026-12-22T21:11:06.040866+09:00",
       "source_sha256": "414e4e7a57dd75d576742f886132194288b81b7ffa1e92cc179656895c7f8940",
       "title": "Greedy attribution · pilot600",
@@ -2141,7 +2170,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "65ca92524b1d2ef8fca3089c03aa1416931c554ab04291131f362778d1286628",
+      "render_key": "2f9c95aadd8280b7e2e8deb60a8b87c63a19668ae315c2d7ff2335dbe0fb2043",
       "source_modified_at": "2026-12-22T21:11:06.040866+09:00",
       "source_sha256": "54401593a9d90f95ca9ba7fb201c4916a51554a6dab7c0d0752ef7e7ee671d14",
       "title": "Greedy attribution · 상세 정의와 층화 결과",
@@ -2158,7 +2187,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "3d6ade88d29b70991e654e04dc7dda2d5dfc3bf0ca0b158aab3f00d2396a47a7",
+      "render_key": "9a53545081f7755fd5927f2042bf1d2f57e70bb44f73886a95ff25ee4001cc65",
       "source_modified_at": "2026-12-22T21:11:06.041866+09:00",
       "source_sha256": "d020fb3887377267307446f875b1edd002c7a26393cac24beef474963a1874a5",
       "title": "Greedy attribution · pilot900",
@@ -2175,7 +2204,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "b79eba8f5e94bfd0625fd53db279f768744225c5beca82df361f226e9e9c2e75",
+      "render_key": "699abf88db037f783bcf3e5678d9a4f2bb71ac41fc87ee88a8802f8b66049671",
       "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
       "source_sha256": "91541d5e8f34cce0f08542139bd5e95c3bc7d31da24db8e1e11c68679cd7780a",
       "title": "Pilot overview · rollout/greedy_attribution/pilot",
@@ -2192,7 +2221,7 @@
       "pages": 8,
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch/pilot/3/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "dc080296b61fac2f8b3f5a7f88d0aa3569f81b6dbd07b3bd2cff0538bd07e799",
+      "render_key": "83050ed9b4d42b5361cd4fe8f714f8667c4eae3f37bdc86efd3ee09597e29e9d",
       "source_modified_at": "2026-12-22T21:11:06.041866+09:00",
       "source_sha256": "086e3785638b43b56b897480dc6cb07d17e12cf9538441c2f4461b76aba1e43a",
       "title": "Oracle switch · pilot3",
@@ -2209,7 +2238,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "d04e72aa380b01f79b150be05bdb8734655623953010efc1a47848d8ad2c25cb",
+      "render_key": "0b6f9e6600f27717c06dc038c495a542cd6e2c837b80fb154cdd84eff2ebacdc",
       "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
       "source_sha256": "5e6b7639c796bff6ae452735c69a04768bd7b0ab6ba91801bfd68daf5e5fde9a",
       "title": "Pilot overview · rollout/oracle_switch/pilot",
@@ -2231,7 +2260,7 @@
       "pages": 7,
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.pdf",
       "project": "zero-shot",
-      "render_key": "9d36d7a10da8d42f0aa4b72801127f15ee706c34c6e42782d446af2e94c6d581",
+      "render_key": "66e505ef069633010f6f85da11cef35ff6c5a580031c9f4ea84530d16649ce8e",
       "source_modified_at": "2026-12-22T21:11:06.042866+09:00",
       "source_sha256": "75b24c2aafd3f26c79ff5a98af770865a0797f60dd2cad870e7b1ef68f7498cd",
       "title": "영상 입력 개입과 entropy · pilot · 60 queries",
@@ -2248,7 +2277,7 @@
       "pages": 9,
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "cb0169283e59d9312feb92d73c1131426be6e071e85f5ece7937eff05031a9f4",
+      "render_key": "31b965cbebd535185c2737f7eac381cb13da6d306e34e505ece47cb8d6839199",
       "source_modified_at": "2026-12-22T21:11:06.042866+09:00",
       "source_sha256": "f9f7f6ebe21232f486e8c6fdae6a30c181e77456986c54a92e764e36ebfb20c6",
       "title": "Visual perturbation controls · pilot60",
@@ -2265,7 +2294,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "58b0b90f76e8d59962b2f6cd87b02685f5de7db0231dfe6024c777f82364598b",
+      "render_key": "fb5c2aba19bddf5992b3ed371dc5ac3182dc6016b4cc5a9dbb05a70cb17d910d",
       "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
       "source_sha256": "2024c38049f5669c126a76f74faa174ebb0f5e66e80039fdce650ceb32049d86",
       "title": "Pilot overview · rollout/oracle_switch_controls/pilot",
@@ -2282,7 +2311,7 @@
       "pages": 6,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "18d80e5bd8960752b5b57b89b7d362e2beca6e994f3003dd87e4593b84486882",
+      "render_key": "0ae9bcd2a82a58b41fff5a6dbaa8ee125daeb905103226f00c70eb41a158c9dc",
       "source_modified_at": "2026-12-22T21:11:06.042866+09:00",
       "source_sha256": "9d6940be8d8f6aeb61ad6ea05452eb7f30b77571c7290d666dda684f352d5ad1",
       "title": "Appendix · Probability budget · pilot300",
@@ -2299,7 +2328,7 @@
       "pages": 22,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_COMPUTE.pdf",
       "project": "zero-shot",
-      "render_key": "002edf3d74a8c9fb5529ad5692639d7bdf6894e38ba457d13269abcb025343ce",
+      "render_key": "85a52db74d84c7679ec271cbb8adfcee28cc741a1303ce56a52322edc7c3de4b",
       "source_modified_at": "2026-12-22T21:11:06.043866+09:00",
       "source_sha256": "2e81524c55bf9073ed29d97b55006b77ab0b9dd733db8acfaa60bc040b10d34a",
       "title": "Compute cost · pilot300",
@@ -2324,7 +2353,7 @@
       "pages": 8,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_OVERLAP.pdf",
       "project": "zero-shot",
-      "render_key": "6082004769e43fc96aa2331811d214841a9a4b3fa314905a7d8237f6528b2c3f",
+      "render_key": "73b29c4ecb0dd00380f1ed06c9682bf7c6fc5c0b173d5cfcd478c9fdeea69e43",
       "source_modified_at": "2026-12-22T21:11:06.043866+09:00",
       "source_sha256": "433d3d74fae0c4ceb84567972a4abb1bad114ee06e2898b7b494a292b18583cf",
       "title": "후보 구간의 중복 · pilot300",
@@ -2341,7 +2370,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "6b3fd49b332b0065f10629a9b5ad5a0ba3726082f6a0f8b2fc58e1fac0472ac8",
+      "render_key": "572010da5e85adb83a56406b80909c24338041063503d6654bdb357de0e65082",
       "source_modified_at": "2026-12-22T21:11:06.043866+09:00",
       "source_sha256": "07c44d2d1c8c1e0d8886a6498a8bcc40eaf496ba217386e0cb3220ec8589256a",
       "title": "Probability budget · pilot300",
@@ -2358,7 +2387,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "13905ead83faed1bd63e5941268e5208b752825832fface59a612be1a2830d81",
+      "render_key": "afc333597f81291fcd201e31b68236aaf5ee378f11deae4ab823786419c62928",
       "source_modified_at": "2026-12-22T21:11:06.044866+09:00",
       "source_sha256": "b02bbde5f88ed973cec7ccb6f9efea90bc4460ae2bebbf7c5780ff6a8e33b60a",
       "title": "Probability budget · pilot300 · 실행 명세",
@@ -2375,7 +2404,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "203c702fd295acb9f06168e109bf12486f8ee83bef02797f94f51f564224d00a",
+      "render_key": "8b3539adcd33ae443243e13a097817ef6f7281faf60c2264478bd759ee1c4ae2",
       "source_modified_at": "2026-12-22T21:11:06.044866+09:00",
       "source_sha256": "f3bada0e9e572fda4d9a5388607063a129a2baad58271d47f1befa2a273fe4ae",
       "title": "Appendix · End-to-end completion · pilot300",
@@ -2392,7 +2421,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "3161fee8fa6466aa0eba219f96da12084c626d1ffbeb2ee37210e872919f9f43",
+      "render_key": "8e6670b7056d7f8910730ce9f6f92015c85e46cf953cc68e613613b55dd8d957",
       "source_modified_at": "2026-12-22T21:11:06.044866+09:00",
       "source_sha256": "5171a71b3a013f78b24cd4b533d5e20ad8739ddd41014360ceabb67eb8e95d3d",
       "title": "End-to-end completion · pilot300",
@@ -2409,7 +2438,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "ce090c84fd64d794e388a6bfe677bfed2bfaae8768c7791ef6cbc45eedc6698c",
+      "render_key": "f1a54bc03e570b5e858300a795e37838066a01e52185e8755b2f3305fb7891aa",
       "source_modified_at": "2026-12-22T21:11:06.044866+09:00",
       "source_sha256": "ea833b8d37ab8515cb966af88f0910925316b1418007053eb2fc73949f879e0e",
       "title": "End-to-end completion · pilot300 · 실행 명세",
@@ -2426,7 +2455,7 @@
       "pages": 6,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "1889319fc84ebc6721384fdc1fca9b3a58e40404f2c25e7e1d4c828cf5425528",
+      "render_key": "d7c4b60534a37b5bcdae684442792a6d544a47cfe687948d42e749d1dc8fae44",
       "source_modified_at": "2026-12-22T21:11:06.044866+09:00",
       "source_sha256": "2e1b447880d0ea59bac89ab09345efd024d7e19842120d98ae918a7b9e38bde6",
       "title": "Appendix · Probability budget · pilot900",
@@ -2443,7 +2472,7 @@
       "pages": 22,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_COMPUTE.pdf",
       "project": "zero-shot",
-      "render_key": "d9d55b6e3ce24bbe208a932da831ca8d2470cd316009dc05f63f26314921beb5",
+      "render_key": "386f0b62cbb83810a294cd0b13fdda526c32eda2063726ef1863197dd8e99f1d",
       "source_modified_at": "2026-12-22T21:11:06.045866+09:00",
       "source_sha256": "70e6346e1aeae1b511cdd7c1e1d06ee08e31ef7c8f57540c58336501cb7ebe19",
       "title": "Compute cost · pilot900",
@@ -2468,7 +2497,7 @@
       "pages": 8,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_OVERLAP.pdf",
       "project": "zero-shot",
-      "render_key": "c91d95e1e9e88e5f0936299e0e7201afc56d8d827c8b5014f9501245f1af25bf",
+      "render_key": "44dc12dc741315de7ea23e36c7de2ec224c0477f1b0df69feb23aa3fc7537aad",
       "source_modified_at": "2026-12-22T21:11:06.045866+09:00",
       "source_sha256": "22924d7cc9f1d22c2b1b6abb5fe00bd5abf8365d52cbab5586acd8398389c92d",
       "title": "후보 구간의 중복 · pilot900",
@@ -2485,7 +2514,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "d5946a601942439ae07c6d8511af8a3400da686391bd33ebf718c55a675f6325",
+      "render_key": "3ca3d197f5e6db86aa929d07289a3b53425e29a01179c36da170e7d5f33ad658",
       "source_modified_at": "2026-12-22T21:11:06.045866+09:00",
       "source_sha256": "9d966db6bd05307541ccfc2c190dbbd16a8fac81db6c65ed044be03681d25b25",
       "title": "Probability budget · pilot900",
@@ -2502,7 +2531,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "f6c91cdeeda0fa2b578692b6f0a6b23db9da2542087bc70efed51f6712cd39d8",
+      "render_key": "621d30fe46c88d3a757658bb8d31633a082bd16872a1714bf6bb8d144046eebd",
       "source_modified_at": "2026-12-22T21:11:06.045866+09:00",
       "source_sha256": "64db0d92f51766a251eea6889a7a1c3c6f4444c4e3cb497a9477895734bfae01",
       "title": "Probability budget · pilot900 · 실행 명세",
@@ -2519,7 +2548,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "6cf0f91319935bd7597ed84a8a6deb074abe04e551c2a1a5750572d08f6b1989",
+      "render_key": "dd5e7fe6e154d1bcddb24f62980ab0c3264ce4dbc13a37a3e3d45b722b3b61d8",
       "source_modified_at": "2026-12-22T21:11:06.046866+09:00",
       "source_sha256": "8bb81dc6ff578828df43b7dded16b5aed7c6c4d683c41cfb6d459616d0ebc032",
       "title": "Appendix · End-to-end completion · pilot900",
@@ -2536,7 +2565,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "8d84420584f7dc4fc07ece278e5f4f58c171526adc2b45562e4e9c0f30443bd1",
+      "render_key": "79c2620fae6193d3e7a3bfa2cbcf9b5a096ed0b4af11232fd1dfa5d4be6a79f0",
       "source_modified_at": "2026-12-22T21:11:06.046866+09:00",
       "source_sha256": "233e884ec8092783cf68ebdf072577314ec2926d71205943c639043c5efb15ac",
       "title": "End-to-end completion · pilot900",
@@ -2553,7 +2582,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "f9ffb9a3cbeddd31cb56d322415a117e6e34d5b78b9db9e45700c448e7c16371",
+      "render_key": "0a53c281cb030a0b7fd970c44a6aae19b5fe2df53ab134cf4e33d2b3519d6b4c",
       "source_modified_at": "2026-12-22T21:11:06.046866+09:00",
       "source_sha256": "90d14d06c83ef3388290682311c74a0055ecfaa69d910cf47a3dd6d5602ebff2",
       "title": "End-to-end completion · pilot900 · 실행 명세",
@@ -2570,7 +2599,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "2e985e481c48242884d89583cc72d64afcaf03e067751af493a2b7a82d1f5242",
+      "render_key": "1902222d2a4d61231b861b4bd8a08a4ec032593118d8c4aa55f75450a63f07dd",
       "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
       "source_sha256": "f98261c60e95bbee20d4d7b3ec080477d36abaf9938be75312e46eb93d9fa3f4",
       "title": "Pilot overview · rollout/probability_budget/pilot",
@@ -2587,7 +2616,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/stochastic/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "75bda0e45df2a17b77cffefff83ff45df69f1891f6cdedc76bad8dbf4fbca181",
+      "render_key": "ce036e1f672362872a04692907944831573cdf4a5cd730bd6d5d0ac008bb9e0a",
       "source_modified_at": "2026-12-22T21:12:18.313549+09:00",
       "source_sha256": "0298e6c0c7524f713b00d1036564731e8119b7d03f8bb1ed85efad628782eda3",
       "title": "Appendix · 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
@@ -2606,7 +2635,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/stochastic/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "86be7953ad914d05a13638448a4535fd2dfee95ad4730c5e69c0de20675a7181",
+      "render_key": "6eee8c4a52b5a1536241f4275fbe90ed45c095dcca3f6e3fd25a4a9240fd2fcd",
       "source_modified_at": "2026-12-22T21:11:06.047866+09:00",
       "source_sha256": "32c942b32447b0139da126ce43442fbfabe2ca1b82d4cc871b5f51230215a2f5",
       "title": "무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
@@ -2623,7 +2652,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/stochastic/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "42a8a8807deb966936cb556b165b3c43a3fb32c6eea0478111aa8f55d4abd0ac",
+      "render_key": "b43daaa67f631edf5ba94627ec137585ca550416e1a96b89c49aa0057e9260d8",
       "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
       "source_sha256": "fdd8e738e70be811603a3f3832b5fed38c39c8265b45847592484555086c6c94",
       "title": "무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
@@ -2646,7 +2675,7 @@
       "pages": 44,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "b96a4dd4f5959800d6a1e7f74d40c7638b639b60657ba2b01e49fa253eaa6955",
+      "render_key": "05d2df2a0d807141a41fabcb8aa008b4c88c12869e2b93a3c37b1a1b4673c899",
       "source_modified_at": "2026-12-22T21:11:06.047866+09:00",
       "source_sha256": "b00d0d68ab81e2992c3d19ba82a063083e438b5073980435aaeabbb1fa7a3148",
       "title": "Appendix · Temporal mode search · capped rollouts · pilot300",
@@ -2663,7 +2692,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "f6f5d3ec1d95be484332a54082cde1742c49b481b86a57b37766fadedacf18d7",
+      "render_key": "f1f3efbfcdb3e2a0a88a8f4f89aa3e44fc1059a907197dab18c5a0f1b049eb2c",
       "source_modified_at": "2026-12-22T21:11:06.048866+09:00",
       "source_sha256": "6380b1295273c88d3c8be8bd7f8016284a1b2f38d7d4ba912e02a87980bb53a3",
       "title": "Temporal mode search · capped rollouts · pilot300",
@@ -2680,7 +2709,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "88bedd395d2d3d18e85a48c4f86400818c3279eca5d60b706ea17c3afc8a602b",
+      "render_key": "fe0a9615b99438f87ff129f011495766df758a49bbb2c3dd9c93631f8b244222",
       "source_modified_at": "2026-12-22T21:11:06.048866+09:00",
       "source_sha256": "22b0cf2ef21018a9936752e1b254fc934476695cf4ee89c82055c182ceb2658a",
       "title": "Temporal mode search · capped rollouts · pilot300",
@@ -2697,7 +2726,7 @@
       "pages": 9,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "d40a7ba5286c940e01469ed0173f6df565efbcda5c8f1e66509883834f91dcb2",
+      "render_key": "1915f6af9e0bc495fec142c9dfe582fd30a40a50f7eecb7d2215cbbaf634627e",
       "source_modified_at": "2026-12-22T21:11:06.048866+09:00",
       "source_sha256": "f49e309c9a48edae7db0b98058462d6a165399d02a6f7c0575ee90c82c253fd4",
       "title": "Appendix · Temporal mode search · pilot600 · 결과 보고서",
@@ -2714,7 +2743,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "7bc1d3c6906646c1a51b97d2eba5d59fdb214fba3b8cbd20fb4c3e30ecd27199",
+      "render_key": "eb95404c4e6d1857a66a7195b06e82876f7e0bff16c25b2a7696a8c364d2e1c6",
       "source_modified_at": "2026-12-22T21:11:06.048866+09:00",
       "source_sha256": "4d57b87bd9a87182b56cd8369a5e947f69389635c4c0b0f59f8adf0404b45001",
       "title": "Temporal mode search · pilot600 · 결과 보고서",
@@ -2731,7 +2760,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "4c1442f91b8c7f9e6dbc32d7ad984cf922f5a705ae975dd526a66dbf1c9bcf79",
+      "render_key": "b595e0a38245641eb64c1f6bf6f82b19fab281055077e10eafa2d942db9fc7db",
       "source_modified_at": "2026-12-22T21:11:06.048866+09:00",
       "source_sha256": "f53efe7f89ffff7c0b5cf094c2ff7ed2c5dca014f2a31a033239ae668edefa38",
       "title": "Temporal mode search · pilot600 · 실행 명세",
@@ -2754,7 +2783,7 @@
       "pages": 44,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "1b91fb53e297a8db1bfd517f7f360ee3067e56bf066c5a9e8614734054f60528",
+      "render_key": "632a887659bd39c69e851adb15fd03c819cc1e77c6fd3501a30bdc03edc6f855",
       "source_modified_at": "2026-12-22T21:11:06.049866+09:00",
       "source_sha256": "058bc22c7b067575d1867f203b9d47726edb7358594deb93ce5bc57dfb2b02a6",
       "title": "Appendix · Temporal mode search · capped rollouts · pilot600",
@@ -2771,7 +2800,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "0141a4b1d8a58d925875af2e762744db64c024cf560b2a478bec3c81496b08ab",
+      "render_key": "67925ae2d985c91dcf94ac265879538b9ff45d2863bae82f10e1f7a4f787983b",
       "source_modified_at": "2026-12-22T21:11:06.049866+09:00",
       "source_sha256": "13d9ada4fdd8d45eb77998f83c94550a5c124b362ab2e02e0bfca58338fc97b1",
       "title": "Temporal mode search · capped rollouts · pilot600",
@@ -2788,7 +2817,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "922470590af467e7ecd6c98869ebf1cc221125f3e6e482beea1c1fc2bd9cc736",
+      "render_key": "e4bdd0d9a05ae785a5aeb8612806df48abc1b5849cd48a9e0a0af61bc1d05956",
       "source_modified_at": "2026-12-22T21:11:06.050866+09:00",
       "source_sha256": "a4fae78e9e8e15519ac1140065934fb6cd3c66161799f8601332d479cbf3a711",
       "title": "Temporal mode search · capped rollouts · pilot600",
@@ -2811,7 +2840,7 @@
       "pages": 44,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "746ebe3df70c95695ef7ccbbe80ace984433538ff4768ac6ecca11fe0613a8e9",
+      "render_key": "49e10f17d77ec71b543983a60bbaedea54272b89008d7d30cd30ccd8ea96427e",
       "source_modified_at": "2026-12-22T21:11:06.050866+09:00",
       "source_sha256": "a5d4fd1cefaf7c429deda583f6a7d15029f15cb2343235cfd506554836fbd13a",
       "title": "Appendix · Temporal mode search · capped rollouts · pilot900",
@@ -2828,7 +2857,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "c6973f21b322806b23b8c9a140500ee158afc07726bc2680310f737468df94f0",
+      "render_key": "1190111429b308a35cf40eb467d7e753056882dc7ec353a56ba8d1a49c509d8b",
       "source_modified_at": "2026-12-22T21:11:06.050866+09:00",
       "source_sha256": "4398e367b0cdaa1ed28591621b9d4040fa89c8eb6571f45e658b3940f48441cf",
       "title": "Temporal mode search · capped rollouts · pilot900",
@@ -2845,7 +2874,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "27bcc688bb9f297df35e202f3ac09c87b31af8e44b689bc7c764f2d65fab9bf1",
+      "render_key": "1de77422c9c2561b639ae26ae9a0c51dc5c178d9463def94ca9538129e391a49",
       "source_modified_at": "2026-12-22T21:11:06.051866+09:00",
       "source_sha256": "b0338db008242ca9426f0b7d53f5c68dcd39ceeab0b4e678f83ea4ffe70b7b72",
       "title": "Temporal mode search · capped rollouts · pilot900",
@@ -2862,7 +2891,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "b70cef4ddbb6d35a8bd48548a91832881f21e7e4fa0746ff23b7e7c7d8ef3b95",
+      "render_key": "208752ff3efe7a4334106a3d38de1ffebaad49737127f083604fd91e60573ac7",
       "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
       "source_sha256": "f13863114695ba97bb6801b18d3b171aefe18d8f7605318df8fc7ed550d098cc",
       "title": "Pilot overview · rollout/temporal_mode_search/pilot",
@@ -2879,7 +2908,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "49ae7648009537282a7dba9d88b2b305bc4a4296f37ab8f728d376d8a927aa6e",
+      "render_key": "62a0aef641d6ed0328ca68af269054434886d81dff5724e5b005b70ac25b46a0",
       "source_modified_at": "2026-12-22T21:11:06.051866+09:00",
       "source_sha256": "ffaae6d8c309682829c860ec44208a83e822d2fd0b6ed6efbf2a117a4ee811e6",
       "title": "Temporal mode search · 누적 pilot300·600·900",
@@ -2896,7 +2925,7 @@
       "pages": 8,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "d8343dfb2fdada3cbabf3a80c3c63fcaa8b61b3a80a8af4b3a92086871ddecd0",
+      "render_key": "286b24b7f58821b3f6b41c257675e48accdeb875136101caae652db8ddc7d00d",
       "source_modified_at": "2026-12-22T21:11:06.051866+09:00",
       "source_sha256": "09c0b48d0fa267d937bf9a5f5f717c17bb0351f3501a7263988ade0255a4e9a6",
       "title": "Appendix · Temporal mode search: 설계 원리와 기대 효과",
@@ -2913,7 +2942,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "b2da98878b16c60465bb7ed8d1d0400129f2fa2a5cb2b85f845af5b5afc8b0e1",
+      "render_key": "f438b1cd4ef89e381a3a42db2a047245303a0d4ee4ace325868477e2e08e4203",
       "source_modified_at": "2026-12-22T21:11:06.051866+09:00",
       "source_sha256": "f2433654901d0fb7941b7790a597429c027eeaaf15a645c238fdf43ee4c93aee",
       "title": "Temporal mode search: 설계 원리와 기대 효과",
@@ -2930,7 +2959,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "9f60fcae7f2e33327102716ffd6923b520275a50ddb5679425e833d082c50a11",
+      "render_key": "9e06dd20113c10e404cbee6f14ec2683e3a7e94546f0fbe3851d1d51439b6cfd",
       "source_modified_at": "2026-12-22T21:11:06.052866+09:00",
       "source_sha256": "7aab308d66603d97f9a9800cd149bbdf47615847445c02eeabf6dabed8232609",
       "title": "Appendix · 화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
@@ -2947,7 +2976,7 @@
       "pages": 20,
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/AXES.pdf",
       "project": "zero-shot",
-      "render_key": "e526cf200e3d8547c90026f2e9d4e9bfe6a3c9c78402edef7e8feb63f7701c91",
+      "render_key": "1d77fb81f59cd50f0e52a24d90391a7d43218939340c97f20199eadbc40bcf66",
       "source_modified_at": "2026-12-22T21:11:06.052866+09:00",
       "source_sha256": "50ffe01a26babcba676b7b14fe2d73c626f96ca4d33bb07154302d09418b052d",
       "title": "화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
@@ -2966,7 +2995,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "e5d582938787baf8cfd2de7cce99ae0cd98645d16cc4f18d2b09e9dbdb3b79b2",
+      "render_key": "64752d8e9621de46c3c1ae1b7abc0a25fe8c79a3e137dc506bc359bfe65bf7c2",
       "source_modified_at": "2026-12-22T21:11:06.052866+09:00",
       "source_sha256": "3bc206d3ab1a417b5127f4b228f4db67d79567ef57370325d6819c483a767663",
       "title": "화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
@@ -2983,7 +3012,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/SPATIAL_AUDIT.pdf",
       "project": "zero-shot",
-      "render_key": "b56f0549f9e0c33c652fa6a8bee0b510758542d8eca4258166d77c34365da2df",
+      "render_key": "2235184e65877b652864a9da31e68e1ddeeab30734adbd7cf07d7a959437b6d1",
       "source_modified_at": "2026-12-22T21:11:06.052866+09:00",
       "source_sha256": "99e5cd8b1d127f3ee796563024741f147d9eea59f50232e3b3fdfd30917365d1",
       "title": "이전 실험에서 초당 화면 수만 바뀌었을까?",
@@ -3000,7 +3029,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "b34ce82734d5fa1869423aa85005c6105da8420772740a290c7ee840cb88dbf6",
+      "render_key": "1bfe82bf200f41471ab50179c2cd35bd5bd4a9f791adeb51dd1eb1f62824e7a9",
       "source_modified_at": "2026-12-22T21:11:06.053866+09:00",
       "source_sha256": "a0041a08f3f99ba0f032e5ccdaab296e30914f42825d67a8d0ba353d753676bb",
       "title": "실험 설계 · 화면 크기를 고정하고 더 자주 보면 장면을 더 잘 찾을까?",
@@ -3017,7 +3046,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "19f9274a547ea190ad509016d6ab9596ffc85aaecd38e9f2215e1e2c297e6b78",
+      "render_key": "41f2ca26dffe77824be5f1926c1f97847f4c5bcbdf9b598f09e3c0078fd242e5",
       "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
       "source_sha256": "6d1709909a0643a759f1be2b4460aa0a3a4862422f611a138838ef16f3a95b45",
       "title": "초당 화면 수와 구간 예측 · pilot",
@@ -3034,7 +3063,7 @@
       "pages": 23,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "122caf3cd48e7c9aecd3300f251f1966b17484225cd910ae1d03ff433fbfba96",
+      "render_key": "1b4fb6553b6dc3c8a0fbb882af583527c2e77a4e3c9db892b7e2722775274fb2",
       "source_modified_at": "2026-12-22T21:11:06.053866+09:00",
       "source_sha256": "f8ccbdf3d41827a34bcfe910eb5186c0d57efecabb6e1d3449babcc528d94ce3",
       "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3051,7 +3080,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "9dd7aceb8d7874cab0e08b971ffae83933b2c96357e61ba08f9e3eb1a0e7e168",
+      "render_key": "00780be567ee316a0c94b46c63cb87c3e2174239e1ae74e68bccb900c08bc88c",
       "source_modified_at": "2026-12-22T21:11:06.053866+09:00",
       "source_sha256": "93c024e1b9f51b31bb865007ef5c4306d25020c3dd50bd074d34b19c65c07b6a",
       "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3068,7 +3097,7 @@
       "pages": 23,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "637a7f3b5c22930e09f645390a1386c9281229dc526f24b366c2fbd5db49a72a",
+      "render_key": "9304a9942c44d155bab82ef53b0ff0d04e8409e5266455bf388a59c0e428ec63",
       "source_modified_at": "2026-12-22T21:11:06.053866+09:00",
       "source_sha256": "fa6a1b4604d0032e605a2fb154f2ffa54c92a0a486d4b6a210d05f1c5b165be8",
       "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3085,7 +3114,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/600/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "fc75482048963488541d831f1be4bed328ce9411a265d814cf29c73a3acfffd7",
+      "render_key": "95d73f52793029dbb05e1cb1f7c167ccccd8c65b76dc74892584782752a661fd",
       "source_modified_at": "2026-12-22T21:11:06.054866+09:00",
       "source_sha256": "6f25095420851116ea1c3466c5839cf647240392d0f206eb9632fb5939a4bbe9",
       "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3102,7 +3131,7 @@
       "pages": 7,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "309158bf3c39f087b5ed50cc63a7fe953fb171707365a7be72037638a017dc5b",
+      "render_key": "d78fe884d704b2df016da7a826ed8c24ce8534111196ff98943271acbf21a933",
       "source_modified_at": "2026-12-22T21:11:06.054866+09:00",
       "source_sha256": "e048120afc7fa9be4cd342fea7bbe9c30e33a26d117da77a32ad5033a7000612",
       "title": "Appendix · 정답 장면 전체와 시작·끝 중 어디에 집중하는 편이 나을까?",
@@ -3119,7 +3148,7 @@
       "pages": 47,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/A_high.pdf",
       "project": "zero-shot",
-      "render_key": "271753b91e409925df913ea14481d2eb3d1b201ccc33e7fb3570e435b31c62fd",
+      "render_key": "797cf9320245edd4e3cfa8ac66fdbd1dff809cd72b94e86086838fa3dde4bdd9",
       "source_modified_at": "2026-12-22T21:11:06.054866+09:00",
       "source_sha256": "88cf850a5bc56b7a8b3dd10cc2ae3a98238ef0e469c12026eb61b929bce31ecf",
       "title": "A 방식 · 한 장당 목표 100,352픽셀에서 위치별 차이",
@@ -3136,7 +3165,7 @@
       "pages": 47,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/A_low.pdf",
       "project": "zero-shot",
-      "render_key": "c22ff5642436850322ae4de91fb786f229506257bc819e040050587f3a466424",
+      "render_key": "d7bb8a26e45246cd73cc64ab5fe7dbcefcca3959255a9f90c4cd11a28b2efd22",
       "source_modified_at": "2026-12-22T21:11:06.055866+09:00",
       "source_sha256": "388d67d9daf44efec91159243f0faa52d09c9a6603e8a65e35c6f9556fd714f3",
       "title": "A 방식 · 한 장당 목표 50,176픽셀에서 위치별 차이",
@@ -3153,7 +3182,7 @@
       "pages": 47,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/B_high.pdf",
       "project": "zero-shot",
-      "render_key": "6f6a83f95d783a1b7d22e2af420c434089aa05a161cfa57ce5a195626cbad063",
+      "render_key": "7a2579728d39b221d9c8b442aec84c1637ca8f6d096e51dc56f4069068ac32bb",
       "source_modified_at": "2026-12-22T21:11:06.055866+09:00",
       "source_sha256": "877141d7b9e0f98ede77c79b39c6f60c1cae821bc5f961ded31e2f279fc46734",
       "title": "B 방식 · 한 장당 목표 100,352픽셀에서 위치별 차이",
@@ -3170,7 +3199,7 @@
       "pages": 47,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/B_low.pdf",
       "project": "zero-shot",
-      "render_key": "a0a52c31f6b07f245ff9d3ccf7121a5617fd59796deb218c29261b0a0ec1a56e",
+      "render_key": "5abaa3ca45c3c81304ea7f8adb177c74a024a699a295391e2f42539158d1e302",
       "source_modified_at": "2026-12-22T21:11:06.056866+09:00",
       "source_sha256": "640074c4636c7a37aea70928bfe8dee4ec6159c214639ef2df1bbec517743ea9",
       "title": "B 방식 · 한 장당 목표 50,176픽셀에서 위치별 차이",
@@ -3187,7 +3216,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "cd9a11962e7fa747557ea1d4866a46cfe231d49e9a65d31b830d1e2bf7059949",
+      "render_key": "720f7730cd09ebce110659c8c2d7e91cbe4f3e3ff3100129cd099e82c34aabd7",
       "source_modified_at": "2026-12-22T21:11:06.056866+09:00",
       "source_sha256": "90a8c3b190006bf086c61571389dfd1807d210ade243b377d6eee0439ec3329c",
       "title": "정답 장면 전체와 시작·끝 중 어디에 집중하는 편이 나을까?",
@@ -3204,7 +3233,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "92d8806843ab0c877c5e3b823cc6a9366642577ff4235a4117d2f42f186be1c3",
+      "render_key": "bf57e7d9f8c768af69c270d854902c202e2ca84f79e5ce8c1839feef9b040ea7",
       "source_modified_at": "2026-12-22T21:12:18.315549+09:00",
       "source_sha256": "7e34b545923dfb908f3669a8bbd2072375960761dc62a94f18a68f38f216bc78",
       "title": "실험 설계 · 행동 전체와 시작·끝에 화면을 배분하는 실험 설계",
@@ -3224,7 +3253,7 @@
       "pages": 23,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "1cda3b3912c0b4a945708afeaaae57da5057c1485b364e31fdf2889b702e60bc",
+      "render_key": "4946e207bb0b56ef6e6d8265a9bdc305049b77ed54b4d90dfe2ab1bb4c60e4bd",
       "source_modified_at": "2026-12-22T21:11:06.056866+09:00",
       "source_sha256": "033dcc58ce0d24755ac0afcdac830fbc8d68d7615785ad74a4913f46ade3fe03",
       "title": "Appendix · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3241,7 +3270,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "ab200af186b5fe4c9e0daa3e37bd8d40537b2b1a94bf3432c974864c7a8ba0f5",
+      "render_key": "f93794fe78ba384fd8e882bf0f1c8915654555ecc14a918d01bf45f700c9b57a",
       "source_modified_at": "2026-12-22T21:11:06.057866+09:00",
       "source_sha256": "c35af22af299046a554fefe9966c9e72d932011b3fbec559f4d423017932454a",
       "title": "같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3258,7 +3287,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/SPEC.pdf",
       "project": "zero-shot",
-      "render_key": "f4f147f2fb0775368a059281fe32eac49da425313d7b738931e61bb801742fe8",
+      "render_key": "86c0b7d5c02b51b3997edd64b800f990aa94173c2f9ae578bdc1b3f7ee9606c3",
       "source_modified_at": "2026-12-22T21:11:06.057866+09:00",
       "source_sha256": "8ef0f4f7233b36843da56a0d281e33f1b755bb4af42ca76de3bcdd3cd98996fd",
       "title": "실험 설계 · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까?",
@@ -3275,7 +3304,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "071ecd202444e9a0b26d22be1ca7b9611d96c5ba1b1c6408b985ca66a1d80ba1",
+      "render_key": "cf6e48b80dd30cd2bc683ad999a71129f70a97bf1d7cd994f845aa4bbc6bf6a0",
       "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
       "source_sha256": "1990245f74fe411725113f0756a54f270142db3fa3b4c1d7222fc8ed5d980157",
       "title": "전체 장면과 시작·끝 중 어디에 더 배정할까 · pilot",
@@ -3292,7 +3321,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "998a46a17fa1ef6e34dc9e04ccf11daa7eb74d5a3a5b42f4b536f653766e1375",
+      "render_key": "b237b5bae0938b2617306e8d07d04e5dd6c154a4561c4f70930e75bf92f3747f",
       "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
       "source_sha256": "f82c588c662204b77a08fbc84cb66ed7b64124c335fea3589b2e65431501afe2",
       "title": "화면 크기를 맞춘 뒤 정답 위치에 집중하면 도움이 될까 · pilot",
@@ -3314,7 +3343,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/uncertainty/span_head/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "64818f1df0e1b00334e0dd9e3c0379f6e304f1446965ec229eff36324857555d",
+      "render_key": "7eae4e6386e5e2747841557e54696e26b249839a751d81ca86235f570c3bb196",
       "source_modified_at": "2026-12-22T21:11:06.057866+09:00",
       "source_sha256": "e8cb91a2ec51a288020801220f4d2d8bb4a04482986327bc7b9855239718875c",
       "title": "Appendix · Span 전용 LM head와 zero-shot 비교",
@@ -3335,7 +3364,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/span_head/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "93c8c0698dcdf18c42431745dfc2e072c9bcad1ebd6b9b473214b370541003df",
+      "render_key": "c22529e97122b11af4198be32778d770a8899729db34327006455f3c77338df1",
       "source_modified_at": "2026-12-22T21:11:06.058866+09:00",
       "source_sha256": "dbbb7d0c5b88c24bea0a8df608f09a99d65a8cf0f3bd8afecfe0739252bbbb8f",
       "title": "Span 전용 LM head와 zero-shot 비교",
@@ -3352,7 +3381,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/uncertainty/span_head/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "bdf0e3e12737c3e4be5b4c817999ab53a9318ec7063413794e2f10503dec35a6",
+      "render_key": "8f2312d9e7ab0b7a5f7e2b5a0dea3510c952a37d41c2264e195821ef70794755",
       "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
       "source_sha256": "41ff80cee262dfb8e28427b601dc658dd97f231c6a6d14dbc850d43b4d6b1f15",
       "title": "Pilot overview · uncertainty/span_head/pilot",
@@ -3369,7 +3398,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "8f038c589a8a28442ab000c11c9c8ca8b2e8747c7c96e40b6f4663ed6c0d9594",
+      "render_key": "aa473cd433e8090399d6548a562013ed83ed58e3587914ca380008ef254c3019",
       "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
       "source_sha256": "609eb00b9be37f016d2e0a4f08ac66fad5d3c07c6c8a112b5f7c1a1a25bd6da4",
       "title": "Token uncertainty appendix · full · 9,404 queries",
@@ -3386,7 +3415,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "25e2b0af23aa04257609315125c6948e35767a33aeed46d29c85d02fd5aa7f2e",
+      "render_key": "f31d438198e093913bb620ccb97704e700e03868bf1c3575891d7ed9ec6db46c",
       "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
       "source_sha256": "c83143c7f4397842a67d481225466f19a591cea5a73de5822fa992b182bcf707",
       "title": "Token uncertainty · within-path 비교 · full · 9,404 queries",
@@ -3405,7 +3434,7 @@
       "pages": 9,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/confidence_error/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "b3c39d5789fb4b584ee90702475997844f6dafc2a2a1c52457f77f6f4e1fb435",
+      "render_key": "e7d641439e474c6c70521fed4de5fef0d87232f253aac325c34986e9c3a83bab",
       "source_modified_at": "2026-12-22T21:11:06.058866+09:00",
       "source_sha256": "532a3a468fe556bddd0c237375c08f45bfa1f50896aa7ee0ff49c7b32251f072",
       "title": "Confidence와 오류의 세부 비교 · full · 9,404 queries",
@@ -3428,7 +3457,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/confidence_error/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "55fd2b7ae0ee73c5fdbb63033b4e0d738b1f8aa22bba547be3cbb609ce271e42",
+      "render_key": "242476492658bc20739d4a6f02148d990fce88aa2e1283633dfeb3af06630942",
       "source_modified_at": "2026-12-22T21:11:06.059866+09:00",
       "source_sha256": "1a4613853cefc58d697f00dc110e34d2ae44a7e44ae64af198592d41f44ce41e",
       "title": "Confidence와 시간 구간 오류 · full · 9,404 queries",
@@ -3455,7 +3484,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "5cefd523599ef76bdb644d0e1b38887567c01260a22040ea68578830fce8eaaa",
+      "render_key": "01bfa5166ae153f25c0eba3a33ceb183634ecd5f485034fb4bba9235f135d82b",
       "source_modified_at": "2026-12-22T21:11:06.059866+09:00",
       "source_sha256": "1a53149447dc30d32e437361b7d6543b43b47fcb2b56d77d4e7cd94f917b118d",
       "title": "반올림 기준 자릿수별 불확실성 · full · 9,404 queries",
@@ -3477,7 +3506,7 @@
       "pages": 12,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/entropy_error/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "33c4084bcfb784f47d00cf448331818d439eeb9a2e6904db195e86e85aa10600",
+      "render_key": "4c31dcd699569d87ac0d6ec1fa210b3710ff5a82abf56620aeed11b8dc07a949",
       "source_modified_at": "2026-12-22T21:11:06.059866+09:00",
       "source_sha256": "5ab86e18d52e517a01f1c607be06906e1ba854f1531a3cc76e645b4c04b3d218",
       "title": "Entropy 상승과 최초 오류 · full · 9,404 queries",
@@ -3496,7 +3525,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/top30_renormalized/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "977fe212a51500e309df7963c665328af8f9024c9cdef9236b1f0616d1832490",
+      "render_key": "3a69be54f6e0f0ab16f51755dced62c0f01db64b004e918fb4482b530f850719",
       "source_modified_at": "2026-12-22T21:11:06.059866+09:00",
       "source_sha256": "eb23d8e3255502bef8ccc5d354f85572b2f021b25e6a9e5294bb240385655923",
       "title": "Top-30 renormalized entropy · full · 9,404 queries",
@@ -3513,7 +3542,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "cfac975dd1cccfa23a6a7a10e7a962b9d53b4097d8be46f863553374f90fd1c8",
+      "render_key": "cef832be483fdfaa8c1fbd4acd105dd362c58331fc9a2b5b1b8cf92b031791b0",
       "source_modified_at": "2026-12-22T21:11:06.060866+09:00",
       "source_sha256": "d6cbec1ffb145c9f6cfee280d81d917188cedf2401777578c15d42a3f9ed937f",
       "title": "Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries",
@@ -3540,7 +3569,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "8da38393cfea7e126dd4c3210cc6d6c128613631eb621b8b689f591af35c2855",
+      "render_key": "718396de52c410b761536cd035dfe930ea504f74fc1341a392644186b7d6e320",
       "source_modified_at": "2026-12-22T21:11:06.060866+09:00",
       "source_sha256": "b4afd2feee2ea464d47f99da83d27299e6677685aa544287037ea51ab23ab63e",
       "title": "정답 가능성을 유지한 숫자 단계: 세 축 분석 · full · 9,404 queries",
@@ -3565,7 +3594,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/first_error_distance/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "2780f7ba4cc866e23f94d1398292436a875ba507ea53cb39d9a653b8cdd033a1",
+      "render_key": "20344a927b8f085320562c9b1755ce3fde383815c94110d98081c6f72f20f207",
       "source_modified_at": "2026-12-22T21:11:06.060866+09:00",
       "source_sha256": "df71d79c990b8887c752cb5dfa60897a84ec78cdb168c9896a0f6c23ea5dacba",
       "title": "최초 오류의 entropy와 GT 거리 · full · 9,404 queries",
@@ -3582,7 +3611,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/within_path/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "0e9ddb2a6772320c0e12cd2e1154f07b7f8da81d8c868714bd51cbca3632375f",
+      "render_key": "2ac198b3bac6435140b0ecc9eaaa9b7c3a0385347fe9aeab2f74693510b91b36",
       "source_modified_at": "2026-12-22T21:11:06.060866+09:00",
       "source_sha256": "b7ce61ed59dddd030071b7e54de7865670d43ecddbdd1d9c813cd7673827b559",
       "title": "Within-path 상세 결과 · full · 9,404 queries",
@@ -3604,7 +3633,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/within_path/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "5fc0000bc51d36eeb2a95df78da4cea7f7d28245dbc643aa3ee64ed211828c2a",
+      "render_key": "0df0207bb549f9efe314d96c85945827cc606fe0adc18cfed175c6a29973e2e2",
       "source_modified_at": "2026-12-22T21:11:06.060866+09:00",
       "source_sha256": "852826f3441a0b4270934d40387ed07f99278336e8c95bc6ce23de8722e4bbb6",
       "title": "Within-path entropy 비교 · full · 9,404 queries",
@@ -3621,7 +3650,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "f7cd6d1b45be247f20a4921887fd7b2be8a80a97fcaa366142ce361a68305533",
+      "render_key": "5b8e3905320398921b05b7935ea6111f02e5405a99ddca2de0038442d1740d83",
       "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
       "source_sha256": "15d1d6a24825ca83b1853527620ffbd3a3fe9dee4a08a81e5938a361c044c41c",
       "title": "Token uncertainty appendix · pilot · 300 queries",
@@ -3638,7 +3667,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "22092d931d82d7217f8f324988993dd4402f4aff35074a39934984784b4cbbfb",
+      "render_key": "17664715d3325c0b1d8c0ff59b67c785b93f2bdfbdc11524d0c3acd96c02c5fc",
       "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
       "source_sha256": "55a6ce3c9ae80b281a94a5429d1f3653a0896795cfece753038307f9747ae13c",
       "title": "Token uncertainty · within-path 비교 · pilot · 300 queries",
@@ -3657,7 +3686,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/TOKEN_DISTRIBUTION.pdf",
       "project": "zero-shot",
-      "render_key": "7d1bf7a439dc0cbe4b6c79bc9737d6be77bb4e6bdbb7d57df996bf79859d5147",
+      "render_key": "17846fdf19ac9f78299145b98c75ef5b03a36591e3c244a13d1b7900c8d16f0c",
       "source_modified_at": "2026-12-22T21:11:06.061866+09:00",
       "source_sha256": "9c454edc9d039696f58fbbf4f578589bcfd9f330d372b94367935ba629acfebe",
       "title": "TimeLens pilot: full-head autoregressive top-30 · pilot · 300 queries",
@@ -3685,7 +3714,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "367cead41a42074038bff5e174359e5bf0c936da1f282ca97ef4acaae0d76b3c",
+      "render_key": "5f8e8c8ae6d020132e48c10d3d02765406ff94e4c9674ef6c711323fbda45dc7",
       "source_modified_at": "2026-12-22T21:11:06.061866+09:00",
       "source_sha256": "ce587a3a7eae96c01e7a86c74506a7864a028e7263ed229f8413ccef2bf28898",
       "title": "반올림 기준 자릿수별 불확실성 · pilot · 300 queries",
@@ -3709,7 +3738,7 @@
       "pages": 12,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/entropy_error/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "83c036ee5b85ee34447ac42fda5b1c55ad3a560d0503778aa594d461d165fcee",
+      "render_key": "567aaa038bad162a800a467bbd11afbf2301cfb0837d8a13131e258f3eb0c693",
       "source_modified_at": "2026-12-22T21:11:06.062866+09:00",
       "source_sha256": "e5cf537b9d0c08d4f16c1db5d43c3b7aec0fa7133e9fc9f59104e4b4280233df",
       "title": "Entropy 상승과 최초 오류 · pilot · 300 queries",
@@ -3733,7 +3762,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/entropy_iou/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "eefa65fedfb764411c9f2c34a737b035e910b3d574627b4a1e90bc540a2b4530",
+      "render_key": "d1a229bf86f58eb5bb9c80e2abfc6e0fd55163b55e1fce2a82f9eca0294a2a6a",
       "source_modified_at": "2026-12-22T21:11:06.062866+09:00",
       "source_sha256": "62ac448be3874e06ede2ae57223806f968b7f7d9eae41e3c7419266daac15b64",
       "title": "Zero-shot entropy와 IoU의 관계 · pilot · 300 queries",
@@ -3750,7 +3779,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/integrated/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "f63b3a638012d3b13b8040913600df32c26152854b7c431e97a57a31896befcc",
+      "render_key": "8bd840bf0e1505397d8ab5dae35143f2e50db1114391f6259f1099982712d08f",
       "source_modified_at": "2026-12-22T21:11:06.062866+09:00",
       "source_sha256": "1f03fe3bc54d83bd3cfc1fbda67cf0da9151cc38507542780bd380c5d08964f7",
       "title": "세 entropy 분석 통합: 읽기 쉬운 순서 · pilot · 300 queries",
@@ -3777,7 +3806,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/numeric_uncertainty/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "4275787d4ead5646773309d489679b7ad84b28b8a635f4a51c33d939b25cd3cc",
+      "render_key": "b7887a3e90c3be2c973055871f74da460f5be973622647dea2494ba5d39264e8",
       "source_modified_at": "2026-12-22T21:11:06.062866+09:00",
       "source_sha256": "3f6742a28d98a62329ecd27ba2208ddf1aad13008e6f8ba4c0efe17e40a3aaf5",
       "title": "숫자 생성과 나머지 토큰의 불확실성 · pilot · 300 queries",
@@ -3801,7 +3830,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/prefix_entropy/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "492d558a637a52783e3ac56ccc21f1ba211968c886d7be8caa866a277cd7b139",
+      "render_key": "673784a0340c56dd681495b6b35d157037bd521fb6ae83bb395b3dc897121b56",
       "source_modified_at": "2026-12-22T21:11:06.063866+09:00",
       "source_sha256": "278c2bf5d9eb5ceefc37bf6a913ed3fb48bbc99dda30cd324945c49996151708",
       "title": "정답 가능성을 처음 잃는 생성 단계의 entropy · pilot · 300 queries",
@@ -3821,7 +3850,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/top30_renormalized/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "fb56f26a02b0602e8104c2529d1a5e25420f4fa3c7e927bedf0cfe0eefa6dfcd",
+      "render_key": "34a793e5ddc036833d001bb4415aa1d996dd457441b215243cb172ca2227e334",
       "source_modified_at": "2026-12-22T21:11:06.063866+09:00",
       "source_sha256": "92c6ecdbccda3ea4f13b9666af0a68c4d66db7ff2c01c3e1790942a632d6aa6f",
       "title": "Top-30 renormalized entropy · pilot · 300 queries",
@@ -3838,7 +3867,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "77f2555cd3be3e766a68d6797f909dc688ffd82d0df9c5cb936b1381603bf59f",
+      "render_key": "ad3f88182ebab1a0fe119113ae20fd04a9bca6f1597030da4c60d5c90f5b85ef",
       "source_modified_at": "2026-12-22T21:11:06.063866+09:00",
       "source_sha256": "9886d4b71e9d12f6ea7b4d08695fa0170f9efc1efdd48afeef827200ab3818f7",
       "title": "Appendix · 정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries",
@@ -3866,7 +3895,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "cc3c4024c3a5f30ae90d8da5e65758a953ac48bfe1b572f50d4c61993fac8012",
+      "render_key": "47c8f47ddc6bafa8b8c849a5a293061afd757ac82f61ff7736399a34695158a2",
       "source_modified_at": "2026-12-22T21:11:06.063866+09:00",
       "source_sha256": "d6c20b9f27f1bbd91ad58e28d8ade8edf77f02fa51b2de029faecd3c6f259077",
       "title": "정답 가능성을 유지한 숫자 단계: 세 축 분석 · pilot · 300 queries",
@@ -3883,7 +3912,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/within_path/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "083bff223037778b1bf01eccc7870576b28a80b3219fd5c64d48821e3618ca4d",
+      "render_key": "f3995e88583be7aeb0e2e060ea20c4457444c434e2db1131596468b2a69129d0",
       "source_modified_at": "2026-12-22T21:11:06.064866+09:00",
       "source_sha256": "5401438bbd87f1994fccd47cc01505c6cda55d8782d9321ff2d99351116564f0",
       "title": "Within-path 상세 결과 · pilot · 300 queries",
@@ -3906,7 +3935,7 @@
       "pages": 5,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/within_path/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "d6179daf559e57ef8034c0ae16b430c1a7702ab246ffbe13c94764ade27ad76b",
+      "render_key": "2d24d4a6bd5825305df550cb7021fe8e2e8af213bfb7c35431eb401edc4e9e24",
       "source_modified_at": "2026-12-22T21:11:06.064866+09:00",
       "source_sha256": "98dcf164924804d1f05a483001832838810b617d6020f7923c2331275ee27955",
       "title": "Within-path entropy 비교 · pilot · 300 queries",
@@ -3949,7 +3978,7 @@
       "pages": 6,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/integrated/digit_role_entropy/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "9b49e8bdad8ac0d3a765e290e397178dd67015d09bd26e99e2d6ff78afcfa5f2",
+      "render_key": "5a29ec4e14104a2245403f2f90b5d759104cf673d254bd05076f13988171262a",
       "source_modified_at": "2026-12-22T21:11:06.064866+09:00",
       "source_sha256": "95863e5381b186914f1ae61933dcdd73bd6ec5ffe7a71b8aa428c544425fc2bc",
       "title": "자릿수·토큰 역할별 entropy: 반대쪽 시각 GT 고정",
@@ -3972,7 +4001,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/integrated/endpoint_gt_entropy/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "49e188fb5fc656dce42a6ab397e8998d5dc1a109f92c632a1633034422f332ac",
+      "render_key": "546f38783497d58b0a805bbfc65438951ea65453feae378cbf6586576fe927a5",
       "source_modified_at": "2026-12-22T21:11:06.064866+09:00",
       "source_sha256": "012dc479067e6872630afb1e7a222b8a6921caab5ff1f063ecf65060da3bd55c",
       "title": "반대쪽 시각을 GT로 고정한 endpoint별 entropy",
@@ -3989,7 +4018,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "0fb113c5f70494b1914229bece2c145eb7ca1fbf52b99565444eaecdabeba365",
+      "render_key": "174696355f18afdcc7b0a8427eb1e16e4ddabb6287d6018edf7264636525f112",
       "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
       "source_sha256": "8ccd3e2f24460209d7506e661cf5489705c50d7fc0bd4de8eaa8ff3cd12ecd77",
       "title": "Token uncertainty appendix · pilot · 600 queries",
@@ -4006,7 +4035,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/600/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "c8c9ee30c7930778b3525e9500b2da96e8519da6cee19f2d5a6cbabbb732b34c",
+      "render_key": "5fe3d6ef9dbc9e14dff872fec9b0df4bbba0fd7cc4dddbecf799e26a8432d547",
       "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
       "source_sha256": "b7c15c0cc44375f25d6376c4303aace603b7fbe4af39e0fb0c4685f355e10372",
       "title": "Token uncertainty · decoding 경로별 비교 · pilot · 600 queries",
@@ -4023,7 +4052,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "a8e79ec8361e221de3a5ac0af42c8b75377d3f0dc546fc988f60193791fd3036",
+      "render_key": "dc8758b86f8f8677a13c932611a1b06f5b0a1c6ec50f22f01d0743667c205a76",
       "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
       "source_sha256": "69ba468a1c5dce547cd088e3f091fe968a1d568ceabcb577261df53f967aae6b",
       "title": "Token uncertainty appendix · pilot · 900 queries",
@@ -4040,7 +4069,7 @@
       "pages": 2,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "5e04a12de6247d1f187c616a7d83611b2716fd4d6a982d802acfd51918fb462c",
+      "render_key": "7a2dd9d7d07d3c944b9a7b927a840e9833de84fcd0a4817361ebcc0d8cefb15e",
       "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
       "source_sha256": "5c1009e75189a3b9bcd16d78656e6a50cf65013cb934f617a14136211e07df4e",
       "title": "Token uncertainty · decoding 경로별 비교 · pilot · 900 queries",
@@ -4060,7 +4089,7 @@
       "pages": 4,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/confidence_error/APPENDIX.pdf",
       "project": "zero-shot",
-      "render_key": "8bc5e25acc81d7a647cc17dc61ea67a7a5e8eaf980249c6576cbfa53d67c2929",
+      "render_key": "916712facf51323f224ea31a5058c0ebe46850450358b51f001f5ab82d52ce67",
       "source_modified_at": "2026-12-22T21:11:06.065866+09:00",
       "source_sha256": "0e21577f938bbc9d0bf82ed5125939e37ea7e38a022f60fd201759edfa2d0486",
       "title": "Confidence와 오류의 세부 비교 · pilot · 900 queries",
@@ -4081,7 +4110,7 @@
       "pages": 3,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/confidence_error/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "5aeb55d80a2ed2030e366e63e3f07b107816478f3b496ca01c5fa12a3c1720ec",
+      "render_key": "3ffa68bedf20734ec8492506d539b45e5ef532ab06da106f5e42cbb543e4f22d",
       "source_modified_at": "2026-12-22T21:11:06.066866+09:00",
       "source_sha256": "871777f05c983a7f56461bf669adc77b96e023adf1a2efb1baa5c21d3a206b22",
       "title": "Confidence와 시간 구간 오류 · pilot · 900 queries",
@@ -4098,7 +4127,7 @@
       "pages": 1,
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
-      "render_key": "cd5adcc1b7bcf7577e24ea87362c50aa726a8ea46a414ca9a791f2712b003614",
+      "render_key": "1c2c02556d2dbebb37e3565b40f66818388d190e831fd18afb5d5dc63e31e161",
       "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
       "source_sha256": "b42872776b7a6ea728af97e25ff1c63e8adb77e640f3c647630256603ea4c4b3",
       "title": "Pilot overview · uncertainty/token_analysis/pilot",
@@ -4107,9 +4136,9 @@
   ],
   "files": [
     {
-      "bytes": 54234,
+      "bytes": 54629,
       "path": "README.md",
-      "sha256": "99deb8dfc1ad3b23fe95eb133ca3a349a8b55104b05d0b1317384dc18293798a"
+      "sha256": "2d1fa23245f7c2ae7ac974f989581d7ee7d7c6c9d1ed512970437301e53d7f86"
     },
     {
       "bytes": 8785,
@@ -4127,9 +4156,9 @@
       "sha256": "c066d09f9e6f6c0ece401cc7952c432219706dd078bf55afebb805e06e4ffb5e"
     },
     {
-      "bytes": 19754,
+      "bytes": 20961,
       "path": "_lib/family_view.js",
-      "sha256": "cc8bdd29fc870cb6b1054b5d471137ff5ba301a73e3e0d431a08c689c43f5d1b"
+      "sha256": "e346edaecbb18f2714243d986f0c9fc160d6dd2b6d7a286c4493094ec5e946af"
     },
     {
       "bytes": 1781,
@@ -4662,6 +4691,31 @@
       "sha256": "46dae99222596ce6880fc20ae6ab40b03387af3c1973a62f91cb210aec6d1238"
     },
     {
+      "bytes": 97,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metadata/progress.json",
+      "sha256": "afce71b44d7e41cc6afc828e77dadb3ffc3283e34128cf9c005010d25fd922e6"
+    },
+    {
+      "bytes": 264,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/cpu.json",
+      "sha256": "2e801f1d7b467b0ca5c5e2a444d71e328a41e0034750eaa72190c3ac844fe7f9"
+    },
+    {
+      "bytes": 6153,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/smoke.json",
+      "sha256": "c01f4d9e293fd9bf57899d8f59953c556d9e174d7d0906ede5e571286939b4b2"
+    },
+    {
+      "bytes": 87,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/smoke_view.json",
+      "sha256": "adc1d21f7853523efe2c3eb82c227813c0db3c1d7ca440c363f8ccb6c1da5af2"
+    },
+    {
+      "bytes": 587,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/sources.json",
+      "sha256": "010575bd33ba76fa1b8cf55c86e2bda457e648a9e7264957cf10c6d2c0e11f7d"
+    },
+    {
       "bytes": 1163,
       "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/validation/interim.json",
       "sha256": "d4cb715cfef6542ce984a07dbe71fa81fb041f8cfa769d4c4a3b6b4c871a662d"
@@ -4827,14 +4881,14 @@
       "sha256": "77b444e39c9c876a83bb6e20e7c88abfac133bd0950081cd5db08e73f3592f49"
     },
     {
-      "bytes": 78036,
+      "bytes": 80528,
       "path": "archive/links.js",
-      "sha256": "8a2d4c670a10075612cfb6fc966ceeff887bad2e26bb2c706bb08e0c96e15cb6"
+      "sha256": "224e171a38492b98fff0a49ad6e577d3b0e211a7b2d2c8447dfee1ac0befb59e"
     },
     {
-      "bytes": 44381,
+      "bytes": 47510,
       "path": "archive/resource-index.json",
-      "sha256": "0853b36d2f521025510301502f818cd9c94ba3b241e048f50b8ee61cfa92d2fa"
+      "sha256": "cf58a21b34b008a278515d980dbf252a15b5ca0e197ae75dee9b463938128b9e"
     },
     {
       "bytes": 10414588,
@@ -4847,9 +4901,9 @@
       "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
     },
     {
-      "bytes": 50281,
+      "bytes": 51236,
       "path": "artifacts/maintenance/family_catalog.json",
-      "sha256": "46fd56a3270849cd773dbcd844359db83f8db846247371e9866c08848760f773"
+      "sha256": "d7ea996cce2f60f784ac896da58ddc5b7d6ad05022b632d426f1b85e5b8a0796"
     },
     {
       "bytes": 123606,
@@ -5312,6 +5366,51 @@
       "sha256": "ad919de863594fc3c42946f1d86c6ca303316f1409012ca1494945d304b6c776"
     },
     {
+      "bytes": 1728,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/overview/web/view_manifest.json",
+      "sha256": "237fc58785f87a9f84313f48524f418f4fe7a706b16b27c56e56d8caa55eb241"
+    },
+    {
+      "bytes": 67235,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.pdf",
+      "sha256": "e86eec42afd090e712778e7348ec0bda41354ab30d3afda51a8cc2580249d7ad"
+    },
+    {
+      "bytes": 101576,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.png",
+      "sha256": "a0af26250e51c6c8e02e54d175c0bee33a22a789f47afb822f3248b6b74a0e08"
+    },
+    {
+      "bytes": 69466,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.pdf",
+      "sha256": "ea65521c5271e6361e56072655d5d18e10cdbd88b2a76be826324ec493492cbb"
+    },
+    {
+      "bytes": 95029,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.png",
+      "sha256": "7098e4aaec8a2b14d4f16d7001a0f70d7b11d83745ffc7f39b53e3b16fea5a71"
+    },
+    {
+      "bytes": 59645,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/candidates.csv",
+      "sha256": "259c55d5aaf2abb3512d23ef1967e5ccd3cd57623955c11724c4482bb15a7257"
+    },
+    {
+      "bytes": 471288,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/nodes.csv",
+      "sha256": "bb3125c0dc656e0ae06b473afdd484ee1c7981be975efa1ecf691decc0e87037"
+    },
+    {
+      "bytes": 132725,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/steps.csv",
+      "sha256": "45e2902115fe28c7ed5fa29191ac9b67294272cec2a79560e2a346bf07e281b0"
+    },
+    {
+      "bytes": 1346,
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/summary.csv",
+      "sha256": "8c51e31cba0d9b7159c0bbb97c4bcec5515caedc02d7a3076783d3ebbf87483c"
+    },
+    {
       "bytes": 1584,
       "path": "fine-tuning/artifacts/runs/charades-timelens/free-single-grid/overview/web/view_manifest.json",
       "sha256": "10d3aec4f953cbf5285519fd60e96896260bc9b747c596174b42a574d01a811d"
@@ -5427,9 +5526,9 @@
       "sha256": "31681b8600fb785008bc88d0329aee5e511c7d97ae41faa68de2e66537aa3528"
     },
     {
-      "bytes": 3021,
+      "bytes": 3265,
       "path": "fine-tuning/artifacts/runs/charades-timelens/method-comparison/pilot/256/web/test-miou.svg",
-      "sha256": "01d95004872a9a57a225c202a5ac8fb930e2d28b68c1a36fd4c68e5ce6ace314"
+      "sha256": "14b7fdf0d42d20e3edd354033a5d99ba93a1839efb21250acf43359496a9d6f7"
     },
     {
       "bytes": 2196,
@@ -5962,6 +6061,16 @@
       "sha256": "38bd5ae646225902dfc4aa31eab899648b4f83cd0166e323bf284b86c25f3f48"
     },
     {
+      "bytes": 22469,
+      "path": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md",
+      "sha256": "ce0859ea984547d1860a59b4c680431471dab466571d7b4744c6c74e291767f9"
+    },
+    {
+      "bytes": 4898,
+      "path": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html",
+      "sha256": "1202fcd9156c862cdb7d044856ff731381b46937a0dffaf04d29c309327e4734"
+    },
+    {
       "bytes": 17462,
       "path": "fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.md",
       "sha256": "9e871d674a338f16b549cab64c328e372301c1b401e6a758bb9ef886462ea417"
@@ -5982,9 +6091,9 @@
       "sha256": "cbcc1ee8ef6d056186897168cf636cab18159e68d62b34e8939c5a8908db5abd"
     },
     {
-      "bytes": 7639,
+      "bytes": 8299,
       "path": "fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md",
-      "sha256": "e52839e7de42eceb56c7926872c522539e189203945ea70ab2d2e5b78d922f08"
+      "sha256": "157f36852e4129fef4173c4bb4519e202b80b6852976573e9c2480992d8c4c9f"
     },
     {
       "bytes": 4806,
@@ -6037,1059 +6146,1064 @@
       "sha256": "48adc5c14d99a196dad9838912a7413b789952a0568d640ff5b9a62d946279c2"
     },
     {
-      "bytes": 80494,
+      "bytes": 81538,
       "path": "index.html",
-      "sha256": "5b06fb83034d18646e2ac87e9ce6496b9898c50e387a662d0e1c2e24f24f63fd"
+      "sha256": "7bdc9c4531dab4c74e160b0927bc99caa3f03d897586d1ae3eea30a14329a3de"
     },
     {
       "bytes": 449942,
       "path": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/APPENDIX.pdf",
-      "sha256": "13b0117c9e831c5fb47391c88918e73386bfab3345fcd28f1a23c90603cb2a6f"
+      "sha256": "62eb4ae78b3b627cbc08e6e49b3e53047a8a576a6e8dcfdb4096ad0467fc7f21"
     },
     {
       "bytes": 752651,
       "path": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/200/REPORT.pdf",
-      "sha256": "e48689b5d2f299443fb8815621c9ca543fee06ee852643cfd52bfbcc05ebfbed"
+      "sha256": "0b8924944bde8d31394061fc8e1ca1085b7dd8a716fe1c84dc0d754e1d20c05e"
     },
     {
       "bytes": 197423,
       "path": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/overview/REPORT.pdf",
-      "sha256": "51fb8a0cf963c4c439d2b078f704fabb248835704e98b31c2de1663d0f91f394"
+      "sha256": "0e0f77b35d9d6fd74a40d794b61f5d040bca5893bbfc39adecc81401136a2ae5"
     },
     {
       "bytes": 408337,
       "path": "pdf/attention/results/input_order/timelens_instruct/full/9404/final_report.pdf",
-      "sha256": "b69f1dad39671fc3187b6c0360faeb8a709d273126f285b7b3f038328c66b808"
+      "sha256": "f1636249fa6eba89936c453b1001cd27fe65e63ddef2e91099e4eb04972f3639"
     },
     {
       "bytes": 508997,
       "path": "pdf/attention/results/input_order/timelens_thinking/pilot/300/FINAL_REPORT.pdf",
-      "sha256": "d3862e1f1fd00c9db6c759935bca3409e13e7ba0dffc647ee24ccbc8766c41ee"
+      "sha256": "be79f46a68a26cd26f156e8fc7435493effbc2a7390ac17acf49f37aca4cc58a"
     },
     {
       "bytes": 332088,
       "path": "pdf/attention/results/input_order/timelens_thinking/pilot/300/REPORT.pdf",
-      "sha256": "ac0f44a56ef1be4b2ff1a8d1bc5b6cd1bcea7c9459e2278115297e85f52c51e9"
+      "sha256": "e04dfab7f7a4e917b888d37efa14b6ad3443647896cf5228b854501ea8cc5ad3"
     },
     {
       "bytes": 379605,
       "path": "pdf/attention/results/input_order/timelens_thinking/pilot/300/SCHEMA.pdf",
-      "sha256": "1c08e62a14a35c811003a53214a6d8ca659c63fa2c5b302fab624281a2fe2f0e"
+      "sha256": "df42d5d68b416186ab926fa6b61b164db2141c3f61c20d3d5687554f6509c770"
     },
     {
       "bytes": 179059,
       "path": "pdf/attention/results/input_order/timelens_thinking/pilot/overview/REPORT.pdf",
-      "sha256": "9011d8319973598976fc41505edcf930f3b845876b62890ea5bf1b5901d99db2"
+      "sha256": "849774094876f30087efb3b474b953d8437d8cc34cf009344ae911a1ef6ec0ac"
     },
     {
       "bytes": 473415,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/REPORT.pdf",
-      "sha256": "7369e12ab9f4d56ff981ef35f3fb301894d606dd6ee21b35cb52be290792c895"
+      "sha256": "e788c60f9c975257e901d704cc90a9a376a930b7e3cc9858f471658feb3430e7"
     },
     {
       "bytes": 650041,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/dynamics/FINDINGS.pdf",
-      "sha256": "5af1061479079a1115e245a5fd80ec9cde226a666312d71a8c78e07b6e2e3a13"
+      "sha256": "40f3b2b2f9a179636d4aca483484608595f12495fb5589894a214b6329220447"
     },
     {
       "bytes": 730222,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/generation/FINDINGS.pdf",
-      "sha256": "055eee38ceb2f0284a19209fc978faf93219d43ca2898615a39fd758f2bfbe79"
+      "sha256": "0396b474df2c4462f02865604784445c45bfd7756fabc099ba976f03712a3f11"
     },
     {
       "bytes": 624399,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/generation/distribution_analysis/REPORT.pdf",
-      "sha256": "a81f5689f331a5bc5534f9f693e8f33954191a1f17e004f8d3341e9804df3ae0"
+      "sha256": "cd782fc0d329920777e1643624c48a815c0acdd620d9b826347b7d0b8f3b7244"
     },
     {
       "bytes": 341296,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/APPENDIX.pdf",
-      "sha256": "c17d8bb7bd26accda657580ca73f9be4862eb73bcea347f2c7e76de5f677ee3b"
+      "sha256": "935110c466586460875d67c1dca8414f5c1e5ed6cf0826211979045a3d2ab8f8"
     },
     {
       "bytes": 536672,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/REPORT.pdf",
-      "sha256": "3339effaf8ce0623a904a45e6e3a91fa9c76c7932f57fe8204fa9071228b8e0a"
+      "sha256": "1f372342315bddfbd4e90acf5d3f0a3cfe2c9a54294a5086886f2a7876f68ebe"
     },
     {
       "bytes": 621319,
       "path": "pdf/attention/results/token_attention/mtla/pilot/300/query/FINDINGS.pdf",
-      "sha256": "e9e8dfeba7f03e82c81e65f27137a4c2a6cec1425680400434331e2777d56be1"
+      "sha256": "35ce4839ec58de95d81183efdcacd69cee49d9ffed8c822115857b6f637d19c3"
     },
     {
       "bytes": 181622,
       "path": "pdf/attention/results/token_attention/mtla/pilot/overview/REPORT.pdf",
-      "sha256": "e085aaa524cbfd0e2c0990d8d073aa0112f422e477aa6e51288f99ef74d1872a"
+      "sha256": "c5c1dc02570a19efd59d4a33e1480469aafbe2b893ab60749a01a481e8aaf6f5"
     },
     {
       "bytes": 766252,
       "path": "pdf/dataset_metadata/results/datasets/source_statistics/full/all_sources/20261101/APPENDIX.pdf",
-      "sha256": "b1015ad9556b83ec235bdd6e2cbd6e531f0d5a6d4fcda66009fcf58b41dd8059"
+      "sha256": "3054455cf5bc72e88e491db9ad6f43f61da23d2b0326308662a3a55aa3ae3683"
     },
     {
       "bytes": 571537,
       "path": "pdf/dataset_metadata/results/datasets/source_statistics/full/all_sources/20261101/REPORT.pdf",
-      "sha256": "3ca7c70dca0917abacf7b3c85d58756a9e83bfc8a4683e4f7cb93252d3bd656b"
+      "sha256": "75b111873fcab00965032d15475f030bc3f5ee15a150bd5a416f0f0e19487a2f"
     },
     {
       "bytes": 796029,
       "path": "pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.pdf",
-      "sha256": "f481d69752d10f92f0176321381863e7b6e1b0ddc30ebb268fce9a2b1682190d"
+      "sha256": "823f5bc416ea49e01af82ab8f1b65db04ce62552077e41b31b6a4ed16771df64"
     },
     {
       "bytes": 1763801,
       "path": "pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.pdf",
-      "sha256": "c385c2baaec8e492bc55a49c21783662545727c455b61af9a7e1dbe94e8e69ce"
+      "sha256": "14e8749a418f4a92b4f186fdf2e004f4ad4f1f1aa6b6def36f5e0b40a668b1eb"
+    },
+    {
+      "bytes": 1005441,
+      "path": "pdf/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.pdf",
+      "sha256": "2ecf339cf83275fe466f0574716d8b415bfabc6f9b587bae6ff0d89b39a31a6a"
     },
     {
       "bytes": 1098611,
       "path": "pdf/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.pdf",
-      "sha256": "e56b5810664e58c09f2908eef57234dd9e8f4dc394dc428c7f6c19dd5224d0b9"
+      "sha256": "76fb39b42c3cd6029c90771384d786375323de1f72a7b2d250ceafe9fe69b69a"
     },
     {
       "bytes": 452136,
       "path": "pdf/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.pdf",
-      "sha256": "755ea4169d6b90df205cdb8919b322bc2e245d196b1d84417f959f7a996d5cc2"
+      "sha256": "a7267c34b88730f1c8f1a86cd6c0d729ffebae4ab3e65dd98694144d2987d1e6"
     },
     {
-      "bytes": 437147,
+      "bytes": 456249,
       "path": "pdf/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.pdf",
-      "sha256": "0abc8f9354bf85dbeb862121d08a2727cd225423647b8f4d2cd843dbd639118b"
+      "sha256": "8b95b3bba72f9de4a3fef5563227fc18cda6a8da105828ea2f6a973befdda2cc"
     },
     {
       "bytes": 1279262,
       "path": "pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.pdf",
-      "sha256": "d4473b9ae241020a1abf109c613b9f789f3dd1acb98dffeed249d02194b17aa3"
+      "sha256": "dc0bc7b854d4cf2ba6746242060cc1426769ffde7db6f861cf95a410494a51f9"
     },
     {
       "bytes": 1079430,
       "path": "pdf/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.pdf",
-      "sha256": "f38420d039cb2c37f41815072229a1a87e76dfaf149828884722fc93473ce542"
+      "sha256": "7ef4f87fb0fa04eb77c61b2bc92f19a8576e5b51288de101ba8ecf2c7f2d13ce"
     },
     {
       "bytes": 2000098,
       "path": "pdf/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.pdf",
-      "sha256": "eb0512eb958435918c27c5289f58c991bb786d88a2c5b1f9032c04b239b69fb5"
+      "sha256": "c832d19b93f4b26486bb8aec8c86edca9e1d21a3be5939c5b6474d212e7e3e38"
     },
     {
       "bytes": 3569252,
       "path": "pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.pdf",
-      "sha256": "757a908b8c86c0ea28e0f26ad697ace92e8aa45262ccdc250041c74c11fb5353"
+      "sha256": "ca7a90fdad8a9cd68adf6b3d13f1b6cbf69e35fddedbbea1b4d06c13f133d1b5"
     },
     {
       "bytes": 2849271,
       "path": "pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.pdf",
-      "sha256": "7136540c675866e60ed2f2a302aede3e6decd39c4a683d9e53dca97a5aaa5703"
+      "sha256": "37c07462ef0870f83c57799fbb45d1c1f3959b0ee5077fbe29b8a5b6b8e45ff4"
     },
     {
       "bytes": 774009,
       "path": "pdf/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.pdf",
-      "sha256": "f28ea770c62e0eb884ca5c26a24d72294bd0f6c58c707a3a64c295410fdfd71e"
+      "sha256": "e1977c1a0366e7905c0c05e60b0bf119531b6a6b1516acfebabd84fc45508364"
     },
     {
       "bytes": 393375,
       "path": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/APPENDIX.pdf",
-      "sha256": "9953743fa9674ee993a18fd95efc0bff9cc79284a8b7c58ae8e9de3b49fbb2ba"
+      "sha256": "4511b416f916e97739fb8c3a4815d0ae734c1bc5053456161697d021cf598bf1"
     },
     {
       "bytes": 630306,
       "path": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/REPORT.pdf",
-      "sha256": "e8cb894b511a7f30661840d768c6e8088af4271621ddc85282247474328de7b7"
+      "sha256": "3e07ca3032e2064fb30f9c9928baaa528ec210032fcf5cbc26a9357adeab0fa9"
     },
     {
       "bytes": 180249,
       "path": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/overview/REPORT.pdf",
-      "sha256": "2fa48b29ea1fc7a55a4f7a361ae909bfddf28d16cd1eb127191fc277bca90c17"
+      "sha256": "f2eefb428d1199bf32e4f17778348432cafec57374548c5e9395940ed5389758"
     },
     {
       "bytes": 440930,
       "path": "pdf/similarity/results/frame_query/cosine_2fps/full/9404/APPENDIX.pdf",
-      "sha256": "9f35153e1dbbdd42c3ccc429ff3e48998bb9606161a20e0e00caff433258bbcd"
+      "sha256": "bebcf5197e017da475cef44fd7d671101aa0e6a662b51fc0096073f361054324"
     },
     {
       "bytes": 594791,
       "path": "pdf/similarity/results/frame_query/cosine_2fps/full/9404/REPORT.pdf",
-      "sha256": "0186ee589c42d227037c40a61aa8ed64f5aa2be911d181af31e6bbdac31dc54e"
+      "sha256": "552083005aa9c4df93afcf4387615770290a421d5d768939e6e4e8a39b672b63"
     },
     {
       "bytes": 439073,
       "path": "pdf/similarity/results/frame_query/cosine_2fps/pilot/300/APPENDIX.pdf",
-      "sha256": "261eced47f69d84d8909ca9a3861c901f3d3c920f5a178c582d4bb086b517403"
+      "sha256": "2c69dc4625cd69519ae02b0f69a9c9409f757e549cf06b28ea91ed2a5a533580"
     },
     {
       "bytes": 596398,
       "path": "pdf/similarity/results/frame_query/cosine_2fps/pilot/300/REPORT.pdf",
-      "sha256": "8b6df89a92ffed0751df9ab37cc6a3bcef5f0fb47cfb114a4a4998aac71d5516"
+      "sha256": "08e50b58dafc53734d1cadc0060973fe6280c0495628f45c30cab6d40cfd83cc"
     },
     {
       "bytes": 181325,
       "path": "pdf/similarity/results/frame_query/cosine_2fps/pilot/overview/REPORT.pdf",
-      "sha256": "f6a99c9b69509ab25aaf22782c2f7a9b6e8d68ea22bd99e3d9c53b569e47fefa"
+      "sha256": "31e9b6686495478c22074959b86e1c35089dc8ddcf662ea1d386b517a8edb2d9"
     },
     {
       "bytes": 381251,
       "path": "pdf/zero-shot/results/baseline/all_zeroshot/overview/APPENDIX.pdf",
-      "sha256": "c35b9db6cb67e7e2913cbaa2bfa3cc38e07bff2808ff213b6026e19bbe28caeb"
+      "sha256": "773ea731bc25cd7867726364d73f40532d85ba8c31429cb864700bfc79f7dbc4"
     },
     {
       "bytes": 606334,
       "path": "pdf/zero-shot/results/baseline/all_zeroshot/overview/REPORT.pdf",
-      "sha256": "efae72f92da493a49627be56ad27eab1cca07035685e708634ea2068adaebc2f"
+      "sha256": "f94a316965445147135b4744c37c236b26a2d1d99b884f4d6446f4568134adaa"
     },
     {
       "bytes": 380062,
       "path": "pdf/zero-shot/results/baseline/input_order/overview/REPORT.pdf",
-      "sha256": "1c910b301066088de9feb1809b0c05aa579e9f3f26a9528d75b62c9ac4e9f125"
+      "sha256": "712a167af0bf3648decebba0afa0236ab6e6e5a6b676478e7ee0d2de01f7d612"
     },
     {
       "bytes": 714187,
       "path": "pdf/zero-shot/results/baseline/input_order/overview/consistency/REPORT.pdf",
-      "sha256": "fc82b6bd60ef7e5a9a969984e18699f6873fd3d46e17f0a5e4d14f9a2e1517fd"
+      "sha256": "bb8e64f18dab1d7d1289e36abd8a2b3af5624c2167e1bab99ec10bcde4f9fd4c"
     },
     {
       "bytes": 545875,
       "path": "pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/300/REPORT.pdf",
-      "sha256": "a4434c4ebfd58f1abb1b0275134a2088d86ced45d1717a88702c6dacd33d5143"
+      "sha256": "b8591e222864717603631bdf34fa0ece49cc599957f47a2ff0490632ea050d16"
     },
     {
       "bytes": 159767,
       "path": "pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/overview/REPORT.pdf",
-      "sha256": "3f49b56b18b312bad9cb7d7fe87d1313a24ca9f8e59049270918c31e5bb2187a"
+      "sha256": "95a9f1c9705d5c5d8922fb534f7d9a03d0642bff0e22c84b0fe5f17a71bc2b4a"
     },
     {
       "bytes": 478442,
       "path": "pdf/zero-shot/results/operations/inference_performance/full/9404/CACHE_REPORT.pdf",
-      "sha256": "2da573152e227a0a273fe8f22d2f72bfb528a92df7a884d992c6ed2eeb92f9d6"
+      "sha256": "74410bfb50879c068f4d1e4ae55d29d4b77ba9b36d8f591245423fc7e30d0ad4"
     },
     {
       "bytes": 881768,
       "path": "pdf/zero-shot/results/operations/inference_performance/full/9404/PIPELINE_REVIEW.pdf",
-      "sha256": "d895e31d73af4111556b6a6bfed3891181449e896d6604f62baa0024017025b8"
+      "sha256": "3455de9db60e6ddcffb5277aab7e7c9756f007df3c5d774eb603c952cb9f930d"
     },
     {
       "bytes": 493060,
       "path": "pdf/zero-shot/results/operations/inference_performance/full/9404/REPORT.pdf",
-      "sha256": "66451413e2e6d3466897200f6d143dabd95535416d189d3d50e4289df06f78cd"
+      "sha256": "0ca58104f6e98eb110825e793898d1ee6d012c5fbfddccffac624c6aa58e7afb"
     },
     {
       "bytes": 432369,
       "path": "pdf/zero-shot/results/operations/mmco_diagnosis/pilot/300/REPORT.pdf",
-      "sha256": "004df20836d2aff49debc122f6cc570ab40cc925a6f552d70b6f5c87175fd7b8"
+      "sha256": "38777f2ef810cb8e62cd911109716f36c03ee6bf5f75b917f60b1f9c23d35a15"
     },
     {
       "bytes": 165003,
       "path": "pdf/zero-shot/results/operations/mmco_diagnosis/pilot/overview/REPORT.pdf",
-      "sha256": "99cbca669fa05bc7661f1b0c84ca36e5f27e552faa5f9c0f8fb5c1706ffa95fa"
+      "sha256": "e9cb13adaff58ff0d4a3c0bb74788f72cadd6fc776169d9d887d7bca53b5d16a"
     },
     {
       "bytes": 205879,
       "path": "pdf/zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.pdf",
-      "sha256": "39f2f424aaf27306f24b106fe58db8bad523ac91990563ecd52c0d09c28a1d2e"
+      "sha256": "e1e402a932c3e7e83c0bee984d98baba242b2ee3826c0082f11243591b898b7e"
     },
     {
       "bytes": 885453,
       "path": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.pdf",
-      "sha256": "b31c924e8c7a3dbf676994bfc7e834f93bf1144f1def6900ee6f383bdc5cecc7"
+      "sha256": "f3f7fdf1d328ef5876a4e68f3cb7d28dd409a85649a5e1e30f62e65d508c362a"
     },
     {
       "bytes": 746430,
       "path": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/30/REPORT.pdf",
-      "sha256": "036543af42c8a25d7ba1d1d44a9e6ba05f600d79b11ae77bc66fe4fceebe5f1f"
+      "sha256": "4a60e707a168ec1517ccfda5e7e03513fb7049352c7b7bad5a7b94b03c39a52b"
     },
     {
       "bytes": 197227,
       "path": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.pdf",
-      "sha256": "2bef56552aeca3609f9e94f2b57662052c1ef0a2de4e2deb0f4de392819a995d"
+      "sha256": "e7c265a98b8670677b21efac0328b3c6cde41a2e3e97822e588f3b1356c5c9ca"
     },
     {
       "bytes": 1538122,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/APPENDIX.pdf",
-      "sha256": "98ef6234b25545696508240ca89843eb21ba5c57d3686f96bb4faa43daac6946"
+      "sha256": "8af78aa600e6013142cf4bf19bf00c79d0ec7b017a50687876c55182a05123b6"
     },
     {
       "bytes": 536829,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/END_DECIMAL_CASES.pdf",
-      "sha256": "51eb189821c4d9954273abe8dd381148f169e8c56f0f36b5d70080069f288cc7"
+      "sha256": "2493301fb0ae74ca38412a99a92d017e58093b775076445988f100ba23683128"
     },
     {
       "bytes": 684291,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/REPORT.pdf",
-      "sha256": "7964eb951d3cd840ff4899dd363fd33d8efa866e7f43709997f41828f0e9ab58"
+      "sha256": "79b14447e9a5d613da87f1a2474274d7bdba571c0f0d8e712712e28bdccebc22"
     },
     {
       "bytes": 988955,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/SPEC.pdf",
-      "sha256": "cede24febf91e344f5e1d90e573cd04a60bccb63b2aeaaacf0d3616ed5a077aa"
+      "sha256": "e00ff647549b5c07846b61dc49668b4320531e0fcd75c2dcd28d0b2dc97883ca"
     },
     {
       "bytes": 582536,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/STRATA.pdf",
-      "sha256": "35ff9248e87b1fa5b1ba0dae9582a8e69d38bb578fffde06799af926bc57cbbf"
+      "sha256": "f4d3708e0f14a1292cf8a657ce1da11a0b1b80b40117c581e1f9476e8df84ed0"
     },
     {
       "bytes": 946457,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/APPENDIX.pdf",
-      "sha256": "dc602589fa4c2fe295e307518d5ea8217c790cd478a71a010a83e5bbbe9ba45e"
+      "sha256": "872131367b5061ec5dd7cd149739295685ca060e69565e81a0ad3c00d4c2fcd4"
     },
     {
       "bytes": 653336,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/REPORT.pdf",
-      "sha256": "df967240a04a977b2cfd7bfa0a9988c4a248d72b9c59b35e93844838ff85beca"
+      "sha256": "c5d8f069c9d84816005e7d50dd37ae90dc033ce8b0b4acd45506dab6ac97ab9c"
     },
     {
       "bytes": 532396,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/oracle_diversity/STRATA.pdf",
-      "sha256": "20d365c19b6e3a2fc8d959fe9541b0917c31f9521d291206bf53c856b47238a3"
+      "sha256": "9ddbb18983e78b9f824cfa4313db346dfb82fd8ca9972b0fc935071934504387"
     },
     {
       "bytes": 1245122,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/APPENDIX.pdf",
-      "sha256": "1298ec39f6816b45a6bb16d34cd8e8e680c5f69d82ccdf27beb1900dd253fec4"
+      "sha256": "74a85fa678e99ce04dbfc6b4a78c55a240d97750fbb345664d7b61ed7cbe93fa"
     },
     {
       "bytes": 661029,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/REPORT.pdf",
-      "sha256": "3af909423beb3a68f53c2eedf6cd49c7db9e8e6ee3d2f4060e4983710c024375"
+      "sha256": "51c79d68ad746ead126ada7a07502e718177a42e4e0274998aebfd10a90f8c13"
     },
     {
       "bytes": 829349,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/300/reconsideration/STRATA.pdf",
-      "sha256": "efab82dcea75668f562694de4575f7c011516ffc6c416d1d15fb54aa4274e055"
+      "sha256": "7f9df26c4ff29ebf5d316a3623e6796bac7d44e2ccb892de03ba37103b382096"
     },
     {
       "bytes": 1536043,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/APPENDIX.pdf",
-      "sha256": "d2d5f972c017691c93899078f50001a4fe11452407fb614747310c9d9b006ff7"
+      "sha256": "316f9ef85b1819235dd84618873a2d3d4e1d575eb51c3b60895ca9e7136c1a28"
     },
     {
       "bytes": 559103,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/END_DECIMAL_CASES.pdf",
-      "sha256": "0100626dcad2866c23b066c64ec2d128a362528c637a87af6df92e122f633bdc"
+      "sha256": "43c3d1342f0cbffcc03e9e5e364ae222ffee6008b5984b1861b08e41cd353694"
     },
     {
       "bytes": 683778,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/REPORT.pdf",
-      "sha256": "a497b5101be4159e97f31f9f937a782255bee780abc2786ab5374ff2acfe9b37"
+      "sha256": "70125600d488aa0b8db610f159c0ad908abdcd1a4f9ecd2d332d8ecdef036a23"
     },
     {
       "bytes": 573580,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/STRATA.pdf",
-      "sha256": "42590f3fad79a0d8a108e8ff1afd80f41b287669ed27ccc47920d8ec52a898f1"
+      "sha256": "d3511a07a489bc714f8bbe686c72abb26cd346df81fc973abbd0c16c2a4a54c9"
     },
     {
       "bytes": 946694,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/APPENDIX.pdf",
-      "sha256": "3e6f9b8dee83954cdd25f7a8a8f16c0b25e7ad2b6b4cd5272ec36e753e6bd7dc"
+      "sha256": "60cc0a1893adde007ac21307e3c82b56ef54a5bb7291152b103c9e39ce3f9963"
     },
     {
       "bytes": 653551,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/REPORT.pdf",
-      "sha256": "81a2fdcf437e01c4dba329b7994b806c5c4b5da119ea524f9e7dc1179969ed6f"
+      "sha256": "8f05f0ffd315e1620cee66dd854962ebef524b78620de85b798e1ac6c8dc616a"
     },
     {
       "bytes": 532710,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/oracle_diversity/STRATA.pdf",
-      "sha256": "0e79af420174528f234f5b176f97722e51e9fdec331b3ac5e03bec2efb5de90e"
+      "sha256": "843f77a3abbd486580d0ad7bed45fe2a30b89c9d29d49d6139307fbed1e872bf"
     },
     {
       "bytes": 1246223,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/APPENDIX.pdf",
-      "sha256": "9339d2f19d6f913f49a37494e5f8e1eeeb6c1e16c8728d6f4049f1348765cf99"
+      "sha256": "ed547f7e930b6e3c9c611986b06af6589d3e387a45b307fde28f34d88aaab99f"
     },
     {
       "bytes": 661781,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/REPORT.pdf",
-      "sha256": "36d5289d0fe2f12e7cf6b4e5b7e8433fcf7ccf3fbeb5ede0669644e1841bcc00"
+      "sha256": "51a4231b418c798b3f5511dd5180350ad89c58bd5664201e5cc1244e1c7d654d"
     },
     {
       "bytes": 1065812,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/SPEC.pdf",
-      "sha256": "128777cfc2abd732d2fd48e60ca9ea9f2c5c651a9b9309ef72f7a4471c6940a4"
+      "sha256": "2332dd4b3f0bc613ee30586b005d3d26e8c80546344e2b1d489d7b4b0b006d45"
     },
     {
       "bytes": 832395,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/600/reconsideration/STRATA.pdf",
-      "sha256": "4f91bfcd252888f21bb9936ecf9a222ab219ec614f4f7518cacb94f02488f591"
+      "sha256": "7e437a3f37419999cd44b61273f9390f079a45fb02a501fc264656302f8eb3a6"
     },
     {
       "bytes": 1537950,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/APPENDIX.pdf",
-      "sha256": "8920a49603f5cd1bd646658e52a9a04e92875a454bd794b08e3134cbaef595f8"
+      "sha256": "69c6e4be2d15a9b5397420eb95ee7248ed8ad003b286d7ab35b658ed2fd83a44"
     },
     {
       "bytes": 875148,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/APPENDIX_ENTROPY.pdf",
-      "sha256": "79b0e32659195a8b4c541e529ec2104c3ba719b2fa4add2e3694cb47a28ac5a1"
+      "sha256": "9c1f4fedfe1067154eb01853791318e215353e842b91fa557e1a95c096f915d8"
     },
     {
       "bytes": 565174,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/END_DECIMAL_CASES.pdf",
-      "sha256": "3dc036a6acc11ccf6aaaa7d73aac6fe72e5e33c366f8e2fd275a713e813872d9"
+      "sha256": "c362ddaefd454f1d995382615c7d9053a05c87f3a83e71c2f862e50211f7cda5"
     },
     {
       "bytes": 685521,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/REPORT.pdf",
-      "sha256": "2404e1ef6893714a82c93a15c537a97cf4590da2450fd8f64717863975326b31"
+      "sha256": "b53311dc2fda24891d553a9339c24a740b9b087acbf20a3f02d7b5aafdfae704"
     },
     {
       "bytes": 574529,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/STRATA.pdf",
-      "sha256": "91b13595adbc924f63fd5d0e482efbcf2d18e13d18c7702e94446a5e236e344a"
+      "sha256": "7a2fe5f8bcd8f78cf4c47bc5fbdd1f432d02a468a393328bf8f0114fb1003cb6"
     },
     {
       "bytes": 949125,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/APPENDIX.pdf",
-      "sha256": "20738d73ce62906c86e2eb9d638969921397939cfe98315a72a3f53713507205"
+      "sha256": "f35afdbc677470b1a9a79d2519e33437734dd89510c399d71b79bd9bdb24b3f8"
     },
     {
       "bytes": 656010,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/REPORT.pdf",
-      "sha256": "423356921aaeb4978cfc3d43f2f85036aaa3f3ebbecc3e483fd669e7cbfa2549"
+      "sha256": "aef6f6160b2754321251f6f16b0636da703267330605bf2b704f403448985744"
     },
     {
       "bytes": 528691,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/oracle_diversity/STRATA.pdf",
-      "sha256": "8ff9664faabd3fb0f41950a9e66dade60e3fe08fb66e1aca47b76494971d0ef4"
+      "sha256": "a3f85c6102e469a8be870c3deff50292614a9614f671f776c2f09f46cd496d99"
     },
     {
       "bytes": 1246143,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/APPENDIX.pdf",
-      "sha256": "9af9320992600254e97f226110086459c7d917182648997949661a14e83ed7a2"
+      "sha256": "f5a2faa7d1323d84c3fef1c98fdeb4d9ff47993679ea761692a560e1947f54f5"
     },
     {
       "bytes": 661750,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/REPORT.pdf",
-      "sha256": "14876fdd362bb93c624f0a46934c7b0613c09ffbb7726977552e47a1cc804a67"
+      "sha256": "adcd6e7927a2aa309e76285c629b81e89e905cd355319aecd2f86f5109bf7bb6"
     },
     {
       "bytes": 1065717,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/SPEC.pdf",
-      "sha256": "12ba228244bd9fedd7c3781e1127422a49206a4ddb281d8219f50ac6016edab0"
+      "sha256": "2538df7c6ee27b148f7e9c0ae348cd27d48f819306ee02f3e1d4319700f055ff"
     },
     {
       "bytes": 829573,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/900/reconsideration/STRATA.pdf",
-      "sha256": "2f938e369b69723b0dc74ad513a14cadb3967fc98a51a26c0d6afa0f36cd4d97"
+      "sha256": "77715239cb0d5509f940fe46c9771af3b60283832204c84b4badcdd4a12a4f0c"
     },
     {
       "bytes": 316621,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/overview/REPORT.pdf",
-      "sha256": "8a60ac2a13ccde0a8d38c60d369790b55626bc76b78940f86aaae41202a66878"
+      "sha256": "c90071bc5f2f68f36071fe731f5b0797c5dfe110d940484c59338253a17f1d6f"
     },
     {
       "bytes": 305941,
       "path": "pdf/zero-shot/results/rollout/deterministic/pilot/overview/reconsideration/REPORT.pdf",
-      "sha256": "5ae95dea37a2d7e6df539bf4ad94a72ca43294095fbed6a34e52f587e2a591b8"
+      "sha256": "592413e65c2f881a205deb77a8efa947a0e5ff0aa6d4b93e64bd72dbd31aea08"
     },
     {
       "bytes": 895372,
       "path": "pdf/zero-shot/results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.pdf",
-      "sha256": "b937313515fa972a19f8f22c65667c066937dba420c806640681e6cbab293377"
+      "sha256": "f96c1ba5eeb7368451f248d1dcf0b6ccf3b4615bebc5c5bb00fd824a649218d7"
     },
     {
       "bytes": 1724175,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/300/APPENDIX.pdf",
-      "sha256": "66674c72b55dc42f7dd8ac68bae6640a9ba4936d8cfd91f72659da76ae5caf13"
+      "sha256": "3f94787beb712814067ccde22177ab6508ff6eb48a3dc063ad5051b33e8f8859"
     },
     {
       "bytes": 564106,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/300/REPORT.pdf",
-      "sha256": "c4a42c0cab06e002d4f3e520ad2cc4af00bd8aa748640c14d28f42606f036dce"
+      "sha256": "b4250d69c00b489d1daaefc5f5afc7ceda36456bf7ca2649d64ccc1ef87fd4f7"
     },
     {
       "bytes": 1142695,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/300/STRATA.pdf",
-      "sha256": "627d6d01a7e554e8347e4b2bb3444827b63dcd91fa07f83a91a8b0cd1a80f95e"
+      "sha256": "d8f4a683cd07e05444952c4b9e1df3aa5ae333382c3ea77809784d667ae76ed3"
     },
     {
       "bytes": 1722634,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/600/APPENDIX.pdf",
-      "sha256": "6e48ade9de92264b0791652443dd4fa4f815f90bfb4d9df455c969c8d2dfa8eb"
+      "sha256": "00b72a48416f44cc21446d99f11540128e45930031dc2adde3dd79bfb15cae25"
     },
     {
       "bytes": 563677,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/600/REPORT.pdf",
-      "sha256": "a1346ba82e99f5e5632a466386a6900dc6d23074f59c58dc4b889d7c1f7a33ce"
+      "sha256": "7446141c17443ea40afe64d3f7075ac8919729a9a4bbd1e30a46d051d3be0373"
     },
     {
       "bytes": 1148531,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/600/STRATA.pdf",
-      "sha256": "7dbada3c0bd76210fa3559fadff9eb016ddf1b43cfba56d1c3c491a3d0aa6da4"
+      "sha256": "31491b18e38658f4f2c5041c682fb7c2454c38999eca4acb0ab46531c1dae113"
     },
     {
       "bytes": 1724351,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/APPENDIX.pdf",
-      "sha256": "f7b51c42d0dc37af71ab419adae6bb287e61d436ce14e67447d17a4a0585ab20"
+      "sha256": "fc9023c5f75bd074d65ef76fda2f7c673f2e042bf7bb108969a530a718d32d56"
     },
     {
       "bytes": 1035286,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/FINDINGS.pdf",
-      "sha256": "e17ab754ee061f99efecd083f5f0750df295a5630c6d248f7cc4cc39fec17842"
+      "sha256": "52fc40252c99023185bd66c536c3007e96249f71f5174ae0dfc8812a4c227236"
     },
     {
       "bytes": 567068,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/REPORT.pdf",
-      "sha256": "29988f3a909a0dd88b6661d79a43157b4dc49cbff58b8fba9da47b6abe6f5351"
+      "sha256": "688ecd894ad95e12ecec0338d0bcb8e2083b41f2759c43a91d3f6effa536ca3f"
     },
     {
       "bytes": 1563977,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/SPEC.pdf",
-      "sha256": "57e6bb168ebe22c7c07d0ed016565169e22c0dc89a76245558ade21a55d043e7"
+      "sha256": "04e51ad9d3ed29c7963c03dc1bbb4fb769eab83509ccf4df3d45f440cdb77bb0"
     },
     {
       "bytes": 1143595,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/900/STRATA.pdf",
-      "sha256": "5d9a5fe085e6a2696c2c175b4d1f0e8946fc1cf99bfeca9388a934ed5ba476cf"
+      "sha256": "54a74812c43319495e465cba2fbd5c63a8baad08849d610b75b8d166a0b7f0fa"
     },
     {
       "bytes": 319542,
       "path": "pdf/zero-shot/results/rollout/event_tree_search/pilot/overview/REPORT.pdf",
-      "sha256": "8df6295336807e8bd80450b662dabd8d69a2a7a2409fc5636084b6a41071029c"
+      "sha256": "2b31c484878a09191118f4311f6ac81f6d9b09abb34afdca9cd131c7bf4a4043"
     },
     {
       "bytes": 581199,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/3/chefer_maps/REPORT.pdf",
-      "sha256": "e28077db7b0ce970f06b087655d03aa3c8027c07187e8baf71aac93729693e1a"
+      "sha256": "b76d5dbf9d4068752c3040bc16a2ee3c4fa873803e5394ca0b740fe98c273e30"
     },
     {
       "bytes": 664012,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/300/APPENDIX.pdf",
-      "sha256": "b8f976bb082c8a1c19838481912d1d8c9ac9392fe33cd8f69ab3ac4f47c9821f"
+      "sha256": "4509184963671d0cb92dacbd61e940d0927399044e5cf574b1a03cf9f6980b7e"
     },
     {
       "bytes": 918633,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/300/REPORT.pdf",
-      "sha256": "81d2ae46fa09668622ca62d43d945d06bc771260e5d1e89567b2ec6df34764ca"
+      "sha256": "47a7fdd2514eb38748d3e586e002372133bf6d2b7a711eb2da29f484384fb45d"
     },
     {
       "bytes": 663926,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/600/APPENDIX.pdf",
-      "sha256": "43d04f70160c7e0e9aa6dbe38b79349ccc2a5c53ecffb6faa05899f918e51ab2"
+      "sha256": "27b25eb5072efedf16ed61b596d69cb87e6b499514c9f1fed7be7232c2c46b94"
     },
     {
       "bytes": 918424,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/600/REPORT.pdf",
-      "sha256": "00d6df4010e54e41a322f73259b9810d23478dcbd6b767671ac50501532076a3"
+      "sha256": "9c3e4d5412777668a29e29af167316adb41bc361debdeca2ff4f5e386680d0c3"
     },
     {
       "bytes": 654761,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/900/APPENDIX.pdf",
-      "sha256": "40927293130aaea1d130e9ca65aa75af462fefc4a03dd2be849bd0c57f66c388"
+      "sha256": "28633f424a45d5f32a0f4e7a78401298cf2df384e288ae5ea541484542438766"
     },
     {
       "bytes": 919437,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/900/REPORT.pdf",
-      "sha256": "fac5b2ea8fbd7c296cd9e3192b18f4bf4e1b2788ee8a84d7a1bbb29b9b8eb1e9"
+      "sha256": "3ad0d6d81cbc7000619f683499d31e33750f16f3ef4406867b381be2d62ae4fa"
     },
     {
       "bytes": 212737,
       "path": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/overview/REPORT.pdf",
-      "sha256": "023241b16297fe6a75a183f0caa94eeceeaa08b0c67bbc9b7f912dc4ed8f6dfd"
+      "sha256": "bb33589cd2c05e0cb78e0b672d9b3a385c3258b2bc5450cd9aa3cff8a06aabb8"
     },
     {
       "bytes": 940109,
       "path": "pdf/zero-shot/results/rollout/oracle_switch/pilot/3/REPORT.pdf",
-      "sha256": "0940875ea006c62db715f8747b2e9efcd802f4a62d8885477f3df586161fa719"
+      "sha256": "da3a7afdd3b85be8e5d5abd0676139ec7a4a1bc04fda0e1c7208e679842119f9"
     },
     {
       "bytes": 243850,
       "path": "pdf/zero-shot/results/rollout/oracle_switch/pilot/overview/REPORT.pdf",
-      "sha256": "5ebbdd892b41f1b243d5cb1403dcfccfd1b415d29e49099b2a03e02e003b238f"
+      "sha256": "56219163817627cbcae8822bf55529ced9d254b8b1dfbcd4773dc48342831582"
     },
     {
       "bytes": 1099190,
       "path": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.pdf",
-      "sha256": "f350370b71b6979f81701ff80d8eb97840c3a53e29024ddfe58bd6fb45b246eb"
+      "sha256": "d1686c6fd5d35134a3e1dfdd329f083c1364634360dde4d0e0cd633cc4b91637"
     },
     {
       "bytes": 1000531,
       "path": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/REPORT.pdf",
-      "sha256": "02a313351e29d22c8a0f08526368b83dd270ba0de415fddd0c26ef27036316e1"
+      "sha256": "7ea3e3574e20c59947bda6971ff4e993934bbccae3d9359ead73ca39c0837af1"
     },
     {
       "bytes": 242315,
       "path": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.pdf",
-      "sha256": "b0e5b42215b5e0428a7f8d1eddaf76948b0c7506e61fb1b5fba01bf77cbefd94"
+      "sha256": "fd840f8d26ca36a6f4f9be3d694990eb98c8325b49fdcc9c69624c6358306de9"
     },
     {
       "bytes": 696244,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX.pdf",
-      "sha256": "7abb6212e14cce708b9c38c72a50402ff51c53dd0768fb64687e570b8d44214d"
+      "sha256": "c9e09a2580a046e274e902de6dc66f5e5c6561771bfc63be7e2a7c7fa74dce03"
     },
     {
       "bytes": 787894,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_COMPUTE.pdf",
-      "sha256": "6aad091cec91acb46371a76c5370cb0a5cfc6281f6c3a934e33d78a936a379d1"
+      "sha256": "1b3cd2aa64b75be67d659ef96bd17e0da644af408aaa3bc65135d94edec79b52"
     },
     {
       "bytes": 1121577,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_OVERLAP.pdf",
-      "sha256": "4993253b02c5054a7f8697851dde5d509e790f1d91a4e95b583b3e28be06dff9"
+      "sha256": "26882bf259a892dec712d7d6d3f5800645d016dac606e85b0044cdf6354020db"
     },
     {
       "bytes": 618936,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/REPORT.pdf",
-      "sha256": "72c1b1a03c9038308c9221051acb97097b25c8a0350fa27f74590fc3fe91f813"
+      "sha256": "623a82e864dc11055d59669bae3e1b469f093437a2b511fe3759395f41daa0da"
     },
     {
       "bytes": 410508,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/SPEC.pdf",
-      "sha256": "4baabfc781f221a9970d3fb5fb5dddd48dacb060601e7724a340d1ca353bc4cd"
+      "sha256": "d268bcb414a4dc4cad7e5df26e98803ba334cb0cf163f6303493286105446331"
     },
     {
       "bytes": 461722,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/APPENDIX.pdf",
-      "sha256": "6a358a424cf5394b635f8add62f311a0c5c01af99bb251937cfbf6438920600a"
+      "sha256": "3440f873686790d537da729e30cc10a0cb60fd5d0a3551f73a747f90f14fc2c4"
     },
     {
       "bytes": 504809,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/REPORT.pdf",
-      "sha256": "5da709bb9ccf8ad6bfcb984a758a288c75bc766a66e8051c0a1f2098367d66ed"
+      "sha256": "38530b1c0ddf66c1efc91c33fd0b551bc06803981a91cbe66efd1ca77db0c583"
     },
     {
       "bytes": 465730,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/SPEC.pdf",
-      "sha256": "3a266a2bf7b5a802975973725538534740620eda9e730497e55a6002f27693df"
+      "sha256": "7120bd9dd60d898df2f145726f61a657fb6b0f396100efca904ceb7de1796979"
     },
     {
       "bytes": 687754,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX.pdf",
-      "sha256": "0eb1a0de0d342b53af601ea8f74f4c0230b410b29d2b67caf95b1cd00fb2c200"
+      "sha256": "30dcb160ebd23938cea94455845fdee1ad433e56e90ccc79205274973e401f3d"
     },
     {
       "bytes": 788402,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_COMPUTE.pdf",
-      "sha256": "610d218a336ce88bcf494a8388f81c1c0982d906af54124ca7fb1069006c56c1"
+      "sha256": "975ae8e69ac393b80979574d7625721f1f73d485dc97afcc014aab18a5952943"
     },
     {
       "bytes": 1157593,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_OVERLAP.pdf",
-      "sha256": "850adb4f72cb60789e1f56ca1075d09eaef870fef0d5b016df171d8a6f37913b"
+      "sha256": "6680f30279745ae13fb40638498aa60a71ea3b43354935a5bd66a275bfda2c99"
     },
     {
       "bytes": 619190,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/REPORT.pdf",
-      "sha256": "ce518e4174bab70577f898cf6778a04720500627e2a3e0e81d8aae2c4765e8dd"
+      "sha256": "ee305904d7954121434abc4f5cd20cd9c0a1aa73018bfb6f90a4a2d00edabc8a"
     },
     {
       "bytes": 410610,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/SPEC.pdf",
-      "sha256": "da9eb227b86795b79f240f2f0df428b8b589d1c06cc61c573d8522299409b1ea"
+      "sha256": "badffade179d727882fdeca519ac9193de0855bd2588c6f05a78f64f15aba268"
     },
     {
       "bytes": 461899,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/APPENDIX.pdf",
-      "sha256": "7d17bd10a470ab75a628a52101e68a50ef440bfe52c5c1b1e59d62b995b4373b"
+      "sha256": "63d755757acad2372980d3d2d1483b6942eae5d9f5aa95117eb3734628feacc9"
     },
     {
       "bytes": 504478,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.pdf",
-      "sha256": "246b5a737c8a73e5b253dee575ec6255009c63320d10075aba7e20c24692710f"
+      "sha256": "9efd85192caef2c4fc2526ff85def00009b27ed25ae50654fd2c0d375111725f"
     },
     {
       "bytes": 465833,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/SPEC.pdf",
-      "sha256": "a827b634fab66ca3204df2d35a2dac6258a275db309eef90f8d4038c01ea7ebd"
+      "sha256": "8edb95e87d2b384d8fafbc8a610a37224b2b3a174bdd35800bfb8e7e2d92db6c"
     },
     {
       "bytes": 228876,
       "path": "pdf/zero-shot/results/rollout/probability_budget/pilot/overview/REPORT.pdf",
-      "sha256": "7c2ffe93d71413556a82f3232577815a0ae170a88922a0d97bb43a7be8feaa20"
+      "sha256": "c879f3ab008c7ddc626b4669189235a03239be65549769cefd5ff7f839e9e3d8"
     },
     {
       "bytes": 922716,
       "path": "pdf/zero-shot/results/rollout/stochastic/pilot/300/APPENDIX.pdf",
-      "sha256": "ee595f60eb6692c1bf3288300fe8403458a449370a294e5cb6384636ad8c4159"
+      "sha256": "820a30761a30ff6c318e7ecc7f9a9eb082e1caa1793810f095412c395511113c"
     },
     {
       "bytes": 683967,
       "path": "pdf/zero-shot/results/rollout/stochastic/pilot/300/REPORT.pdf",
-      "sha256": "b24d2fd851928fae7d0802276513fc96214f46adf03a975701ac7bd994b6ef06"
+      "sha256": "e554a37bd691eda8b65be4b824f47105054011c7759f1864b9c62ac10fbbb752"
     },
     {
       "bytes": 292800,
       "path": "pdf/zero-shot/results/rollout/stochastic/pilot/overview/REPORT.pdf",
-      "sha256": "32f878fb1b86b18df5948d5aed89ccc98cbd04fb5fff551a398c482d5f8675ba"
+      "sha256": "a1fbb15b25f8cdb0c838b3b06ea1906db14182aefce6d66d605c6b6dcb6ec4fc"
     },
     {
       "bytes": 1670351,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.pdf",
-      "sha256": "806ab063b9fac4e7dbf09f182c452240bd9d4d180fb5eaebc428fbe68c251d65"
+      "sha256": "f00a9b8d286880abcbd9e5a5fbba6a3e64a3634fd9f9f8e3131b3d2c82f2ec7a"
     },
     {
       "bytes": 803505,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/REPORT.pdf",
-      "sha256": "54e624be5e90c88cbd0595c8f9888d21b5219da7cd2cb85facae804798a10276"
+      "sha256": "7184de9084181131145d02741935b9eb9a68c67e0d37fab60b2788a38b7202f9"
     },
     {
       "bytes": 582943,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/SPEC.pdf",
-      "sha256": "56c4d007a561debcd0bd074ea2062457e324cd50751cbe13d257b8b866a7509b"
+      "sha256": "9cd5f2fe4690ccea1bcf0fb283b45932c2f61979932a3e457102cbbb4c3193e1"
     },
     {
       "bytes": 509719,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/APPENDIX.pdf",
-      "sha256": "b6d91fbed59529f70e787b5631a3b5770772b7abad575075d6e4505db5c57e63"
+      "sha256": "b216b6ce50d2b5e5c72d556ec34bc7a71df24d7b02b1d3556147caa727139d32"
     },
     {
       "bytes": 437217,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/REPORT.pdf",
-      "sha256": "77942eb49752d6f395f4085f1d131cc666ad197e5eac74fd3e2c68c762ca77e4"
+      "sha256": "6f668548b3c993d1b6d56f98548e7086ce2763d8c4f441dddc5b3d117a430694"
     },
     {
       "bytes": 512716,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/SPEC.pdf",
-      "sha256": "0d84d7c8424f63ae0e29f68e8efbc020e45fa7fe4fa8c205645bef0a7e5c12e2"
+      "sha256": "cfb4edb971e242ad9ebd19c98aa5bdd5107891f109182f7972a2f9e25a131c32"
     },
     {
       "bytes": 1667580,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.pdf",
-      "sha256": "0d63a6abc854e289274d1ae07027af316b7b5f6c41d79c4a5746bc8b9c4dd171"
+      "sha256": "906017c83ba0b41c1d7820e774962d20098064e9b4966cf6e7712f6267e5ea46"
     },
     {
       "bytes": 803654,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/REPORT.pdf",
-      "sha256": "af07ee845be85062994a769b03a564d30aada403d10100cef289195764ab0bc6"
+      "sha256": "bd4420f097c4cb45df94575d9b2aa6ea30222a592bbc86ee4c5494cba03bf1e7"
     },
     {
       "bytes": 583030,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/SPEC.pdf",
-      "sha256": "2fa800edd944d32ab6eaefd4990ebdc580f1ddc128f7f3fca015a9d141869d5f"
+      "sha256": "47d14df628f7dc343a5a639c05b3f4ca78bdd6000bec037fc8195247347887a7"
     },
     {
       "bytes": 1663799,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.pdf",
-      "sha256": "699ab608955bf4ba348e1be32d0fe9d4b81946c370d4cb837dbdf4d1f19c428e"
+      "sha256": "a7d3fe3749557ca246c6e086fdf7307beffcd4f412c7a99a37b7aaa3cabbafec"
     },
     {
       "bytes": 803668,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/REPORT.pdf",
-      "sha256": "bb4d93109ec581f6879a590553b73e0eae93740ba1ef3126e65c2461c6aa7c62"
+      "sha256": "e4d1c0fc4317bb2a269747cf95ade66eb9f5715e60a8b4b159796be08e140f2f"
     },
     {
       "bytes": 583048,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/SPEC.pdf",
-      "sha256": "180e0c2afa55203bb1b238724f83af3105c222897c12574a4d7861538dbe538e"
+      "sha256": "86d980a5295cc81da35c7a6f5930708df7f95a80a135e4b93b443f22daf52c1a"
     },
     {
       "bytes": 241123,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/REPORT.pdf",
-      "sha256": "3d31f47b3998ef33a06558308f8c1ada0adf22888e43b28da49fd28848fb8832"
+      "sha256": "6ab6f0dfd8b4bf06b437d19f38eaaa879ab34485c3f41b8e92df29d4b8bb77cc"
     },
     {
       "bytes": 396936,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.pdf",
-      "sha256": "8223940e89dd497213b868b4fd7aca79f5767f10ec78ac33c193db36eafb1240"
+      "sha256": "109524aaa1d1600ffe69335ce441fa6aab008a80e3720f2232525d9d638b8bcc"
     },
     {
       "bytes": 1433508,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/APPENDIX.pdf",
-      "sha256": "c5d3cf39a998fd7c106826c2e5031213a4b98f5cd265d98c5107c74d98912af1"
+      "sha256": "468d27593010eb0a257aa50ff4012f2ad8e8914d7a48ab0fa436ba7868e10c0a"
     },
     {
       "bytes": 846556,
       "path": "pdf/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/REPORT.pdf",
-      "sha256": "3908b313b518eb4725e325a24279ef1d99838b0d23ec9f51dc4072dcb1885ebc"
+      "sha256": "a3a4c31bed097a46cea7a3710b330625cfc7b79557d60e344bafd9fb4fff6a03"
     },
     {
       "bytes": 294428,
       "path": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/APPENDIX.pdf",
-      "sha256": "8e15176e2ef6ad550e0a70a08caaa8d6927ba6ec2f564a33bc9fc112fc524423"
+      "sha256": "404d971959c13d76d3a391795d9e6318da90fc4ea7f896152d373cb46a1a8e54"
     },
     {
       "bytes": 460242,
       "path": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/AXES.pdf",
-      "sha256": "e718e51fdb82f1158bd0c26b92a303545d63c67c8601092f4513d115d8d878d1"
+      "sha256": "71068ad7fc803b50cf98ad620dd258c46270f4f50655b354bb7b0594cf592828"
     },
     {
       "bytes": 551682,
       "path": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/REPORT.pdf",
-      "sha256": "8e5171941389dd9002ee0f889f8e037d129944a8a931a1da21c477ce7968c39b"
+      "sha256": "19b4d5743b6411b9743ab5252ddd9ea5dabfa61d3285e9c0738aed345657a62e"
     },
     {
       "bytes": 365895,
       "path": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/SPATIAL_AUDIT.pdf",
-      "sha256": "527b489ece3c69b5c88346fd6692d9e561abe35a1fa27253b1f63b88e3c0292c"
+      "sha256": "cfe4c1883e7eb47387d9c0d51625e1ffa7373e14a79b7279cdadd6e7ccb14e4b"
     },
     {
       "bytes": 361592,
       "path": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/300/SPEC.pdf",
-      "sha256": "9eea5994e1863805a1f157ef6d714c6aa26bd2dc05309d34e850ca8af12cdb62"
+      "sha256": "791ba1fbf8e78f627e91256fcaad573e4a0b74a603506238de17f0a76c14aac6"
     },
     {
       "bytes": 181649,
       "path": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/overview/REPORT.pdf",
-      "sha256": "2f6640d9ff62a4036bf14c611080c29d4b29feeb61ccf355b26c39e6b3297c52"
+      "sha256": "16843b639b990e9cd3e9074aea954350be4782461d84b585e0befb18fb14e49a"
     },
     {
       "bytes": 463143,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/APPENDIX.pdf",
-      "sha256": "6884fdd7806ee6a5b96b2ee0454affd71f281833123567b1e2d3f12d591e8ca8"
+      "sha256": "f26dd57a1570df270f0a34ec9f474a5b6f1c86a567bdd2715c94607fc94de8a7"
     },
     {
       "bytes": 713360,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/A_high.pdf",
-      "sha256": "8ee80e1ff8ca5b87c9302864d80c8c998757e65aafd28d6afd195ead1d39d28c"
+      "sha256": "94cc4bc1fd8fb83920c48bc068974281458e8aeab442795c57043797c084be1c"
     },
     {
       "bytes": 713136,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/A_low.pdf",
-      "sha256": "06c9171d4a8d4b1a262ca3e80896a1205f2102687d74a5ad71ddcca231a115c1"
+      "sha256": "f71fd5d74764e93c46fa93bab19d8df09bf6ed71ee26b17569db0c721c53810f"
     },
     {
       "bytes": 718146,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/B_high.pdf",
-      "sha256": "46590fee1a393027e723d3483651e94609f0af21e784ce36b995801bcfce52ed"
+      "sha256": "36b6e712b6a034bbf0457d8601afbf667741f404839a08d49060e5fe1e303195"
     },
     {
       "bytes": 718173,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/B_low.pdf",
-      "sha256": "9cb902050b2dd699c45da0447d0884913cd032cd6cbeb980ac9741b5a90ca658"
+      "sha256": "8dc83e140bfe434a71e925611660eb82c1ac5130c3c33438cfbc9ee869c725eb"
     },
     {
       "bytes": 511999,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/REPORT.pdf",
-      "sha256": "609d547d4a030cf672171a32055f2a9f1cbf33042eec9e0a9c2c31cb4d59cffd"
+      "sha256": "e298d10e9dc08ed62601d4f5803bf35895b46cb01ba86a9884a8ae85d6478b37"
     },
     {
       "bytes": 351940,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/900/SPEC.pdf",
-      "sha256": "c07943cb628df0ffaa14cc1d2ced1fdaacb59976b590dc296a56e962a6412462"
+      "sha256": "0537ff9aadac37a2d91da301ee4004755dad727965c15b330c62687c5eba4c4d"
     },
     {
       "bytes": 193847,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/overview/REPORT.pdf",
-      "sha256": "f5d80dd5af83d9f8b1809e2eb7b2e7d90b90998a0a8cd38e598fa5a84f89b6e3"
+      "sha256": "6384845dabe4aa38247510130631d5703402dfea54f18852f3f64cbade99992c"
     },
     {
       "bytes": 669164,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/300/APPENDIX.pdf",
-      "sha256": "bac10a751942a7ee42d66c5b9edbcbf3075ef9c39c6f1322dd62843eb7928e98"
+      "sha256": "712c447df2b33ff4b14d60f79fddff2085192fcaae0f357dd7846fa86ae2b303"
     },
     {
       "bytes": 551303,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/300/REPORT.pdf",
-      "sha256": "5a11b7ba43452fb96893381def2638c66f3283529077e1a92e1e3daf79382136"
+      "sha256": "a0f666bc88c7860c9c2c06718e1510b4639d1e1482e85616881840b85d774171"
     },
     {
       "bytes": 669143,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/600/APPENDIX.pdf",
-      "sha256": "fb5f812cf47bda55cad563f4d39bbd755d623e6b3688e6aa2d280ba8b973cfec"
+      "sha256": "67c079fd1b9a1cb9c4acef405e42a6e61316046b4280fc64858fec15f0a624a2"
     },
     {
       "bytes": 551368,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/600/REPORT.pdf",
-      "sha256": "d12b94a6142990a9d165ff524af300c82aa9f93c2f14f479588c270d56782766"
+      "sha256": "02137010af93d85dd816839f55e65e6c93607697913bf14ce0fa72aa89331755"
     },
     {
       "bytes": 727759,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/APPENDIX.pdf",
-      "sha256": "2c1741c74a9927c2bb7305a25596bdefb3ab23ee41775ba8f4f8d3c48e5f4b5c"
+      "sha256": "b0327638673b76d0962052ba6d0963d3164c8ea53a490963919c42e1e8491cfe"
     },
     {
       "bytes": 676637,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/REPORT.pdf",
-      "sha256": "b626de4320515926147c98cc9f5b29535c71439caa20aa938f7840d5076cfe27"
+      "sha256": "22475f6d2905a422f5e9d9288020a4b2f8ad518d8455bc1682f60aa835a3f57a"
     },
     {
       "bytes": 303586,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/SPEC.pdf",
-      "sha256": "318d4b50927d6412987e24616f43c927e0414aada86efbd66ca17682997faebb"
+      "sha256": "ed705d71cd13a0dcac38872ff6dff06599cc9cd92384e366b9237226804f5930"
     },
     {
       "bytes": 206693,
       "path": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/overview/REPORT.pdf",
-      "sha256": "6df5ad28f254abecd9d478e19e05df7c7fdca60b214644963007dbbc2591454a"
+      "sha256": "f8dc8746b5967a0d9f741df70cc5f3d3f95cae8d2d672fbfa5e1034cf28189a2"
     },
     {
       "bytes": 447400,
       "path": "pdf/zero-shot/results/uncertainty/span_head/pilot/300/APPENDIX.pdf",
-      "sha256": "4d88cf42cf54068e30f553cbc6e1d9527d216b0a021de5c3bd6455da0d180954"
+      "sha256": "4a9be6c2230860979e8b377b247b28f6f871fd10f1b9bc50392c392794f02af2"
     },
     {
       "bytes": 1013685,
       "path": "pdf/zero-shot/results/uncertainty/span_head/pilot/300/REPORT.pdf",
-      "sha256": "65abff136351eefea85bc91d717274871a880a7d8424c66ffdc97005085bac45"
+      "sha256": "01d1aacdfcc68ccb2d64e04277c4e5ead5eec5170809d1554e5548eb0e3062cf"
     },
     {
       "bytes": 295381,
       "path": "pdf/zero-shot/results/uncertainty/span_head/pilot/overview/REPORT.pdf",
-      "sha256": "edf1bf30b3614aed0d43b5bda15841d7fa125b35aed2433788cbb87f30b21d6b"
+      "sha256": "a375f513bd740245c5f9308f6e87f8f9676941c925b322c7e73e481fd7915f2d"
     },
     {
       "bytes": 297269,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/APPENDIX.pdf",
-      "sha256": "0eda101f90b7ac3427cd1793e8ff3168fab77c9a5c60a48c7a839683b49e25d1"
+      "sha256": "19ded192a77e4cddcf626be10d618bbedbaafe6ed3eda3936993a81f36d05563"
     },
     {
       "bytes": 697955,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/REPORT.pdf",
-      "sha256": "46d4b66e79df6bda1aa1faa22ae2ec5961e43cd89a96c6cc3eaf7338b3106541"
+      "sha256": "fb04adc676f2e4e1ee59c5c4d402dfd152c1ce36f139d2ccb4746fa586d88f2b"
     },
     {
       "bytes": 762229,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/confidence_error/APPENDIX.pdf",
-      "sha256": "415af485939fbd2beac0f0bd3ea559427f5fbe1bd373f10febda7504bb1da4e4"
+      "sha256": "88673ace40c7e78d30c3fe4b7fb14184bc3bc540433a22b8d7192f9a8717af81"
     },
     {
       "bytes": 902875,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/confidence_error/REPORT.pdf",
-      "sha256": "7f21ff8ea781e76f4749327412119373fa774e7e40503aff4ede65f9139705bf"
+      "sha256": "9d8d96986c5b590dc65165c3b7dc0490c80d96de36bca73b9fd0239c23e9091d"
     },
     {
       "bytes": 2039709,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/REPORT.pdf",
-      "sha256": "33f46202d5988206aa2023dca86bcbb82f8d74d574e3f790dcfeda2465dc58e6"
+      "sha256": "77a6875b00233af4972bac71490e589dd87646e8323afd2155f7dab7d2bd0403"
     },
     {
       "bytes": 581467,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/APPENDIX.pdf",
-      "sha256": "58bc1d336d72f6f0055f11d0bf327651f505d6f957b30bafe2647b3aacd270a6"
+      "sha256": "b7d1dfaf70622212858b7392fa4ea8b53d4871de456289322831c4a91b4d31d0"
     },
     {
       "bytes": 1666050,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/REPORT.pdf",
-      "sha256": "26c48d5a383987ee62fa9b7d2419bc0fbaef2bd45ffac2b38b13d0df4a37347b"
+      "sha256": "c6c195132a98be9be995b14ff392b0f7997d72a449ca77419ec638c7ac207461"
     },
     {
       "bytes": 1952670,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/first_error_distance/REPORT.pdf",
-      "sha256": "37cb87a184f7d2a144c6a84f42e744ae379855c7cecc29a4ad9749a53b06fd6f"
+      "sha256": "98f89e61f1bdb6a6905801c217c59b98a8de206c413e1303d6f25c9711e420db"
     },
     {
       "bytes": 659861,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/within_path/APPENDIX.pdf",
-      "sha256": "f1d550a8a13e4b64e7a38c83e5368dd5c9d0f655c16ac12ea8c9379f570ea846"
+      "sha256": "f0c1511650be0d9a99e0e09ad6bae233d2d44365c85ac6c1f6638c34d845aae8"
     },
     {
       "bytes": 978656,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/digit_correctness/within_path/REPORT.pdf",
-      "sha256": "dccaba7b14b5751443fd531d9faaadbe1490ab8e2c226119bbd8e6988ee73a5b"
+      "sha256": "afb73b6f076049cf7faba0449b75f84c4fd92b444ad73e89fc9c5414c0c76cf1"
     },
     {
       "bytes": 1563434,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/entropy_error/REPORT.pdf",
-      "sha256": "84e824fb6ab1babed4747d4c5c4985c5e10c0bd6d079c595008180fa91ec848c"
+      "sha256": "894401f54e4524b500d8ed702bb0135e2e0867442a71012e1fb5b32346b876ff"
     },
     {
       "bytes": 473998,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/top30_renormalized/REPORT.pdf",
-      "sha256": "eb5507dd985fef8f4f9920d816c769cd659d53949eca38a1d43c163689deca0b"
+      "sha256": "6f1272e0904f92288f73771dc669bcaa3057da11952e61eac87012c62c3fb716"
     },
     {
       "bytes": 292383,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/APPENDIX.pdf",
-      "sha256": "0792e49c5374baa02effde3b04e9f5f9087e14801a030b4501a2a286cd7406b7"
+      "sha256": "55a7443611c26a16b26e4a56cbd7f9263798a95a22a9ac478aa3d707b025c1f3"
     },
     {
       "bytes": 728738,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/REPORT.pdf",
-      "sha256": "2cd0ed6f360704dfc5320d74a1a4e52a8a765dc454ae42bb55da6959e994951e"
+      "sha256": "293096bf6691254cfa517f01d135e115df0d089b207638f94667cfcde17fbf3c"
     },
     {
       "bytes": 498963,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/TOKEN_DISTRIBUTION.pdf",
-      "sha256": "2c2b0cb68c76be0704cc4c9bcc9e09ff30eb0041e9ea75e1c63be13bd95550a0"
+      "sha256": "5d71febed415f8ece0da6e74de04088c0e54bbf6ff89f60a02e0a449ffe33849"
     },
     {
       "bytes": 1163970,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/REPORT.pdf",
-      "sha256": "5c5f494c4b8f610282ffaa7eed48776fbcf2221eedf5d4a4fbc1d0edc9e69c6e"
+      "sha256": "47b190a0c17da823acc4d3a5f461fb6fe00049c62f735d1be4380b0e5935eea5"
     },
     {
       "bytes": 575306,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/APPENDIX.pdf",
-      "sha256": "b63e1a7a88dadbbc1c1437166388803a961bc78c3fd734c49f35c09bd5f12900"
+      "sha256": "5de91d50d70ca2a1a18fdc8e620413fdac01e98c64220159d56e8cc04d199d62"
     },
     {
       "bytes": 650205,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/blue_analysis/REPORT.pdf",
-      "sha256": "67ff7dc6a7da008e25ad340450cca78c3a95ba47af5b7b5ea92a1271dc9bc4b0"
+      "sha256": "9f894769fedba0bc183d63408f855404dd704663921bc628d38c1e2702276dc8"
     },
     {
       "bytes": 658885,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/within_path/APPENDIX.pdf",
-      "sha256": "fed1e3a3695c98a965d682795cd61d497bef4abd7044ef8ee188f70e384565a3"
+      "sha256": "0698d4abb875e95527a9521cbd31b85d8a590650090e358d7be30362f1a5a3b4"
     },
     {
       "bytes": 977525,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/digit_correctness/within_path/REPORT.pdf",
-      "sha256": "1fa41c2f0d72cf4ea004a7b6520c4f1d24d7868ac7cdd3b6bdf712874b7d856d"
+      "sha256": "66671458e6a9c1ddbfc181fa386db2310964ffa7b32c65e0c5396958af0e31a6"
     },
     {
       "bytes": 1562756,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/entropy_error/REPORT.pdf",
-      "sha256": "d71ba87a099ca73e8eada685191e775b2d3b9f027954a7cec07a83a200f471e6"
+      "sha256": "307bef8d4111cdfe1d202bfd28a5553e9181ac2a01894871de9b9c86f5cef25b"
     },
     {
       "bytes": 772972,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/entropy_iou/REPORT.pdf",
-      "sha256": "769915559e5ea6c61c0af4e7f876fcd92638f375038bb4fe4f72926a0884e3f9"
+      "sha256": "9b9eec04cd3b838ddea87f3fe42856ebd2067becd610c1fb474b569ab275c6f6"
     },
     {
       "bytes": 772776,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/integrated/REPORT.pdf",
-      "sha256": "2d6d9b3b24f90b5c2ff126fcff00c75ce766c16c265269a27b981d13438ff12b"
+      "sha256": "69c4dab3cd346f0ede2b956a5485f3e20e5915f08bc2d5c079da5ed1bee7bbd1"
     },
     {
       "bytes": 1839933,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/integrated/digit_role_entropy/REPORT.pdf",
-      "sha256": "de302713e812c2ce283b8117ee06d769615237e085aba284b45fca81296e5c2b"
+      "sha256": "86996f1fc1d29fdb697bd9cb301949a52c5434a8e22137e38a06d8b57f737125"
     },
     {
       "bytes": 1843930,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/integrated/endpoint_gt_entropy/REPORT.pdf",
-      "sha256": "94c11cfe03806f56191b6d8bbd71c6608d618b882afd5ac33fa005ad40ad6573"
+      "sha256": "d97c2e5c7c0b45f4a8a8a8292b227be6ff75ccde3492fa43329b6d8198f69ae2"
     },
     {
       "bytes": 874688,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/numeric_uncertainty/REPORT.pdf",
-      "sha256": "41160de83c6d1bcc10d3939aced125444a66d7df11f76c6e9bbadd7b19235de2"
+      "sha256": "1c84aa7fb6d8d47b937a1a5e543d33c4a776208bc5f31ead2e359786e98ead65"
     },
     {
       "bytes": 1551737,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/prefix_entropy/REPORT.pdf",
-      "sha256": "cb95d31853f0def5b0f3caa2dbb7aca3185fc8e8b336603bd40100d2e855d5f3"
+      "sha256": "810ecf35ce3fc4eeae6dd7451ab0f02725109122f6737d37e3982b68b5e97907"
     },
     {
       "bytes": 470123,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/top30_renormalized/REPORT.pdf",
-      "sha256": "e5e89fa9383ffc913c4614931bb4f86c8fb1da6422488fc786431c3a75194936"
+      "sha256": "36dd1d78ae4c417e70400de3fe7b9e492aec08dbe91b830f8ee62a51d65689b7"
     },
     {
       "bytes": 219727,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/600/APPENDIX.pdf",
-      "sha256": "fd67c252c95a00612f992eb7560083c64ee026ecab5f7c9a58c6e2ae546d43ac"
+      "sha256": "f5849a7c77ad5d0fbebde38702fbe35d4285ad65308b9cf7c0ae71b0d79634cd"
     },
     {
       "bytes": 619501,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/600/REPORT.pdf",
-      "sha256": "4153ff2fc049117e272334a22241a9f65ee67bd8b9af2b19e948dd62e8081d76"
+      "sha256": "629208684e6f9ce04110f62fff09ea68a528bad4a6ef3b2da65e109d8345cf20"
     },
     {
       "bytes": 239930,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/APPENDIX.pdf",
-      "sha256": "576a22b274c9e54dd7b91b96b7faf564ab4e86cf6fdb39c7c8075492bf30ef38"
+      "sha256": "1aa1bf0f90dcfbb785c773cf3dc6844248ff69414a8205c57082291ba9bdc7b8"
     },
     {
       "bytes": 619957,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/REPORT.pdf",
-      "sha256": "fb24d6c6c1d9937c40b2f6fc2c7e98420a6e1b60a99088024a0898e5ecc8a9a0"
+      "sha256": "5716458f275f370810788923edfec2673631225146627e479aa15c7a92d579eb"
     },
     {
       "bytes": 686995,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/confidence_error/APPENDIX.pdf",
-      "sha256": "2ceda1774430f4cedcb519692e4faafaef6e331f99ab9d0f3296151ed4ebfc03"
+      "sha256": "4e7b2260a331efb156eb927719cffb306042d5713d7d4f72f8388430ec6ae234"
     },
     {
       "bytes": 703548,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/confidence_error/REPORT.pdf",
-      "sha256": "91222779e2b244a40914cbadc1d4026a7eff8e70a4c16300d65f9eb1c81d3de7"
+      "sha256": "9394f988275c87565c6a336aebcc22542284ae185034832ed86d98e7dbeabea6"
     },
     {
       "bytes": 285891,
       "path": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/overview/REPORT.pdf",
-      "sha256": "b1d91f0546368cc68c15bffe858c7ffb47b071bf1d10ac48aa23bcd385e919cf"
+      "sha256": "3da3233559e0299692261685870994c824be02d147ece23dfdcca54cfd6e87bd"
     },
     {
       "bytes": 3420,
@@ -8893,7 +9007,7 @@
     },
     {
       "path": "_lib/family_view.js",
-      "sha256": "cc8bdd29fc870cb6b1054b5d471137ff5ba301a73e3e0d431a08c689c43f5d1b"
+      "sha256": "e346edaecbb18f2714243d986f0c9fc160d6dd2b6d7a286c4493094ec5e946af"
     },
     {
       "path": "_lib/history_controls.js",
@@ -9257,7 +9371,7 @@
     },
     {
       "path": "artifacts/maintenance/family_catalog.json",
-      "sha256": "22437f77da3df0e41ba556476c6b024ee04aa7ae8213cf64da03e117da31d1e6"
+      "sha256": "619c0ab560a0c421fd39dbb48627ef61aa422b741987cdd9be660f203f28fb39"
     },
     {
       "path": "attention/artifacts/runs/input_order/timelens_instruct/full/9404/figures/final_comparison.png",
@@ -9624,6 +9738,42 @@
       "sha256": "ad919de863594fc3c42946f1d86c6ca303316f1409012ca1494945d304b6c776"
     },
     {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/overview/web/view_manifest.json",
+      "sha256": "56918eb87d8c1df2d7ad3a4260316db33b3b6fd78a0b9f22403c28b44f8a8e0c"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.pdf",
+      "sha256": "e86eec42afd090e712778e7348ec0bda41354ab30d3afda51a8cc2580249d7ad"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/rewards.png",
+      "sha256": "a0af26250e51c6c8e02e54d175c0bee33a22a789f47afb822f3248b6b74a0e08"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.pdf",
+      "sha256": "ea65521c5271e6361e56072655d5d18e10cdbd88b2a76be826324ec493492cbb"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/figures/val.png",
+      "sha256": "7098e4aaec8a2b14d4f16d7001a0f70d7b11d83745ffc7f39b53e3b16fea5a71"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/candidates.csv",
+      "sha256": "259c55d5aaf2abb3512d23ef1967e5ccd3cd57623955c11724c4482bb15a7257"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/nodes.csv",
+      "sha256": "bb3125c0dc656e0ae06b473afdd484ee1c7981be975efa1ecf691decc0e87037"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/steps.csv",
+      "sha256": "45e2902115fe28c7ed5fa29191ac9b67294272cec2a79560e2a346bf07e281b0"
+    },
+    {
+      "path": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/summary.csv",
+      "sha256": "8c51e31cba0d9b7159c0bbb97c4bcec5515caedc02d7a3076783d3ebbf87483c"
+    },
+    {
       "path": "fine-tuning/artifacts/runs/charades-timelens/free-single-grid/overview/web/view_manifest.json",
       "sha256": "5141fbfbf9f2defa20e5300afff6cd066f81068f2d1bad95e93bf6b7111e1061"
     },
@@ -9713,11 +9863,11 @@
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/method-comparison/overview/web/view_manifest.json",
-      "sha256": "e8bee7874d1230b673ce16d45d78943e85b685a28d7a63761a0059dcd16b8826"
+      "sha256": "6db0248dce2872564263a82fa8d68beb4b44c61433831045920b8a50bc537d07"
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/method-comparison/pilot/256/web/test-miou.svg",
-      "sha256": "01d95004872a9a57a225c202a5ac8fb930e2d28b68c1a36fd4c68e5ce6ace314"
+      "sha256": "14b7fdf0d42d20e3edd354033a5d99ba93a1839efb21250acf43359496a9d6f7"
     },
     {
       "path": "fine-tuning/artifacts/runs/charades-timelens/observation-bias/overview/web/view_manifest.json",
@@ -10144,6 +10294,14 @@
       "sha256": "7d9c5104bfe2aba0523b0be35b3cbccb9bf84998013f4c2484925ec86f8bc655"
     },
     {
+      "path": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md",
+      "sha256": "ce0859ea984547d1860a59b4c680431471dab466571d7b4744c6c74e291767f9"
+    },
+    {
+      "path": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html",
+      "sha256": "cdd5ad59aee4fb4f257888d6b91ea59cbd9b283d38359fc9ea122c587faa9bb8"
+    },
+    {
       "path": "fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.md",
       "sha256": "9e871d674a338f16b549cab64c328e372301c1b401e6a758bb9ef886462ea417"
     },
@@ -10161,7 +10319,7 @@
     },
     {
       "path": "fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md",
-      "sha256": "e52839e7de42eceb56c7926872c522539e189203945ea70ab2d2e5b78d922f08"
+      "sha256": "157f36852e4129fef4173c4bb4519e202b80b6852976573e9c2480992d8c4c9f"
     },
     {
       "path": "fine-tuning/results/charades-timelens/method-comparison/viewer.html",
@@ -10205,7 +10363,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "5b06fb83034d18646e2ac87e9ce6496b9898c50e387a662d0e1c2e24f24f63fd"
+      "sha256": "7bdc9c4531dab4c74e160b0927bc99caa3f03d897586d1ae3eea30a14329a3de"
     },
     {
       "path": "similarity/artifacts/runs/compute_cost/embedding_vs_generation_16fps/overview/web/view_manifest.json",

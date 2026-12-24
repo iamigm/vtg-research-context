@@ -1,6 +1,6 @@
 # VTG 실험 History
 
-관찰: 2026-12-24T00:00:00.002849+09:00
+관찰: 2026-12-24T10:41:55.505432+09:00
 
 실험 보고서를 원본 근거로 정리했다. 실험 재실행 없이 보고된 수치를 인용하며, 완료·진행중·폐기를 구분한다. 코드 원본경로·SHA-256·파일수정시각·수집시각은 [manifest](EXPERIMENTS.json)에 기록한다. 현재 코드를 역사적 실행 당시 코드와 동일하다고 단정하지 않는다.
 
@@ -54,10 +54,10 @@ Charades·QVHighlights 각100 query. Qwen2.5 native / TimeLens-7B식 입력 / Qw
 
 [실험별 결과표](supplement/TABLES.md) · [압축 CSV](supplement/SERVER_TABLES.md) · [실험 화면](examples/)
 
-현재 결과표 1442개 중 40개를 무손실로 압축했다. 이전 사본 0개와 미확보 표 0개는 현재 합계에서 제외했다.
+현재 결과표 1447개 중 41개를 무손실로 압축했다. 이전 사본 0개와 미확보 표 0개는 현재 합계에서 제외했다.
 
 ## 실험 목록의 보고서
 
 [원본 Markdown과 PDF](report-site/README.md) · [문서별 이미지와 파일 해시](report-site/report-index.json)
 
-문서 210개와 인쇄본, 연결된 그림을 보관한다. 원본 수정 시각은 문서별로 기록하며 수집 시각은 EXPERIMENTS.json을 따른다.
+문서 211개와 인쇄본, 연결된 그림을 보관한다. 원본 수정 시각은 문서별로 기록하며 수집 시각은 EXPERIMENTS.json을 따른다.

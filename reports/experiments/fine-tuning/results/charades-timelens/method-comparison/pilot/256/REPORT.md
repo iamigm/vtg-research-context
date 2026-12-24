@@ -10,11 +10,13 @@ Charades-TimeLens에서 같은 영상을 보고 같은 문장이 가리키는 �
 
 Free Single과 Free Grid는 처음 본 영상과 세 번의 관측을 같은 대화에 남긴다. Single은 고른 시각의 한 장을, Grid는 그 전후 0.5초 이내의 장면을 최대 아홉 칸에 배치한 이미지 한 장을 본다. 두 조건 모두 회차마다 쓰는 시각 토큰 수가 같다. 추가 이미지를 영상에 합치지 않는다.
 
+finetuning_Cha-TimeLens_256_BeliefUpdate는 한 대화에서 관측 질문과 시각을 세 차례 고른다. 매번 원본 이미지 한 장에서 얻은 답변과 근거로 현재 판단을 유지·수정·보류한 뒤 사건 구간을 다시 예측한다. 학습 전을 포함해 Val mIoU가 가장 높았던 가중치만 Test에 사용한다.
+
 ## 점수 읽는 법
 
 각 영상에 query가 하나씩 있다. 예측 구간과 GT가 겹치는 시간을 두 구간의 합집합 길이로 나눈 값이 tIoU다. mIoU는 전체 평균 tIoU에 100을 곱한 점수다. R@τ는 반올림 전 tIoU가 τ 이상인 query 비율(%)이다. 세 기준 모두 값이 클수록 좋다.
 
-차이는 각 방법의 mIoU에서 같은 분할의 Zero-shot uniform 2 FPS 점수를 뺀 값이다. 95% 신뢰구간은 같은 영상을 묶어 재추출하는 paired bootstrap으로 계산했다. Free Image Reasoning, Proposal-Guided Image Reasoning, Free Single, Free Grid 중 하나라도 포함되면 5,000회, 나머지는 2,000회다. 신뢰구간이 0을 포함하면 개선 또는 하락이라고 단정하기 어렵다.
+차이는 각 방법의 mIoU에서 같은 분할의 Zero-shot uniform 2 FPS 점수를 뺀 값이다. 95% 신뢰구간은 같은 영상을 묶어 재추출하는 paired bootstrap으로 계산했다. Free Image Reasoning, Proposal-Guided Image Reasoning, Free Single, Free Grid, BeliefUpdate 중 하나라도 포함되면 5,000회, 나머지는 2,000회다. 신뢰구간이 0을 포함하면 개선 또는 하락이라고 단정하기 어렵다.
 
 ## Test 256개 영상
 
@@ -38,6 +40,7 @@ Free Single과 Free Grid는 처음 본 영상과 세 번의 관측을 같은 대
 | [Proposal-Guided Image Reasoning](detail.html#split=test&ref=B&vs=proposal-guided-image-reasoning) | 28.87 | -19.37 | -22.99 ~ -15.70 | 39.84 | 21.48 | 14.06 |
 | [Free Single](detail.html#split=test&ref=B&vs=free-single) | 47.16 | -1.08 | -2.37 ~ 0.28 | 66.02 | 44.92 | 30.08 |
 | [Free Grid](detail.html#split=test&ref=B&vs=free-grid) | 45.46 | -2.78 | -4.41 ~ -1.22 | 64.84 | 44.14 | 27.73 |
+| [finetuning_Cha-TimeLens_256_BeliefUpdate](detail.html#split=test&ref=B&vs=belief-update) | 47.15 | -1.09 | -2.04 ~ -0.19 | 65.23 | 45.70 | 29.69 |
 
 ## Val 96개 영상
 
@@ -65,4 +68,5 @@ Free Single과 Free Grid는 처음 본 영상과 세 번의 관측을 같은 대
 | [Proposal-Guided Image Reasoning](detail.html#split=val&ref=B&vs=proposal-guided-image-reasoning) | 33.57 | -8.17 | -13.57 ~ -2.60 | 47.92 | 33.33 | 16.67 |
 | [Free Single](detail.html#split=val&ref=B&vs=free-single) | 41.96 | +0.23 | -1.67 ~ 2.34 | 61.46 | 37.50 | 21.88 |
 | [Free Grid](detail.html#split=val&ref=B&vs=free-grid) | 41.29 | -0.45 | -2.37 ~ 1.41 | 61.46 | 38.54 | 21.88 |
+| [finetuning_Cha-TimeLens_256_BeliefUpdate](detail.html#split=val&ref=B&vs=belief-update) | 43.10 | +1.37 | 0.25 ~ 2.83 | 63.54 | 42.71 | 21.88 |
 

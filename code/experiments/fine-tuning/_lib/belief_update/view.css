@@ -1,0 +1,13 @@
+#source h1,.bu-card,.bu-card p,#progress{overflow-wrap:anywhere}
+#progress{padding:0 8px;font-variant-numeric:tabular-nums}
+.bu-card,#branch{padding:15px;border:1px solid var(--ui-line);background:white;border-radius:10px;min-width:0}
+.bu-card h3{font-size:16px;font-weight:650;color:var(--ui-heading);border-bottom:1px solid var(--ui-line);padding-bottom:8px}
+.bu-sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.bu-field{margin:8px 0}.bu-card p,.bu-field p{font-size:14px;margin:3px 0;white-space:pre-wrap}
+.bu-field b,.bu-card small{font-size:12px;color:var(--ui-muted)}
+.bu-card .sg-image{width:100%;max-width:480px;max-height:320px;display:block;object-fit:contain;margin:10px 0}
+.bu-card button{font-size:12px;padding:4px 8px}
+#branch{overflow-x:auto}#branch table{font-size:12px;width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}
+#branch th,#branch td{padding:6px;border-bottom:1px solid var(--ui-line);text-align:left}#branch tr.focus{background:var(--ui-selection)}
+#branch p{font-size:13px;margin:6px 0}#branch pre{max-height:300px;overflow:auto}
+@media(max-width:720px){.bu-sides{grid-template-columns:minmax(0,1fr)}#source>header .title{min-width:0}#source h1{font-size:14px;word-break:break-all}.bu-card{padding:10px}}

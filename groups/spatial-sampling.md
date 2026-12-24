@@ -27,6 +27,9 @@ Nested300⊂600⊂900, 데이터셋별300 query. 공간통제v1은 두공간목�
 - [# Files pasted by the user:](../conversations/01a18c45-0978-7563-9999-067f29e4426e.md) — deleted
 - [주요 데이터셋 메타데이터 통계 정리](../conversations/01a192da-87cd-7582-8f38-d022b7d79a99.md) — deleted
 - [Charades-STA, ActivityNet, QVHilights 를 사용하는 기존 코드를 참고하여 fps, 이미지 해상도 등을 어떻게 처리하는지 봐봐. 웬만하면 최신, 검증된 학회 논문에서 공개한 코드로 조사해](../conversations/01a19350-4a1d-7572-b26c-ae796896677a.md) — deleted
+- [finetuning_Cha-TimeLens_256_BeliefUpdate — 구현하고 H200 1장에서 지금 파일럿을 시작해. 사용자가 이 Ncloud VS Code Codex에 구현과 파일럿 시작을 승인했다. 계획](../conversations/01a2a525-c972-7300-8723-7ab118a73eb5.md) — active
+- [finetuning_Cha-TimeLens_256_BeliefUpdate — 구현하고 H200 1장에서 지금 파일럿을 시작해. 사용자가 이 Ncloud VS Code Codex에 구현과 파일럿 시작을 승인했다. 계획](../conversations/01a2a525-d5b1-7680-9962-05c2d4bf09f9.md) — active
+- [finetuning_Cha-TimeLens_256_BeliefUpdate — 구현하고 H200 1장에서 지금 파일럿을 시작해. 사용자가 이 Ncloud VS Code Codex에 구현과 파일럿 시작을 승인했다. 계획](../conversations/01a2a525-e4d2-7913-bd97-a01be61073a6.md) — active
 ## 코드 백업
 
 아래는 현재 구현의 연결이다. 역사적 실행 revision의 증명은 아니다. 공용 dependency는 [shared](shared.md)를 참조한다.

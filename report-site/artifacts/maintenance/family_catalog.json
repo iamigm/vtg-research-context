@@ -126,6 +126,24 @@
     {
       "default": "pilot/256/REPORT.md",
       "entry_count": 2,
+      "family": "finetuning-cha-timelens-256-beliefupdate",
+      "href": "fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html",
+      "html_count": 1,
+      "manifest": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "fine-tuning",
+      "project_label": "Fine-tuning",
+      "scopes": [
+        "pilot · 256 queries"
+      ],
+      "search": "finetuning_Cha-TimeLens_256_BeliefUpdate · pilot 256 query pilot/256/detail.html pilot · 256 queries finetuning_Cha-TimeLens_256_BeliefUpdate pilot/256/REPORT.md pilot · 256 queries",
+      "title": "finetuning_Cha-TimeLens_256_BeliefUpdate",
+      "topic": "charades-timelens",
+      "topic_title": "Charades-TimeLens · pilot  |  Train 256 / Val 96 / Test 256 query"
+    },
+    {
+      "default": "pilot/256/REPORT.md",
+      "entry_count": 2,
       "family": "free-single-grid",
       "href": "fine-tuning/results/charades-timelens/free-single-grid/viewer.html",
       "html_count": 1,

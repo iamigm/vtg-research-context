@@ -213,6 +213,13 @@ def tuning_rows(members,topic):
                  f'<div class="family-name"><h3><a href="{active["href"]}" target="_blank" rel="noopener">{escape(active["title"])}</a></h3>'
                  f'<p>완료된 평가 배치까지 확인할 수 있습니다.</p></div>'
                  f'<a class="method-report" href="{active["href"]}?view=pilot/{n}/REPORT.md" target="_blank" rel="noopener">보고서</a></article>')
+    live=by_family.get('finetuning-cha-timelens-256-beliefupdate')
+    if live and live['family'] not in used:
+        used.add(live['family'])
+        partial+=(f'<article class="compare-launch" data-search="fine-tuning charades-timelens finetuning_cha-timelens_256_beliefupdate belief update 진행 결과">'
+                  f'<div class="family-name"><h3><a href="{live["href"]}" target="_blank" rel="noopener">{escape(live["title"])}</a></h3>'
+                  f'<p>검증된 배치까지 누적 표시합니다. Test는 Val에서 가중치를 고른 뒤 한 번만 평가합니다.</p></div>'
+                  f'<a class="method-report" href="{live["href"]}?view=pilot/{n}/REPORT.md" target="_blank" rel="noopener">보고서</a></article>')
     diagnostics=''.join(f'<a href="{f["href"]}" target="_blank" rel="noopener">{escape(f["title"])}</a>' for f in members if f['family'] not in used)
     links=f'<nav class="tuning-links" aria-label="별도 진단">진단 {diagnostics}</nav>' if diagnostics else ''
     board=''

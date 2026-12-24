@@ -6362,3 +6362,52 @@
 
 
 결과표 1402개 · 압축 CSV 40개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-24T10:41:55.505432+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1170개 코드·의존성 파일. 이전 commit: 7392a21208a612748b77d422a5923b53680da0fa.
+
+추가 31 / 변경 9 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/fine-tuning/_lib/belief_update/__init__.py
+- code/experiments/fine-tuning/_lib/belief_update/board.py
+- code/experiments/fine-tuning/_lib/belief_update/campaign.py
+- code/experiments/fine-tuning/_lib/belief_update/core.py
+- code/experiments/fine-tuning/_lib/belief_update/dialogue.js
+- code/experiments/fine-tuning/_lib/belief_update/engine.py
+- code/experiments/fine-tuning/_lib/belief_update/launch.py
+- code/experiments/fine-tuning/_lib/belief_update/metrics.py
+- code/experiments/fine-tuning/_lib/belief_update/policy.py
+- code/experiments/fine-tuning/_lib/belief_update/publisher.py
+- code/experiments/fine-tuning/_lib/belief_update/report.py
+- code/experiments/fine-tuning/_lib/belief_update/rewards.py
+- code/experiments/fine-tuning/_lib/belief_update/scoring.py
+- code/experiments/fine-tuning/_lib/belief_update/smoke.py
+- code/experiments/fine-tuning/_lib/belief_update/test_rewards.py
+- code/experiments/fine-tuning/_lib/belief_update/train.py
+- code/experiments/fine-tuning/_lib/belief_update/verify_state.py
+- code/experiments/fine-tuning/_lib/belief_update/view.css
+- code/experiments/fine-tuning/_lib/belief_update/view.js
+- code/experiments/fine-tuning/_lib/belief_update/view.py
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metadata/selection.json
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/candidates.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/nodes.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/steps.csv
+- evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/summary.csv
+- code/experiments/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html
+- reports/experiments/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/detail.html
+- conversations/01a2a525-c972-7300-8723-7ab118a73eb5.md
+- conversations/01a2a525-d5b1-7680-9962-05c2d4bf09f9.md
+- conversations/01a2a525-e4d2-7913-bd97-a01be61073a6.md
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/family_view.js
+- reports/experiments/fine-tuning/README.md
+- code/experiments/fine-tuning/_lib/board_details.js
+- code/experiments/fine-tuning/_lib/comparison_report.py
+- code/experiments/fine-tuning/_lib/publish.py
+- reports/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md
+- code/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/detail.html
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

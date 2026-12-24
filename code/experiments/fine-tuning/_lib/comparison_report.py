@@ -30,6 +30,8 @@ def render_report(registry, location, web, href):
     for i,(m,values) in enumerate(primary):
         y=44+i*36
         label=escape(m["label"].replace(" · "," "))
+        if m.get('policy')=='BeliefUpdate':
+            label=f'<tspan textLength="292" lengthAdjust="spacingAndGlyphs">{label}</tspan>'
         w=4.6*float(values[0])
         svg.extend([f'<text x="16" y="{y+16}">{label}</text>',
                     f'<rect x="330" y="{y}" width="{w}" height="21" rx="2" fill="#276e8f"/>',
@@ -50,6 +52,10 @@ def render_report(registry, location, web, href):
         out=[v.replace("Free와 Proposal-Guided가 포함된 비교는","Free Image Reasoning, Proposal-Guided Image Reasoning, Free Single, Free Grid 중 하나라도 포함되면") for v in out]
         out.insert(out.index("## 점수 읽는 법"),
             "Free Single과 Free Grid는 처음 본 영상과 세 번의 관측을 같은 대화에 남긴다. Single은 고른 시각의 한 장을, Grid는 그 전후 0.5초 이내의 장면을 최대 아홉 칸에 배치한 이미지 한 장을 본다. 두 조건 모두 회차마다 쓰는 시각 토큰 수가 같다. 추가 이미지를 영상에 합치지 않는다.\n")
+    if any(m.get("policy")=="BeliefUpdate" for m,_ in primary):
+        out=[v.replace("Free Single, Free Grid 중 하나라도 포함되면","Free Single, Free Grid, BeliefUpdate 중 하나라도 포함되면") for v in out]
+        out.insert(out.index("## 점수 읽는 법"),
+            "finetuning_Cha-TimeLens_256_BeliefUpdate는 한 대화에서 관측 질문과 시각을 세 차례 고른다. 매번 원본 이미지 한 장에서 얻은 답변과 근거로 현재 판단을 유지·수정·보류한 뒤 사건 구간을 다시 예측한다. 학습 전을 포함해 Val mIoU가 가장 높았던 가중치만 Test에 사용한다.\n")
     for scope in ["test","val"]:
         d=registry[scope]
         out.extend([f"## {scope.title()} {d['queries']}개 영상", "",

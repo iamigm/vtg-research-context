@@ -33,6 +33,7 @@ def split_heading(project):
 # during an unfinished stage must not appear prematurely as a separate result.
 PROJECT_FAMILY_NAMES = {
  'fine-tuning': {'free-single-grid':'Free Single Grid',
+                 'finetuning-cha-timelens-256-beliefupdate':'finetuning_Cha-TimeLens_256_BeliefUpdate',
                  'method-comparison':'Method Comparison',
                  'zero-shot-gt-sft':'Zero-shot · GT-SFT',
                  'entropy-rl-tiou-rl':'Entropy RL · tIoU RL',
@@ -211,6 +212,7 @@ def build_family_catalog(projects, *, write_catalog=True):
   manifest=web/'view_manifest.json'
   config=dict(schema_version=1,title=f['title'],project=f['project'],family=rel.as_posix(),default=default['id'],entries=entries,navigation=build_navigation(f['title'],entries),aliases=groups.get('aliases',{}))
   if groups.get('report_only_appendix'):config['report_only_appendix']=True
+  if groups.get('live_report'):config['live_report']=True
   if groups.get('open_in_new_tab'):f['open_in_new_tab']=True
   write(manifest,json.dumps(config,ensure_ascii=False,indent=2)+'\n')
   css=os.path.relpath(ROOT/'_lib/family_view.css',family);theme=os.path.relpath(ROOT/'_lib/experiment_theme.css',family);js=os.path.relpath(ROOT/'_lib/family_view.js',family);data=os.path.relpath(manifest,family);history_js=os.path.relpath(ROOT/'_lib/history_controls.js',family);bookmarks_js=os.path.relpath(ROOT/'_lib/family_bookmarks.js',family);home=os.path.relpath(ROOT/'index.html',family);catalog=os.path.relpath(ROOT/'artifacts/maintenance/family_catalog.json',family)

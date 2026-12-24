@@ -231,5 +231,28 @@
   indexNavigation();
   window.addEventListener('popstate',()=>show(new URL(location.href).searchParams.get('view'),true));
   await show(new URL(location.href).searchParams.get('view'),true);root.dataset.ready='true';
+  // Opt-in for running evaluations. The verified PDF URL changes only after
+  // the Markdown and its download have both been written and checked.
+  if(config.live_report){
+   async function checkReport(){
+    try{
+     if(document.hidden||active?.kind!=='md'||window.getSelection()?.toString()||$('view-browser').open||$('reference-menu').open)return;
+     const current=active,request=serial;
+     const response=await fetch(root.dataset.manifest,{cache:'no-store'});if(!response.ok)return;
+     const updated=await response.json();
+     if(request!==serial||current!==active)return;
+     const latest=updated.entries.find(e=>e.id===current.id);
+     if(!latest?.pdf)return;
+     config.live_report=updated.live_report;
+     if(current.pdf===latest.pdf)return;
+     current.pdf=latest.pdf;
+     const position=$('report').scrollTop,windowY=window.scrollY;
+     await show(current.id,true,location.hash,true);
+     if(active===current&&request+1===serial){$('report').scrollTop=position;window.scrollTo(0,windowY)}
+    }catch(error){console.warn('실시간 보고서 상태 확인 실패',error)}
+    finally{if(config.live_report)setTimeout(checkReport,10000)}
+   }
+   setTimeout(checkReport,10000);
+  }
  }catch(error){$('message').hidden=false;$('message').textContent='결과 목록을 불러오지 못했습니다: '+error.message;root.dataset.error='true'}
 })();

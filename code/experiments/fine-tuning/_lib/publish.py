@@ -128,8 +128,10 @@ def followups(run,scope,sample,check_input,register):
         run_cfg=read(folder/'metadata/run.json')
         require(all(run_cfg[k]==cfg[k] for k in ('split_sha256','model','revision')),'split or base model mismatch')
         require(run_cfg['run_id']==item['run_id'],'different training run')
-        if item.get('format') in ('image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning','free_single_grid'):
-            if item['format']=='free_single_grid':
+        if item.get('format') in ('image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning','free_single_grid','belief_update'):
+            if item['format']=='belief_update':
+                from belief_update.board import checked_projection
+            elif item['format']=='free_single_grid':
                 from free_single_grid.board import checked_projection
             elif item['format']=='proposal_guided_image_reasoning':
                 from proposal_guided_image_reasoning.board import checked_projection
@@ -223,7 +225,7 @@ def _registry(run,location,scope,samples):
         source(source_id,path)
         methods[name]=dict(id=name,label=item['label'],source=source_id,group=group(name) if name in BASELINES else ("추가 대조군" if item.get("control") else "후속 실험"),
                            tag=item.get('tag'),condition=item.get('condition'),run_id=item['run_id'],primary=True,
-                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning','free_single_grid') else None,
+                           policy=item.get('method') if item.get('format') in ('timestamp_policy','image_reasoning','frozen_reasoner','frozen_reasoner_val','proposal_guided_image_reasoning','free_single_grid','belief_update') else None,
                            family=Path(item['run']).parts[-3],control=item.get('control',False))
         if item.get('format')=='image_reasoning' and item.get('control'):
             methods[name]['group']='Zero-shot'
@@ -355,6 +357,12 @@ def render(run,location,split):
         style+='\n'+(still/'dialogue.css').read_text()
         board=board.replace('Free Image Reasoning이나 Proposal-Guided Image Reasoning이 포함된 비교는',
                             'Free Image Reasoning, Proposal-Guided Image Reasoning, Free Single, Free Grid 중 하나라도 포함된 비교는')
+    if any(m.get('policy')=='BeliefUpdate' for m in registry['test']['methods']):
+        belief=LIB/'belief_update'
+        js=(belief/'dialogue.js').read_text()+'\n'+js
+        style+='\n'+(belief/'view.css').read_text()
+        board=board.replace('Free Single, Free Grid 중 하나라도 포함된 비교는',
+                            'Free Single, Free Grid, BeliefUpdate 중 하나라도 포함된 비교는')
     dialogue=LIB/"proposal_guided_image_reasoning"
     output(board,comparison,board_web,(dialogue/"dialogue.js").read_text()+"\n"+js,style+"\n"+(dialogue/"dialogue.css").read_text())
     from comparison_report import render_report

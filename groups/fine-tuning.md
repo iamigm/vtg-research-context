@@ -6,9 +6,9 @@
 
 ### fine-tuning/charades-timelens
 
-[APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
+[APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/pilot/96/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/method-comparison/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/observation-bias/pilot/96/REPORT.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/proposal-guided-image-reasoning/pilot/256/REPORT.md) · [APPENDIX.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/APPENDIX.md) · [REPORT.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/REPORT.md) · [SPECIFICATION.md](../reports/experiments/fine-tuning/results/charades-timelens/zero-shot-gt-sft/pilot/256/SPECIFICATION.md)
 
-현재 관련 코드 236개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 258개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -56,6 +56,26 @@
 - [fine-tuning/_lib/validate_view.py](../code/experiments/fine-tuning/_lib/validate_view.py)
 - [fine-tuning/_lib/verify_flow.py](../code/experiments/fine-tuning/_lib/verify_flow.py)
 - [fine-tuning/_lib/warm_frames.py](../code/experiments/fine-tuning/_lib/warm_frames.py)
+- [fine-tuning/_lib/belief_update/__init__.py](../code/experiments/fine-tuning/_lib/belief_update/__init__.py)
+- [fine-tuning/_lib/belief_update/board.py](../code/experiments/fine-tuning/_lib/belief_update/board.py)
+- [fine-tuning/_lib/belief_update/campaign.py](../code/experiments/fine-tuning/_lib/belief_update/campaign.py)
+- [fine-tuning/_lib/belief_update/core.py](../code/experiments/fine-tuning/_lib/belief_update/core.py)
+- [fine-tuning/_lib/belief_update/dialogue.js](../code/experiments/fine-tuning/_lib/belief_update/dialogue.js)
+- [fine-tuning/_lib/belief_update/engine.py](../code/experiments/fine-tuning/_lib/belief_update/engine.py)
+- [fine-tuning/_lib/belief_update/launch.py](../code/experiments/fine-tuning/_lib/belief_update/launch.py)
+- [fine-tuning/_lib/belief_update/metrics.py](../code/experiments/fine-tuning/_lib/belief_update/metrics.py)
+- [fine-tuning/_lib/belief_update/policy.py](../code/experiments/fine-tuning/_lib/belief_update/policy.py)
+- [fine-tuning/_lib/belief_update/publisher.py](../code/experiments/fine-tuning/_lib/belief_update/publisher.py)
+- [fine-tuning/_lib/belief_update/report.py](../code/experiments/fine-tuning/_lib/belief_update/report.py)
+- [fine-tuning/_lib/belief_update/rewards.py](../code/experiments/fine-tuning/_lib/belief_update/rewards.py)
+- [fine-tuning/_lib/belief_update/scoring.py](../code/experiments/fine-tuning/_lib/belief_update/scoring.py)
+- [fine-tuning/_lib/belief_update/smoke.py](../code/experiments/fine-tuning/_lib/belief_update/smoke.py)
+- [fine-tuning/_lib/belief_update/test_rewards.py](../code/experiments/fine-tuning/_lib/belief_update/test_rewards.py)
+- [fine-tuning/_lib/belief_update/train.py](../code/experiments/fine-tuning/_lib/belief_update/train.py)
+- [fine-tuning/_lib/belief_update/verify_state.py](../code/experiments/fine-tuning/_lib/belief_update/verify_state.py)
+- [fine-tuning/_lib/belief_update/view.css](../code/experiments/fine-tuning/_lib/belief_update/view.css)
+- [fine-tuning/_lib/belief_update/view.js](../code/experiments/fine-tuning/_lib/belief_update/view.js)
+- [fine-tuning/_lib/belief_update/view.py](../code/experiments/fine-tuning/_lib/belief_update/view.py)
 - [fine-tuning/_lib/free_single_grid/__init__.py](../code/experiments/fine-tuning/_lib/free_single_grid/__init__.py)
 - [fine-tuning/_lib/free_single_grid/board.py](../code/experiments/fine-tuning/_lib/free_single_grid/board.py)
 - [fine-tuning/_lib/free_single_grid/campaign.py](../code/experiments/fine-tuning/_lib/free_single_grid/campaign.py)
@@ -179,6 +199,8 @@
 - [fine-tuning/_lib/voi/view.py](../code/experiments/fine-tuning/_lib/voi/view.py)
 - [fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/viewer.html)
 - [fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/detail.html)
+- [fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html)
+- [fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/detail.html)
 - [fine-tuning/results/charades-timelens/free-single-grid/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/free-single-grid/viewer.html)
 - [fine-tuning/results/charades-timelens/free-single-grid/pilot/256/detail.html](../code/experiments/fine-tuning/results/charades-timelens/free-single-grid/pilot/256/detail.html)
 - [fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html](../code/experiments/fine-tuning/results/charades-timelens/image-reasoning-frozen/viewer.html)

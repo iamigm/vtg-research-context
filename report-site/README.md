@@ -54,6 +54,12 @@
 | Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 부록 · Test pilot 256 query | [MD](fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.md) | [PDF](pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/APPENDIX.pdf) |
 | Charades-TimeLens · Entropy RL과 tIoU RL의 프레임 선택 비교 · Test pilot 256 query | [MD](fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/entropy-rl-tiou-rl/pilot/256/REPORT.pdf) |
 
+## fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| finetuning_Cha-TimeLens_256_BeliefUpdate | [MD](fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.md) | [PDF](pdf/fine-tuning/results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/REPORT.pdf) |
+
 ## fine-tuning/results/charades-timelens/free-single-grid
 
 | 문서 | 원본 | 인쇄본 |

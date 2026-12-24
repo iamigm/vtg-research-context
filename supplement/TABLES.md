@@ -1,8 +1,8 @@
 # 실험별 정량 결과표
 
-2026-12-24 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,402개를 아래에 연결했다. 현재 확인한 압축 표 40개를 더하면 총 1,442개다.
+2026-12-24 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,406개를 아래에 연결했다. 현재 확인한 압축 표 41개를 더하면 총 1,447개다.
 
-[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 40개 · 이전 사본 0개 · 사본 없음 0개
+[압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 41개 · 이전 사본 0개 · 사본 없음 0개
 
 이전 사본과 사본이 없는 표는 현재 합계에서 제외했다. 행 수는 열 이름과 빈 줄을 제외한 레코드 수다. 질의 하나에 여러 조건이나 토큰이 대응할 수 있어 표본 수와 다를 수 있다.
 
@@ -1321,7 +1321,7 @@
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [metrics.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/metrics.csv) | 360 | 8 |
 | sampling/spatial_allocation/budget_comparison/pilot/900 | [spatial_inputs.csv](../evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/spatial_inputs.csv) | 1,800 | 14 |
 
-## fine-tuning · 112개
+## fine-tuning · 116개
 
 | 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
 | --- | --- | ---: | ---: |
@@ -1345,6 +1345,10 @@
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [test.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/test.csv) | 7 | 15 |
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [training.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/training.csv) | 10 | 15 |
 | charades-timelens/entropy-rl-tiou-rl/pilot/256 | [val.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/metrics/val.csv) | 10 | 16 |
+| charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256 | [candidates.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/candidates.csv) | 768 | 9 |
+| charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256 | [nodes.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/nodes.csv) | 4,608 | 18 |
+| charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256 | [steps.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/steps.csv) | 192 | 22 |
+| charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256 | [summary.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/summary.csv) | 9 | 23 |
 | charades-timelens/free-single-grid/pilot/256 | [paired.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/paired.csv) | 20 | 15 |
 | charades-timelens/free-single-grid/pilot/256 | [samples.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/samples.csv) | 1,280 | 41 |
 | charades-timelens/free-single-grid/pilot/256 | [summary.csv](../evidence/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/summary.csv) | 10 | 50 |

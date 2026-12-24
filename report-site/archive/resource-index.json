@@ -256,6 +256,65 @@
       "state": "stored"
     },
     {
+      "bytes": 2058,
+      "links": 1,
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metadata/environment.json",
+      "source_modified_at": "2026-12-23T23:12:52.398189+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 97,
+      "links": 1,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metadata/progress.json",
+      "sha256": "afce71b44d7e41cc6afc828e77dadb3ffc3283e34128cf9c005010d25fd922e6",
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metadata/progress.json",
+      "source_modified_at": "2026-12-24T01:36:01.855426+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 5930,
+      "links": 1,
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metadata/run.json",
+      "source_modified_at": "2026-12-23T23:12:52.813187+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 264,
+      "links": 1,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/cpu.json",
+      "sha256": "2e801f1d7b467b0ca5c5e2a444d71e328a41e0034750eaa72190c3ac844fe7f9",
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/cpu.json",
+      "source_modified_at": "2026-12-23T23:12:51.913191+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 6153,
+      "links": 1,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/smoke.json",
+      "sha256": "c01f4d9e293fd9bf57899d8f59953c556d9e174d7d0906ede5e571286939b4b2",
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/smoke.json",
+      "source_modified_at": "2026-12-23T23:14:35.782694+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 87,
+      "links": 1,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/smoke_view.json",
+      "sha256": "adc1d21f7853523efe2c3eb82c227813c0db3c1d7ca440c363f8ccb6c1da5af2",
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/smoke_view.json",
+      "source_modified_at": "2026-12-23T23:13:40.433959+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 587,
+      "links": 1,
+      "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/sources.json",
+      "sha256": "010575bd33ba76fa1b8cf55c86e2bda457e648a9e7264957cf10c6d2c0e11f7d",
+      "source": "fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/validation/sources.json",
+      "source_modified_at": "2026-12-23T23:07:15.103814+00:00",
+      "state": "stored"
+    },
+    {
       "bytes": 1163,
       "links": 1,
       "path": "archive/linked/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/96/validation/interim.json",

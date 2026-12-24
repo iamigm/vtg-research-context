@@ -109,3 +109,26 @@ cd /home/irteam/experiments/fine-tuning
 source env.sh
 CUDA_VISIBLE_DEVICES="" "$PY" -B -m free_single_grid.verify_state
 ```
+
+## finetuning_Cha-TimeLens_256_BeliefUpdate
+
+[관측별 결과와 보고서](results/charades-timelens/finetuning-cha-timelens-256-beliefupdate/viewer.html)에서 영상과 초기 예측, 세 번의 관측 및 판단, 각 구간과 GT를 비교합니다. 이 pilot은 기존 Single과 같은 영상당 한 query를 사용합니다. Train 256개와 Val 96개, Test 256개는 서로 겹치지 않습니다. 기존 Zero-shot과 Single은 저장된 결과를 참조합니다.
+
+학습 전과 1·2·3 epoch 직후에 같은 대화 형식으로 Val을 평가합니다. mIoU가 가장 높은 시점을 고정하고 동률이면 이른 시점을 택합니다. 이 선택으로만 Test를 한 번 실행합니다. 결과는 평가 배치와 optimizer step이 저장될 때 갱신됩니다.
+
+아래 명령은 중단된 실행을 같은 run ID에서 재개합니다. 실행 중인 프로세스나 GPU 사용자가 있으면 새로 시작하지 않습니다.
+
+```bash
+cd /home/irteam/experiments/fine-tuning
+python3 _lib/belief_update/launch.py
+tail -f artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/logs/campaign.log
+```
+
+저장된 상태의 무결성만 확인하려면 같은 디렉터리에서 다음 명령을 실행합니다.
+
+```bash
+source env.sh
+CUDA_VISIBLE_DEVICES="" "$PY" -B -m belief_update.verify_state
+```
+
+실행이 끝나고 보고서만 다시 만들 때는 같은 환경에서 `CUDA_VISIBLE_DEVICES="" "$PY" -B -m belief_update.publisher --once`를 사용합니다. [원자료 안내](artifacts/README.md)에서 재개와 선택 기록의 위치를 확인할 수 있습니다.
