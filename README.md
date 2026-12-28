@@ -1,5 +1,7 @@
 # 동영상 시간축 접지 연구 (Video Temporal Grounding)
 
+[웹 IDE와 같은 경로로 코드와 자료 보기](https://github.com/iamigm/vtg-research-context/tree/web-ide) · [날짜별 폐기·교체 코드와 사유](https://github.com/iamigm/vtg-research-context/tree/web-ide/retired) · [두 브랜치의 보관 범위](docs/web-ide.md)
+
 자연어 질의가 가리키는 사건이 영상에서 언제 시작하고 끝나는지 추정한다. 이 저장소에는 입력 프레임의 수와 시간적 배치를 바꾼 실험, 여러 추론 경로에서 얻은 후보 구간을 검증해 예측을 수정한 실험의 코드와 기록을 모았다.
 
 **핵심 결과**　900개 질의에서 최초 예측의 평균 구간 중첩도(mIoU)는 51.95%였다. Levin Search의 탐색 예산을 512로 설정했을 때 검증 점수가 가장 높은 후보를 직접 선택하면 47.35%, 후보와 점수를 함께 제시해 구간을 다시 예측하면 53.47%였다. [전체 결과 보기](reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.md)
