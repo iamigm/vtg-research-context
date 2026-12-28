@@ -437,9 +437,44 @@ def b_query(engine, row, item, root=OUT, limit=None, keep_state=False):
     return record, cost
 
 
+def b_query_full(engine, row, item, root=OUT, limit=None):
+    """B with one whole-prompt forward per call: no prefix reuse, no batching."""
+    torch = engine.torch
+    began = time.perf_counter()
+    n = len(item['times'])
+    record = dict(sample_key=row['sample_key'], dataset=row['dataset'], condition='B', duration=row['duration'], times=item['times'],
+                  center_pts=[None] * n, input_tokens=[item['video_end'] + len(t) for t in item['tails']], seconds=[None] * n, uses_gt=False,
+                  video_hashes=item['hashes'], source_input_sha256=item['source_input_sha256'], b_mode='full')
+    fields = ('top_token_id', 'top_token', 'answer', 'p_top', 'p_yes', 'p_no', 'p_unclear')
+    for f in fields:
+        record[f] = [None] * n
+    t = item['tensors']
+    t0 = time.perf_counter()
+    pixels, grid = t['pixel_values_videos'].cuda(non_blocking=True), t['video_grid_thw'].cuda(non_blocking=True)
+    torch.cuda.synchronize()
+    cost = Counter(transfer_seconds=time.perf_counter() - t0)
+    for r in range(n):
+        ids = torch.tensor([item['ids0'][:item['video_end']] + item['tails'][r]], device='cuda')
+        out, seconds, vision = engine.forward(input_ids=ids, attention_mask=torch.ones_like(ids), pixel_values_videos=pixels, video_grid_thw=grid, use_cache=False)
+        result = engine.readout(out.logits[:, -1])
+        del out
+        for f in fields:
+            record[f][r] = result[f][0]
+        record['seconds'][r] = seconds
+        cost['forward_seconds'] += seconds
+        cost['vision_seconds'] += vision
+    tokens = sum(record['input_tokens'])
+    cost = dict(cost, language_seconds=cost['forward_seconds'] - cost['vision_seconds'], forward_passes=n, batch_rows=[1] * n,
+                visual_tokens=item['visual'] * n, text_tokens=tokens - item['visual'] * n, computed_tokens=tokens, logical_tokens=tokens,
+                logical_visual_tokens=item['visual'] * n, prefix_tokens=0, video_tokens_end=item['video_end'], prefix_kv_bytes=0, rows_limit=1,
+                load_seconds=item['load_seconds'], preprocess_seconds=item['preprocess_seconds'] + item['check_seconds'],
+                decode_seconds=0., compose_seconds=0., gpu_wall_seconds=time.perf_counter() - began)
+    return record, cost
+
+
 # ---------------------------------------------------------------- condition loop
 
-def run_condition(engine, progress, rows, condition, root=OUT, estimate=None, limit=None):
+def run_condition(engine, progress, rows, condition, root=OUT, estimate=None, limit=None, b_mode='reuse'):
     """Run every pending query of one condition, saving one file per query."""
     torch = engine.torch
     root = Path(root)
@@ -456,9 +491,10 @@ def run_condition(engine, progress, rows, condition, root=OUT, estimate=None, li
             answers = read(path)['answer']
             failures += answers.count('parse_failure'); total += len(answers)
     make = (lambda r: b_inputs(engine, r)) if condition == 'B' else (lambda r: c_inputs(engine, r, condition, root))
-    run = (lambda r, item: b_query(engine, r, item, root, limit)) if condition == 'B' else (lambda r, item: c_query(engine, r, condition, item, root, limit))
+    b_run = b_query_full if b_mode == 'full' else b_query
+    run = (lambda r, item: b_run(engine, r, item, root, limit)) if condition == 'B' else (lambda r, item: c_query(engine, r, condition, item, root, limit))
     workers, ahead = (3, 3) if condition == 'B' else (4, 4)
-    session = dict(condition=condition, started=stamp(), queries_before=done, pending=len(pending))
+    session = dict(condition=condition, started=stamp(), queries_before=done, pending=len(pending), b_mode=b_mode if condition == 'B' else None)
     wall = time.monotonic()
     torch.cuda.empty_cache()
     torch.cuda.reset_peak_memory_stats()
@@ -543,20 +579,27 @@ def main():
     rows = read(PUBLIC)
     scope = read(OUT / 'metadata/execution_scope.json')
     smoke = read(OUT / 'validation/gpu_smoke.json')
-    assert smoke['passed'] and smoke['config_hash'] == digest(CONFIG)
-    total = sum(scope['queries'][c] for c in CONDITIONS)
+    assert smoke['config_hash'] == digest(CONFIG)
+    active = [c for c in CONDITIONS if scope['queries'][c] > 0]
+    for c in active:
+        assert c in smoke['passed_conditions'] or c in scope.get('released', {}), f'{c} has neither passed the smoke gate nor been released'
+    total = sum(scope['queries'][c] for c in active)
+    held = scope.get('held', {})
     with (OUT / 'metadata/run.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         progress = Progress(OUT, total=total)
+        if held:
+            progress.state['blocked'] = dict(held_conditions=held, note='held conditions are not run; the others continue')
         try:
-            completed = sum((OUT / 'probes' / c / f'{r["sample_key"]}.json').exists() for c in CONDITIONS for r in rows[:scope['queries'][c]])
-            progress.update(stage='loading model', completed=completed)
-            event(OUT, 'session_start', completed=completed)
+            completed = sum((OUT / 'probes' / c / f'{r["sample_key"]}.json').exists() for c in active for r in rows[:scope['queries'][c]])
+            progress.update(stage='loading model', completed=completed, active_conditions=active)
+            event(OUT, 'session_start', completed=completed, active_conditions=active)
             engine = load_model()
+            event(OUT, 'model_loaded', seconds=engine.load_seconds)
             write(OUT / 'metadata/environment.json', environment(engine, dict(frame_workers=scope.get('frame_workers'))))
-            estimate = dict(smoke['estimate_seconds'])
-            for condition in CONDITIONS:
-                run_condition(engine, progress, rows[:scope['queries'][condition]], condition, OUT, estimate)
+            estimate = {c: smoke['estimate_seconds'][c] * scope['queries'][c] / 900 for c in active}
+            for condition in active:
+                run_condition(engine, progress, rows[:scope['queries'][condition]], condition, OUT, estimate, b_mode=scope.get('b_mode', 'reuse'))
             progress.stop.set()
             progress.update(state='inference_complete', stage='inference complete', eta_seconds=0, condition=None)
         except Blocked as blocked:

@@ -159,6 +159,16 @@
 |---|---|---|
 | 사용한 화면만 공용으로 저장하면 용량이 얼마나 줄까? | [MD](zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.md) | [PDF](pdf/zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.pdf) |
 
+## zero-shot/results/query/pointwise_probe
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Pointwise probe · 부록: 구간 지표 전체 | [MD](zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.pdf) |
+| Pointwise probe · 부록: 시간과 자원 기록 | [MD](zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md) | [PDF](pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.pdf) |
+| Pointwise probe | [MD](zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/query/pointwise_probe/pilot/900/REPORT.pdf) |
+| Pointwise probe · pilot 900 query · 실행 명세 | [MD](zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.pdf) |
+| Pilot overview · query/pointwise_probe/pilot | [MD](zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.pdf) |
+
 ## zero-shot/results/query/semantic_branch_consistency
 
 | 문서 | 원본 | 인쇄본 |

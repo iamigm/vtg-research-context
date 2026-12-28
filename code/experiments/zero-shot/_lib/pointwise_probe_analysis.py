@@ -36,7 +36,7 @@ def verify_greedy():
         ok = abs(got[0] - reported[0]) < 5e-5 and all(abs(a - b) < 5e-3 for a, b in zip(got[1:], reported[1:]))
         result[str(count)] = dict(recomputed=got, reported=list(reported), match=ok)
     result['passed'] = all(v['match'] for v in result.values())
-    result['source'] = str(SOURCE / 'rollouts')
+    result['source'] = str((SOURCE / 'rollouts').relative_to(ROOT))
     result['reported_in'] = 'results/rollout/deterministic/pilot/{300,900}/REPORT.md'
     return result
 
@@ -364,10 +364,10 @@ def write_tables(rows, data, segs, root=OUT):
     body = []
     for r in rows:
         line = [r['sample_key'], r['dataset'], int(r['pilot300']), r['query'], fmt(r['duration']), fmt(r['gt'][0]), fmt(r['gt'][1]),
-                fmt(r['greedy'][0]) if r['greedy'] else '', fmt(r['greedy'][1]) if r['greedy'] else '', fmt(r['greedy_iou'])]
+                fmt(r['greedy'][0]) if r['greedy'] else '', fmt(r['greedy'][1]) if r['greedy'] else '', repr(float(r['greedy_iou']))]
         for k in combos:
             s = segs[k].get(r['sample_key'])
-            line += [fmt(s['start']), fmt(s['end']), fmt(s['iou']), s['no_segment']] if s else ['', '', '', '']
+            line += [fmt(s['start']), fmt(s['end']), repr(float(s['iou'])), s['no_segment']] if s else ['', '', '', '']
         body.append(line)
     queries = gz_csv(Path(root) / 'analyses/query_table.csv.gz', header, body)
     return dict(probe_rows=probes, query_rows=queries, query_columns=len(header))

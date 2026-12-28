@@ -120,11 +120,16 @@ def launch():
         except FileNotFoundError:
             pass
     gate = read(OUT / 'validation/gpu_smoke.json')
-    assert gate['passed'] and gate['config_hash'] == digest(CONFIG)
+    scope = read(OUT / 'metadata/execution_scope.json')
+    assert gate['config_hash'] == digest(CONFIG) and not gate['blocked']
     for name, value in gate['tested_source_hashes'].items():
         assert sha(OUT / 'code' / name) == value, name
+    active = [c for c in CONDITIONS if scope['queries'][c] > 0]
+    assert active and all(c in gate['passed_conditions'] or c in scope.get('released', {}) for c in active)
     for marker in ('DONE', 'FAILED', 'BLOCKED'):
         (OUT / 'metadata' / marker).unlink(missing_ok=True)
+    if scope.get('held'):
+        write(OUT / 'metadata/BLOCKED', held_info(scope))
     with (OUT / 'logs/run.log').open('ab', buffering=0) as stream:
         child = subprocess.Popen([PYTHON, '-u', str(OUT / 'code/pointwise_probe_manage.py'), 'supervise'], cwd=ROOT, env=environment(),
                                  stdin=subprocess.DEVNULL, stdout=stream, stderr=subprocess.STDOUT, start_new_session=True)
@@ -132,6 +137,30 @@ def launch():
                       status=str(OUT / 'metadata/status.json'), done=str(OUT / 'metadata/DONE'), failed=str(OUT / 'metadata/FAILED'),
                       blocked=str(OUT / 'metadata/BLOCKED'), detached=True, timestamp=stamp()))
     print('STARTED', child.pid, OUT / 'logs/run.log', flush=True)
+
+
+def held_info(scope):
+    held = scope['held']
+    return dict(stage='held conditions', timestamp=stamp(), reason='not run: ' + '; '.join(f'{c}: {v["reason"]}' for c, v in held.items()),
+                decision='; '.join(f'{c}: {v["decision"]}' for c, v in held.items()), held_conditions=held,
+                running_conditions=[c for c in CONDITIONS if scope['queries'][c] > 0],
+                release='after the decision: pointwise_probe_manage.py release --condition B --queries 900 --mode reuse|full --note "<decision>", then launch')
+
+
+def release(condition, queries, mode, note):
+    """Record a human decision that lets a held condition run."""
+    assert note, 'a decision note is required'
+    path = OUT / 'metadata/execution_scope.json'
+    scope = read(path)
+    entry = scope['held'].pop(condition, {})
+    scope.setdefault('released', {})[condition] = dict(entry, released=stamp(), note=note, queries=queries, mode=mode)
+    scope['queries'][condition] = queries
+    if condition == 'B':
+        scope['b_mode'] = mode
+    write(path, scope)
+    if not scope['held']:
+        (OUT / 'metadata/BLOCKED').unlink(missing_ok=True)
+    print('RELEASED', condition, queries, mode, flush=True)
 
 
 def fail(stage, error):
@@ -215,7 +244,17 @@ def supervise():
                 tail = (OUT / 'logs/report.log').read_text(errors='replace')[-4000:]
                 raise RuntimeError('report stage failed; inference results are complete and kept\n' + tail)
             state = read(OUT / 'metadata/status.json')
-            state.update(state='complete', stage='complete', finished=True, eta_seconds=0, timestamp=stamp(),
+            scope = read(OUT / 'metadata/execution_scope.json')
+            if scope.get('held'):
+                info = held_info(scope)
+                info['completed_conditions'] = info.pop('running_conditions')
+                write(OUT / 'metadata/BLOCKED', info)
+                state.update(state='blocked', stage='held conditions wait for a decision; the other conditions and their report are complete',
+                             finished=True, eta_seconds=0, blocked=info, timestamp=stamp(), report=str(RESULTS / 'REPORT.md'))
+                write(OUT / 'metadata/status.json', state)
+                print('BLOCKED_PARTIAL', flush=True)
+                return
+            state.update(state='complete', stage='complete', finished=True, eta_seconds=0, blocked=None, timestamp=stamp(),
                          report=str(RESULTS / 'REPORT.md'))
             write(OUT / 'metadata/status.json', state)
             write(OUT / 'metadata/DONE', dict(timestamp=stamp(), report=str(RESULTS / 'REPORT.md'), wall_seconds=time.monotonic() - began))
@@ -229,7 +268,11 @@ def supervise():
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
-    p.add_argument('action', choices=['prepare', 'smoke', 'launch', 'supervise'])
+    p.add_argument('action', choices=['prepare', 'smoke', 'launch', 'supervise', 'release'])
+    p.add_argument('--condition', choices=CONDITIONS)
+    p.add_argument('--queries', type=int, choices=[300, 900], default=900)
+    p.add_argument('--mode', choices=['reuse', 'full'], default='reuse')
+    p.add_argument('--note', default='')
     a = p.parse_args()
-    result = globals()[a.action]()
+    result = release(a.condition, a.queries, a.mode, a.note) if a.action == 'release' else globals()[a.action]()
     sys.exit(result or 0)

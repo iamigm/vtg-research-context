@@ -100,3 +100,9 @@ HTML은 통합 서버8780에서 제공한다. 입력 전처리와 Python 환경�
 
 
 Semantic branch consistency의 query별 결과는 `results/query/semantic_branch_consistency/pilot/30/detail.html`에 있으며, 계열 대표 뷰에서 같은 pilot30의 `결과`/`보고서` 탭으로 전환한다. query·dataset·사례 필터, 영상과 GT/baseline/branch 구간 재생, 조건별 생성 query·선택 결과·원문 응답을 제공한다. `artifacts/runs/query/semantic_branch_consistency/pilot/30/web/`의 자산과 source 참조를 사용하며 기존 media·응답을 복제하지 않는다. 화면 재생성·index·브라우저 검증은 `.venv/bin/python _lib/semantic_branch_publish.py`로 실행한다. 수치 보고서 생성기는 기존 `semantic_branch_report.py`를 유지하며 화면 검증은 `semantic_branch_detail_check.py`에서 수행한다.
+
+## Pointwise probe · pilot 900 query
+
+[계열 대표 뷰](results/query/pointwise_probe/viewer.html)에서 "언제 일어나는가"를 "이 시각에 일어나고 있는가"라는 예/아니오 질문 64개로 나눴을 때 구간을 더 잘 찾는지 확인한다. 고정 pilot 900 query(데이터셋별 300개)에서 기존 2 FPS greedy(A, deterministic rollout pilot 900의 첫 답 재사용), 영상 전체와 시각을 주는 B, 프레임 한 장만 주는 C-single, 3×3 이미지 한 장만 주는 C-grid를 비교한다. 모델은 Qwen3-VL-8B-Instruct이고 답을 생성하지 않고 첫 위치의 확률만 읽는다. pilot 300 수치는 같은 원자료의 앞 300개로 보고서 안에 낸다.
+
+설정은 `results/query/pointwise_probe/pilot/900/SPEC.md`에 고정했다. 실행은 `artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_manage.py`의 `prepare`, `smoke`, `launch` 순서이고 `launch`는 끝난 query를 건너뛰고 이어서 실행한다. 상태는 같은 폴더의 `metadata/status.json`, 로그는 `logs/run.log`, 종료 표시는 `metadata/DONE`·`FAILED`·`BLOCKED`다. 표·그림·보고서·viewer는 `_lib/pointwise_probe_report.py`로 모델 추론 없이 다시 만든다.

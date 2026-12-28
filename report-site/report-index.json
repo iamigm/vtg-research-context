@@ -64,7 +64,7 @@
       "pdf": "pdf/analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/pilot/overview/REPORT.pdf",
       "project": "analysis/failure_mode_timestamp/failure_cases",
       "render_key": "e417158ca6eb4134c6301a21dea20a094ea24e2f4cdb6a840b6569dc5b9ce4ae",
-      "source_modified_at": "2026-12-22T21:13:04.993334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.195847+09:00",
       "source_sha256": "b58fa2cbda6c14d375ba8097a5635eccc37993e1e9cbe98d6af3dcc4aaf19443",
       "title": "세 가지 입력 방식에서 어떤 오류가 생겼나 · pilot",
       "viewer": "analysis/failure_mode_timestamp/failure_cases/results/failure_modes/input_settings/viewer.html"
@@ -153,7 +153,7 @@
       "pdf": "pdf/attention/results/input_order/timelens_thinking/pilot/overview/REPORT.pdf",
       "project": "attention",
       "render_key": "25d8ea16b3e833042247466d5fac1710b2e8c0dbcffbf6b7712681afccca5b52",
-      "source_modified_at": "2026-12-22T21:13:04.994334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.196847+09:00",
       "source_sha256": "d8e6b24e356587834fa26bec19b2c8c011b4f0049028d80735f4090135de3d6b",
       "title": "input order와 추론 길이 · pilot",
       "viewer": "attention/results/input_order/timelens_thinking/viewer.html"
@@ -339,7 +339,7 @@
       "pdf": "pdf/attention/results/token_attention/mtla/pilot/overview/REPORT.pdf",
       "project": "attention",
       "render_key": "01d4b524077b76e6984c94d678184f98b1b308cd57be489de65422f541805f77",
-      "source_modified_at": "2026-12-22T21:13:04.994334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.197847+09:00",
       "source_sha256": "176d9202ff372b37010ef4e03788d7353fd6132d433c95e49ae4cf27573dd2b8",
       "title": "질문을 읽을 때와 답을 쓸 때의 차이 · pilot",
       "viewer": "attention/results/token_attention/mtla/viewer.html"
@@ -857,7 +857,7 @@
       "pdf": "pdf/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/overview/REPORT.pdf",
       "project": "similarity",
       "render_key": "3f912f150e29eb121ca1067f4d753d39c41939a9cd9a9777284e015c037eee6e",
-      "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.197847+09:00",
       "source_sha256": "c874934f266b691f7bb0097a347bf2d59057aefdb725f87cdb5a2b5233eb59b3",
       "title": "화면 검색과 문장 생성의 계산 비용 · pilot",
       "viewer": "similarity/results/compute_cost/embedding_vs_generation_16fps/viewer.html"
@@ -942,7 +942,7 @@
       "pdf": "pdf/similarity/results/frame_query/cosine_2fps/pilot/overview/REPORT.pdf",
       "project": "similarity",
       "render_key": "e2a48aa8db716b5205b5b551458a5377724c916760cd151fc9924a6176682c1f",
-      "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.197847+09:00",
       "source_sha256": "178efc5fe83d32ddd9c84a694bfa8c2ca137a32e6908c12dd9b3211fd28062d0",
       "title": "장면과 질문의 유사도로 화면 찾기 · pilot",
       "viewer": "similarity/results/frame_query/cosine_2fps/viewer.html"
@@ -1056,7 +1056,7 @@
       "pdf": "pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "aa67e500dcf9c8890cb05bb364c9a9b27920ae5384cb14b3c49ae7621141c25c",
-      "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.197847+09:00",
       "source_sha256": "bd83914ab451f3253f60cfdff582601cd2347cf9ba65058a03ce94cfc7cf6175",
       "title": "바로 답하기와 추론한 뒤 답하기 · pilot",
       "viewer": "zero-shot/results/baseline/thinking_vs_instruct/viewer.html"
@@ -1143,7 +1143,7 @@
       "pdf": "pdf/zero-shot/results/operations/mmco_diagnosis/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "abcd8dbe1d9988a15696bfe2226f16fbe291278cad1d1f305d01ad9987dc2b82",
-      "source_modified_at": "2026-12-22T21:13:04.995334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.198847+09:00",
       "source_sha256": "45a0c37ab787f1281ea0c760ced744df14c3fc4989234ae833f46109036c22c1",
       "title": "건너뛰어 읽을 때 발생한 영상 경고 · pilot",
       "viewer": "zero-shot/results/operations/mmco_diagnosis/viewer.html"
@@ -1164,6 +1164,117 @@
       "source_sha256": "84c0b5199fdc32ebdf8af1d583981c73fc9717e8c1c32c126a45b2b9778e8113",
       "title": "사용한 화면만 공용으로 저장하면 용량이 얼마나 줄까?",
       "viewer": "zero-shot/results/operations/selected_frame_cache_migration/viewer.html"
+    },
+    {
+      "assets": [],
+      "id": "pilot/900/APPENDIX.md",
+      "images": 0,
+      "inline": [],
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "md": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md",
+      "original": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md",
+      "pages": 30,
+      "pdf": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.pdf",
+      "project": "zero-shot",
+      "render_key": "6427397677b127eb22bd9a6ac35cc7f8463a38686b0e347385377e384db2a990",
+      "source_modified_at": "2026-12-29T03:15:14.569879+09:00",
+      "source_sha256": "ff6dd9fd21d8faf72b3abd2819a0c0611caed3972ff2ecd69ce076020ca7b23f",
+      "title": "Pointwise probe · 부록: 구간 지표 전체",
+      "viewer": "zero-shot/results/query/pointwise_probe/viewer.html"
+    },
+    {
+      "assets": [],
+      "id": "pilot/900/APPENDIX_COMPUTE.md",
+      "images": 0,
+      "inline": [],
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "md": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md",
+      "original": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md",
+      "pages": 6,
+      "pdf": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.pdf",
+      "project": "zero-shot",
+      "render_key": "4a5d74f6ef7491ff188628136d56e190d45a464cff5809327df5701c298a6845",
+      "source_modified_at": "2026-12-29T03:15:14.569879+09:00",
+      "source_sha256": "d462be1acd9c4302112a8bdf2ec3b59d3222735427febe8df2a2a8f01e2f06de",
+      "title": "Pointwise probe · 부록: 시간과 자원 기록",
+      "viewer": "zero-shot/results/query/pointwise_probe/viewer.html"
+    },
+    {
+      "assets": [
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.pdf",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.png"
+      ],
+      "id": "pilot/900/REPORT.md",
+      "images": 8,
+      "inline": [
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.png",
+        "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.png"
+      ],
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "md": "zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md",
+      "original": "zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md",
+      "pages": 24,
+      "pdf": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/REPORT.pdf",
+      "project": "zero-shot",
+      "render_key": "db2a298cf401e31f7387747bc7c41d8e593f947e0b53ada19a77ec022995aca5",
+      "source_modified_at": "2026-12-29T03:15:14.560879+09:00",
+      "source_sha256": "e79a96f3b7b294ede3fa727c26af27b0202a99f4be06ef5ad89acef971771f46",
+      "title": "Pointwise probe",
+      "viewer": "zero-shot/results/query/pointwise_probe/viewer.html"
+    },
+    {
+      "assets": [],
+      "id": "pilot/900/SPEC.md",
+      "images": 0,
+      "inline": [],
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "md": "zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md",
+      "original": "zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md",
+      "pages": 8,
+      "pdf": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.pdf",
+      "project": "zero-shot",
+      "render_key": "4329489f5e28ddedbf10a30dffa235d53ed52143219b0ced416cee2de15606d4",
+      "source_modified_at": "2026-12-29T02:07:09.728168+09:00",
+      "source_sha256": "ac00a22286825dcc3629234f407d22d1542790915cadaf10c9e6a4772f872201",
+      "title": "Pointwise probe · pilot 900 query · 실행 명세",
+      "viewer": "zero-shot/results/query/pointwise_probe/viewer.html"
+    },
+    {
+      "assets": [],
+      "id": "pilot/overview/REPORT.md",
+      "images": 0,
+      "inline": [],
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "md": "zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md",
+      "original": "zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md",
+      "pages": 1,
+      "pdf": "pdf/zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.pdf",
+      "project": "zero-shot",
+      "render_key": "6a75f0cccb3db39c7183a50dc98b49d521c75467fb1c0ba39d9e6823164b613f",
+      "source_modified_at": "2026-12-29T01:38:55.857878+09:00",
+      "source_sha256": "63986ce6e98d7bcce8cd0da475cf1324a6ad2318ffbf02e19b585f93ac83a9bb",
+      "title": "Pilot overview · query/pointwise_probe/pilot",
+      "viewer": "zero-shot/results/query/pointwise_probe/viewer.html"
     },
     {
       "assets": [],
@@ -1213,7 +1324,7 @@
       "pdf": "pdf/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "f8d9a2295870260505d85dfc647f2bb6f309027a659e44b1e1b1c44f038ccff9",
-      "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.198847+09:00",
       "source_sha256": "a95b74b3e4ea639a128ea383466ada753e03e4fc0b2f0ce0da450bc7a34d9409",
       "title": "질문의 다른 해석과 예측 오류 · pilot",
       "viewer": "zero-shot/results/query/semantic_branch_consistency/viewer.html"
@@ -1831,7 +1942,7 @@
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "19883cf54ec3371dc105f12186446bdff5c32dbe32cc0605475ddb7495fe45e3",
-      "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.198847+09:00",
       "source_sha256": "bb7a484c1aeba0d8cc031eeea456a129b8216408ce4634e608bcd1bc49770884",
       "title": "시각의 숫자를 바꿔 만든 후보 비교 · pilot 300·600·900 query",
       "viewer": "zero-shot/results/rollout/deterministic/viewer.html"
@@ -1848,7 +1959,7 @@
       "pdf": "pdf/zero-shot/results/rollout/deterministic/pilot/overview/reconsideration/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "d325b7dc0aba29caf3ed68134df8cab97864c4292a994818338f0e74e2d79bfd",
-      "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.198847+09:00",
       "source_sha256": "ba66f43d6cfbc9c52335e02555259c382be5aa2ac55180b90799600fca97dc82",
       "title": "완성한 답을 다시 검토한 효과 · pilot 300·600·900 query",
       "viewer": "zero-shot/results/rollout/deterministic/viewer.html"
@@ -2069,7 +2180,7 @@
       "pdf": "pdf/zero-shot/results/rollout/event_tree_search/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "1d89e8cf98f35a34e15741f15e26308d7cb5302aa09b0abdc73850481ecade9a",
-      "source_modified_at": "2026-12-22T21:13:04.996334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.199847+09:00",
       "source_sha256": "adff6ef13a4204edb2791f4faf509a08a09144474db72a4855375a05c09597b9",
       "title": "여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query",
       "viewer": "zero-shot/results/rollout/event_tree_search/viewer.html"
@@ -2205,7 +2316,7 @@
       "pdf": "pdf/zero-shot/results/rollout/greedy_attribution/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "699abf88db037f783bcf3e5678d9a4f2bb71ac41fc87ee88a8802f8b66049671",
-      "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.199847+09:00",
       "source_sha256": "91541d5e8f34cce0f08542139bd5e95c3bc7d31da24db8e1e11c68679cd7780a",
       "title": "Pilot overview · rollout/greedy_attribution/pilot",
       "viewer": "zero-shot/results/rollout/greedy_attribution/viewer.html"
@@ -2239,7 +2350,7 @@
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "0b6f9e6600f27717c06dc038c495a542cd6e2c837b80fb154cdd84eff2ebacdc",
-      "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.199847+09:00",
       "source_sha256": "5e6b7639c796bff6ae452735c69a04768bd7b0ab6ba91801bfd68daf5e5fde9a",
       "title": "Pilot overview · rollout/oracle_switch/pilot",
       "viewer": "zero-shot/results/rollout/oracle_switch/viewer.html"
@@ -2295,7 +2406,7 @@
       "pdf": "pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "fb5c2aba19bddf5992b3ed371dc5ac3182dc6016b4cc5a9dbb05a70cb17d910d",
-      "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.199847+09:00",
       "source_sha256": "2024c38049f5669c126a76f74faa174ebb0f5e66e80039fdce650ceb32049d86",
       "title": "Pilot overview · rollout/oracle_switch_controls/pilot",
       "viewer": "zero-shot/results/rollout/oracle_switch_controls/viewer.html"
@@ -2600,7 +2711,7 @@
       "pdf": "pdf/zero-shot/results/rollout/probability_budget/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "1902222d2a4d61231b861b4bd8a08a4ec032593118d8c4aa55f75450a63f07dd",
-      "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.199847+09:00",
       "source_sha256": "f98261c60e95bbee20d4d7b3ec080477d36abaf9938be75312e46eb93d9fa3f4",
       "title": "Pilot overview · rollout/probability_budget/pilot",
       "viewer": "zero-shot/results/rollout/probability_budget/viewer.html"
@@ -2653,7 +2764,7 @@
       "pdf": "pdf/zero-shot/results/rollout/stochastic/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "b43daaa67f631edf5ba94627ec137585ca550416e1a96b89c49aa0057e9260d8",
-      "source_modified_at": "2026-12-22T21:13:04.997334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.200847+09:00",
       "source_sha256": "fdd8e738e70be811603a3f3832b5fed38c39c8265b45847592484555086c6c94",
       "title": "무작위로 답을 다섯 번 생성한 효과 · pilot 300 query",
       "viewer": "zero-shot/results/rollout/stochastic/viewer.html"
@@ -2892,7 +3003,7 @@
       "pdf": "pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "208752ff3efe7a4334106a3d38de1ffebaad49737127f083604fd91e60573ac7",
-      "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.200847+09:00",
       "source_sha256": "f13863114695ba97bb6801b18d3b171aefe18d8f7605318df8fc7ed550d098cc",
       "title": "Pilot overview · rollout/temporal_mode_search/pilot",
       "viewer": "zero-shot/results/rollout/temporal_mode_search/viewer.html"
@@ -3047,7 +3158,7 @@
       "pdf": "pdf/zero-shot/results/sampling/fps_spatial_control/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "41f2ca26dffe77824be5f1926c1f97847f4c5bcbdf9b598f09e3c0078fd242e5",
-      "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.200847+09:00",
       "source_sha256": "6d1709909a0643a759f1be2b4460aa0a3a4862422f611a138838ef16f3a95b45",
       "title": "초당 화면 수와 구간 예측 · pilot",
       "viewer": "zero-shot/results/sampling/fps_spatial_control/viewer.html"
@@ -3305,7 +3416,7 @@
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "cf6e48b80dd30cd2bc683ad999a71129f70a97bf1d7cd994f845aa4bbc6bf6a0",
-      "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.200847+09:00",
       "source_sha256": "1990245f74fe411725113f0756a54f270142db3fa3b4c1d7222fc8ed5d980157",
       "title": "전체 장면과 시작·끝 중 어디에 더 배정할까 · pilot",
       "viewer": "zero-shot/results/sampling/spatial_allocation/viewer.html"
@@ -3322,7 +3433,7 @@
       "pdf": "pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "b237b5bae0938b2617306e8d07d04e5dd6c154a4561c4f70930e75bf92f3747f",
-      "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.200847+09:00",
       "source_sha256": "f82c588c662204b77a08fbc84cb66ed7b64124c335fea3589b2e65431501afe2",
       "title": "화면 크기를 맞춘 뒤 정답 위치에 집중하면 도움이 될까 · pilot",
       "viewer": "zero-shot/results/sampling/spatial_allocation/viewer.html"
@@ -3382,7 +3493,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/span_head/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "8f2312d9e7ab0b7a5f7e2b5a0dea3510c952a37d41c2264e195821ef70794755",
-      "source_modified_at": "2026-12-22T21:13:04.998334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.201847+09:00",
       "source_sha256": "41ff80cee262dfb8e28427b601dc658dd97f231c6a6d14dbc850d43b4d6b1f15",
       "title": "Pilot overview · uncertainty/span_head/pilot",
       "viewer": "zero-shot/results/uncertainty/span_head/viewer.html"
@@ -3399,7 +3510,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/APPENDIX.pdf",
       "project": "zero-shot",
       "render_key": "aa473cd433e8090399d6548a562013ed83ed58e3587914ca380008ef254c3019",
-      "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.201847+09:00",
       "source_sha256": "609eb00b9be37f016d2e0a4f08ac66fad5d3c07c6c8a112b5f7c1a1a25bd6da4",
       "title": "Token uncertainty appendix · full · 9,404 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -3416,7 +3527,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/full/9404/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "f31d438198e093913bb620ccb97704e700e03868bf1c3575891d7ed9ec6db46c",
-      "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.201847+09:00",
       "source_sha256": "c83143c7f4397842a67d481225466f19a591cea5a73de5822fa992b182bcf707",
       "title": "Token uncertainty · within-path 비교 · full · 9,404 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -3651,7 +3762,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/APPENDIX.pdf",
       "project": "zero-shot",
       "render_key": "5b8e3905320398921b05b7935ea6111f02e5405a99ddca2de0038442d1740d83",
-      "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.201847+09:00",
       "source_sha256": "15d1d6a24825ca83b1853527620ffbd3a3fe9dee4a08a81e5938a361c044c41c",
       "title": "Token uncertainty appendix · pilot · 300 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -3668,7 +3779,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/300/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "17664715d3325c0b1d8c0ff59b67c785b93f2bdfbdc11524d0c3acd96c02c5fc",
-      "source_modified_at": "2026-12-22T21:13:04.999334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.202847+09:00",
       "source_sha256": "55a6ce3c9ae80b281a94a5429d1f3653a0896795cfece753038307f9747ae13c",
       "title": "Token uncertainty · within-path 비교 · pilot · 300 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -4019,7 +4130,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/600/APPENDIX.pdf",
       "project": "zero-shot",
       "render_key": "174696355f18afdcc7b0a8427eb1e16e4ddabb6287d6018edf7264636525f112",
-      "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.202847+09:00",
       "source_sha256": "8ccd3e2f24460209d7506e661cf5489705c50d7fc0bd4de8eaa8ff3cd12ecd77",
       "title": "Token uncertainty appendix · pilot · 600 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -4036,7 +4147,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/600/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "5fe3d6ef9dbc9e14dff872fec9b0df4bbba0fd7cc4dddbecf799e26a8432d547",
-      "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.202847+09:00",
       "source_sha256": "b7c15c0cc44375f25d6376c4303aace603b7fbe4af39e0fb0c4685f355e10372",
       "title": "Token uncertainty · decoding 경로별 비교 · pilot · 600 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -4053,7 +4164,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/APPENDIX.pdf",
       "project": "zero-shot",
       "render_key": "dc8758b86f8f8677a13c932611a1b06f5b0a1c6ec50f22f01d0743667c205a76",
-      "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.202847+09:00",
       "source_sha256": "69ba468a1c5dce547cd088e3f091fe968a1d568ceabcb577261df53f967aae6b",
       "title": "Token uncertainty appendix · pilot · 900 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -4070,7 +4181,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/900/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "7a2dd9d7d07d3c944b9a7b927a840e9833de84fcd0a4817361ebcc0d8cefb15e",
-      "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.203847+09:00",
       "source_sha256": "5c1009e75189a3b9bcd16d78656e6a50cf65013cb934f617a14136211e07df4e",
       "title": "Token uncertainty · decoding 경로별 비교 · pilot · 900 queries",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -4128,7 +4239,7 @@
       "pdf": "pdf/zero-shot/results/uncertainty/token_analysis/pilot/overview/REPORT.pdf",
       "project": "zero-shot",
       "render_key": "1c2c02556d2dbebb37e3565b40f66818388d190e831fd18afb5d5dc63e31e161",
-      "source_modified_at": "2026-12-22T21:13:05.000334+09:00",
+      "source_modified_at": "2026-12-29T03:15:21.203847+09:00",
       "source_sha256": "b42872776b7a6ea728af97e25ff1c63e8adb77e640f3c647630256603ea4c4b3",
       "title": "Pilot overview · uncertainty/token_analysis/pilot",
       "viewer": "zero-shot/results/uncertainty/token_analysis/viewer.html"
@@ -4136,9 +4247,9 @@
   ],
   "files": [
     {
-      "bytes": 54629,
+      "bytes": 55693,
       "path": "README.md",
-      "sha256": "2d1fa23245f7c2ae7ac974f989581d7ee7d7c6c9d1ed512970437301e53d7f86"
+      "sha256": "241d948e317bf4f63bde232a1625269522411213abf6b7d02686cc5ad27e68ea"
     },
     {
       "bytes": 8785,
@@ -4806,6 +4917,36 @@
       "sha256": "1f11e02286bdeadc9386482e6368c2c0851780eea4d2e177b2a0eaf19a00b8b1"
     },
     {
+      "bytes": 3237182,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/probe_table.csv.gz",
+      "sha256": "d43a22b8c558e84feb019fbfd5e0fec04cfaa625e79b6337ede563505db4d5a5"
+    },
+    {
+      "bytes": 220382,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/query_table.csv.gz",
+      "sha256": "ec159c0f8fd98564be75a5025be1bffcc9af924107524fe072755ff54a5071a4"
+    },
+    {
+      "bytes": 2552435,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/summary.json",
+      "sha256": "eb9651f3846fd5b9c11c920fa57320b5dab9434ef71a8abaf73a7c5a8359a5f1"
+    },
+    {
+      "bytes": 120284,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/compute_cost/statistics/query_costs.csv.gz",
+      "sha256": "dbfa05cec21c9c3992482cb27b8b947700702e61c8a26c80f0c6ef8244cf7166"
+    },
+    {
+      "bytes": 87278,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/b_equality_diagnostic.json",
+      "sha256": "a728ea35413c36b25b5c1767a6f86053b10e2f86ff611ae0cae8c1675a4fa2e1"
+    },
+    {
+      "bytes": 5525,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/equality_judgment.json",
+      "sha256": "e7d6aa7816959b1b9156c0c767f74f7669d262bf0f357622ca8b62eaf8952eec"
+    },
+    {
       "bytes": 418072,
       "path": "archive/linked/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metadata/entropy_sources.json",
       "sha256": "e55fc0391694939b07facc193129fb8e1a4f6692e7802b6496576772751e4e10"
@@ -4881,14 +5022,14 @@
       "sha256": "77b444e39c9c876a83bb6e20e7c88abfac133bd0950081cd5db08e73f3592f49"
     },
     {
-      "bytes": 80528,
+      "bytes": 82808,
       "path": "archive/links.js",
-      "sha256": "224e171a38492b98fff0a49ad6e577d3b0e211a7b2d2c8447dfee1ac0befb59e"
+      "sha256": "0ba711e747e37d66bc99e22fae40ccd9c88b43b6c18f6808c2a9f8cfe2b3ac09"
     },
     {
-      "bytes": 47510,
+      "bytes": 50241,
       "path": "archive/resource-index.json",
-      "sha256": "cf58a21b34b008a278515d980dbf252a15b5ca0e197ae75dee9b463938128b9e"
+      "sha256": "7a05fa98e87716551a4cd816d6b2c3828ffcf619637994eeb8f94f83c6843fa5"
     },
     {
       "bytes": 10414588,
@@ -4901,9 +5042,9 @@
       "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
     },
     {
-      "bytes": 51236,
+      "bytes": 52360,
       "path": "artifacts/maintenance/family_catalog.json",
-      "sha256": "d7ea996cce2f60f784ac896da58ddc5b7d6ad05022b632d426f1b85e5b8a0796"
+      "sha256": "c72c0076c5d8d7b4e05a2d2e45c5e08240dd68f0c6e5ad82b17d5e865ccc3677"
     },
     {
       "bytes": 123606,
@@ -6146,9 +6287,9 @@
       "sha256": "48adc5c14d99a196dad9838912a7413b789952a0568d640ff5b9a62d946279c2"
     },
     {
-      "bytes": 81538,
+      "bytes": 82876,
       "path": "index.html",
-      "sha256": "7bdc9c4531dab4c74e160b0927bc99caa3f03d897586d1ae3eea30a14329a3de"
+      "sha256": "826b738a52d81bb8e2cb8bbfdf17836152f52876cf89e09ead579008aca9a2f9"
     },
     {
       "bytes": 449942,
@@ -6399,6 +6540,31 @@
       "bytes": 205879,
       "path": "pdf/zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.pdf",
       "sha256": "e1e402a932c3e7e83c0bee984d98baba242b2ee3826c0082f11243591b898b7e"
+    },
+    {
+      "bytes": 746591,
+      "path": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.pdf",
+      "sha256": "85224bb25daee18e17d5bd113332b4717b732010003a1491be9f28115413a56c"
+    },
+    {
+      "bytes": 808681,
+      "path": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.pdf",
+      "sha256": "6bcbfb88d0ae9ff454830ced716347f25179f4a06f4623061a79107915c5ea13"
+    },
+    {
+      "bytes": 2453608,
+      "path": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/REPORT.pdf",
+      "sha256": "64c1ab8709009e2da16a5198c233cc735fe798caf32e0c93f27d4567a06ca6a1"
+    },
+    {
+      "bytes": 996418,
+      "path": "pdf/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.pdf",
+      "sha256": "2bffc97868b6ee31684aa71ca976b8a22e579926077796526a7bd534b24f7e85"
+    },
+    {
+      "bytes": 236663,
+      "path": "pdf/zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.pdf",
+      "sha256": "b3bdb08cd22a8882a266e8d4cf501edee7da1cae99ad9f5e75cd2327979786a2"
     },
     {
       "bytes": 885453,
@@ -7361,6 +7527,91 @@
       "sha256": "50c35b137d7dc56bf00ee51a832b1ab6415febacbecd573c30083fe19dab1bee"
     },
     {
+      "bytes": 4328,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "sha256": "2f224901dfe68c8855e4c18e9eb45b87168ec885a76bf678c499de781fd9a529"
+    },
+    {
+      "bytes": 95477,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.pdf",
+      "sha256": "868251bdbb3daf17c1fcf16fd473db1c9a75b3ae1cb4880a049a76eb94cfe49b"
+    },
+    {
+      "bytes": 98959,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.png",
+      "sha256": "df66e95e08167cd864aaeb32ed3f8787766eb65868a96b3f9b96b9e6065b723a"
+    },
+    {
+      "bytes": 117689,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.pdf",
+      "sha256": "4ee73e0babbdf27d211ebe7a2dfbe93c60f9f8dab97fddeef713243f3476cc65"
+    },
+    {
+      "bytes": 151310,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.png",
+      "sha256": "31b6fc74c8004df983c23c373b97731ad9071609117262c31a5d975abc4d0a87"
+    },
+    {
+      "bytes": 103382,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.pdf",
+      "sha256": "11f0138fa31369bb98d3e84ec7dc60dca5aa5e3e55f777f238e33083fe7b3a70"
+    },
+    {
+      "bytes": 116614,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.png",
+      "sha256": "ce7062fd0decd467f6ed3efe6666931e29c8df91bca3bc254c3d708c341c3291"
+    },
+    {
+      "bytes": 92610,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.pdf",
+      "sha256": "4a1085c77be8245487077837c26712198769aaf0ef0402beab29afadd7dafc9b"
+    },
+    {
+      "bytes": 115872,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.png",
+      "sha256": "7557c771a8168e79c46f0b0b6711f7a6e9f94c9b61a727a714cb13802a914a77"
+    },
+    {
+      "bytes": 120655,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.pdf",
+      "sha256": "d5412370c3acc974713bcb2ae6b5409db17fee20424ebd2b92b42b3c67261e58"
+    },
+    {
+      "bytes": 136577,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.png",
+      "sha256": "58d4829da859ff1e8cc174fb2b17934d4d21a8eb390052443abbc3e94c2f3009"
+    },
+    {
+      "bytes": 133739,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.pdf",
+      "sha256": "099340b134eb98b4ec7f239e34ac64ce3ebb3042fd06e2db159eba6bde9db13c"
+    },
+    {
+      "bytes": 142403,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.png",
+      "sha256": "894de1a6af1676efe6bf51006a69765001e8e55b394567889b898202fd3d5cae"
+    },
+    {
+      "bytes": 116553,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.pdf",
+      "sha256": "4f34ba0f3baecab2cfe3dcb937be5c1fd2433f2676588d5e6e4e7165ede911bb"
+    },
+    {
+      "bytes": 105074,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.png",
+      "sha256": "49805c6f54d806e934119e7ea346ceade7873f0a872f43472a9f34d776a0c873"
+    },
+    {
+      "bytes": 108885,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.pdf",
+      "sha256": "cabd45c79294af197277a3051d60cccc3c4d30b849a1d08c6e13a1af74178e72"
+    },
+    {
+      "bytes": 176153,
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.png",
+      "sha256": "19ddfb9ed04fa08b50e676407808f99167d72f2c2df9b5fe83bd68d130a0d47f"
+    },
+    {
       "bytes": 3396,
       "path": "zero-shot/artifacts/runs/query/semantic_branch_consistency/overview/web/view_manifest.json",
       "sha256": "568ab615075bdf99adbf209a88cfbd01573d79b40475b750d970109bb97933b2"
@@ -8119,6 +8370,36 @@
       "bytes": 4780,
       "path": "zero-shot/results/operations/selected_frame_cache_migration/viewer.html",
       "sha256": "8c17e0bedd6c19119340b0d666ea30500b46957dfd052b29577b8a09677c6188"
+    },
+    {
+      "bytes": 134896,
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md",
+      "sha256": "ff6dd9fd21d8faf72b3abd2819a0c0611caed3972ff2ecd69ce076020ca7b23f"
+    },
+    {
+      "bytes": 10516,
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md",
+      "sha256": "d462be1acd9c4302112a8bdf2ec3b59d3222735427febe8df2a2a8f01e2f06de"
+    },
+    {
+      "bytes": 50326,
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md",
+      "sha256": "e79a96f3b7b294ede3fa727c26af27b0202a99f4be06ef5ad89acef971771f46"
+    },
+    {
+      "bytes": 24928,
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md",
+      "sha256": "ac00a22286825dcc3629234f407d22d1542790915cadaf10c9e6a4772f872201"
+    },
+    {
+      "bytes": 1111,
+      "path": "zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md",
+      "sha256": "63986ce6e98d7bcce8cd0da475cf1324a6ad2318ffbf02e19b585f93ac83a9bb"
+    },
+    {
+      "bytes": 4724,
+      "path": "zero-shot/results/query/pointwise_probe/viewer.html",
+      "sha256": "5afd5fc3bfaf0f947938d650cf76d67a34c965aa66570f07c89df87851bb749d"
     },
     {
       "bytes": 48721,
@@ -9371,7 +9652,7 @@
     },
     {
       "path": "artifacts/maintenance/family_catalog.json",
-      "sha256": "619c0ab560a0c421fd39dbb48627ef61aa422b741987cdd9be660f203f28fb39"
+      "sha256": "3338ecb9e84ce2e60ce288078e06104f9e53a641f23badf5ac02bd9b7f0cb56e"
     },
     {
       "path": "attention/artifacts/runs/input_order/timelens_instruct/full/9404/figures/final_comparison.png",
@@ -10363,7 +10644,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "7bdc9c4531dab4c74e160b0927bc99caa3f03d897586d1ae3eea30a14329a3de"
+      "sha256": "826b738a52d81bb8e2cb8bbfdf17836152f52876cf89e09ead579008aca9a2f9"
     },
     {
       "path": "similarity/artifacts/runs/compute_cost/embedding_vs_generation_16fps/overview/web/view_manifest.json",
@@ -10488,6 +10769,74 @@
     {
       "path": "zero-shot/artifacts/runs/operations/selected_frame_cache_migration/overview/web/view_manifest.json",
       "sha256": "94ecdd8482752647df443cc50607625c4507b9410779566d14307a801eb80a4f"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "sha256": "0032f3628ef53725c82bc3cef8b88aa142656725767ddda32eaeb2e46ab93a12"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.pdf",
+      "sha256": "868251bdbb3daf17c1fcf16fd473db1c9a75b3ae1cb4880a049a76eb94cfe49b"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.png",
+      "sha256": "df66e95e08167cd864aaeb32ed3f8787766eb65868a96b3f9b96b9e6065b723a"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.pdf",
+      "sha256": "4ee73e0babbdf27d211ebe7a2dfbe93c60f9f8dab97fddeef713243f3476cc65"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.png",
+      "sha256": "31b6fc74c8004df983c23c373b97731ad9071609117262c31a5d975abc4d0a87"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.pdf",
+      "sha256": "11f0138fa31369bb98d3e84ec7dc60dca5aa5e3e55f777f238e33083fe7b3a70"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.png",
+      "sha256": "ce7062fd0decd467f6ed3efe6666931e29c8df91bca3bc254c3d708c341c3291"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.pdf",
+      "sha256": "4a1085c77be8245487077837c26712198769aaf0ef0402beab29afadd7dafc9b"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.png",
+      "sha256": "7557c771a8168e79c46f0b0b6711f7a6e9f94c9b61a727a714cb13802a914a77"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.pdf",
+      "sha256": "d5412370c3acc974713bcb2ae6b5409db17fee20424ebd2b92b42b3c67261e58"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.png",
+      "sha256": "58d4829da859ff1e8cc174fb2b17934d4d21a8eb390052443abbc3e94c2f3009"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.pdf",
+      "sha256": "099340b134eb98b4ec7f239e34ac64ce3ebb3042fd06e2db159eba6bde9db13c"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.png",
+      "sha256": "894de1a6af1676efe6bf51006a69765001e8e55b394567889b898202fd3d5cae"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.pdf",
+      "sha256": "4f34ba0f3baecab2cfe3dcb937be5c1fd2433f2676588d5e6e4e7165ede911bb"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.png",
+      "sha256": "49805c6f54d806e934119e7ea346ceade7873f0a872f43472a9f34d776a0c873"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.pdf",
+      "sha256": "cabd45c79294af197277a3051d60cccc3c4d30b849a1d08c6e13a1af74178e72"
+    },
+    {
+      "path": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.png",
+      "sha256": "19ddfb9ed04fa08b50e676407808f99167d72f2c2df9b5fe83bd68d130a0d47f"
     },
     {
       "path": "zero-shot/artifacts/runs/query/semantic_branch_consistency/overview/web/view_manifest.json",
@@ -11096,6 +11445,30 @@
     {
       "path": "zero-shot/results/operations/selected_frame_cache_migration/viewer.html",
       "sha256": "e5a1806df0f71d0168641565717207b6bf3efea7bf873c32135b9eb5841cdb86"
+    },
+    {
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md",
+      "sha256": "ff6dd9fd21d8faf72b3abd2819a0c0611caed3972ff2ecd69ce076020ca7b23f"
+    },
+    {
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md",
+      "sha256": "d462be1acd9c4302112a8bdf2ec3b59d3222735427febe8df2a2a8f01e2f06de"
+    },
+    {
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md",
+      "sha256": "e79a96f3b7b294ede3fa727c26af27b0202a99f4be06ef5ad89acef971771f46"
+    },
+    {
+      "path": "zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md",
+      "sha256": "ac00a22286825dcc3629234f407d22d1542790915cadaf10c9e6a4772f872201"
+    },
+    {
+      "path": "zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md",
+      "sha256": "63986ce6e98d7bcce8cd0da475cf1324a6ad2318ffbf02e19b585f93ac83a9bb"
+    },
+    {
+      "path": "zero-shot/results/query/pointwise_probe/viewer.html",
+      "sha256": "5cccf3cd99deb78267fc4f6d4a70fcfec261fc209d09f0f8823e68179a80e1ec"
     },
     {
       "path": "zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.md",
