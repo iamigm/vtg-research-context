@@ -391,6 +391,25 @@
       "topic_title": "Runtime & validation"
     },
     {
+      "default": "pilot/900/REPORT.md",
+      "entry_count": 6,
+      "family": "pointwise_probe",
+      "href": "zero-shot/results/query/pointwise_probe/viewer.html",
+      "html_count": 1,
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 900 queries",
+        "pilot overview"
+      ],
+      "search": "Pointwise probe · Zero-shot · pilot 900 query pilot/900/detail.html pilot · 900 queries Pointwise probe · 부록: 구간 지표 전체 pilot/900/APPENDIX.md pilot · 900 queries Pointwise probe · 부록: 시간과 자원 기록 pilot/900/APPENDIX_COMPUTE.md pilot · 900 queries Pointwise probe pilot/900/REPORT.md pilot · 900 queries Pointwise probe · pilot 900 query · 실행 명세 pilot/900/SPEC.md pilot · 900 queries Pilot overview · query/pointwise_probe/pilot pilot/overview/REPORT.md pilot overview",
+      "title": "Pointwise probe",
+      "topic": "query",
+      "topic_title": "Query interpretation"
+    },
+    {
       "default": "pilot/30/REPORT.md",
       "entry_count": 4,
       "family": "semantic_branch_consistency",

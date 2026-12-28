@@ -568,6 +568,60 @@
       "state": "stored"
     },
     {
+      "bytes": 3237182,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/probe_table.csv.gz",
+      "sha256": "d43a22b8c558e84feb019fbfd5e0fec04cfaa625e79b6337ede563505db4d5a5",
+      "source": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/probe_table.csv.gz",
+      "source_modified_at": "2026-12-28T18:14:46.440017+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 220382,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/query_table.csv.gz",
+      "sha256": "ec159c0f8fd98564be75a5025be1bffcc9af924107524fe072755ff54a5071a4",
+      "source": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/query_table.csv.gz",
+      "source_modified_at": "2026-12-28T18:14:46.620016+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 2552435,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/summary.json",
+      "sha256": "eb9651f3846fd5b9c11c920fa57320b5dab9434ef71a8abaf73a7c5a8359a5f1",
+      "source": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/summary.json",
+      "source_modified_at": "2026-12-28T18:15:03.770932+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 120284,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/compute_cost/statistics/query_costs.csv.gz",
+      "sha256": "dbfa05cec21c9c3992482cb27b8b947700702e61c8a26c80f0c6ef8244cf7166",
+      "source": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/compute_cost/statistics/query_costs.csv.gz",
+      "source_modified_at": "2026-12-28T18:15:03.873931+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 87278,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/b_equality_diagnostic.json",
+      "sha256": "a728ea35413c36b25b5c1767a6f86053b10e2f86ff611ae0cae8c1675a4fa2e1",
+      "source": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/b_equality_diagnostic.json",
+      "source_modified_at": "2026-12-28T15:08:49.416850+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 5525,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/equality_judgment.json",
+      "sha256": "e7d6aa7816959b1b9156c0c767f74f7669d262bf0f357622ca8b62eaf8952eec",
+      "source": "zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/equality_judgment.json",
+      "source_modified_at": "2026-12-28T17:06:31.208368+00:00",
+      "state": "stored"
+    },
+    {
       "bytes": 688,
       "links": 1,
       "source": "zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/report_provenance.json",

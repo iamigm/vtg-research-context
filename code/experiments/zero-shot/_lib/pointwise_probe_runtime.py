@@ -595,6 +595,7 @@ def main():
             progress.update(stage='loading model', completed=completed, active_conditions=active)
             event(OUT, 'session_start', completed=completed, active_conditions=active)
             engine = load_model()
+            event(OUT, 'model_loaded', seconds=engine.load_seconds)
             write(OUT / 'metadata/environment.json', environment(engine, dict(frame_workers=scope.get('frame_workers'))))
             estimate = {c: smoke['estimate_seconds'][c] * scope['queries'][c] / 900 for c in active}
             for condition in active:

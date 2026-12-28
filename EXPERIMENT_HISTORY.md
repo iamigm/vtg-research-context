@@ -6501,3 +6501,46 @@
 - reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-29T03:38:14.914081+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1190개 코드·의존성 파일. 이전 commit: affaecdc8787747e6e7c4a6c4bf57da3b04591e4.
+
+추가 22 / 변경 12 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/pointwise_probe_equality.py
+- code/experiments/zero-shot/_lib/pointwise_probe_figures.py
+- code/experiments/zero-shot/_lib/pointwise_probe_report.py
+- code/experiments/zero-shot/_lib/pointwise_probe_view.py
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/overview/web/view_manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/compute_cost/statistics/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/answer_changes.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/paired.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/performance.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/probe_count.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/rules.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/samples.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/stages.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/figures/yes_by_position.png
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/web/view.css
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/web/view.js
+- code/experiments/zero-shot/results/query/pointwise_probe/viewer.html
+- reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md
+- reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md
+- code/experiments/zero-shot/results/query/pointwise_probe/pilot/900/detail.html
+- reports/experiments/zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md
+- code/experiments/_lib/family_catalog.py
+- reports/experiments/zero-shot/README.md
+- code/experiments/zero-shot/_lib/pointwise_probe_analysis.py
+- code/experiments/zero-shot/_lib/pointwise_probe_runtime.py
+- reports/experiments/zero-shot/artifacts/README.md
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_manage.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_runtime.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_smoke.py
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/cohort.json
+- reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

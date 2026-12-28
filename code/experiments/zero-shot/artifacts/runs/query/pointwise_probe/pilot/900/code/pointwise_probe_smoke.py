@@ -70,7 +70,7 @@ def main():
         torch = engine.torch
         print(stamp(), 'SMOKE model loaded', round(engine.load_seconds, 2), 's', flush=True)
         report['environment'] = rt.environment(engine)
-        mismatches, per_query, sessions = [], {}, {}
+        mismatches, per_query, sessions, full_seconds = [], {}, {}, {}
         for condition in CONDITIONS:
             sessions[condition] = rt.run_condition(engine, progress, rows, condition, WORK)
             costs = [json.loads(x) for x in (WORK / 'compute_cost/query' / f'{condition}.jsonl').read_text().splitlines()]
@@ -89,7 +89,9 @@ def main():
                     worst['batch_vs_single'] = max(worst['batch_vs_single'], w); mismatches += [dict(x, sample_key=row['sample_key']) for x in m]
                     del state
                     torch.cuda.empty_cache()
+                    t0 = time.perf_counter()
                     full = stack([rt.b_full(engine, item, r)[0] for r in range(PROBES)])
+                    full_seconds.setdefault(row['dataset'], []).append(time.perf_counter() - t0)
                     w, m = compare('B prefix_reuse_vs_full', full, stored)
                     worst['prefix_reuse_vs_full'] = max(worst['prefix_reuse_vs_full'], w); mismatches += [dict(x, sample_key=row['sample_key']) for x in m]
                     w, m = compare('B single_reuse_vs_full', full, single)
@@ -154,31 +156,56 @@ def main():
         estimate['image_preparation'] = sum(300 * v for v in prep_cpu.values()) / workers
         total = sum(estimate.values()) + 300
         report.update(estimate_seconds=estimate, estimate_total_hours=total / 3600, throughput=rate)
-        scope = dict(queries={c: 900 for c in CONDITIONS}, frame_workers=workers, decided=stamp(), reason='all conditions within the time gate')
+        full_estimate = sum(300 * sum(v) / len(v) for v in full_seconds.values())
+        report['b_full_forward'] = dict(seconds_per_query={d: sum(v) / len(v) for d, v in full_seconds.items()}, estimate_seconds_900=full_estimate,
+                                        meaning='B with one whole-prompt forward per call, no prefix reuse, no batching (reference path of the equality check)')
+        scope = dict(queries={c: 900 for c in CONDITIONS}, b_mode='reuse', frame_workers=workers, decided=stamp(), held={}, released={},
+                     reason='all conditions within the time gate')
         blocked = None
         if total > CONFIG['time_gate']['total_hours'] * 3600:
             blocked = dict(reason=f'estimated total {total / 3600:.1f} h exceeds 12 h', decision='Reduce scope or approve the longer run')
         elif estimate['B'] > CONFIG['time_gate']['b_hours'] * 3600:
             scope['queries']['B'] = 300
             scope['reason'] = f'B estimate {estimate["B"] / 3600:.1f} h exceeds 6 h: B runs on the pilot 300 subset only'
-        failed = [c for c in CONDITIONS if report['checks'][c]['parse_failure_rate'] > CONFIG['parse_failure_stop']]
-        if mismatches:
-            blocked = dict(reason=f'{len(mismatches)} calls exceed the batch/prefix equality tolerance', decision='See validation/gpu_smoke.json mismatches; decide whether to accept, change batching, or run single calls')
-        if failed:
-            blocked = dict(reason=f'parse failure rate above 2% in {failed}', decision='Inspect top tokens in logs/smoke.log; decide on prompt or token sets')
         if opened or not keys_ok:
             blocked = dict(reason='leak check failed', decision='Inspect validation/gpu_smoke.json checks.leak')
-        report.update(mismatches=mismatches[:200], mismatch_count=len(mismatches), blocked=blocked, passed=blocked is None,
+        held = {}
+        for c in CONDITIONS:
+            reasons = []
+            over = [m for m in mismatches if m['check'].startswith(c + ' ')]
+            if over:
+                flips = sum(m['top'][0] != m['top'][1] for m in over)
+                kinds = sorted({m['check'][len(c) + 1:] for m in over})
+                reasons.append(f'{len(over)} comparisons ({", ".join(kinds)}) exceed |delta p_yes| <= 0.01; top token differs in {flips}')
+            if report['checks'][c]['parse_failure_rate'] > CONFIG['parse_failure_stop']:
+                reasons.append(f'parse failure rate {report["checks"][c]["parse_failure_rate"]:.3f} above 2%')
+            if reasons:
+                held[c] = dict(reason='; '.join(reasons), timestamp=stamp(),
+                               decision=('Decide how B is computed: (1) accept batched prefix reuse as measured, (2) one whole-prompt forward per call '
+                                         f'(estimated {full_estimate / 3600:.1f} h for 900 queries), or (3) another criterion. '
+                                         'Evidence: validation/gpu_smoke.json and validation/b_equality_diagnostic.json') if c == 'B'
+                               else 'Inspect validation/gpu_smoke.json mismatches for this condition')
+                scope['queries'][c] = 0
+        scope['held'] = held
+        runnable = [c for c in CONDITIONS if scope['queries'][c] > 0]
+        if held and blocked is None and not runnable:
+            blocked = dict(reason='every condition failed its smoke gate', decision='See held conditions in validation/gpu_smoke.json')
+        report.update(mismatches=mismatches[:200], mismatch_count=len(mismatches), blocked=blocked, held=held, passed=blocked is None and not held,
+                      passed_conditions=[] if blocked else [c for c in CONDITIONS if c not in held],
                       smoke_wall_seconds=time.monotonic() - began, finished=stamp(),
                       tested_source_hashes={p.name: sha(p) for p in sorted((OUT / 'code').glob('pointwise_probe_*.py'))})
         progress.stop.set()
         write(OUT / 'validation/gpu_smoke.json', report)
+        (OUT / 'metadata/BLOCKED').unlink(missing_ok=True)
         if blocked is None:
             write(OUT / 'metadata/execution_scope.json', scope)
-        else:
-            write(OUT / 'metadata/BLOCKED', dict(blocked, stage='smoke', timestamp=stamp()))
-            write(OUT / 'metadata/status.json', dict(state='blocked', stage='smoke', blocked=blocked, finished=True, timestamp=stamp()))
-        print(stamp(), 'SMOKE RESULT', json.dumps({k: report[k] for k in ('passed', 'blocked', 'estimate_seconds', 'estimate_total_hours', 'throughput', 'mismatch_count', 'smoke_wall_seconds')}), flush=True)
+        if blocked or held:
+            info = dict(stage='smoke', timestamp=stamp(), reason=(blocked or {}).get('reason') or 'held conditions: ' + ', '.join(held),
+                        decision=(blocked or {}).get('decision') or '; '.join(f'{c}: {v["decision"]}' for c, v in held.items()),
+                        held_conditions=held, runnable_conditions=[] if blocked else runnable)
+            write(OUT / 'metadata/BLOCKED', info)
+            write(OUT / 'metadata/status.json', dict(state='blocked', stage='smoke', blocked=info, finished=True, timestamp=stamp()))
+        print(stamp(), 'SMOKE RESULT', json.dumps({k: report[k] for k in ('passed', 'passed_conditions', 'blocked', 'held', 'estimate_seconds', 'estimate_total_hours', 'b_full_forward', 'throughput', 'mismatch_count', 'smoke_wall_seconds')}), flush=True)
     except Exception:
         progress.stop.set()
         report.update(error=traceback.format_exc(), finished=stamp())
@@ -187,7 +214,7 @@ def main():
         raise
     finally:
         shutil.rmtree(WORK, ignore_errors=True)
-    return 0 if report['passed'] else 3
+    return 0 if report['passed'] else 3 if report.get('passed_conditions') else 4
 
 
 if __name__ == '__main__':

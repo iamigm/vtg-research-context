@@ -1,0 +1,141 @@
+{
+  "aliases": {
+    "pilot/900/detail.html": "pilot/900/REPORT.md"
+  },
+  "default": "pilot/900/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/APPENDIX.md",
+      "id": "pilot/900/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise probe · 부록: 구간 지표 전체"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/APPENDIX_COMPUTE.md",
+      "id": "pilot/900/APPENDIX_COMPUTE.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise probe · 부록: 시간과 자원 기록"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/REPORT.md",
+      "id": "pilot/900/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_probe/pilot/900/REPORT.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise probe"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/SPEC.md",
+      "id": "pilot/900/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise probe · pilot 900 query · 실행 명세"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/overview/REPORT.md",
+      "id": "pilot/overview/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.pdf",
+      "queries": 0,
+      "report": "pilot/overview/REPORT.md",
+      "scope": "pilot overview",
+      "scope_key": "pilot/overview",
+      "title": "Pilot overview · query/pointwise_probe/pilot"
+    }
+  ],
+  "family": "query/pointwise_probe",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_COMPUTE.md",
+                  "pilot/900/SPEC.md"
+                ],
+                "entries": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/APPENDIX_COMPUTE.md",
+                  "pilot/900/REPORT.md",
+                  "pilot/900/SPEC.md"
+                ],
+                "id": "pilot/900::",
+                "kind": "analysis",
+                "label": "Pointwise probe",
+                "path": [],
+                "report": "pilot/900/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/900",
+            "kind": "scope",
+            "label": "pilot · 900 queries",
+            "queries": 900
+          },
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [],
+                "entries": [
+                  "pilot/overview/REPORT.md"
+                ],
+                "id": "pilot/overview::",
+                "kind": "analysis",
+                "label": "Pointwise probe",
+                "path": [],
+                "report": "pilot/overview/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/overview",
+            "kind": "scope",
+            "label": "pilot overview",
+            "queries": 0
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Pointwise probe"
+  },
+  "project": "zero-shot",
+  "report_only_appendix": true,
+  "schema_version": 1,
+  "title": "Pointwise probe"
+}
