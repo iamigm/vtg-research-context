@@ -8,6 +8,27 @@
       "bytes": 10700,
       "kind": "derived_report_aggregate",
       "source_commit": "af8803e96f3e067c62377c8556601fb9f44be496"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz",
+      "sha256": "732db2b3dcf11f26c01a9c39e00504d94fc6f80ddb2f2a428976438dd5876d45",
+      "bytes": 3893802,
+      "kind": "verified_measurement"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_predictions.csv.gz",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_predictions.csv.gz",
+      "sha256": "0c6a7c6c581ca1f4709cb24696995177287356d6ddca7ffc5d6a383ff15922f8",
+      "bytes": 105396,
+      "kind": "verified_measurement"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_sources.csv.gz",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_sources.csv.gz",
+      "sha256": "f26c9c53be77797fabd33f7180f626ac0e7c60fbec2a0177b3de2f2e62174052",
+      "bytes": 174088,
+      "kind": "verified_measurement"
     }
   ]
 }
