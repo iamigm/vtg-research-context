@@ -52,6 +52,7 @@ def check_tuning_name(project,project_label,topic,heading,family,title):
    raise ValueError(f'Page title {label!r} disagrees with experiment directory {folder!r}')
 
 FAMILIES['semantic_branch_consistency']='Semantic branch consistency'
+FAMILIES['pointwise_probe']='Pointwise probe'
 
 def analysis_parts(relative):
  parts=relative.parent.parts

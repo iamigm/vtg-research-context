@@ -267,3 +267,11 @@ Viewer는 상세 계측 분기 → direct conditional rollout의 구간 비교 �
 
 
 Semantic branch consistency의 query별 결과는 `results/query/semantic_branch_consistency/pilot/30/detail.html`에 있으며, 계열 대표 뷰에서 같은 pilot30의 `결과`/`보고서` 탭으로 전환한다. query·dataset·사례 필터, 영상과 GT/baseline/branch 구간 재생, 조건별 생성 query·선택 결과·원문 응답을 제공한다. `artifacts/runs/query/semantic_branch_consistency/pilot/30/web/`의 자산과 source 참조를 사용하며 기존 media·응답을 복제하지 않는다. 화면 재생성·index·브라우저 검증은 `.venv/bin/python _lib/semantic_branch_publish.py`로 실행한다. 수치 보고서 생성기는 기존 `semantic_branch_report.py`를 유지하며 화면 검증은 `semantic_branch_detail_check.py`에서 수행한다.
+
+## Pointwise probe · pilot 900 query
+
+`runs/query/pointwise_probe/pilot/900/`이 단일 canonical 원자료다. `probes/<조건>/<sample_key>.json`은 query 하나의 64개 호출에서 읽은 첫 위치 확률(yes·no·unclear)과 가장 확률이 큰 token, `observations/<sample_key>.json`은 C-single·C-grid 이미지의 출처(프레임 PTS, canvas 크기, PNG 경로), `media/observations/`는 그 PNG, `compute_cost/`는 query별·조건별 시간과 자원 기록이다. `metadata/public_manifest.json`은 GT와 A의 답을 뺀 추론 입력 목록이고, 추론 코드는 이 파일만 읽는다. GT와 A의 답은 `_lib/pointwise_probe_analysis.py`의 채점에서만 쓴다.
+
+`analyses/probe_table.csv.gz`(호출 단위), `analyses/query_table.csv.gz`(query 단위), `compute_cost/statistics/query_costs.csv.gz`와 `summary.json`은 보고서에서 링크한다. A는 `runs/rollout/deterministic/pilot/900/`의 기존 기록을 읽기만 하며 복제하지 않는다. pilot 300은 같은 원자료의 앞 300개를 참조한다. 검증 기록은 `validation/`(cohort, 입력 누출 정적 검사, A 재사용 수치, smoke test, B 계산 방식 진단)에 있다.
+
+`figures/`는 보고서 그림(PNG·PDF), `analyses/comparisons.json`은 방식 간 paired 비교와 query별 상승·하락·동률 집계, `web/`는 결과 화면이 읽는 `sources.json`·`view.js`·`view.css`와 보고서 PDF·`downloads.json`이다. 모두 `_lib/pointwise_probe_report.py`가 원자료에서 다시 만들며 직접 고치지 않는다. 계열 선택 사항은 `runs/query/pointwise_probe/overview/web/view_groups.json`에 둔다.
