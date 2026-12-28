@@ -1,0 +1,296 @@
+{
+  "experiment": "rollout/probability_budget/pilot/900",
+  "record_type": "derived_report_aggregate",
+  "purpose": "Measure the best available candidate and the interval selected by pooled model probability under the same search budget.",
+  "model": "Qwen3-VL-8B-Instruct",
+  "stage": "zero-shot candidate proposal",
+  "run_status": "complete",
+  "status_timestamp": "2026-11-10T07:52:49.232799+09:00",
+  "cohort": {
+    "name": "nested_pilot_v1/pilot_900",
+    "queries": 900,
+    "unique_videos": 892,
+    "by_dataset": {
+      "charades-timelens": 300,
+      "activitynet-timelens": 300,
+      "qvhighlights-timelens": 300
+    },
+    "sha256": "e92620e9b56da0ca62af58b2da07ab2fb3fa5bac58ab20aa880b709426124db7"
+  },
+  "highlight": {
+    "search": "native_mass",
+    "budget": 2048,
+    "selector": "candidate_oracle",
+    "mIoU_percent": 84.18,
+    "delta_vs_greedy_pp": 32.23,
+    "greedy": {
+      "mIoU": 0.5195,
+      "R@0.3": 0.6744,
+      "R@0.5": 0.5456,
+      "R@0.7": 0.4022
+    },
+    "native_mass": {
+      "mIoU": 0.5275,
+      "R@0.3": 0.6922,
+      "R@0.5": 0.5578,
+      "R@0.7": 0.4056
+    },
+    "candidate_oracle": {
+      "mIoU": 0.8418,
+      "R@0.3": 0.96,
+      "R@0.5": 0.8944,
+      "R@0.7": 0.7822
+    }
+  },
+  "definitions": {
+    "metrics": "mIoU and recall are fractions from the published table rounded to four decimal places. Percentage and percentage-point fields are labeled explicitly.",
+    "budget": "one cumulative search; actual decoder input positions including all replay; partial prefix materialization remains pending; per query per search method. This is not a candidate count.",
+    "native_mass_search": "native frontier mass weighted service credits; root first numeric fork defines disjoint fixed groups; best native prefix then greedy completion within group",
+    "native_mass_selector": "Choose the clipped interval with the largest summed native probability across valid paths producing that interval.",
+    "candidate_oracle": "For each query, maximize tIoU against the first annotated span over valid completed leaves up to the budget snapshot leaf_count, defaulting to zero. Average over all 900 queries. GT is used for retrospective selection.",
+    "interval_counts": "Distinct clipped intervals counted separately within each query and summed across queries. Counts are from interval_overlap.json, not the source of the GT metrics."
+  },
+  "settings": {
+    "frame_sampling_fps": 2,
+    "input_order": "video_query",
+    "sampling": false,
+    "temperature": 1,
+    "top_p": 0.99,
+    "absolute_floor": 0.01,
+    "branch_policy": "integer digits and decimal separator only; all other positions greedy; no fractional branch entropy",
+    "grammar": "no extra grammar mask",
+    "clipping": "[0,actual metadata duration]; require start<end and EOS; do not sort reversed endpoints",
+    "budgets": [
+      512,
+      1024,
+      2048
+    ],
+    "default_budget": 1024,
+    "early_stop_unseen_valid_mass": 0.01,
+    "scope": "candidate proposal only; native-mass answer is a diagnostic proxy, not an independent verifier"
+  },
+  "budget_sweep": [
+    {
+      "budget": 512,
+      "search": "levin",
+      "n": 900,
+      "mean_decoder_inputs": 338.2,
+      "total_completed_paths": 30258,
+      "total_valid_paths": 29679,
+      "sum_of_distinct_intervals_per_query": 29316,
+      "native_mass": {
+        "mIoU": 0.5264,
+        "R@0.3": 0.6911,
+        "R@0.5": 0.5567,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.7737,
+        "R@0.3": 0.9011,
+        "R@0.5": 0.8267,
+        "R@0.7": 0.6978
+      },
+      "mean_distinct_intervals_per_query": 32.5733
+    },
+    {
+      "budget": 512,
+      "search": "native_mass",
+      "n": 900,
+      "mean_decoder_inputs": 344,
+      "total_completed_paths": 44591,
+      "total_valid_paths": 43708,
+      "sum_of_distinct_intervals_per_query": 43272,
+      "native_mass": {
+        "mIoU": 0.5273,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5567,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8117,
+        "R@0.3": 0.9389,
+        "R@0.5": 0.8611,
+        "R@0.7": 0.7433
+      },
+      "mean_distinct_intervals_per_query": 48.08
+    },
+    {
+      "budget": 512,
+      "search": "numeric_novelty",
+      "n": 900,
+      "mean_decoder_inputs": 344,
+      "total_completed_paths": 44603,
+      "total_valid_paths": 43723,
+      "sum_of_distinct_intervals_per_query": 43287,
+      "native_mass": {
+        "mIoU": 0.5273,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5567,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8117,
+        "R@0.3": 0.9389,
+        "R@0.5": 0.8611,
+        "R@0.7": 0.7433
+      },
+      "mean_distinct_intervals_per_query": 48.0967
+    },
+    {
+      "budget": 1024,
+      "search": "levin",
+      "n": 900,
+      "mean_decoder_inputs": 530.2,
+      "total_completed_paths": 53349,
+      "total_valid_paths": 52047,
+      "sum_of_distinct_intervals_per_query": 51282,
+      "native_mass": {
+        "mIoU": 0.5267,
+        "R@0.3": 0.6911,
+        "R@0.5": 0.5567,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8015,
+        "R@0.3": 0.9244,
+        "R@0.5": 0.8556,
+        "R@0.7": 0.7311
+      },
+      "mean_distinct_intervals_per_query": 56.98
+    },
+    {
+      "budget": 1024,
+      "search": "native_mass",
+      "n": 900,
+      "mean_decoder_inputs": 540.3,
+      "total_completed_paths": 74038,
+      "total_valid_paths": 72158,
+      "sum_of_distinct_intervals_per_query": 71213,
+      "native_mass": {
+        "mIoU": 0.5272,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5578,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8299,
+        "R@0.3": 0.9544,
+        "R@0.5": 0.8789,
+        "R@0.7": 0.7667
+      },
+      "mean_distinct_intervals_per_query": 79.1256
+    },
+    {
+      "budget": 1024,
+      "search": "numeric_novelty",
+      "n": 900,
+      "mean_decoder_inputs": 540.3,
+      "total_completed_paths": 74048,
+      "total_valid_paths": 72167,
+      "sum_of_distinct_intervals_per_query": 71216,
+      "native_mass": {
+        "mIoU": 0.5272,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5578,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8299,
+        "R@0.3": 0.9544,
+        "R@0.5": 0.8789,
+        "R@0.7": 0.7667
+      },
+      "mean_distinct_intervals_per_query": 79.1289
+    },
+    {
+      "budget": 2048,
+      "search": "levin",
+      "n": 900,
+      "mean_decoder_inputs": 794.5,
+      "total_completed_paths": 87156,
+      "total_valid_paths": 84449,
+      "sum_of_distinct_intervals_per_query": 82899,
+      "native_mass": {
+        "mIoU": 0.5275,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5578,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8246,
+        "R@0.3": 0.9444,
+        "R@0.5": 0.8811,
+        "R@0.7": 0.7578
+      },
+      "mean_distinct_intervals_per_query": 92.11
+    },
+    {
+      "budget": 2048,
+      "search": "native_mass",
+      "n": 900,
+      "mean_decoder_inputs": 810,
+      "total_completed_paths": 116881,
+      "total_valid_paths": 113280,
+      "sum_of_distinct_intervals_per_query": 111263,
+      "native_mass": {
+        "mIoU": 0.5275,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5578,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8418,
+        "R@0.3": 0.96,
+        "R@0.5": 0.8944,
+        "R@0.7": 0.7822
+      },
+      "mean_distinct_intervals_per_query": 123.6256
+    },
+    {
+      "budget": 2048,
+      "search": "numeric_novelty",
+      "n": 900,
+      "mean_decoder_inputs": 810.1,
+      "total_completed_paths": 116880,
+      "total_valid_paths": 113281,
+      "sum_of_distinct_intervals_per_query": 111256,
+      "native_mass": {
+        "mIoU": 0.5275,
+        "R@0.3": 0.6922,
+        "R@0.5": 0.5578,
+        "R@0.7": 0.4056
+      },
+      "candidate_oracle": {
+        "mIoU": 0.8417,
+        "R@0.3": 0.96,
+        "R@0.5": 0.8944,
+        "R@0.7": 0.7822
+      },
+      "mean_distinct_intervals_per_query": 123.6178
+    }
+  ],
+  "provenance": {
+    "repository": "iamigm/vtg-research-context",
+    "source_commit": "af8803e96f3e067c62377c8556601fb9f44be496",
+    "source_blobs": {
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/status.json": "b6e38369758e4f3ab4f7370f41890c6652095b90",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/config.json": "b95b2d51ccc53de001399c5ff2c44efed7f8df0b",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/manifest.json": "9e5ad2de6a4069b3c27dcc72a147674360343ce0",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/interval_overlap.json": "15e35b21a3931596cb47afa16a8a1b04ab0ff1a4",
+      "experiments/zero-shot/results/rollout/probability_budget/pilot/900/REPORT.md": "4752825d6df7384dff6a67ed0427cdd4243e44fc",
+      "experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.md": "01bf3d3cc074be291fdd0d3f7585429d41566bce",
+      "experiments/zero-shot/results/rollout/probability_budget/pilot/900/SPEC.md": "e71b09742a5e2b3c5a1043e9bd6db5567e6441a3",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_report.py": "5bba033210575c61cc93785451fe09925cd004d7",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_runtime.py": "693a5d5053b37a4fd574df861397a4709df5b672",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_search.py": "9595781fe83cef2f6fc7d17ebdecdcc10c44bbb5"
+    },
+    "config_hash": "818655d08daee5bc8ca13b8ca5550a4d6f51772e37c7353980cd711702db658e",
+    "metrics_source": "experiments/zero-shot/results/rollout/probability_budget/pilot/900/REPORT.md",
+    "cross_check": "Greedy and all nine candidate Oracle rows agree with end_to_end/REPORT.md. Counts checked against 8100 query-method-budget records.",
+    "runtime_json_paths_from_archived_code": [
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/search/{sample_key}/{method}.json",
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/queries/{sample_key}.json"
+    ],
+    "limitations": "The source commit omits individual search and query JSON traces. Scores were transcribed from published aggregates, not recomputed from raw predictions. No inference was rerun. Candidate Oracle measures coverage with GT access, not autonomous selection or evidence of semantic understanding."
+  }
+}
