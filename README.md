@@ -1,6 +1,8 @@
 # 동영상 시간축 접지 연구 (Video Temporal Grounding)
 
-[웹 IDE와 같은 경로로 코드와 자료 보기](https://github.com/iamigm/vtg-research-context/tree/web-ide) · [날짜별 폐기·교체 코드와 사유](https://github.com/iamigm/vtg-research-context/tree/web-ide/retired) · [두 브랜치의 보관 범위](docs/web-ide.md)
+[웹 IDE 경로](https://github.com/iamigm/vtg-research-context/tree/main) · [날짜별 폐기·교체 사유](https://github.com/iamigm/vtg-research-context/tree/main/retired) · [수집과 배포](docs/backup.md)
+
+이 문서는 main의 두 번째 부모에 보관한 실험 기록이다. 아래 상대 링크는 이 커밋을 기준으로 한다.
 
 자연어 질의가 가리키는 사건이 영상에서 언제 시작하고 끝나는지 추정한다. 이 저장소에는 입력 프레임의 수와 시간적 배치를 바꾼 실험, 여러 추론 경로에서 얻은 후보 구간을 검증해 예측을 수정한 실험의 코드와 기록을 모았다.
 
@@ -8,7 +10,7 @@
 
 [실험별 결과표](supplement/TABLES.md) · [압축 CSV와 복원 방법](supplement/SERVER_TABLES.md) · [논문 목록과 FPS 비교표](supplement/) · [실험 화면 사용법](examples/) · [새 실험 보관 기준](docs/backup.md)
 
-**실험 화면 열기**　[저장소 ZIP](https://github.com/iamigm/vtg-research-context/archive/refs/heads/main.zip)을 풀고 `examples/index.html`을 브라우저에서 연다. 9,404건의 예측과 Attention 수치를 검색할 수 있다. 두 대표 사례에 실측 행렬 네 개와 시간별 분포를 보여 주는 MP4 두 편을 연결했다. 데이터셋 영상은 공개 사본에서 제외했다.
+**실험 화면 열기**　[Qwen 배포 안내](https://github.com/iamigm/local-ai-studio/tree/main/deploy)에 따라 보고서 서버에서 결과 탐색을 연다. 9,404건의 예측과 Attention 수치를 검색할 수 있다. 두 대표 사례에 실측 행렬 네 개와 시간별 분포를 보여 주는 MP4 두 편을 연결했다. 데이터셋 영상은 공개 사본에서 제외했다.
 
 **결과 탐색**　Qwen Studio의 실험 목록에서 보고서 표를 검색·정렬하고, 관련 CSV와 그림, 재생 예시를 확인할 수 있다. [배포 방법](docs/backup.md) · [미연결 경로 조사](docs/linked-resources.md)
 

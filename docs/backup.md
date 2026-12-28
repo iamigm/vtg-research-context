@@ -1,6 +1,12 @@
 # 새 VTG 실험 보관 방식
 
-실험 자료는 이 저장소의 `main`에 최신 상태로 보관한다. 새 결과부터 보려면 [현재 실험 목록](../EXPERIMENTS.md)과 [실험별 표](../supplement/TABLES.md)를 연다. 각 실행의 근거는 [manifest](../EXPERIMENTS.json)의 `files`, `runs`, `compressed_tables`에서 대조할 수 있다.
+실험 자료는 이 저장소의 main 하나에 보관한다. 이 문서와 상대 링크는 해당 커밋의 두 번째 부모에 있는 배포 자료 기준이다. 새 결과부터 보려면 [현재 실험 목록](../EXPERIMENTS.md)과 [실험별 표](../supplement/TABLES.md)를 연다. 각 실행의 근거는 [manifest](../EXPERIMENTS.json)의 `files`, `runs`, `compressed_tables`에서 대조할 수 있다.
+
+## 웹 IDE와 같은 경로 유지
+
+- main에는 수집한 파일을 웹 IDE 홈 상대 경로 그대로 둔다. 보고서 PDF는 원본 MD 옆에 두며 압축한 표는 원래 디렉터리에 둔다. 변환으로 원본 검증이 불가능한 파일은 배포 자료로만 보존한다.
+- 추가 폴더는 [retired/](https://github.com/iamigm/vtg-research-context/tree/main/retired) 하나다. 확인된 폐기 코드의 마지막 공개 blob을 한국 시각 기준 날짜와 원래 경로 아래에 보관하고 README에 중단 사유와 근거, 출처 커밋, 경로, 해시를 기록한다. 이동, 공용 코드, 결과 삭제만으로는 폐기하지 않는다.
+- [수집기와 Qwen 배포 코드](https://github.com/iamigm/local-ai-studio/tree/main/deploy)는 main의 첫 부모에 직전 IDE 상태, 두 번째 부모에 이번 배포 자료를 연결한다. 게시 전후 전체 경로와 해시를 대조하고 최종 main 하나만 갱신한다. GitHub ZIP에는 부모가 포함되지 않는다.
 
 ## 실험 경로와 보관 대상
 
@@ -92,14 +98,7 @@ python3 supplement/restore_csv.py restored-tables
 
 ## 다른 서버에서 결과 탐색 사용
 
-배포 서버의 VTG 저장소 최상위에서 실행한다. Python 3.10 이상과 표준 라이브러리만 있으면 된다. 첫 명령은 보고서 파일과 연결 결과표 및 예시의 SHA-256을 대조한다. 두 번째 명령은 보고서 화면을 연다.
-
-```sh
-python3 -B portable/serve.py --check
-python3 -B portable/serve.py
-```
-
-[실험 목록](http://127.0.0.1:8780/index.html)에서 **결과 탐색**을 누른다. Local AI Studio가 옆 디렉터리에 있으면 두 번째 명령에 `--studio ../local-ai-studio`를 붙인다. 이 모드에서는 Qwen Studio의 보고서 검증기와 HTTP 처리기를 사용한다. 기존 8780 서비스와 동시에 실행하지 않는다. 원격 서버는 인증된 터널이나 기존 프록시로 접속한다. GitHub 파일 보기로는 스크립트가 실행되지 않는다.
+[Qwen 배포 안내](https://github.com/iamigm/local-ai-studio/tree/main/deploy)에 따라 VTG main을 깊이 2 이상으로 복제한다. Local AI Studio 루트에서 `python3 -B deploy/qwen_reports.py --check`로 검증하고 `python3 -B deploy/qwen_reports.py`로 시작한다. [실험 목록](http://127.0.0.1:8780/index.html)의 **결과 탐색**을 연다.
 
 - 결과 탐색은 현재 보고서의 표를 불러온다. **전체 CSV**에서 파일명과 경로로 모든 결과표를 검색할 수 있다. 열 제목으로 정렬하고 검색어를 조합해 행을 좁히거나 수치 열을 골라 비교한다. CSV는 첫 500행 또는 약 200만 글자까지 미리 볼 수 있다. 전체 파일은 결과표 링크를 사용한다. 압축 표 미리보기에는 브라우저의 gzip 해제 기능이 필요하다.
 - [화면별 원본 목록](http://127.0.0.1:8780/archive/views.json)에 연결된 문서, 그림과 결과표를 확인할 수 있다. 재생·히트맵은 두 사례의 시각화 영상과 네 행렬을 사용한다. 원본 촬영 영상, 모델 재실행과 전체 프레임 탐색은 지원하지 않는다.

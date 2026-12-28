@@ -6,7 +6,14 @@
 - Preserve exact current code bytes with SHA-256 except for access information. Document any redactions separately. Do not claim current code is the historical executing revision without provenance. Preserve all lightweight research deliverables, including result tables. For large media, matrices or model artifacts, include only a few redistributable examples needed by the viewer. Do not publish credentials, signed URLs, full datasets, model checkpoints, raw trace collections, frame caches or unrelated topics.
 - Distinguish source modification time from observation time; original report claims from direct verification; in-progress from completed; deleted/retired results from current evidence. Do not rerun experiments to document them.
 - Important enduring workflow policy belongs in AGENTS.md; routine troubleshooting and collector administration do not belong in experiment history.
-- Read EXPERIMENTS.md, EXPERIMENTS.json and linked reports at latest main. CURRENT.md/STATUS.json are experiment pointers/status only. Keep relevant conversations linked to experiment families; deleted or archived sources retain previous snapshots and are not actively tracked.
+- Read EXPERIMENTS.md, EXPERIMENTS.json and linked reports in the verified second parent of latest main. CURRENT.md/STATUS.json are experiment pointers/status only. Keep relevant conversations linked to experiment families; deleted or archived sources retain previous snapshots and are not actively tracked.
+
+## Single main history
+
+- Publish just main. Its tree uses the backed-up paths relative to the web IDE home. Pair each report PDF with its original Markdown in the same directory. Retain compressed tables beside their source paths. The sole additional directory is retired/.
+- The first parent preserves the previous IDE tree. The second parent, also marked by VTG-Package in the commit message, contains this complete distribution and its metadata. Verify that pair and every mapped blob before publication. Keep the second parent unchanged for retirement-only commits. Never publish an intermediate snapshot ref.
+- For each confirmed retirement, preserve the last reviewed public code blob under retired/YYYY-MM-DD/<original path>. Record the reason, evidence, date basis (KST), commit, path and blob in the dated README and update the index. Exclude renames, shared dependencies and output-only deletion. Never infer intent just from a missing path.
+- The collector and Qwen deployment adapter live in iamigm/local-ai-studio under deploy/. No desktop backup is required.
 
 ## Integrated backup
 
