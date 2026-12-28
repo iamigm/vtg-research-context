@@ -6475,3 +6475,29 @@
 
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-29T00:00:00.004306+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1182개 코드·의존성 파일. 이전 commit: e5fb9c3cf8fe00ac5ab38e40b02452e854aadd3a.
+
+추가 17 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/pointwise_probe_analysis.py
+- code/experiments/zero-shot/_lib/pointwise_probe_core.py
+- code/experiments/zero-shot/_lib/pointwise_probe_diagnostic.py
+- code/experiments/zero-shot/_lib/pointwise_probe_frames.py
+- code/experiments/zero-shot/_lib/pointwise_probe_manage.py
+- code/experiments/zero-shot/_lib/pointwise_probe_runtime.py
+- code/experiments/zero-shot/_lib/pointwise_probe_smoke.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_core.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_frames.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_manage.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_runtime.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/code/pointwise_probe_smoke.py
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/validation/cohort.json
+- reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
