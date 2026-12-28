@@ -1,6 +1,0 @@
-split,method,epoch,source,total,bin0,bin1,bin2,bin3,bin4,bin5,bin6,bin7,bin8,bin9
-val,Pre-observation,0,requested,288,80,22,15,20,38,34,27,13,31,8
-val,Pre-observation,0,frames,2824,765,214,140,238,375,313,229,154,316,80
-val,Pre-observation,0,round1,96,31,7,6,7,10,12,8,3,10,2
-val,Pre-observation,0,round2,96,26,9,3,8,11,11,10,5,12,1
-val,Pre-observation,0,round3,96,23,6,6,5,17,11,9,5,9,5

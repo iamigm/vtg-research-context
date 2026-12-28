@@ -1,2 +1,0 @@
-split,method,epoch,seconds,peak_gib,queries,paths,observations,policy_tokens,reasoner_tokens,initial_tokens,final_tokens,policy_truncated,reasoner_truncated,vision_pairs,lookups,backward_s,frames_s,initial_s,merge_s,policy_s,preparation_s,reader_s,reasoner_s
-val,Pre-observation,0,527.8183877877891,19.05892276763916,96,96,288,5628,8015,0,1692,3,1,1412,9349,0.013121265918016434,20.844777818769217,0.022690311074256897,1.0025539509952068,206.31678872555494,16.445254493504763,61.88289299979806,221.25695482641459
