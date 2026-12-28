@@ -15,6 +15,6 @@
 
 파일명 변경·이동이나 실험 결과의 삭제만으로 코드 폐기를 판정하지 않는다. 공용 의존성과 웹 IDE에 실제로 남아 있는 이력 경로를 보존한다. 이 폴더의 코드는 현재 실행이나 점수의 근거로 쓰지 않는다.
 
-신규 항목에는 사용을 중단한 이유와 그 근거를 함께 기록한다. 정확한 시각을 모르면 원본 부재를 확인한 수집 시각을 적는다. 이미 보관한 사본은 새 코드로 덮어쓰지 않는다. [경로와 분류 기준](https://github.com/iamigm/vtg-research-context/blob/main/docs/web-ide.md)에서 복원 범위를 확인할 수 있다.
+신규 항목에는 사용을 중단한 이유와 그 근거를 함께 기록한다. 정확한 시각을 모르면 원본 부재를 확인한 수집 시각을 적는다. 이미 보관한 사본은 새 코드로 덮어쓰지 않는다.
 
-[현재 웹 IDE 경로](https://github.com/iamigm/vtg-research-context/tree/web-ide) · [수집 목록과 보고서](https://github.com/iamigm/vtg-research-context/tree/main)
+[현재 웹 IDE 경로](https://github.com/iamigm/vtg-research-context/tree/main) · [실험 목록](https://github.com/iamigm/vtg-research-context/blob/cb525bf949e5fe487a5bea24aec560f8355b4167/EXPERIMENTS.md) · [수집 기준](https://github.com/iamigm/vtg-research-context/blob/cb525bf949e5fe487a5bea24aec560f8355b4167/AGENTS.md) · [Qwen 보고서 배포](https://github.com/iamigm/local-ai-studio/tree/main/deploy)
