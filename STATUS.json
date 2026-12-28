@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-28T21:00:00.003669+09:00",
+  "observed_at": "2026-12-29T00:00:00.004306+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -56,6 +56,11 @@
       "path": "evidence/experiments/zero-shot/artifacts/runs/operations/selected_frame_cache_migration/shared/metadata/status.json",
       "source_modified_at": "2026-11-01T11:07:58.196076+09:00",
       "sha256": "55a3ca34c48afd8f99192cac23e44296db7c003cda6dceeb4a41fb723b831381"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/status.json",
+      "source_modified_at": "2026-12-28T23:37:44.652263+09:00",
+      "sha256": "0418ec7a6a166f33c9b5718e443db748a9ab3ae585330af4ed80f20e49288e8d"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/metadata/status.json",

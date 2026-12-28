@@ -1,0 +1,1 @@
+{"state": "blocked", "stage": "smoke", "blocked": {"reason": "65 calls exceed the batch/prefix equality tolerance", "decision": "See validation/gpu_smoke.json mismatches; decide whether to accept, change batching, or run single calls"}, "finished": true, "timestamp": "2026-12-28T23:37:44.653126+09:00"}
