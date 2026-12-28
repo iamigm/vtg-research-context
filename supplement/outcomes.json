@@ -3,7 +3,7 @@
   "files": [
     {
       "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/candidate_oracle.json",
-      "blob": "evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/candidate_oracle.json",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/candidate_oracle.json",
       "sha256": "d3d54ed62360e5b951111c652934b17afd070e8ee825da28c63a2d3f70a4cfc1",
       "bytes": 10700,
       "kind": "derived_report_aggregate",
