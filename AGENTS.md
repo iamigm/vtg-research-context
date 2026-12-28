@@ -15,6 +15,12 @@
 - For each confirmed retirement, preserve the last reviewed public code blob under retired/YYYY-MM-DD/<original path>. Record the reason, evidence, date basis (KST), commit, path and blob in the dated README and update the index. Exclude renames, shared dependencies and output-only deletion. Never infer intent just from a missing path.
 - The collector and Qwen deployment adapter live in iamigm/local-ai-studio under deploy/. No desktop backup is required.
 
+## Experiment results
+
+- Classify outputs by what they record, independent of file type, name or size. Preserve complete query-level predictions, references, candidate sets, scores, budgets, decisions, verification and evaluation data and aggregate results. Do not sample these records. Preserve lossless numeric precision, source identity and the mapping between samples and conditions. Split or compress when needed.
+- For mixed outputs preserve the measured results separately from video, model tensors, feature vectors, caches, execution traces, and private information. Do not copy arbitrary binary payloads or credentials. Record unrecognized formats or incomplete sources for review. Never pass off extracted report aggregates as raw measurements.
+- Check the paired package's supplement/outcomes.json along with EXPERIMENTS.json. Entries map each extra outcome to the visible IDE path, registered blob path, kind, uncompressed or stored file byte count and SHA-256 of the stored bytes. Report derived and independently verified values separately.
+
 ## Integrated backup
 
 - Keep one public history on `iamigm/vtg-research-context` main. Preserve the curated README, docs, examples, research supplements, archived conversation snapshots and licenses across collections.
