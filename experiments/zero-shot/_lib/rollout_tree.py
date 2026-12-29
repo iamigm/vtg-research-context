@@ -100,6 +100,9 @@ def count_nodes(tree):
 
 def iter_trees(store=STORE, dataset=None):
     """Stream (sample_key, tree) in cohort order within each dataset."""
+    if (Path(store) / ".pending").exists():
+        with exclusive(Path(store)):
+            pass  # complete an interrupted multi-file addition before reading
     if dataset is not None and dataset not in DATASETS:
         raise ValueError(dataset)
     for name in (dataset,) if dataset else DATASETS:
@@ -191,7 +194,7 @@ class Scan:
                 weight = w * probability(edge)
                 route = parent + (key,)
                 groups = ancestors
-                if child.group and weight >= .01:
+                if child.group and weight >= .01 - 1e-14:
                     group = [weight, 0.]
                     self.groups[route] = group
                     groups = ancestors + (group,)
@@ -213,13 +216,15 @@ class Scan:
         self.unresolved += negative
         if state.start is None:
             self.start_unknown += negative
+        elif self.start_filter is not None and self.start_filter(state.start):
+            self.selected_unresolved += negative
         self.visit(distribution, state, -negative, path, groups)
 
     def local_min(self):
         return min((done / reach for reach, done in self.groups.values()), default=1.)
 
     def done(self):
-        return self.resolved >= .99 and self.local_min() >= .95
+        return self.resolved >= .99 - 1e-12 and self.local_min() >= .95 - 1e-12
 
     def totals(self):
         return dict(resolved=self.resolved, unresolved=max(0., self.unresolved),
@@ -264,7 +269,7 @@ def attach(tree, prefix, distribution, *, edge_probability=None):
     A previously omitted edge requires its original probability. Attach ancestors
     before children. Existing nodes and all their probabilities are immutable.
     """
-    if isinstance(prefix, str) or not prefix:
+    if isinstance(prefix, str) or not prefix or not all(isinstance(k, str) and k for k in prefix):
         raise ValueError("supply a nonempty sequence of exact token keys")
     parent, _, _ = _walk(tree, prefix[:-1])
     if parent is None:
@@ -275,9 +280,12 @@ def attach(tree, prefix, distribution, *, edge_probability=None):
     p = parent.get(key, edge_probability)
     if p is None:
         raise ValueError("the omitted edge's raw probability is required")
-    if len(distribution) != 30 or not all(isinstance(k, str) for k in distribution):
+    if key not in parent and math.fsum(map(probability, parent.values())) + p > 1.001:
+        raise ValueError("incoming probability exceeds residual mass")
+    if len(distribution) != 30 or not all(isinstance(k, str) and k for k in distribution):
         raise ValueError("expected all 30 next-token probabilities keyed by token string")
-    if min(distribution.values()) < 0 or math.fsum(distribution.values()) > 1.00003:
+    if (not all(0 <= v <= 1 for v in distribution.values()) or
+            math.fsum(distribution.values()) > 1.00003):
         raise ValueError("invalid native probabilities")
     children = {k: rounded(v) for k, v in distribution.items() if v >= MIN_P}
     parent[key] = [rounded(p), children]
@@ -304,6 +312,21 @@ def csv_read(path):
         return list(csv.DictReader(f))
 
 
+def _commit_pending(store):
+    """Roll forward an interrupted append, even if the XZ has already moved."""
+    marker = store / ".pending"
+    if not marker.exists():
+        return
+    dataset = marker.read_text()
+    if dataset not in DATASETS:
+        raise ValueError("bad append transaction")
+    for name in (f"{dataset}.jsonl.xz", "queries.csv", "history.csv"):
+        tmp = store / (name + ".next")
+        if tmp.exists():
+            tmp.replace(store / name)
+    marker.unlink()
+
+
 @contextmanager
 def exclusive(store):
     store.mkdir(parents=True, exist_ok=True)
@@ -311,6 +334,7 @@ def exclusive(store):
     fd = os.open(store, os.O_DIRECTORY)
     try:
         fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        _commit_pending(store)
         yield
     finally:
         os.close(fd)
@@ -325,12 +349,16 @@ def append_query(sample_key, additions, *, experiment, input_hash, store=STORE):
     store = Path(store)
     with exclusive(store):
         rows = csv_read(store / "queries.csv")
-        row = next(r for r in rows if r["sample_key"] == sample_key)
+        row = next((r for r in rows if r["sample_key"] == sample_key), None)
+        if row is None:
+            raise KeyError(sample_key)
         if row["input_hash"] != input_hash:
             raise ValueError("different input tensors")
         dataset = row["dataset"]
         target = store / f"{dataset}.jsonl.xz"
-        tmp = target.with_suffix(".xz.tmp")
+        if dataset not in DATASETS:
+            raise ValueError(dataset)
+        tmp = target.with_suffix(".xz.next")
         added = None
         try:
             with tmp.open("wb") as dst:
@@ -348,10 +376,15 @@ def append_query(sample_key, additions, *, experiment, input_hash, store=STORE):
             history = csv_read(store / "history.csv")
             history.append(dict(date=now(), experiment=experiment, new_nodes=added,
                                 total_nodes=sum(int(r["nodes"]) for r in rows)))
-            tmp.replace(target)
-            csv_write(store / "queries.csv", rows)
-            csv_write(store / "history.csv", history, HISTORY_FIELDS)
+            csv_write(store / "queries.csv.next", rows)
+            csv_write(store / "history.csv.next", history, HISTORY_FIELDS)
+            marker = store / ".pending.tmp"
+            marker.write_text(dataset)
+            marker.replace(store / ".pending")
+            _commit_pending(store)
             return added
         finally:
-            tmp.unlink(missing_ok=True)
+            if not (store / ".pending").exists():
+                for staged in (tmp, store / "queries.csv.next", store / "history.csv.next"):
+                    staged.unlink(missing_ok=True)
 

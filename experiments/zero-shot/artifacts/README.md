@@ -1,5 +1,44 @@
 # 실험 산출물 저장소
 
+## Rollout tree
+
+[Zero-shot의 공용 tree 규칙](../AGENTS.md#rollout-tree-재사용)에 따라 먼저 `common/rollout_tree/<입력 조건>/input.json`의 가중치 SHA-256·prompt와 `queries.csv`의 query별 입력 hash를 비교한다. 입력 hash는 input_ids, attention_mask, pixel_values_videos, video_grid_thw의 SHA-256을 키순·공백 없는 JSON으로 직렬화한 뒤 다시 SHA-256을 계산한 값이다. 기존 입력의 frame ID·PTS·padding·H×W는 `input.json`의 frame_plans에서 확인한다.
+
+- 일치하면 forcing·sampling·search 모두 같은 tree를 읽고 비어 있는 경로만 추가한다. 가중치·영상·frame·해상도·prompt·입력 순서 중 하나라도 다르면 다른 폴더에 같은 형식을 쓴다. GT는 확장과 분리한다.
+- 실험은 선택 token ID 경로와 순서, 최종 답, 점수와 비용만 보관한다. 확률은 tree에서 읽고 viewer·보고서는 실험마다 따로 둔다. 아래 과거 실행의 저장 규약은 보존된 기존 자료에 해당한다.
+- [baseline pilot 900](common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)은 데이터셋별 `.jsonl.xz` 세 개에 query당 한 줄로 저장한다. JSON의 `q`는 sample_key, `tree`는 첫 답변 token부터의 분포다. 같은 글자라도 ID가 모호하면 `#토큰ID`로 구별한다. 공백도 key의 일부다. 펼친 가지는 `[p, 자식 분포]`, 미확장 가지는 `p`다. 루트와 펼친 가지 하나를 각각 node 하나로 센다.
+- T=1 전체 어휘 softmax에서 top 30 중 p ≥ 1e-5 및 펼친 가지를 유효숫자 4자리로 남긴다. 재정규화하지 않는다. 저장하지 않은 질량과 아직 모르는 가지는 `unresolved`에 포함한다. 매 분포에서 반올림으로 1을 넘는 부분의 가중합은 `rounding_excess`다. `resolved + unresolved + invalid = 1 + rounding_excess`다. 시각 두 개를 읽을 수 있으면 순서와 길이 제약 없이 초 단위로 변환하며 소수 첫째 자리에서 자른다. 구간으로 읽을 수 없는 종료나 잘못된 시계 표기는 `invalid`다.
+
+### 모델 없이 읽기와 추가
+
+`experiments/zero-shot`에서 `PYTHONPATH=_lib python3`로 [CPU 도구](../_lib/rollout_tree.py)를 사용한다. 여러 query를 읽을 때는 `iter_trees()`로 한 번만 순회한다.
+
+```python
+from rollout_tree import (load_tree, pair_distribution, probability_sum,
+                          end_distribution, next_tokens, branch_distribution)
+
+tree = load_tree("charades-timelens_00027")
+pairs = pair_distribution(tree)
+mass = probability_sum(tree, lambda start, end: 25 <= start < 30 and end >= 32)
+print(mass["probability"], mass["unresolved"])
+ends = end_distribution(tree, lambda start: 25 <= start < 30)
+prefix = ("The", " event", " happens", " in", " ", "2", "7", ".")
+tokens = next_tokens(tree, prefix)
+subtree = branch_distribution(tree, prefix)
+```
+
+`branch_distribution`은 해당 prefix에 도달했다는 조건 아래의 분포와 도달 확률 `reach`를 반환한다. `end_distribution`은 시작이 확정되어 조건을 만족한 질량을 분모로 쓰며 `joint`는 원래 분모의 질량이다. 시작을 모르는 질량과 조건 내부의 미확정분도 분리한다. `next_tokens`는 저장된 token의 entropy 기여분과 나머지를 한 항에 모으거나 남은 어휘에 균등하게 분배한 entropy 범위(nat)를 준다. 생략된 각 token 확률을 알아야 전체 entropy를 정확히 복원할 수 있다.
+
+새 prefix가 있으면 부모부터 순서대로 `attach(tree, prefix, top30, edge_probability=p)`로 메모리에서 추가하거나, `append_query(key, [(prefix, top30, p)], experiment=name, input_hash=digest)`로 영구 반영한다. `prefix`는 key 튜플, `top30`은 자르기 전 30개 token key와 원확률의 사전이다. 부모에 이미 존재하는 edge는 `p=None`으로 둔다. 생략됐던 edge는 그 부모에서 측정한 확률이 필요하다. 기존 분포는 덮어쓰지 않는다. 영구 추가 시 `queries.csv`와 `history.csv`도 갱신한다.
+
+### Pilot 900 실행과 검증
+
+프로젝트 루트에서 `tmux new-session -d -s rollout-tree '.venv/bin/python -u _lib/rollout_tree_run.py'`로 시작·재개한다. [실행 기록](runs/rollout/rollout_tree/pilot/900/)에서 `logs/progress.log`와 `metadata/status.json`을 확인한다. 완료된 query는 압축 checkpoint와 SHA-256을 대조해 건너뛴다. 단계별 전체 검증을 마치면 같은 저장소에 게시하고 임시 checkpoint를 정리한다.
+
+1. deterministic → probability_budget(levin, native_mass, numeric_novelty와 보완 분포) → capped_rollouts(main, tail) 순으로 같은 token ID prefix의 첫 top 30을 채택한다. 빈도는 쓰지 않는다. `metrics/merge.json`의 paths는 후보·완성 leaf·종류별 고유 ID 열 수다. token_distributions는 경로를 추가하지 않는 분포 보완 자료다. positions는 물리적으로 저장된 top 30 개수이며 main과 tail의 공통 분포는 한 번만 센다. added는 우선순위 적용 후 처음 추가된 node 수다. 기존 FP32 벡터까지 포함한 원본 크기와 tree 크기를 구분한다.
+2. 도달 확률이 큰 미확장 경로부터 전역으로 뽑은 후 같은 깊이끼리 묶는다. 영상과 prompt는 추론이 필요한 query당 한 번 prefill하고 KV를 공유한다. 전체 확정률 ≥99%와 도달 확률 ≥1%인 각 시작 정수부·첫째 자리 prefix 내부 확정률 ≥95%를 모두 통과하거나, 기존 node 포함 32,768개에 도달하면 멈춘다. 종료 시각 첫째 자리가 정해진 경로는 그 아래 기존 분포를 보존하고 추가로 펼치지 않는다.
+3. `metrics/{merge,expand}.json`, `*_coverage.csv`, `*_below_99.csv`는 단계별 집계와 잔여 확률이다. `compute_cost/queries.csv`는 새 node 수, CUDA event로 측정한 prefill·decode 시간과 별도 검증 비용이다. `metrics/expand_iou.csv`의 세 열은 greedy IoU 0.5 기준 그룹별 query 평균 원확률이며 미확정분을 제외하고 재정규화하지 않는다. [예시 코드](../_lib/rollout_tree_example.py)는 최종 공개된 tree와 CSV만 읽는다. `validation/complete.json`은 기존 확률 보존, 재독 검증, 예시 계산 및 registry 등록까지 끝난 뒤 기록한다.
+
 ## Token uncertainty · top-30 renormalized entropy
 
 `entropy_error/`의 appendix는 특수 필터별 최초 오류 기술통계와 오류 이전 risk step의 상승 신호를 구분한다. 같은 model·query·endpoint 안에서 최초 오류의 entropy 차이와 유지 step의 차이를 비교하고, 민감도·오경보율·상승 시 오류 비율 및 role을 통제한 결과를 기록한다. `.venv/bin/python _lib/entropy_error_appendix.py`로 pilot300/full9404의 기존 자료에서 재생성한 뒤 공통 `experiments/_lib/build_index.py`를 실행한다. `timelens_within_path.py run`의 후처리에도 포함한다. 지표·그림·출처·검증은 각 scope의 `artifacts/runs/uncertainty/token_analysis/<scope>/entropy_error/`에 저장한다. 영상 증거 개입과 decoding 정책은 `_lib/entropy_evidence_design.py`의 미실행 설계이며 관측 결과와 구분한다. `_lib/verify_entropy_error_appendix.py`는 통합 viewer의 appendix 진입·그림·scope·모바일·결과 복귀를 검증한다.

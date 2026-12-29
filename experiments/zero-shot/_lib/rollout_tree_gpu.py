@@ -13,6 +13,7 @@ import math
 import os
 import sys
 import time
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,9 +54,34 @@ def _verify_backbone():
         raise ValueError("Missing or changed weight shards")
 
 
+@lru_cache(maxsize=1024)
+def _native_splits(length, pages, kv_heads, sm_count):
+    """Keep the same key reduction as an unpadded, one-row FA2 2.7.4 call.
+
+    FlashAttention chooses the split count from the batch shape. With
+    head_dim=128 its key tile is 128 positions. Single-token GQA schedules
+    one work group per KV head, with two groups per SM. Recreate the first
+    split yielding at least 85% of peak occupancy, then preserve its tiles
+    per split even when the page table includes a partly empty last page.
+    """
+    blocks = math.ceil(length / 128)
+    options = []
+    previous = None
+    for splits in range(1, min(128, 2 * sm_count, blocks) + 1):
+        tiles = math.ceil(blocks / splits)
+        if tiles == previous:
+            continue
+        waves = kv_heads * splits / (2 * sm_count)
+        options.append((tiles, waves / math.ceil(waves)))
+        previous = tiles
+    peak = max(efficiency for tiles, efficiency in options)
+    tiles = next(t for t, efficiency in options if efficiency >= .85 * peak)
+    return min(128, math.ceil((PAGE // 128) * pages / tiles))
+
+
 def _paged_attention(module, query, key, value, attention_mask, *, scaling, tree_step, **kwargs):
     """Transformers attention interface. Q/K are already normalized and rotated."""
-    session, rows, width, ancestors, slots, lengths, tables = tree_step
+    session, rows, width, ancestors, slots, lengths, tables, splits = tree_step
     layer = module.layer_idx
     bank = session.bank[layer]
     pages = session.pages[layer]
@@ -72,8 +98,49 @@ def _paged_attention(module, query, key, value, attention_mask, *, scaling, tree
     # token can be attended to, and no two rows write to a shared page.
     out = flash_attn_with_kvcache(
         query.transpose(1, 2), pages[0], pages[1], block_table=tables,
-        cache_seqlens=lengths, softmax_scale=scaling, causal=False)
+        cache_seqlens=lengths, softmax_scale=scaling, causal=False, num_splits=splits)
     return out, None
+
+
+def _stable_decode_reductions(text):
+    """Match native BF16 reduction order while batching attention and MLP.
+
+    On this H200, cuBLAS selects different accumulation orders for the
+    4096-wide attention projections and for MLPs larger than 16 rows. PyTorch
+    also changes its mean reduction for multi-row RMSNorm. Keep those
+    reductions at stable shapes, leaving all original prefill calls intact.
+    """
+    def linear(module, ordinary, chunk):
+        def forward(x):
+            if x.shape[0] <= chunk or text.config._attn_implementation != ATTENTION:
+                return ordinary(x)
+            if chunk == 1:
+                return torch.stack([torch.nn.functional.linear(row, module.weight)
+                                    for row in x.unbind(0)])
+            return torch.cat([ordinary(part) for part in x.split(chunk)])
+        return forward
+
+    def norm(module, ordinary):
+        def forward(x):
+            if x.shape[0] == 1 or text.config._attn_implementation != ATTENTION:
+                return ordinary(x)
+            values = x.float()
+            means = torch.stack([r.mean(-1, keepdim=True) for r in values.square().unbind(0)])
+            scaled = values * torch.rsqrt(means + module.variance_epsilon)
+            return module.weight * scaled.to(x.dtype)
+        return forward
+
+    for layer in text.layers:
+        attn = layer.self_attn
+        for projection in (attn.q_proj, attn.k_proj, attn.v_proj, attn.o_proj):
+            if projection.bias is not None:
+                raise ValueError("Unexpected attention projection bias")
+            projection.forward = linear(projection, projection.forward, 1)
+        for projection in (layer.mlp.gate_proj, layer.mlp.up_proj, layer.mlp.down_proj):
+            projection.forward = linear(projection, projection.forward, 16)
+        for rms in (layer.input_layernorm, layer.post_attention_layernorm):
+            rms.forward = norm(rms, rms.forward)
+    text.norm.forward = norm(text.norm, text.norm.forward)
 
 
 class Engine:
@@ -88,6 +155,7 @@ class Engine:
             MODEL, local_files_only=True, dtype=torch.bfloat16,
             attn_implementation="flash_attention_2", device_map={"": "cuda:0"}).eval()
         ALL_ATTENTION_FUNCTIONS.register(ATTENTION, _paged_attention)
+        _stable_decode_reductions(self.model.model.language_model)
 
     def prepare(self, sample_key, query):
         """Use the original RGB hashes, PTS and all four deterministic tensor hashes."""
@@ -149,6 +217,7 @@ class Session:
         self.cache = out.past_key_values
         del gpu, out
         self.base_pages, self.offset = divmod(self.n, PAGE)
+        self.sm_count = torch.cuda.get_device_properties(0).multi_processor_count
         self.shape = (len(self.text.layers), 2)
         self.kv_shape = (cfg.num_key_value_heads, cfg.head_dim)
         self.token_bytes = math.prod(self.shape + self.kv_shape) * 2
@@ -207,7 +276,8 @@ class Session:
         ancestors = torch.tensor([ids[i][:depth-1] for i in rows], device="cuda", dtype=torch.long)
         lengths = torch.full((nrows,), self.n + depth, device="cuda", dtype=torch.int32)
         tokens = torch.tensor([[paths[i][depth-1]] for i in rows], device="cuda")
-        step = (self, nrows, self.width, ancestors, slots, lengths, self.tables[:nrows])
+        splits = _native_splits(self.n + depth, self.tables.shape[1], self.kv_shape[0], self.sm_count)
+        step = (self, nrows, self.width, ancestors, slots, lengths, self.tables[:nrows], splits)
         hidden = self.text.embed_tokens(tokens)
         positions = (self.rope_start + depth - 1).expand(3, nrows, 1)
         rotary = self.text.rotary_emb(hidden, positions)
@@ -219,10 +289,10 @@ class Session:
         try:
             for layer in self.text.layers:
                 hidden = layer(hidden, attention_mask=None, position_embeddings=rotary, tree_step=step)
+            if need_logits:
+                return self.model.lm_head(self.text.norm(hidden))[:, 0].float()
         finally:
             cfg._attn_implementation = previous
-        if need_logits:
-            return self.model.lm_head(self.text.norm(hidden))[:, 0].float()
 
     def _batch(self, paths):
         depth = len(paths[0])
@@ -324,6 +394,14 @@ class Session:
         batched = self._logits(paths).softmax(-1)
         reverse = self._logits(paths[::-1]).softmax(-1).flip(0)
 
+        width = min(self.batch_size, 128)
+        probes = [anchor + encode(f"{i:03d}.") for i in range(width)]
+        selected = sorted({0, width // 3, width // 2, width - 1})
+        self.prefixes.clear()
+        control = torch.cat([self._logits([probes[i]]).softmax(-1) for i in selected])
+        self.prefixes.clear()
+        wide = self._logits(probes)[selected].softmax(-1)
+
         def compare(a, b):
             error = (a - b).abs()
             # Accept a tie only if the two top-1 sets actually intersect.
@@ -337,13 +415,14 @@ class Session:
                      scalar_vs_hf=compare(scalar, native), batch_vs_hf=compare(batched, native),
                      batch_vs_hf_batch=compare(batched, native_batch),
                      hf_batch_vs_hf=compare(native_batch, native),
-                     batch_vs_scalar=compare(batched, scalar), reordered=compare(batched, reverse))
+                     batch_vs_scalar=compare(batched, scalar), reordered=compare(batched, reverse),
+                     wide_batch_rows=width, wide_vs_scalar=compare(wide, control))
         self.smoke_seconds = _elapsed(started)
         self.prefixes.clear()
         self.tokens = self.calls = self.max_batch_used = self.replay_tokens = self.resets = 0
-        for name in ("scalar_vs_hf", "batch_vs_hf", "batch_vs_scalar", "reordered"):
+        for name in ("scalar_vs_hf", "batch_vs_hf", "batch_vs_scalar", "reordered", "wide_vs_scalar"):
             limit = 1e-6 if name == "reordered" else .005
-            if not (stats[name]["max_abs"] < limit and stats[name]["top1_agreement"] == len(paths)):
+            if not (stats[name]["max_abs"] < limit and stats[name]["top1_agreement"] == stats[name]["rows"]):
                 raise RuntimeError(f"Shared KV smoke check failed ({name}): {stats}")
         return dict(stats, passed=True, validation_gpu_seconds=self.smoke_seconds)
 
