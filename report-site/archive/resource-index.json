@@ -568,6 +568,96 @@
       "state": "stored"
     },
     {
+      "bytes": 2041168,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/analyses/answer_table.csv.gz",
+      "sha256": "db1bfcacff93fb6cf200e6636a8a237a6f7874d06586f844b280668dd52871d6",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/analyses/answer_table.csv.gz",
+      "source_modified_at": "2026-12-29T03:11:30.789564+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 8053,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/analyses/comparisons.json",
+      "sha256": "f77e225e3d644839ef3c2641063cfff373ea5602e6bbb9fc3c9bbf8b25d13494",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/analyses/comparisons.json",
+      "source_modified_at": "2026-12-29T03:11:31.185562+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 447,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/scoring.json",
+      "sha256": "81263cf1aa2a8a706bb7dc79c09a5b790f024b36ccf7f3f2c0654ec17cf7669e",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/scoring.json",
+      "source_modified_at": "2026-12-29T03:11:28.704575+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 137,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/A_check.json",
+      "sha256": "4947a037c53456ccb04bbc0d13aa54e4dfd90500169c6a729a6d61b27f45e9d7",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/A_check.json",
+      "source_modified_at": "2026-12-29T03:11:31.183563+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 184,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/answer_audit.json",
+      "sha256": "7e2ae63824c9ebd9ec85845a02bb08f4ca20039c6c5e65bdad73b90a1b1a6758",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/answer_audit.json",
+      "source_modified_at": "2026-12-29T03:11:31.764560+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 3176,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_divergence.json",
+      "sha256": "b194b6f566fffaace56996e2381c946924808dbd6805492ab1e2063772c3b3bb",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_divergence.json",
+      "source_modified_at": "2026-12-29T02:31:51.120193+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 13779,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json",
+      "sha256": "21d4299300dbb0ad25b4d7013980fbd47aac4ab462fa3dec5124a01736e80e0a",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json",
+      "source_modified_at": "2026-12-29T02:30:05.261679+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 7428,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_single.json",
+      "sha256": "d6c79b545d8da32a3d3064308f50aeb0fee29a99049ce5e6b4f663dddc7b2eec",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_single.json",
+      "source_modified_at": "2026-12-28T19:19:12.013952+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 16980,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/cuda_graph.json",
+      "sha256": "efa3d3e5243fec824c8fc218614f2252f7296ec19e2e268985394bd0e3e4f99b",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/cuda_graph.json",
+      "source_modified_at": "2026-12-29T02:24:12.670275+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 8176,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/rescoring.json",
+      "sha256": "6e269b32884ab0722ab43ac6ba0324f23c888397b9f4300e8b176931ea4f7e4e",
+      "source": "zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/rescoring.json",
+      "source_modified_at": "2026-12-29T03:11:28.704575+00:00",
+      "state": "stored"
+    },
+    {
       "bytes": 3237182,
       "links": 1,
       "path": "archive/linked/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/probe_table.csv.gz",

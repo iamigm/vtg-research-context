@@ -310,10 +310,8 @@ def report():
    lengths=[r['reasoning_tokens'] for r in rows]
    groups[dataset+'/'+order]=dict(completed=len(rows),mean_reasoning_tokens=float(np.mean(lengths)),median_reasoning_tokens=float(np.median(lengths)),p95_reasoning_tokens=float(np.percentile(lengths,95)),max_reasoning_tokens=max(lengths),mean_iou=float(np.mean([r['iou'] for r in rows])),truncated=sum(not r['eos_reached'] for r in rows),unclosed_thinking=sum(not r['thinking_closed'] for r in rows),attention_gib=sum(r['attention_bytes'] for r in rows)/2**30)
  write(relocate_path(OUT/'summary.json'),dict(completed=len(records),total=600,groups=groups))
- lines=['# Qwen3-VL-8B-Thinking pilot input-order attention','',f'검증 완료: {len(records)}/600 실행. 미완료 결과를 전체 결과로 해석하지 않는다.','', '300개 고정 pilot × video_query/query_video. seed=42, temperature=1, top_p=.95, top_k=20, 최대 16,384 생성 토큰. FPS=2, min_tokens=64, total_tokens=14336.','', '상세: L0/7/14/21/28/35, 모든 key, FP32. Head 압축 방식은 config.json 참조. 전체 36 layers × 32 heads에는 7개 범주의 attention mass를 저장한다. 각 생성 토큰을 예측하는 직전 위치의 attention이며 종료 태그와 EOS 예측 행도 포함한다.','', 'Attention은 생성 토큰을 고정한 replay에서 얻은 post-RoPE Q/K의 FP32 softmax다. 실제 생성 실행의 attention과 비트 단위 동일함을 주장하지 않는다. 미래 key는 0이며 key_lengths로 유효 구간을 구분한다. 구간/head 평균은 key 축을 재정규화하지 않는다. 입력 순서에 따라 reasoning과 답변도 달라질 수 있어 attention 변화의 인과를 단정하지 않는다.','', '| Dataset/order | n | reasoning mean | median | p95 | max | mIoU | truncated | GiB |','|---|---:|---:|---:|---:|---:|---:|---:|---:|']
- for k,v in groups.items():lines.append(f"| {k} | {v['completed']} | {v['mean_reasoning_tokens']:.1f} | {v['median_reasoning_tokens']:.1f} | {v['p95_reasoning_tokens']:.1f} | {v['max_reasoning_tokens']} | {v['mean_iou']:.4f} | {v['truncated']} | {v['attention_gib']:.2f} |")
- lines+=['','category_mass: [layer, generated token, head, category]. layer_XX: [head channel, generated token, key token]. tokens.json/input.json에 위치·토큰·범주 매핑을 저장한다. mean이면 유일한 채널은 32개 head의 산술평균이다. 전체 레이어 요약은 head별로 보존한다.','', '표본 1개가 전체 길이 분포를 대표하지 않으므로 benchmark/order별 p95와 max, 종료 여부를 함께 확인한다.']
- write_result_text((relocate_path(OUT/'REPORT.md')), '\n'.join(lines)+'\n')
+ from attention_reports import thinking_summary
+ write_result_text(relocate_path(OUT/'REPORT.md'), thinking_summary(records, groups, live=False))
  return len(records),groups
 
 

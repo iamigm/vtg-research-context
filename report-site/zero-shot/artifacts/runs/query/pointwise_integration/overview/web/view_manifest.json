@@ -1,0 +1,107 @@
+{
+  "aliases": {
+    "pilot/900/detail.html": "pilot/900/REPORT.md"
+  },
+  "default": "pilot/900/REPORT.md",
+  "entries": [
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/APPENDIX.md",
+      "id": "pilot/900/APPENDIX.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise integration · pilot 900 query · 부록"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/DEVIATIONS.md",
+      "id": "pilot/900/DEVIATIONS.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise integration · pilot 900 query · 판단 기록"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/REPORT.md",
+      "id": "pilot/900/REPORT.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise integration · Zero-shot · pilot 900 query"
+    },
+    {
+      "analysis": "main results",
+      "analysis_path": [],
+      "href": "pilot/900/SPEC.md",
+      "id": "pilot/900/SPEC.md",
+      "kind": "md",
+      "pdf": "../../../../pdf/zero-shot/results/query/pointwise_integration/pilot/900/SPEC.pdf",
+      "queries": 900,
+      "report": "pilot/900/REPORT.md",
+      "scope": "pilot · 900 queries",
+      "scope_key": "pilot/900",
+      "title": "Pointwise integration · Zero-shot · pilot 900 query"
+    }
+  ],
+  "family": "query/pointwise_integration",
+  "navigation": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [],
+                "documents": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/DEVIATIONS.md",
+                  "pilot/900/SPEC.md"
+                ],
+                "entries": [
+                  "pilot/900/APPENDIX.md",
+                  "pilot/900/DEVIATIONS.md",
+                  "pilot/900/REPORT.md",
+                  "pilot/900/SPEC.md"
+                ],
+                "id": "pilot/900::",
+                "kind": "analysis",
+                "label": "Pointwise integration",
+                "path": [],
+                "report": "pilot/900/REPORT.md",
+                "result": null
+              }
+            ],
+            "id": "pilot/900",
+            "kind": "scope",
+            "label": "pilot · 900 queries",
+            "queries": 900
+          }
+        ],
+        "id": "pilot",
+        "kind": "mode",
+        "label": "pilot"
+      }
+    ],
+    "id": "family",
+    "kind": "family",
+    "label": "Pointwise integration"
+  },
+  "project": "zero-shot",
+  "report_only_appendix": true,
+  "schema_version": 1,
+  "title": "Pointwise integration"
+}

@@ -392,6 +392,24 @@
     },
     {
       "default": "pilot/900/REPORT.md",
+      "entry_count": 5,
+      "family": "pointwise_integration",
+      "href": "zero-shot/results/query/pointwise_integration/viewer.html",
+      "html_count": 1,
+      "manifest": "zero-shot/artifacts/runs/query/pointwise_integration/overview/web/view_manifest.json",
+      "open_in_new_tab": true,
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 900 queries"
+      ],
+      "search": "Pointwise integration · Zero-shot · pilot 900 query pilot/900/detail.html pilot · 900 queries Pointwise integration · pilot 900 query · 부록 pilot/900/APPENDIX.md pilot · 900 queries Pointwise integration · pilot 900 query · 판단 기록 pilot/900/DEVIATIONS.md pilot · 900 queries Pointwise integration · Zero-shot · pilot 900 query pilot/900/REPORT.md pilot · 900 queries Pointwise integration · Zero-shot · pilot 900 query pilot/900/SPEC.md pilot · 900 queries",
+      "title": "Pointwise integration",
+      "topic": "query",
+      "topic_title": "Query interpretation"
+    },
+    {
+      "default": "pilot/900/REPORT.md",
       "entry_count": 6,
       "family": "pointwise_probe",
       "href": "zero-shot/results/query/pointwise_probe/viewer.html",

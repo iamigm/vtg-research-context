@@ -7,24 +7,72 @@
 <body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div><main id="app" data-root="../../../../../artifacts/runs/query/pointwise_integration/pilot/900">
 <header><div><b>Pointwise integration</b><small>Zero-shot · pilot 900 query</small></div><span id="state">실행 상태 확인 중</span>
 <a id="permalink" target="_blank" rel="noopener">이 샘플 링크 ↗</a></header>
+<details class="pipeline"><summary>실험 방법 · 1차 네 조건과 2차 span 생성 과정</summary>
+<h2>1차에서는 무엇을 물었나?</h2>
+<p>Qwen3-VL-8B-Instruct에 system prompt 없이 user turn 하나로 묻는다. 영상이나 이미지가 있으면 text보다 먼저 넣는다. 네 조건 모두 각 출력 위치에서 확률이 가장 높은 token을 사용한다. A는 문장을 생성한다. B와 두 C 조건은 첫 생성 위치의 token distribution만 계산하고 문장을 생성하지 않는다.</p><p>B, C-single, C-grid는 길이 D초인 영상을 64등분하고 각 칸의 중앙을 묻는다. i = 1,…,64일 때 tᵢ = (i − 0.5) × D / 64다. 실제 timestamp는 0.1초 단위로 반올림한다. 반올림 전 간격은 30초 영상에서 약 0.47초, 180초 영상에서 약 2.81초다. 이 64개는 질문할 시각이며 A와 B의 영상 frame 수는 길이에 따라 달라진다.</p><div class="method-grid">
+<section><h3>A · Direct span generation</h3><p><b>입력</b> 목표 2 FPS, frame당 목표 약 100,352 pixel인 영상 전체와 사건을 설명한 문장. 두 frame씩 시간축으로 병합하고 각 쌍에 &lt;1.3 seconds&gt; 같은 timestamp token을 붙인다.</p><p><b>처리 · query당 1회</b> 모델이 시작과 끝을 한 문장으로 생성한다. 중간 label이나 temporal grouping은 없다.</p><p><b>출력</b> 예를 들어 “The event happens in 12.0 - 18.5 seconds”에서 숫자 두 개를 읽으면 12.0–18.5초가 최종 span이다.</p><details><summary>질문 원문</summary><pre>Please find the visual event described by the sentence &#x27;{query}&#x27;, determining its starting and ending times. The format should be: &#x27;The event happens in &lt;start time&gt; - &lt;end time&gt; seconds&#x27;.</pre></details></section>
+<section><h3>B · Frame-level classification, full-video context</h3><p><b>입력</b> A와 같은 영상 tensor와 사건 설명. 질문에 한 번에 하나씩 tᵢ초를 숫자로 적는다.</p><p><b>처리 · query당 64회</b> 영상의 timestamp token으로 해당 시각을 찾아 사건이 진행 중인지 판단한다. 64개 대화는 독립적이다.</p><p><b>출력</b> label 64개와 frame-level score 64개를 저장한다. label에 temporal grouping을 적용해 span을 얻는다.</p><details><summary>질문 원문</summary><pre>Is the event described by &#x27;{query}&#x27; in progress at {t} seconds of the video? Answer with one word: yes, no, or unclear.</pre></details></section>
+<section><h3>C-single · Frame-level classification, single-frame context</h3><p><b>입력</b> tᵢ에 가장 가까운 원본 frame 한 장과 사건 설명. 영상 전체나 숫자로 된 시각은 주지 않는다.</p><p><b>처리 · query당 64회</b> 그 이미지에서 사건이 진행 중인지 묻는다. 각 이미지를 별도의 대화에서 평가한다.</p><p><b>출력</b> label 64개와 frame-level score 64개를 저장한다. label에 temporal grouping을 적용해 span을 얻는다.</p><details><summary>질문 원문</summary><pre>Is the event described by &#x27;{query}&#x27; in progress in this image? Answer with one word: yes, no, or unclear.</pre></details></section>
+<section><h3>C-grid · Frame-level classification, local-grid context</h3><p><b>입력</b> tᵢ 전후 ±0.5초에서 0.125초 간격으로 고른 frame 9장을 시간순으로 붙인 3×3 이미지 한 장과 사건 설명. 가운데 칸은 C-single과 같은 원본 frame이다.</p><p><b>처리 · query당 64회</b> 주변 칸을 함께 보고 가운데 칸의 순간을 판단한다. 영상 밖이거나 같은 frame이 중복되는 칸은 회색으로 비운다.</p><p><b>출력</b> label 64개와 frame-level score 64개를 저장한다. label에 temporal grouping을 적용해 span을 얻는다. 2차 입력에는 쓰지 않았다.</p><details><summary>질문 원문</summary><pre>This image is a 3 by 3 grid of consecutive video frames in time order from top left to bottom right. Is the event described by &#x27;{query}&#x27; in progress at the moment shown in the center cell? Answer with one word: yes, no, or unclear.</pre></details></section>
+</div>
+<p>B와 두 C 조건은 query마다 서로 독립적인 질문 64개를 처리한다. 다른 timestamp의 질문과 답은 볼 수 없다. 첫 생성 위치의 token distribution에서 가장 확률이 높은 token을 yes, no, unclear 중 하나로 분류한다. 이것이 frame-level classification의 label이다. 별도로 전체 어휘의 softmax에서 yes의 대소문자와 앞 공백을 달리한 6개 첫 token의 확률을 더한 P(yes)를 frame-level score로 저장한다. label은 P(yes)를 50%에서 나눠 만든 값과 다를 수 있다.</p>
+<h2>64개 label은 어떻게 span이 되나?</h2>
+<p>고정된 temporal grouping(R1)이 모델 호출 없이 처리한다.</p><ol>
+<li>64개 label을 시간순으로 놓고 yes는 +1, no는 −1, unclear는 0으로 바꾼다.</li>
+<li>연속된 timestamp 묶음 중 합이 가장 큰 하나를 고른다. 합이 같으면 더 긴 묶음, 길이도 같으면 더 이른 묶음을 택한다.</li>
+<li>첫 timestamp와 바로 앞 timestamp의 중간을 시작으로, 마지막 timestamp와 바로 뒤 timestamp의 중간을 끝으로 잡는다. 영상 양 끝에서는 0초와 D초를 쓴다.</li>
+<li>최대 합이 0 이하면 span이 없다. 해당 query의 tIoU는 0이고 평가 분모에 포함한다.</li>
+</ol>
+<details><summary>C-grid 계산 예시 · 133.2–149.8초가 선택된 이유</summary>
+<p>길이 177.56초인 영상에서 남자가 초콜릿 파이를 양손으로 들어 카메라에 보여 주는 사건의 GT는 132–145초다. 아래는 전체 64개 중 49–58번이다. 번호는 1부터 세며, 0부터 세면 48–57번이다.</p><div class="scroll"><table>
+<tr><th>timestamp 번호</th><td>49</td><td>50</td><td>51</td><td>52</td><td>53</td><td>54</td><td>55</td><td>56</td><td>57</td><td>58</td></tr>
+<tr><th>시각 (초)</th><td>134.6</td><td>137.3</td><td>140.1</td><td>142.9</td><td>145.7</td><td>148.4</td><td>151.2</td><td>154.0</td><td>156.8</td><td>159.5</td></tr>
+<tr><th>C-grid label</th><td>yes</td><td>yes</td><td>no</td><td>yes</td><td>yes</td><td>yes</td><td>no</td><td>no</td><td>no</td><td>yes</td></tr>
+<tr><th>누적 합</th><td>1</td><td>2</td><td>1</td><td>2</td><td>3</td><td>4</td><td>3</td><td>2</td><td>1</td><td>2</td></tr>
+</table></div>
+<p>49–54번에는 yes 5개와 no 1개가 있어 합이 4다. 58번까지 늘리면 2로 줄어든다. 전체에서 선택된 49–54번의 시작은 (131.8 + 134.6) / 2 = 133.2초, 끝은 (148.4 + 151.2) / 2 = 149.8초다. GT와 겹치는 시간은 11.8초, 합집합은 17.8초여서 tIoU는 0.6629다.</p></details>
+<h2>조건 사이에 무엇이 달라지나?</h2>
+<p><b>A ↔ B</b> · 같은 영상 tensor 유지<br>span을 한 번에 묻고 모델이 생성하는지, timestamp별로 묻고 temporal grouping으로 합치는지가 달라진다.</p>
+<p><b>B ↔ C-single</b> · 사건 진행 여부를 묻는 방식과 temporal grouping 유지<br>영상 전체와 숫자로 적은 시각을 주던 입력이 해당 frame 한 장으로 바뀐다. visual context와 spatial resolution도 달라진다.</p>
+<p><b>C-single ↔ C-grid</b> · 중앙의 원본 frame, canvas 크기와 temporal grouping 유지<br>앞뒤 ±0.5초가 추가된다. 중앙 frame이 한 칸으로 작아지고 질문도 가운데 칸을 지정한다.</p>
+<p>B의 오류에는 사건을 알아보지 못한 경우와 숫자로 주어진 시각을 영상에서 찾지 못한 경우가 섞인다. 두 C 조건의 이미지 canvas는 A와 B의 한 frame보다 가로·세로가 각각 2배다. C-grid는 이 면적을 아홉 칸이 나눠 쓴다. 따라서 B와 C의 성능 차이를 visual context만의 효과로 해석하기 어렵다.</p>
+<h2>2차에서는 누가 span을 만드나?</h2>
+<p>2차에서는 B의 label(own-B), C-single의 label(own-single) 또는 frame-level score(own-single-prob)를 prompt에 text로 넣는다. 각 줄에는 “12.3s: yes” 또는 “12.3s: 83%”처럼 시각과 값이 들어간다. GT label(truth), 가짜 구간의 label(decoy), GT label을 확률적으로 뒤집은 조건(flip)도 비교한다. V와 T는 조건별로 query당 한 번씩 새 문장을 생성하고 그 문장에서 시작·끝을 읽는다. R1의 span을 prompt에 주지 않는다.</p>
+<p><b>V · 영상과 text</b> · 영상 전체 → timestamp별 label 또는 score를 적은 text → 사건 구간을 묻는 질문 순으로 넣는다. V+none은 이 text를 생략하고 A를 재실행한다.</p>
+<p><b>T · text만</b> · 영상 길이 → V와 같은 64줄의 text → 사건 구간을 묻는 질문 순으로 넣는다. 영상은 제공하지 않는다.</p>
+<p><b>R1 · temporal grouping</b> · 같은 64개 label을 숫자로 바꿔 span을 계산한다. 모델을 다시 호출하지 않는다. V와 T가 생성한 span과 별도로 비교한다.</p>
+<p>own-single-prob는 P(yes)를 정수 %로 반올림한 값을 그대로 모델에 준다. 이 값으로 R1을 계산할 때만 50%를 decision threshold로 사용한다. 50% 초과는 yes, 미만은 no, 정확히 50%는 unclear다.</p>
+<p>GT label에 grouping을 적용한 upper bound는 pilot 900 query에서 mIoU 0.8993(89.9점)이다. 정답 label로도 64개 timestamp 사이의 경계를 정확히 복원하기 어려워 생기는 차이다.</p></details>
 <nav class="filters">
 <label>문장 · ID 검색<input id="search" type="search" placeholder="query 또는 영상 이름"></label>
 <label>데이터셋<select id="dataset"><option value="">전체 900 query</option></select></label>
-<label>입력과 메모<select id="method"></select></label>
-<label>재실행 A와 비교<select id="filter"><option value="">전체</option><option value="up">5 pp 이상 개선</option><option value="down">5 pp 이상 악화</option><option value="near">차이 5 pp 미만</option><option value="fail">무효 구간</option><option value="parse">파싱 실패</option></select></label>
+<label>2차 입력 조건<select id="method"></select></label>
+<label>V+none과 비교<select id="filter"><option value="">전체</option><option value="up">5 pp 이상 개선</option><option value="down">5 pp 이상 악화</option><option value="near">차이 5 pp 미만</option><option value="fail">무효 구간</option><option value="parse">파싱 실패</option></select></label>
 <label>정렬<select id="sort"><option value="order">고정 query 순서</option><option value="gain">개선 큰 순</option><option value="loss">악화 큰 순</option><option value="low">tIoU 낮은 순</option><option value="high">tIoU 높은 순</option></select></label>
 </nav>
 <section id="picker"><button id="prev" aria-label="이전 query">←</button><select id="sample" aria-label="query 선택"></select><button id="next" aria-label="다음 query">→</button><span id="count"></span></section>
 <p id="message" role="status"></p>
 <section id="record" hidden><h1 id="query"></h1><p id="identity"></p>
+<div class="flow">
+  <div><strong>입력</strong><span id="source"></span></div>
+  <div><strong id="processTitle">2차 prompt</strong><span id="process"></span></div>
+  <div><strong id="outputTitle">모델 출력</strong><span id="output"></span></div>
+</div>
 <div class="compare"><div class="media"><video id="video" preload="metadata" controls playsinline></video>
 <div id="videoInfo"></div></div>
-<div><h2>정답과 예측 구간</h2><p class="key">가로축은 영상 시작 이후 시각(초), 세로축은 방법입니다. 색 막대는 표시한 구간이며 빈 칸은 구간 없음입니다. 행을 누르면 해당 시각으로 이동합니다.</p>
-<div id="lanes"></div><div id="ticks"></div><div id="difference"></div></div></div>
-<div class="data"><div><h2>모델 답과 점수</h2><p class="key">tIoU는 GT와의 시간 교집합 ÷ 합집합입니다. Δ는 재실행 A 대비 차이(pp)입니다. 행을 선택하면 같은 query에서 메모와 원문이 바뀝니다.</p>
-<div class="scroll"><table><thead><tr><th>입력과 메모</th><th>시작–끝 (초)</th><th>tIoU</th><th>Δ pp</th><th>판정</th></tr></thead><tbody id="scores"></tbody></table></div></div>
-<div><h2 id="selected"></h2><p id="evidence"></p><pre id="answer"></pre>
-<details open><summary>입력 메모 64개</summary><pre id="notes"></pre></details>
-<details><summary>재실행 A의 원문과 저장 Greedy</summary><pre id="baseline"></pre></details></div></div>
+<div><h2>GT와 예측 span</h2>
+<p class="key">가로축은 영상 시각(초), 세로축은 비교 조건입니다. 각 행의 색과 같은 막대가 해당 span을 나타냅니다. —는 span 없음입니다. 행을 누르면 시작 지점부터 재생합니다.</p>
+<div id="lanes"></div><div id="ticks"></div>
+<p class="key" id="laneKey"></p>
+<div id="difference"></div>
+<p id="grouping"></p></div></div>
+<details id="first-stage"><summary>1차 결과 · 같은 query의 네 조건 비교</summary><div id="first-stage-body"></div></details>
+<div class="data"><div><h2>2차 입력 19조건의 모델 출력</h2><p class="key">V는 영상 전체를 입력합니다. T는 영상 없이 길이를 text로 알려 줍니다. 둘 다 timestamp별 label 또는 score를 query 앞에 넣습니다. V+none은 frame-level label이나 score 없이 A를 재실행한 결과입니다.</p>
+<p class="key">tIoU는 예측과 GT의 시간 교집합 길이 ÷ 합집합 길이입니다. Δ는 (해당 tIoU − V+none의 tIoU) × 100입니다. 행을 선택하면 입력과 응답 원문이 바뀝니다.</p>
+<div class="scroll"><table><thead><tr><th>2차 입력 조건</th><th>시작–끝 (초)</th><th>tIoU</th><th>Δ (pp)</th><th>판정</th></tr></thead><tbody id="scores"></tbody></table></div></div>
+<div><h2 id="selected"></h2><p id="evidence"></p><p class="key" id="parseHint"></p><pre id="answer"></pre>
+<details id="notePanel" open><summary id="noteTitle"></summary><p class="key" id="noteHint"></p><pre id="notes"></pre></details>
+<details><summary>모델에 보낸 user prompt의 전체 text</summary><pre id="promptText"></pre></details>
+<details><summary>Direct span generation · 저장한 A와 재실행 V+none</summary><p class="key">두 실행은 같은 방식으로 영상과 query를 받아 span을 직접 생성합니다. 전체 pilot 900 query에서 저장한 A의 mIoU는 0.5193, 재실행 V+none은 0.5183입니다. 아래는 현재 query의 응답입니다.</p><pre id="baseline"></pre></details></div></div>
 </section>
 </main></body></html>

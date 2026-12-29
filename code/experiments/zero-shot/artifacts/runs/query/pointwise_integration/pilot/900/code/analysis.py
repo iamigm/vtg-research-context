@@ -90,7 +90,7 @@ def summarize(rows,records):
               intersections={b:{m:crossings(xs,ys,all_['methods'][b]['mIoU']) for m,ys in series.items()} for b in [BASE,SAVED]})
     check=dict(rerun=a,stored=stored,delta_pp=100*(a-stored),warning=abs(a-stored)>.01,
                changed_intervals=sum((list(bounds(q['greedy']))!=[r['start'],r['end']]) for q,r in zip(rows,records[BASE])))
-    warn=[f"저장 Greedy 대비 V+none 차이가 {check['delta_pp']:+.2f} pp로 경고 기준 1.0 pp를 넘었습니다."] if check['warning'] else []
+    warn=[f"1차에 저장한 A 대비 V+none 차이가 {check['delta_pp']:+.2f} pp로 경고 기준 1.0 pp를 넘었습니다."] if check['warning'] else []
     ex={}
     for name,d in [('gain',vals[PRIMARY[0]]-vals[BASE]),('loss',vals[BASE]-vals[PRIMARY[0]]),
             ('decoy',np.array([r['iou_decoy'] for r in records['V+decoy']])-vals['V+decoy'])]:
@@ -188,7 +188,7 @@ def main():
     assert all(r['batch_size']==1 for m,group in rec.items() if m.startswith('V+') for r in group)
     cost['max_batch_by_mode']={mode:max(r['batch_size'] for m,group in rec.items() if m.startswith(mode+'+') for r in group) for mode in 'VT'}
     write(COST/'summary.json',cost)
-    from reporting import render
+    from pointwise_integration.reporting import render
     render(rows,rec,summary,comparisons,vals,cost)
     write(VALID/'report.json',dict(timestamp=stamp(),seconds=time.monotonic()-t0,
                 reports={x.name:sha(x) for x in D.glob('*.md')},figures={x.name:sha(x) for x in (A/'figures').glob('*.png')}))

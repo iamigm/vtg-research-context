@@ -8,6 +8,12 @@ from family_view_test_utils import select_view
 with sync_playwright() as pw:
  b=pw.chromium.launch(headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--autoplay-policy=no-user-gesture-required']);p=b.new_page(viewport={'width':1600,'height':1000})
  p.goto('http://127.0.0.1:8780/');p.select_option('#project','similarity')
+ menus=p.evaluate('''()=>['left','right'].map(side=>[...document.getElementById(side+'-experiment').querySelectorAll('optgroup')].map(g=>[g.label,[...g.children].map(o=>o.value)]))''')
+ assert menus[0]==menus[1] and len(menus[0])>1
+ assert len({g[0] for g in menus[0]})==len(menus[0])
+ queries=next(values for group,values in menus[0] if group.startswith('Zero-shot') and any('/pointwise_probe/' in v for v in values))
+ assert [v.split('/')[-2] for v in queries]==sorted(v.split('/')[-2] for v in queries)
+ assert sum(len(v) for _,v in menus[0])==p.locator('input[name=compare]').count()
  for i in [0,1]:p.locator('article:visible input[name="compare"]').nth(i).check()
  with p.context.expect_page() as opened:p.click('#open-comparison')
  catalog=p;p=opened.value
@@ -39,4 +45,4 @@ with sync_playwright() as pw:
  p.locator('#comparison .home-control').click();p.wait_for_selector('#catalog');p.set_viewport_size({'width':390,'height':844});assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
  b.close()
 result=dict(passed=True,two_family_videos_play=True,scope_selection_independent=True,scoped_comparison_refresh=True,url_restore=True,mobile=True)
-(ROOT/'artifacts/maintenance/rollout_views_20261104/comparison.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result))
+print(json.dumps(result))

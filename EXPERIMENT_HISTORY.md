@@ -6629,3 +6629,61 @@
 - reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.md
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-29T15:09:36.717976+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1232개 코드·의존성 파일. 이전 commit: 05b219067ea5abfffbe5ec2e97987f29472fde30.
+
+추가 18 / 변경 31 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/_lib/check_result_rows.py
+- code/experiments/_lib/result_rows.css
+- code/experiments/_lib/result_rows.js
+- code/experiments/attention/_lib/attention_reports.py
+- code/experiments/similarity/_lib/adjacent_report.py
+- code/experiments/zero-shot/_lib/gt_density_pilot_report.py
+- code/experiments/zero-shot/_lib/pointwise_integration/detail.css
+- code/experiments/zero-shot/_lib/pointwise_integration/detail.js
+- code/experiments/zero-shot/_lib/pointwise_integration/first_stage.css
+- code/experiments/zero-shot/_lib/pointwise_integration/first_stage.js
+- code/experiments/zero-shot/_lib/pointwise_integration/guide.css
+- code/experiments/zero-shot/_lib/pointwise_integration/guide.py
+- code/experiments/zero-shot/_lib/pointwise_integration/plots.py
+- code/experiments/zero-shot/_lib/pointwise_integration/refresh.py
+- code/experiments/zero-shot/_lib/pointwise_integration/report_methods.py
+- code/experiments/zero-shot/_lib/pointwise_integration/reporting.py
+- code/experiments/zero-shot/_lib/pointwise_integration/validate.py
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/overview/web/view_manifest.json
+- reports/experiments/_lib/README.md
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/check_comparison.py
+- code/experiments/_lib/check_family_views.py
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/history_controls.js
+- code/experiments/_lib/index_compare.js
+- code/experiments/_lib/refresh_result_servers.py
+- code/experiments/attention/_lib/thinking_live_benchmark.py
+- code/experiments/attention/_lib/thinking_pilot.py
+- code/experiments/attention/_lib/thinking_pilot_live.py
+- code/experiments/attention/_lib/timelens_order.py
+- code/experiments/similarity/_lib/adjacent_similarity.py
+- code/experiments/zero-shot/_lib/gt_density_pilot.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/analysis.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/publish.py
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/conditions.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/decoy.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/flip_curve.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_decoy.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_gain.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_loss.png
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/web/detail.css
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/web/detail.js
+- code/experiments/zero-shot/results/query/pointwise_integration/viewer.html
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/SPEC.md
+- code/experiments/zero-shot/results/query/pointwise_integration/pilot/900/detail.html
+- conversations/01a2be09-e069-7272-9caa-89cc18199e43.md
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

@@ -8,19 +8,19 @@
 
 [final_report.md](../reports/experiments/attention/results/input_order/timelens_instruct/full/9404/final_report.md) · [FINAL_REPORT.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/300/FINAL_REPORT.md) · [REPORT.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/300/REPORT.md) · [SCHEMA.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/300/SCHEMA.md) · [REPORT.md](../reports/experiments/attention/results/input_order/timelens_thinking/pilot/overview/REPORT.md)
 
-현재 관련 코드 95개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 96개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### attention/token_attention
 
 [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/REPORT.md) · [FINDINGS.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/dynamics/FINDINGS.md) · [FINDINGS.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/FINDINGS.md) · [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/distribution_analysis/REPORT.md) · [APPENDIX.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/APPENDIX.md) · [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/generation/head_analysis/REPORT.md) · [FINDINGS.md](../reports/experiments/attention/results/token_attention/mtla/pilot/300/query/FINDINGS.md) · [REPORT.md](../reports/experiments/attention/results/token_attention/mtla/pilot/overview/REPORT.md)
 
-현재 관련 코드 99개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 100개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### zero-shot/artifacts/maintenance/grouping_20261104/source_backup/zero-shot/input_order
 
 [REPORT.md](../reports/experiments/zero-shot/artifacts/maintenance/grouping_20261104/source_backup/zero-shot/results/input_order/REPORT.md) · [REPORT.md](../reports/experiments/zero-shot/artifacts/maintenance/grouping_20261104/source_backup/zero-shot/results/input_order/consistency_v1/REPORT.md)
 
-현재 관련 코드 106개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 107개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -35,6 +35,7 @@
 아래는 현재 구현의 연결이다. 역사적 실행 revision의 증명은 아니다. 공용 dependency는 [shared](shared.md)를 참조한다.
 
 - [attention/run.py](../code/experiments/attention/run.py)
+- [attention/_lib/attention_reports.py](../code/experiments/attention/_lib/attention_reports.py)
 - [attention/_lib/comparison.py](../code/experiments/attention/_lib/comparison.py)
 - [attention/_lib/distribution.py](../code/experiments/attention/_lib/distribution.py)
 - [attention/_lib/dynamics.py](../code/experiments/attention/_lib/dynamics.py)

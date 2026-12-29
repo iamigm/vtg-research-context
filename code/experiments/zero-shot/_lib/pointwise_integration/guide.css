@@ -1,0 +1,18 @@
+#app .pipeline{border:1px solid #c6d8e6;background:#fff;border-radius:8px;margin:0 0 14px;padding:0 14px;line-height:1.65;color:#304b60;font-size:14px;overflow-wrap:anywhere}
+#app .pipeline summary{font-weight:650;color:#185882;cursor:pointer;padding:9px 0}
+#app .pipeline h2{margin:18px 0 7px}
+#app .pipeline h3{font-size:15px;margin:0 0 8px;color:#164969}
+#app .pipeline .method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:12px;margin:14px 0}
+#app .method-grid>section{background:#f3f8fc;padding:14px 16px 7px;min-width:0;border-radius:6px}
+#app .pipeline details{margin:0;border:0;background:transparent;padding:0}
+#app .pipeline pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+#app .pipeline li{padding:2px 0}
+#app .pipeline ol{padding-left:1.4em}
+#app .pipeline .scroll{overflow-x:auto}
+#app .pipeline .scroll :is(th,td){white-space:nowrap}
+#app .pipeline .scroll table{border-collapse:collapse;font-size:13px}
+#app .pipeline .scroll :is(th,td){padding:6px 10px;text-align:right;border:1px solid #dce5ee}
+#app .pipeline .scroll th,#app .pipeline .scroll tr:first-child{background:#eaf2fa;color:#22476a}
+#app .pipeline .scroll th{text-align:left}
+#app .pipeline .method-grid>section{display:flex;flex-direction:column}
+#app .pipeline .method-grid details{margin-top:auto}

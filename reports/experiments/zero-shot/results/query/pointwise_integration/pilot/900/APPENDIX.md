@@ -2,13 +2,15 @@
 
 [본문](REPORT.md)에 전체와 데이터셋별 주 지표가 있다. 이 부록의 비용은 같은 실행의 기록이다.
 
+A는 Direct span generation, V는 영상과 query, T는 영상 길이와 query를 쓰는 2차 입력이다. V+none은 A의 재실행이다. own-B와 own-single은 각각 full-video context(B)와 single-frame context(C-single)에서 얻은 frame-level label, own-single-prob는 C-single의 frame-level score P(yes)다. truth는 GT label, flip은 GT label을 뒤집은 조건, decoy는 가짜 구간의 label이다.
+
 ## 검증과 비용
 
 smoke 1회차에서 378/380개를 파싱했다. 종료를 요구했을 때 유효한 답은 315/380개였고, 미종료 구간도 채점하면 361/380개다. 배치와 단건의 구간 차이는 최초 5/50개, 변경 후 8/50개다. 둘 다 2%를 넘어 처음에는 단건으로 실행했다. 이후 사용자 지시에 따라 이 기준을 진단용으로만 유지하고 남은 T를 최대 72개씩 처리했다. V는 단건을 유지했다.
 
 **사후 분석 · 배치와 단건이 달라진 경로** 20 query에서 고른 50쌍은 입력 token hash가 모두 같았다. batch 8과 단건의 전체 출력이 같았던 쌍은 35/50개였다. V 3쌍은 시각을 쓰는 도중 숫자가 처음 달라졌고 T 12쌍은 설명의 단어·문장 부호·공백에서 갈렸다. 그중 최종 구간까지 달라진 경우는 V 3쌍과 T 5쌍이다. [첫 분기 token](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_divergence.json)
 
-배치 크기에 따라 GPU 연산의 순서와 반올림 결과가 달라지면 greedy에서 선택하는 token이 바뀔 수 있다. 그 다음에는 서로 다른 문맥이 들어간다. 최초 분기 시점의 후보별 점수는 기록하지 않아 원인을 확정할 수 없다. 검증 50쌍의 mIoU는 배치 0.3875, 단건 0.4042였다. 이는 작은 검증 표본의 수치이며 새 T 배치의 효과를 추정한 값으로 볼 수 없다. [구간별 차이](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json)
+배치 크기에 따라 GPU 연산의 순서와 반올림 결과가 달라지면 확률이 가장 높은 token이 바뀔 수 있다. 그 다음에는 서로 다른 문맥이 들어간다. 최초 분기 시점의 후보별 점수는 기록하지 않아 원인을 확정할 수 없다. 검증 50쌍의 mIoU는 배치 0.3875, 단건 0.4042였다. 이는 작은 검증 표본의 수치이며 새 T 배치의 효과를 추정한 값으로 볼 수 없다. [구간별 차이](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json)
 
 T에서 배치로 생성한 응답은 4,348개다. 실제 batch 크기와 decoder는 CSV 각 행에 남겼다. 질의 순서에 따라 실행 방식이 다르므로 V와 T의 차이에는 계산 경로의 영향도 섞일 수 있다.
 
@@ -16,7 +18,7 @@ T에서 배치로 생성한 응답은 4,348개다. 실제 batch 크기와 decode
 
 사후 실행 검증으로 같은 50개 입력(V 20개, T 30개)을 CUDA Graph로 재생성했다. 출력 token과 원문은 50/50개가 일치했다. 영상 공통 처리를 제외한 생성 시간 합계는 기존 207.1초, graph 준비를 포함해 96.3초였다. 기존 실행과 GPU를 동시에 사용한 검증이므로 전체 실행의 배속으로 환산할 수 없다. [개별 측정](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/cuda_graph.json)
 
-추론 종료까지 482.6분이 걸렸다. GPU 메모리 최고치는 할당 49.62 GiB, 예약 50.89 GiB였다. 평가 응답의 논리 입력은 101,448,667 token, prefix를 한 번씩 센 입력은 19,075,174 token으로 81.20% 줄었다. 검증용 추가 응답은 이 입력 합계에서 제외했다.
+추론 종료까지 482.6분이 걸렸다. GPU memory 최고치는 할당 49.62 GiB, 예약 50.89 GiB였다. 평가 응답의 논리 입력은 101,448,667 token, prefix를 한 번씩 센 입력은 19,075,174 token으로 81.20% 줄었다. 검증용 추가 응답은 이 입력 합계에서 제외했다.
 
 forward 시간은 GPU를 호출 전후 동기화해 재었다. 한 묶음의 시간을 행 수로 나누고 영상 prefix 시간은 공유한 V 응답에 나누어 배정했다. 입력 token은 생성 직전 길이이며 visual token을 포함한다. 출력 token은 EOS가 생성됐을 때 그 token도 센다. main은 최초 단건, accelerated는 CUDA Graph 단건, text_batch는 T 묶음이다. 같은 길이의 입력끼리 prompt를 처리한 뒤 서로 다른 길이도 각자 위치를 유지하며 다음 token을 계산한다. EOS 이후 묶음 내 대기 비용까지 배분한다. CUDA Graph 준비와 검증 시간은 개별 응답의 forward 시간과 별도로 기록한다.
 
@@ -54,7 +56,7 @@ forward 시간은 GPU를 호출 전후 동기화해 재었다. 한 묶음의 시
 
 원본 FPS의 query별 평균은 26.59 (범위 6.10–60.00)다. 목표 2 FPS에서 중복을 제거한 실제 frame 수 ÷ D는 2.01 (범위 2.00–2.11) FPS, 병합용 반복까지 포함한 입력 frame 수 ÷ D는 2.02 (범위 2.00–2.22) FPS였다. query당 고유 frame은 200.18 (범위 19.00–478.00)장, 2장씩 묶기 위해 마지막 frame을 반복한 횟수는 총 497회다. 추가 관측은 없다. 프레임 면적은 94652.87 (범위 93184.00–104448.00)픽셀이며 visual token 수는 9244.53 (범위 910.00–23661.00)개다.
 
-## 저장 Greedy 대비 변화
+## 1차 Direct span generation(A) 저장 결과 대비 변화
 
 | 조건 | Δ mIoU (pp) | +5 pp 이상 | ±5 pp 미만 | −5 pp 이하 | 동률 |
 | --- | --- | --- | --- | --- | --- |
@@ -1060,4 +1062,4 @@ forward 시간은 GPU를 호출 전후 동기화해 재었다. 한 묶음의 시
 
 seed, 입력과 조건은 [설정](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/metadata/config.json), 고정 순서와 hash는 [manifest](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/metadata/manifest.json)에 있다. [단건 검증](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_single.json)과 [재실행 비교](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/A_check.json), [CSV 재검산](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/answer_audit.json)을 연결했다.
 
-실행 디렉터리의 code/start.sh가 진입점이다. 중단 후 같은 진입점으로 재시작하면 완료된 조건과 query를 검증하고 건너뛴다. 메모 원문은 notes 아래 조건 이름과 sample_key별 UTF-8 텍스트로 보존한다. 조건별 입력 기록에는 source PTS, 실제 frame ID, 해상도와 입력 hash를 남긴다.
+기존 응답에서 이 보고서와 뷰어를 재생성하려면 zero-shot 폴더에서 `.venv/bin/python -B _lib/pointwise_integration/refresh.py`를 실행한다. 추론 진입점은 실행 디렉터리의 code/start.sh다. 중단 후 같은 진입점으로 재시작하면 완료된 조건과 query를 검증하고 건너뛴다. prompt에 text로 넣은 frame-level label과 score 원문은 notes 아래 조건 이름과 sample_key별 UTF-8 텍스트로 보존한다. 조건별 입력 기록에는 source PTS, 실제 frame ID, 해상도와 입력 hash를 남긴다.

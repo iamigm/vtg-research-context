@@ -37,3 +37,10 @@
   window.addEventListener('pageshow', refresh);
   refresh();
 })();
+
+// Every generated detail document loads this shared entry, including standalone views.
+if (document.documentElement.hasAttribute('data-experiment-detail')) {
+  const rows = document.createElement('script');
+  rows.src = new URL('result_rows.js', document.currentScript.src);
+  document.head.append(rows);
+}
