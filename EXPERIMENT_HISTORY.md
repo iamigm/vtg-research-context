@@ -6544,3 +6544,37 @@
 - reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-29T09:00:00.000872+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1207개 코드·의존성 파일. 이전 commit: 26c26f1642805dfe11192eeaca203916f07856a3.
+
+추가 25 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/analysis.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/check_export.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/check_view.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/detail.css
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/detail.js
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/inference.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/plots.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/preflight.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/publish.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/reporting.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/run.py
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/start.sh
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/code/study.py
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/status.json
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/web/detail.css
+- code/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/web/detail.js
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/web/view_manifest.json
+- code/experiments/zero-shot/results/query/pointwise_integration/viewer.html
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/SPEC.md
+- code/experiments/zero-shot/results/query/pointwise_integration/pilot/900/detail.html
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko" data-family-default data-experiment-detail>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pointwise integration · Zero-shot · pilot 900 query</title>
+<link rel="stylesheet" href="../../../../../artifacts/runs/query/pointwise_integration/pilot/900/web/detail.css"><link data-experiment-theme rel="stylesheet" href="../../../../../../_lib/experiment_theme.css"><script data-experiment-history defer src="../../../../../../_lib/history_controls.js"></script>
+<script defer src="../../../../../artifacts/runs/query/pointwise_integration/pilot/900/web/detail.js"></script></head>
+<body><div data-experiment-home><nav class="history-controls" aria-label="페이지 이동"><button type="button" data-history-back aria-label="뒤로 가기" title="뒤로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button><button type="button" data-history-forward aria-label="앞으로 가기" title="앞으로 가기" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button><button type="button" data-refresh-current aria-label="페이지 새로고침" title="페이지 새로고침"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1A8 8 0 0 1 19.6 9M4.4 15A8 8 0 0 0 17.9 17.9"/></svg></button><a class="home-control" href="../../../../../../index.html" aria-label="홈" title="홈 · 전체 실험"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg></a></nav></div><main id="app" data-root="../../../../../artifacts/runs/query/pointwise_integration/pilot/900">
+<header><div><b>Pointwise integration</b><small>Zero-shot · pilot 900 query</small></div><span id="state">실행 상태 확인 중</span>
+<a id="permalink" target="_blank" rel="noopener">이 샘플 링크 ↗</a></header>
+<nav class="filters">
+<label>문장 · ID 검색<input id="search" type="search" placeholder="query 또는 영상 이름"></label>
+<label>데이터셋<select id="dataset"><option value="">전체 900 query</option></select></label>
+<label>입력과 메모<select id="method"></select></label>
+<label>재실행 A와 비교<select id="filter"><option value="">전체</option><option value="up">5 pp 이상 개선</option><option value="down">5 pp 이상 악화</option><option value="near">차이 5 pp 미만</option><option value="fail">무효 구간</option><option value="parse">파싱 실패</option></select></label>
+<label>정렬<select id="sort"><option value="order">고정 query 순서</option><option value="gain">개선 큰 순</option><option value="loss">악화 큰 순</option><option value="low">tIoU 낮은 순</option><option value="high">tIoU 높은 순</option></select></label>
+</nav>
+<section id="picker"><button id="prev" aria-label="이전 query">←</button><select id="sample" aria-label="query 선택"></select><button id="next" aria-label="다음 query">→</button><span id="count"></span></section>
+<p id="message" role="status"></p>
+<section id="record" hidden><h1 id="query"></h1><p id="identity"></p>
+<div class="compare"><div class="media"><video id="video" preload="metadata" controls playsinline></video>
+<div id="videoInfo"></div></div>
+<div><h2>정답과 예측 구간</h2><p class="key">가로축은 영상 시작 이후 시각(초), 세로축은 방법입니다. 색 막대는 표시한 구간이며 빈 칸은 구간 없음입니다. 행을 누르면 해당 시각으로 이동합니다.</p>
+<div id="lanes"></div><div id="ticks"></div><div id="difference"></div></div></div>
+<div class="data"><div><h2>모델 답과 점수</h2><p class="key">tIoU는 GT와의 시간 교집합 ÷ 합집합입니다. Δ는 재실행 A 대비 차이(pp)입니다. 행을 선택하면 같은 query에서 메모와 원문이 바뀝니다.</p>
+<div class="scroll"><table><thead><tr><th>입력과 메모</th><th>시작–끝 (초)</th><th>tIoU</th><th>Δ pp</th><th>판정</th></tr></thead><tbody id="scores"></tbody></table></div></div>
+<div><h2 id="selected"></h2><p id="evidence"></p><pre id="answer"></pre>
+<details open><summary>입력 메모 64개</summary><pre id="notes"></pre></details>
+<details><summary>재실행 A의 원문과 저장 Greedy</summary><pre id="baseline"></pre></details></div></div>
+</section>
+</main></body></html>
