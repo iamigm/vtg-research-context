@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T15:09:36.717976+09:00",
+  "observed_at": "2026-12-29T15:28:03.948242+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -792,13 +792,13 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2be09-e069-7272-9caa-89cc18199e43.md",
-      "sha256": "9a79568330700f3fdd7d7c7148ea9d2e2bb0c1bcac1a315c2bb259d40e654c52",
-      "bytes": 24247,
+      "sha256": "d944c5dfb7c347349af2c0841fd0db6d664057197e365bb9fd9f232ee7ea659f",
+      "bytes": 25588,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T04-04-08-01a2be09-e069-7272-9caa-89cc18199e43.jsonl",
-      "source_modified_at": "2026-12-29T15:10:30.977108+09:00",
-      "messages": 14,
+      "source_modified_at": "2026-12-29T15:14:30.656075+09:00",
+      "messages": 15,
       "last_user_message": "2026-12-29T06:09:34.356Z",
-      "turn_running": true,
+      "turn_running": false,
       "retained_snapshot": false
     }
   ]
