@@ -17,8 +17,8 @@ def fulltable(group):
     def row(m):
         v=mm[m]
         return [m,v['n'],f(v['mIoU']),pp(100*(v['mIoU']-b['mIoU'])),*[f"{v[k]:.2f} ({pp(v[k]-b[k])})" for k in ['R03','R05','R07']],
-                v.get('parse_failures','—'),v.get('missing_eos','—'),v.get('invalid','—')]
-    return tab(['조건','query','mIoU','Δ pp','R@0.3 % (Δ pp)','R@0.5 % (Δ pp)','R@0.7 % (Δ pp)','파싱 실패','EOS 누락','무효 합계'],[row(m) for m in [SAVED,*METHODS]])
+                v.get('parse_failures','—'),v.get('missing_eos','—'),v.get('readable_without_eos','—'),v.get('invalid','—')]
+    return tab(['조건','query','mIoU','Δ pp','R@0.3 % (Δ pp)','R@0.5 % (Δ pp)','R@0.7 % (Δ pp)','파싱 실패','미종료','미종료 중 채점','무효 합계'],[row(m) for m in [SAVED,*METHODS]])
 def overview(rows,rec,s,comparisons,vals):
     groups=s['groups'];all_=groups['all'];mm=all_['methods'];rr=all_['rules'];n=len(rows);base=mm[BASE]['mIoU'];ac=s['A_check']
     main=comparisons['primary'];p1,p2,p3=main[:3]
@@ -35,7 +35,7 @@ def overview(rows,rec,s,comparisons,vals):
             [[d['test'],d['method'],d['baseline'],pp(d['delta_pp']),f"{pp(d['lower_pp'])} ~ {pp(d['upper_pp'])}"] for d in main]),
         '고유 영상을 복원 추출하고 같은 영상에 속한 query와 두 방법의 답을 함께 유지했다. seed 42의 10,000회 차이 분포에서 2.5·97.5 백분위수를 사용했다. 각 구간은 개별 비교의 불확실성을 나타낸다. 다중비교 보정은 하지 않았다. 아래는 보조 분석이다.',
         '## 전체 조건의 성능은 어땠나',
-        '아래 Δ는 재실행 A 대비다. 파싱 실패는 A의 파서가 시각 두 개를 읽지 못한 경우다. 무효 합계는 파싱 실패, 양의 길이가 아닌 구간, 종료 token(EOS) 누락의 합집합이다. 저장 기준의 오류 항목은 재생성 집계에서 제외했다.',
+        '아래 Δ는 재실행 A 대비다. 파싱 실패는 A의 파서가 시각 두 개를 읽지 못한 경우다. 종료 token(EOS)이 없어도 0 ≤ 시작 < 끝인 유한한 구간을 읽으면 채점했다. 무효 합계에는 파싱 실패와 이 조건을 만족하지 않는 구간을 센다. 저장 기준의 오류 항목은 재생성 집계에서 제외했다.',
         fulltable(all_),picture('conditions','메모별 V, T, R1의 mIoU 및 재실행 A'),
         f"정확한 메모에서 R1은 {f(rr['truth']['mIoU'])}, V는 {f(mm['V+truth']['mIoU'])}, T는 {f(mm['T+truth']['mIoU'])}다. V와 R1 사이에는 {pp(100*(mm['V+truth']['mIoU']-rr['truth']['mIoU']))} pp 차이가 있다. truth는 GT에서 만든 진단용 메모라 실제 배포 시의 성능으로 볼 수 없다.",
         '## 같은 메모에서 영상과 규칙은 어떤 차이를 만들었나',
@@ -77,7 +77,7 @@ def overview(rows,rec,s,comparisons,vals):
         paragraphs.extend([f"### {DATASET_LABEL[ds]} · {g['n']} query · 고유 영상 {g['videos']}개",
              '재실행 A 대비 mIoU 차이는 '+', '.join(f"{key} {pp(m[key]['comparisons'][BASE]['delta_pp'])} pp" for key in PRIMARY)+'다.',fulltable(g)])
     paragraphs+=['## 해석 범위와 원자료',
-        '고정 pilot은 길이와 GT 비율을 고려해 구성한 진단 표본이다. 전체 benchmark의 무작위 평균으로 일반화할 수 없다. 긴 응답의 EOS 누락과 파서가 설명문 속 숫자를 읽는 현상도 성능에 영향을 줄 수 있다. 보조·사후 비교에 유의성 판단을 추가하지 않았다.',
+        '고정 pilot은 길이와 GT 비율을 고려해 구성한 진단 표본이다. 전체 benchmark의 무작위 평균으로 일반화할 수 없다. A의 파서는 명시한 구간을 우선하고 없으면 앞의 시각 두 개를 쓴다. 설명문 속 숫자가 구간으로 처리될 수 있어 미종료 응답도 원문과 함께 확인해야 한다. 주 비교 세 가지는 모두 V 단건으로 계산했다. T는 실행 중간부터 배치로 생성해 V와 T의 차이에 연산 방식의 영향도 섞일 수 있다. 보조·사후 비교에 유의성 판단을 추가하지 않았다.',
         '[부록](APPENDIX.md)에서 계산 비용, 검증, 고정 부분집합과 길이별 수치를 볼 수 있다. [설계](SPEC.md)와 [판단 기록](DEVIATIONS.md)에 입력과 예외 처리를 적었다.',
         f'[query별 답과 점수]({REL}/analyses/answer_table.csv.gz) · [조건별 집계]({REL}/analyses/summary.json) · [대응 비교]({REL}/analyses/comparisons.json) · [계산 비용]({REL}/compute_cost/summary.json)']
     return '\n\n'.join(paragraphs)+'\n'
@@ -104,12 +104,25 @@ def appendix(rows,s,vals,cost,smoke,chk):
     def rng_text(k):
         v=inp[k];return f"{v['mean']:.2f} (범위 {v['min']:.2f}–{v['max']:.2f})"
     total=sum(v['input_tokens'] for v in ct.values());computed=round(sum(v['computed_input_tokens'] for v in ct.values()))
+    rc=read(VALID/'rescoring.json')
+    check=read(VALID/'cuda_graph.json')['rows']
+    before=sum(r['old_seconds'] for r in check)
+    after=sum(r['including_capture'] for r in check)
+    matched=sum(r['exact_tokens'] and r['exact_text'] for r in check)
+    impact=read(VALID/'batch_impact.json')['all']
+    divergence=read(VALID/'batch_divergence.json')
+    mixed=sum(n for m,x in ct.items() if m.startswith('T+') for b,n in x['batch_sizes'].items() if int(b)>1)
     paras=['# Pointwise integration · pilot 900 query · 부록',
         '[본문](REPORT.md)에 전체와 데이터셋별 주 지표가 있다. 이 부록의 비용은 같은 실행의 기록이다.',
         '## 검증과 비용',
-        f"smoke {smoke['attempt']}회차에서 시각 두 개를 읽은 응답은 {smoke['parsed']}/380개였고 유효 구간은 {smoke['valid']}/380개였다. 단건 검증은 {chk['different']}/50개({100*chk['rate']:.1f}%)가 달랐다. 선택한 최대 batch 크기는 {chk['limit']}이며 같은 길이만 묶었다.",
+        f"smoke {smoke['attempt']}회차에서 {smoke['parsed']}/380개를 파싱했다. 종료를 요구했을 때 유효한 답은 {smoke['valid']}/380개였고, 미종료 구간도 채점하면 {rc['smoke_valid']}/380개다. 배치와 단건의 구간 차이는 최초 {chk['different']}/50개, 변경 후 {rc['batch_different']}/50개다. 둘 다 2%를 넘어 처음에는 단건으로 실행했다. 이후 사용자 지시에 따라 이 기준을 진단용으로만 유지하고 남은 T를 최대 72개씩 처리했다. V는 단건을 유지했다.",
+        f"**사후 분석 · 배치와 단건이 달라진 경로** 20 query에서 고른 50쌍은 입력 token hash가 모두 같았다. batch 8과 단건의 전체 출력이 같았던 쌍은 {divergence['identical_tokens']}/50개였다. V 3쌍은 시각을 쓰는 도중 숫자가 처음 달라졌고 T 12쌍은 설명의 단어·문장 부호·공백에서 갈렸다. 그중 최종 구간까지 달라진 경우는 V 3쌍과 T 5쌍이다. [첫 분기 token]({REL}/validation/batch_divergence.json)",
+        f"배치 크기에 따라 GPU 연산의 순서와 반올림 결과가 달라지면 greedy에서 선택하는 token이 바뀔 수 있다. 그 다음에는 서로 다른 문맥이 들어간다. 최초 분기 시점의 후보별 점수는 기록하지 않아 원인을 확정할 수 없다. 검증 50쌍의 mIoU는 배치 {impact['batch_miou']:.4f}, 단건 {impact['single_miou']:.4f}였다. 이는 작은 검증 표본의 수치이며 새 T 배치의 효과를 추정한 값으로 볼 수 없다. [구간별 차이]({REL}/validation/batch_impact.json)",
+        f"T에서 배치로 생성한 응답은 {mixed:,}개다. 실제 batch 크기와 decoder는 CSV 각 행에 남겼다. 질의 순서에 따라 실행 방식이 다르므로 V와 T의 차이에는 계산 경로의 영향도 섞일 수 있다.",
+        f"실행 도중 사용자가 지정한 채점 기준을 원문 전체에 적용했다. 이전 체크포인트에서 새로 채점한 미종료 구간은 {rc['restored_prechange']:,}개다. [채점 정의]({REL}/metadata/scoring.json)와 [재채점 검산]({REL}/validation/rescoring.json)에 기록했다.",
+        f"사후 실행 검증으로 같은 50개 입력(V 20개, T 30개)을 CUDA Graph로 재생성했다. 출력 token과 원문은 {matched}/50개가 일치했다. 영상 공통 처리를 제외한 생성 시간 합계는 기존 {before:.1f}초, graph 준비를 포함해 {after:.1f}초였다. 기존 실행과 GPU를 동시에 사용한 검증이므로 전체 실행의 배속으로 환산할 수 없다. [개별 측정]({REL}/validation/cuda_graph.json)",
         f"추론 종료까지 {cost['elapsed_until_inference']/60:.1f}분이 걸렸다. GPU 메모리 최고치는 할당 {peaks['peak_allocated_bytes']/2**30:.2f} GiB, 예약 {peaks['peak_reserved_bytes']/2**30:.2f} GiB였다. 평가 응답의 논리 입력은 {total:,} token, prefix를 한 번씩 센 입력은 {computed:,} token으로 {(1-computed/total)*100:.2f}% 줄었다. 검증용 추가 응답은 이 입력 합계에서 제외했다.",
-        'forward 시간은 GPU를 호출 전후 동기화해 재었다. 한 묶음의 시간을 행 수로 나누고 영상 prefix 시간은 공유한 V 응답에 나누어 배정했다. 입력 token은 생성 직전 길이이며 visual token을 포함한다. 출력 token은 EOS를 포함한다. 종료한 행이 다른 행을 기다리는 계산은 묶음 시간에 남는다.',
+        'forward 시간은 GPU를 호출 전후 동기화해 재었다. 한 묶음의 시간을 행 수로 나누고 영상 prefix 시간은 공유한 V 응답에 나누어 배정했다. 입력 token은 생성 직전 길이이며 visual token을 포함한다. 출력 token은 EOS가 생성됐을 때 그 token도 센다. main은 최초 단건, accelerated는 CUDA Graph 단건, text_batch는 T 묶음이다. 같은 길이의 입력끼리 prompt를 처리한 뒤 서로 다른 길이도 각자 위치를 유지하며 다음 token을 계산한다. EOS 이후 묶음 내 대기 비용까지 배분한다. CUDA Graph 준비와 검증 시간은 개별 응답의 forward 시간과 별도로 기록한다.',
         tab(['방법','입력 token','visual token','출력 token','forward (초)'],[[k,f"{v['input_tokens']:,}",f"{v['visual_tokens']:,}",f"{v['output_tokens']:,}",f"{v['forward_seconds']:.2f}"] for k,v in ct.items()]),
         '아래는 실제로 진행한 각 단계의 합이다. 검증 응답을 재사용했다면 해당 계산은 smoke에만 기록된다. 언어 모델 시간은 전체 forward 시간에서 vision encoder 시간을 뺀 값이다. 검증·저장과 Python 처리 등으로 wall time과 차이가 난다.',
         tab(['단계','영상 준비 (초)','전처리 (초)','GPU 전송 (초)','vision (초)','언어 모델 (초)','OOM 재시도'],
@@ -137,7 +150,7 @@ def render(rows,rec,s,comp,vals,cost):
     for d in comp['primary']:assert pp(d['delta_pp']) in text
     atomic(D/'APPENDIX.md',extra)
     deviations=(D/'DEVIATIONS.md').read_text().split('\n## 자동 판정 기록')[0]
-    atomic(D/'DEVIATIONS.md',deviations.rstrip()+f"\n\n## 자동 판정 기록\n\nsmoke 통과 회차는 {smoke['attempt']}회차다. 단건과 달랐던 구간은 {chk['different']}/50개여서 최대 batch 크기를 {chk['limit']}로 정했다. "+('저장 기준 대비 1.0 pp 경고가 발생했다.' if s['warnings'] else '저장 기준 대비 1.0 pp 경고는 없었다.')+'\n')
+    atomic(D/'DEVIATIONS.md',deviations.rstrip()+f"\n\n## 자동 판정 기록\n\nsmoke 통과 회차는 {smoke['attempt']}회차다. 수정 채점에서 단건과 달랐던 구간은 {read(VALID/'rescoring.json')['batch_different']}/50개였다. 실제 최대 batch 크기는 V {cost['max_batch_by_mode']['V']}, T {cost['max_batch_by_mode']['T']}이다. "+('저장 기준 대비 1.0 pp 경고가 발생했다.' if s['warnings'] else '저장 기준 대비 1.0 pp 경고는 없었다.')+'\n')
     atomic(D/'REPORT.md',text)
 def test_render(rows,rec,s,c,vals,p):
     text=overview(rows,rec,s,c,vals)

@@ -8,7 +8,7 @@ const fmt=x=>x==null?'—':Number(x).toFixed(3),pp=x=>(x>=0?'+':'')+(x*100).toFi
 const span=p=>p?p.map(x=>Number(x).toFixed(1)).join('–'):'—';
 const keyOf=q=>q.sample_key;
 function iou(a,b){return a&&b?Math.max(0,Math.min(a[1],b[1])-Math.max(a[0],b[0]))/Math.max(1e-12,Math.max(a[1],b[1])-Math.min(a[0],b[0])):0}
-const [data,config,st,cur]=await Promise.all([get('metadata/queries.json'),get('metadata/config.json'),get('metadata/status.json'),get('web/choices.json')]);
+const [data,config,st,cur,readable]=await Promise.all([get('metadata/queries.json'),get('metadata/config.json'),get('metadata/status.json'),get('web/choices.json'),get('web/readable.json')]);
 const final=cur.final, methods=config.methods;
 const args=new URLSearchParams(location.hash.slice(1));let active=args.get('key')||(!final&&st.stage==='main'&&!st.smoke_included?keyOf(data[0]):cur.first)||keyOf(data[0]),serial=0,shown=[],memo=new Map();
 const mode=()=>$('method').value;
@@ -43,7 +43,9 @@ async function fetchAnswers(key){
  const pairs=await Promise.all(methods.map(async m=>{
   const r=await fetch(root+'/'+path+'/'+m+'/'+key+'.json',{cache:'no-store'});
   if(!r.ok){if(!final&&r.status===404)return [m,null];throw Error('응답을 읽지 못했습니다. '+m+' (HTTP '+r.status+')')}
-  return [m,await r.json()];
+  const row=await r.json(),recovered=readable[key]?.[m];
+  if(path==='checkpoints'&&recovered){row.pair=recovered;row.valid=true}
+  return [m,row];
  }));
  const result=Object.fromEntries(pairs);if(final)memo.set(key,result);
  return result;
@@ -83,7 +85,7 @@ async function show(){
    const v=ans[name],tr=document.createElement('tr');
    tr.setAttribute('aria-selected',String(name===m));tr.tabIndex=0;
    tr.onclick=()=>{$('method').value=name;pick()};tr.onkeydown=e=>{if(e.key==='Enter')tr.click()};
-   const reason=!v?'대기':!v.parse_ok?'파싱 실패':!v.eos?'EOS 누락':!v.valid?'구간 무효':v.pair[1]>q.duration?'길이 초과':'유효';
+   const reason=!v?'대기':!v.parse_ok?'파싱 실패':!v.valid?'구간 무효':!v.eos?'미종료 · 채점':v.pair[1]>q.duration?'길이 초과':'유효';
    for(const text of [name,span(v?.pair),fmt(score(v)),v&&a?pp(score(v)-score(a)):'—',reason]){const td=document.createElement('td');td.textContent=text;tr.append(td)}
    tbody.append(tr);
  }
