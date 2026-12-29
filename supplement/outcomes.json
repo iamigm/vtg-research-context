@@ -2,6 +2,22 @@
   "schema": 1,
   "files": [
     {
+      "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/design.json",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/design.json",
+      "sha256": "b1d157725f2eb13bae1715fe4ba7a46678fbfdf657fe1aeb51f4c7a0925122c7",
+      "bytes": 592,
+      "kind": "result_file",
+      "source_sha256": "b1d157725f2eb13bae1715fe4ba7a46678fbfdf657fe1aeb51f4c7a0925122c7"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/postprocess_test.json.measurements",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/postprocess_test.json.measurements",
+      "sha256": "73c4f7dfce913f2d59fa0a6b5aff4dd7b10375420e2607d0906651ef554fe90c",
+      "bytes": 670,
+      "kind": "extracted_result",
+      "source_sha256": "7ec0e60a765a7a9fdc0bff0f0c12bfa8a278a441c86733b0117b44a4a3a318f2"
+    },
+    {
       "path": "experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/comparisons.json",
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/comparisons.json",
       "sha256": "201092f0f7a6b1d8271619ec74b49b895f9248deffa5a92d2394314768587267",
