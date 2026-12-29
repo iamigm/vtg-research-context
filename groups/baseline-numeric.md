@@ -44,7 +44,7 @@
 
 [APPENDIX.md](../reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.md) · [DEVIATIONS.md](../reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.md) · [SPEC.md](../reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/SPEC.md) · [APPENDIX.md](../reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX.md) · [APPENDIX_COMPUTE.md](../reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/APPENDIX_COMPUTE.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/REPORT.md) · [SPEC.md](../reports/experiments/zero-shot/results/query/pointwise_probe/pilot/900/SPEC.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/pointwise_probe/pilot/overview/REPORT.md) · [APPENDIX.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/APPENDIX.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/30/REPORT.md) · [REPORT.md](../reports/experiments/zero-shot/results/query/semantic_branch_consistency/pilot/overview/REPORT.md)
 
-현재 관련 코드 630개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 650개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### zero-shot/rollout
 

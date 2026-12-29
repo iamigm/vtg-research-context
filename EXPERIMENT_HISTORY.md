@@ -6606,3 +6606,26 @@
 - reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/SPEC.md
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-29T14:27:29.976450+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1215개 코드·의존성 파일. 이전 commit: 29311a93cd785c1642f0c4e71d85b47889d759a6.
+
+추가 9 / 변경 5 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/analyses/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/compute_cost/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/conditions.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/decoy.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/flip_curve.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_decoy.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_gain.png
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_loss.png
+- conversations/01a2be09-e069-7272-9caa-89cc18199e43.md
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/web/view_manifest.json
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.md
+- reports/experiments/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.md
+
+결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

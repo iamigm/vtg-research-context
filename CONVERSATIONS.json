@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T12:00:00.004839+09:00",
+  "observed_at": "2026-12-29T14:27:29.976450+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -781,6 +781,23 @@
       "source_modified_at": "2026-12-24T08:11:19.549634+09:00",
       "messages": 2,
       "last_user_message": "2026-12-23T23:04:13.837Z",
+      "turn_running": false,
+      "retained_snapshot": false
+    },
+    {
+      "id": "01a2be09-e069-7272-9caa-89cc18199e43",
+      "title": "\\# Pointwise 2차: 메모 주입 실험 (pilot 900) — 무인 야간 실행\\\n\\\n\\## 운영 규칙 (사용자는 자러 간다. 아침까지 응답 없음)\\\n\\- 질문·승인 요청 금지. 모호하면 보수적인 쪽을 택하고 DEVIATIONS.md에 기록한 뒤 계속한다.\\\n\\- dynamic workflow, 서브에이전트, plan mode를 쓰지 않는다.\\\n\\- 본 실행은 detached 프로세스(nohup 또는 tmux 새 창)로 돌린다. 조건×질의 단위로 체크포인트를 남기고, 재시작하면 이어서 한다. metadata/status.json을 1분마다 갱신한다.\\\n\\- 기존 파일은 수정·삭제하지 않는다. 아래 새 경로에만 쓴다.\\\n\\- 1차와 같은 방식으로 시간, GPU 메모리 최대치, 입력 토큰 수를 기록한다.\\\n\\- 전부 끝나면 미러(vtg-research-context) 동기화까지 실행한다(1차 결과를 게시할 때 쓴 절차). 실패하면 이유를 status.json에 적는다.\\\n\\- 이 실험이 끝나면 멈춘다. 후속 실험을 스스로 시작하지 않는다.\\\n\\\n\\## 목적\\\n1차는 시점별 yes/no를 \"규칙\"이 합쳐 구간을 만들었다. 이번에는 \"모델\"이 합친다. 시점별 메모의 질을 통제해서, (1) 모델이 메모를 구간으로 옮길 수 있는지, (2) 메모를 얼마나 따르는지, (3) 메모가 얼마나 정확해야 A(메모 없음)를 넘는지를 잰다.\\\n\\\n\\## 공통 설정\\\n\\- 대상: 1차와 같은 900 질의. 모델·가중치·dtype 동일.\\\n\\- 메모 시점: 1차와 같은 64개, t_i=(i−0.5)·D/64. 한 줄에 하나, \"{t:.1f}s: {label}\".\\\n\\- 출력: A(Greedy)와 같은 형식의 구간. greedy decoding, max_new_tokens와 파싱도 A와 동일.\\\n\\- 입력 방식 두 가지\\\n&#x20; \\- V: A와 완전히 같은 영상 입력(프레임 샘플링, 해상도, 프롬프트 동일). 영상 뒤, A의 질문 문장 바로 앞에 메모 블록을 넣는다.\\\n&#x20; \\- T: 영상 없음. \"A video is {D:.1f} seconds long.\\n\" + 메모 블록 + \"Based only on these notes, when does the event '{query}' happen?\" + A와 같은 출력 형식 지시.\\\n\\- 메모 블록 문구(고정, 변형 금지)\\\n&#x20; \"Notes from a separate frame-by-frame check. Each line gives a time and whether the event was judged to be in progress at that time.\\n{lines}\\n\"\\\n&#x20; 확률 메모 조건에서만 둘째 문장을 \"Each line gives a time and the estimated probability that the event is in progress at that time.\"로 바꾼다.\\\n\\\n\\## 메모 조건\\\n1차 산출물 analyses/probe_table.csv.gz에서 만든다.\\\n1\\. none (V만): 메모 블록 없이 A를 이 파이프라인에서 다시 실행.\\\n2\\. truth: truth 열.\\\n3\\. own-single: C-single의 answer_parsed (yes/no/unclear 그대로).\\\n4\\. own-B: B의 answer_parsed.\\\n5\\. own-single-prob: C-single의 p_yes를 \"{t:.1f}s: {p_yes\\*100:.0f}%\"로.\\\n6\\. decoy: GT와 길이가 같은 가짜 구간을 GT와 겹치지 않는 위치에 균등 무작위로 놓고(seed 42), 그 구간 기준의 yes/no를 준다. 겹치지 않는 위치가 없으면 겹침이 최소인 위치. 가짜 구간을 기록한다.\\\n7\\. flip10, flip20, flip30, flip40: truth의 각 라벨을 확률 p로 독립적으로 뒤집는다. 시점마다 균등난수 u_i를 한 번만 뽑아(seed 42, sample_key별 결정적) u_i\\<p이면 뒤집는다(낮은 단계가 높은 단계에 포함되도록).\\\nV는 1\\~7 전부(10개 조건), T는 2\\~7(9개 조건). 조건마다 900회, 총 17,100회 생성.\\\n\\\n\\## 검증 (자동 판정, 멈추지 않음)\\\n\\- smoke: 20개 질의 × 전 조건. 파싱 성공률 95% 이상이고 오류가 없으면 본 실행으로 넘어간다. 미달이면 원인을 고쳐 한 번 더 시도하고, 그래도 미달이면 status.json에 적고 멈춘다.\\\n\\- 배치와 단건 일치: 50회를 단건으로도 돌려 구간이 다른 비율을 기록한다. 2%를 넘으면 배치 크기 1로 내려서 계속한다.\\\n\\- none 재실행과 저장된 Greedy(mIoU 0.5193) 비교: 차이를 기록한다. 1.0점을 넘으면 경고를 남기고 계속하며, 대응 비교는 저장된 Greedy와 재실행 A 양쪽에 대해 모두 보고한다.\\\n\\\n\\## 최적화\\\nH200 한 장. 같은 영상에 대해 V 조건 10개가 영상 부분을 공유하므로 1차 B처럼 prefix 재사용을 쓴다. 배치는 메모리가 허용하는 만큼. 속도보다 위 검증 통과가 우선.\\\n\\\n\\## 분석\\\n사전 지정 주 비교 3개 (대응 부트스트랩 10,000회, seed 42, 95% 구간):\\\n\\- P1: V+own-single 대 A\\\n\\- P2: V+truth 대 A (참고: 같은 메모에 대한 규칙 R1은 0.8993)\\\n\\- P3: V+decoy 대 A\\\n나머지는 모두 보조.\\\n보고할 것:\\\n1\\. 조건별 mIoU, R@0.3/0.5/0.7, 파싱 실패 수. 전체와 데이터셋별.\\\n2\\. 모든 메모 조건에 대해 같은 메모에 1차의 규칙 R1을 적용한 mIoU, 그리고 모델 답과 R1 답 사이의 IoU 평균(모델이 규칙처럼 행동하는지).\\\n3\\. decoy: 모델 답의 GT 대비 IoU와 가짜 구간 대비 IoU. V와 T 각각.\\\n4\\. 뒤집기 곡선: 뒤집은 비율(0, 10, 20, 30, 40%) 대 mIoU를 V, T, 규칙 R1 세 줄로. A의 수평선과 만나는 지점. own-single과 own-B는 실제 라벨 정확도 위치에 점으로 표시.\\\n5\\. V와 T의 차이(같은 메모에서 영상이 더한 몫).\\\n6\\. A보다 5점 이상 오른 질의 수와 내린 질의 수(조건별).\\\n해석은 숫자에 근거한 것만 쓰고, 사후에 추가한 분석은 사후라고 표시한다.\\\n\\\n\\## 산출물\\\n\\- 결과: experiments/zero-shot/results/query/pointwise_integration/pilot/900/ 에 REPORT.md, APPENDIX.md, SPEC.md, DEVIATIONS.md\\\n\\- 아티팩트: experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/\\\n&#x20; \\- analyses/answer_table.csv.gz: sample_key × 조건 한 행(dataset, 입력 방식, 조건, 모델 원문 출력, start, end, iou, decoy_start, decoy_end, iou_decoy, rule_start, rule_end, rule_iou, input_tokens, seconds)\\\n&#x20; \\- notes/: 조건별로 실제 넣은 메모 원문\\\n&#x20; \\- analyses/summary.json, comparisons.json\\\n&#x20; \\- figures/: 조건별 성능, 뒤집기 곡선, decoy 추종, 예시 타임라인\\\n&#x20; \\- validation/, compute_cost/, metadata/{config,status,manifest}.json\n\n결과 viewer, 보고서도 실험 목록에 추가해",
+      "group": "spatial-sampling",
+      "state": "active",
+      "tracked": true,
+      "source_available": true,
+      "archive": "conversations/01a2be09-e069-7272-9caa-89cc18199e43.md",
+      "sha256": "0b6c8733cf636593abfd103cb57c2ce17eaa790b249f6a2df9a45338c09f39bc",
+      "bytes": 20958,
+      "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T04-04-08-01a2be09-e069-7272-9caa-89cc18199e43.jsonl",
+      "source_modified_at": "2026-12-29T14:27:26.323967+09:00",
+      "messages": 8,
+      "last_user_message": "2026-12-29T02:54:12.567Z",
       "turn_running": false,
       "retained_snapshot": false
     }
