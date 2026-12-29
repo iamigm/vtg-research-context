@@ -8,13 +8,13 @@ CLIP ViT-L/14와 Qwen3-VL-Embedding-8B. 2fps pilot300 query/292 videos →full9,
 
 [APPENDIX.md](../reports/experiments/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/APPENDIX.md) · [REPORT.md](../reports/experiments/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/300/REPORT.md) · [REPORT.md](../reports/experiments/similarity/results/compute_cost/embedding_vs_generation_16fps/pilot/overview/REPORT.md)
 
-현재 관련 코드 64개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 65개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ### similarity/frame_query
 
 [APPENDIX.md](../reports/experiments/similarity/results/frame_query/cosine_2fps/full/9404/APPENDIX.md) · [REPORT.md](../reports/experiments/similarity/results/frame_query/cosine_2fps/full/9404/REPORT.md) · [APPENDIX.md](../reports/experiments/similarity/results/frame_query/cosine_2fps/pilot/300/APPENDIX.md) · [REPORT.md](../reports/experiments/similarity/results/frame_query/cosine_2fps/pilot/300/REPORT.md) · [REPORT.md](../reports/experiments/similarity/results/frame_query/cosine_2fps/pilot/overview/REPORT.md)
 
-현재 관련 코드 73개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
+현재 관련 코드 75개. 정확한 파일목록과 설정·상태 evidence는 [실행별 manifest](../EXPERIMENTS.json)에 연결했다.
 
 ## 관련 실험 대화
 
@@ -25,6 +25,7 @@ CLIP ViT-L/14와 Qwen3-VL-Embedding-8B. 2fps pilot300 query/292 videos →full9,
 
 아래는 현재 구현의 연결이다. 역사적 실행 revision의 증명은 아니다. 공용 dependency는 [shared](shared.md)를 참조한다.
 
+- [similarity/_lib/adjacent_report.py](../code/experiments/similarity/_lib/adjacent_report.py)
 - [similarity/_lib/adjacent_similarity.py](../code/experiments/similarity/_lib/adjacent_similarity.py)
 - [similarity/_lib/benchmark_16fps.py](../code/experiments/similarity/_lib/benchmark_16fps.py)
 - [similarity/_lib/check_viewer.py](../code/experiments/similarity/_lib/check_viewer.py)

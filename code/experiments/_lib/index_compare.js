@@ -1,13 +1,32 @@
 (() => {
   const $ = id => document.getElementById(id);
   const choices = [...document.querySelectorAll('input[name="compare"]')];
-  const pages = new Map(choices.map(choice => {
-    const article = choice.closest('article');
-    return [choice.value, `${article.querySelector('.family-name a').textContent} · ${article.querySelector('.run').textContent}`];
-  }));
+  const collator = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
+  const records = choices.map(choice => {
+    const article=choice.closest('article');
+    const project=choice.closest('[data-project]').dataset.label;
+    const topic=choice.closest('[data-topic]').querySelector('.topic-heading h2').textContent.trim();
+    const method=choice.closest('.method-section')?.querySelector('.method-group').firstChild.textContent.trim() || '';
+    const name=article.querySelector('.family-name a').textContent.trim();
+    const title=name+' · '+article.querySelector('.run').textContent;
+    return {href:choice.value,project,topic,method,name,title};
+  });
+  const baseline=name=>name==='Zero-shot'?0:name==='GT-SFT'?1:2;
+  records.sort((a,b)=>collator.compare(a.project,b.project) || collator.compare(a.topic,b.topic) ||
+    baseline(a.method)-baseline(b.method) || collator.compare(a.method,b.method) || collator.compare(a.name,b.name));
+  const pages = new Map(records.map(row=>[row.href,row.title]));
   let selected = (history.state?.comparisonSelection || []).filter(href => pages.has(href));
   for (const side of ['left', 'right']) {
-    for (const [href, title] of pages) $(side + '-experiment').add(new Option(title, href));
+    let group;
+    for (const {href,title,project,topic,method} of records) {
+      const label=[project,topic,method].filter(Boolean).join(' · ');
+      if (group?.label!==label) {
+        group=document.createElement('optgroup');
+        group.label=label;
+        $(side+'-experiment').append(group);
+      }
+      group.append(new Option(title,href));
+    }
     $(side + '-experiment').addEventListener('change', () => {
       open($('left-experiment').value, $('right-experiment').value);
     });

@@ -53,6 +53,7 @@ def check_tuning_name(project,project_label,topic,heading,family,title):
 
 FAMILIES['semantic_branch_consistency']='Semantic branch consistency'
 FAMILIES['pointwise_probe']='Pointwise probe'
+FAMILIES['pointwise_integration']='Pointwise integration'
 
 def analysis_parts(relative):
  parts=relative.parent.parts

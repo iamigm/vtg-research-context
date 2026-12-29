@@ -139,10 +139,7 @@ def _prepare_all():
     build_pilot_catalog()
     build_project_pilot_catalogs()
     build_report_appendices(PROJECTS)
-    # Keep published catalogs usable independently of the chat server.
-    mark = ROOT.parent / 'local-ai-studio/qwen-studio/static/studio.svg'
-    if mark.is_file():
-        (ROOT / '_lib/studio.svg').write_bytes(mark.read_bytes())
+    # The standalone studio icon is deployed with the rest of the web assets.
 
 
 def tuning_rows(members,topic):
@@ -256,7 +253,7 @@ def _document(families, projects):
         summary_count=(f"{method_count}개 방법" if method_count else f"{len(values)}개 계열")
         sections.append(f'''<details class="project" data-project="{project}" data-label="{escape(label, quote=True)}"><summary><button type="button" class="drag-handle" aria-label="{escape(label)} 프로젝트 끌어서 이동" title="끌어서 순서 변경">{catalog_icon("grip")}</button><span class="project-title">{escape(label)}<small>{summary_count}</small></span><span class="project-actions"><button type="button" class="move-up" aria-label="{escape(label)} 위로 이동" title="위로 이동">↑</button><button type="button" class="move-down" aria-label="{escape(label)} 아래로 이동" title="아래로 이동">↓</button><button type="button" class="pin-project" aria-label="{escape(label)} 상단 고정" aria-pressed="false" title="상단 고정">{catalog_icon("star")}</button></span></summary><div class="project-body">{"".join(groups)}</div></details>''')
     options = ''.join(f'<option value="{p}">{label}</option>' for p, label in projects.items())
-    document = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 목록 · Qwen Studio</title><link rel="icon" href="_lib/studio.svg" type="image/svg+xml"><link rel="stylesheet" href="_lib/experiment_theme.css"><link rel="stylesheet" href="_lib/index_catalog.css"><link rel="stylesheet" href="_lib/index_compare.css"><script defer src="_lib/history_controls.js"></script></head><body><main id="catalog">
+    document = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 목록 · Result Studio</title><link rel="icon" href="_lib/studio.svg" type="image/svg+xml"><link rel="stylesheet" href="_lib/experiment_theme.css"><link rel="stylesheet" href="_lib/index_catalog.css"><link rel="stylesheet" href="_lib/index_compare.css"><script defer src="_lib/history_controls.js"></script></head><body><main id="catalog">
 <header class="studio-bar"><div class="studio-bar-inner">__HISTORY_CONTROLS__
 <nav class="chat-links" aria-label="워크스페이스"><a class="studio-brand" id="qwen-studio" href="../7860/"><img src="_lib/studio.svg" width="28" height="28" alt=""><span>Qwen <span>Studio</span></span></a></nav></div></header>
 <div class="catalog-content"><h1>실험 목록</h1>

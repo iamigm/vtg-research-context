@@ -101,7 +101,7 @@ def browser_checks():
   comparison.close();home.set_viewport_size({'width':390,'height':844});assert home.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
   browser.close()
  result=dict(passed=all(r['passed'] for r in rows),summary=summary,families=rows)
- (S/'family_browser.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');assert result['passed']
+ print('Family checks',len(rows),summary);assert result['passed']
 if __name__=='__main__':
  if '--browser' in sys.argv:browser_checks()
  else:preservation()

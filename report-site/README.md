@@ -159,6 +159,15 @@
 |---|---|---|
 | 사용한 화면만 공용으로 저장하면 용량이 얼마나 줄까? | [MD](zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.md) | [PDF](pdf/zero-shot/results/operations/selected_frame_cache_migration/shared/REPORT.pdf) |
 
+## zero-shot/results/query/pointwise_integration
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Pointwise integration · pilot 900 query · 부록 | [MD](zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/query/pointwise_integration/pilot/900/APPENDIX.pdf) |
+| Pointwise integration · pilot 900 query · 판단 기록 | [MD](zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.md) | [PDF](pdf/zero-shot/results/query/pointwise_integration/pilot/900/DEVIATIONS.pdf) |
+| Pointwise integration · Zero-shot · pilot 900 query | [MD](zero-shot/results/query/pointwise_integration/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/query/pointwise_integration/pilot/900/REPORT.pdf) |
+| Pointwise integration · Zero-shot · pilot 900 query | [MD](zero-shot/results/query/pointwise_integration/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/query/pointwise_integration/pilot/900/SPEC.pdf) |
+
 ## zero-shot/results/query/pointwise_probe
 
 | 문서 | 원본 | 인쇄본 |
