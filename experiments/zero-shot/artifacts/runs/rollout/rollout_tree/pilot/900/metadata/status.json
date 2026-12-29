@@ -2,34 +2,36 @@
   "stage": "expand",
   "phase": "expanding",
   "model": "Qwen3-VL-8B-Instruct",
-  "completed": 107,
+  "completed": 174,
   "total": 900,
-  "percent": 11.88888888888889,
+  "percent": 19.333333333333332,
   "by_dataset": {
-    "charades-timelens": 107
+    "charades-timelens": 174
   },
   "by_model": {
-    "Qwen3-VL-8B-Instruct": 107
+    "Qwen3-VL-8B-Instruct": 174
   },
-  "nodes": 351047,
-  "stage_elapsed_seconds": 670.4196346029639,
-  "timestamp": "2026-12-29T22:24:12+09:00",
-  "eta_seconds": 4968.624020935985,
+  "nodes": 529043,
+  "stage_elapsed_seconds": 971.2213915511966,
+  "timestamp": "2026-12-29T22:29:13+09:00",
+  "eta_seconds": 4052.3375302653376,
   "eta_scope": "remaining queries in this stage at observed rate, excluding validation",
-  "sample_key": "charades-timelens_02752",
-  "existing_nodes": 3027,
+  "sample_key": "charades-timelens_00621",
+  "existing_nodes": 3921,
   "batch_capacity": 128,
-  "active_new_nodes": 0,
-  "active_resolved": 0.6422489775585681,
+  "active_new_nodes": 1024,
+  "active_resolved": 0.8137991718634409,
+  "active_unresolved": 0.18634803181927506,
+  "active_min_local": 0.1538579911703792,
   "state": "running",
   "worker": 1629387,
   "retries": 0,
-  "elapsed_seconds": 673.2151791527867,
+  "elapsed_seconds": 973.7651197239757,
   "memory_bytes": {
-    "anon": 10192355328,
-    "kernel": 2039742464,
-    "file": 158062325760,
-    "file_dirty": 20480,
+    "anon": 10065690624,
+    "kernel": 2042830848,
+    "file": 158255013888,
+    "file_dirty": 12288,
     "file_writeback": 0,
     "limit": 171798691840
   }
