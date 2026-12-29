@@ -29,7 +29,7 @@ def choose(scan, capacity):
     outstanding deficits. No local probability, grammar or GT filter.
     """
     need = max(0., .99 - scan.resolved)
-    deficits = {id(g): .95 * g[0] - g[1] for g in scan.groups.values() if g[1] < .95 * g[0]}
+    deficits = {id(g): .95 * g[0] - g[1] for g in scan.groups.values() if g[1] < (.95 - 1e-12) * g[0]}
     selected = []
     while scan.heap and len(selected) < capacity:
         item = heapq.heappop(scan.heap)
@@ -233,6 +233,7 @@ def main():
             if len(records) < 900:
                 verify_merge(read(VALID / "merge.json"))
                 info = {r["sample_key"]: r for r in csv_read(STORE / "queries.csv")}
+                sys.path.insert(0, str(PROJECT.parent / "_shared/timelens/runtime/timelens_deps"))
                 versions = {p: importlib.metadata.version(p) for p in
                             ("torch", "transformers", "tokenizers", "flash-attn")}
                 save(META / "environment.json", dict(timestamp=now(), versions=versions,

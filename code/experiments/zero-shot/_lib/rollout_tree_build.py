@@ -180,7 +180,7 @@ def summary(values):
 
 def metrics(stage, records):
     rows = [r["row"] for r in records]
-    below = [r for r in rows if r["resolved"] < .99]
+    below = [r for r in rows if r["resolved"] < .99 - 1e-12]
     totals = dict(queries=len(rows), nodes=sum(r["nodes"] for r in rows),
                   nodes_per_query=summary(r["nodes"] for r in rows),
                   resolved=summary(r["resolved"] for r in rows),
@@ -188,7 +188,7 @@ def metrics(stage, records):
                   unresolved=summary(r["unresolved"] for r in rows),
                   below_99=len(below), below_99_unresolved=summary(r["unresolved"] for r in below),
                   met_both=sum(r["met_both"] for r in records),
-                  local_below_95=sum(r["local_min"] < .95 for r in records))
+                  local_below_95=sum(r["local_min"] < .95 - 1e-12 for r in records))
     if stage == "merge":
         sums = defaultdict(Counter)
         for r in records:
@@ -289,7 +289,7 @@ def publish(stage, samples, records, progress, input_config=None):
     table = [dict({k: r["row"][k] for k in fields}, local_min=r["local_min"],
                   local_groups=r["local_groups"], met_both=r["met_both"]) for r in ordered]
     csv_write(METRICS / f"{stage}_coverage.csv", table)
-    csv_write(METRICS / f"{stage}_below_99.csv", [row for row in table if row["resolved"] < .99],
+    csv_write(METRICS / f"{stage}_below_99.csv", [row for row in table if row["resolved"] < .99 - 1e-12],
               list(table[0]))
     if stage == "expand":
         costs = [dict(sample_key=r["row"]["sample_key"], **r["cost"]) for r in ordered]
@@ -349,6 +349,8 @@ def merge():
             progress.add(record)
             progress.update("merging", sample_key=s["sample_key"])
     publish("merge", rows, records, progress, inputs)
+    from rollout_tree_example import example
+    example(STORE, METRICS / "merge_iou.csv")
 
 
 if __name__ == "__main__":

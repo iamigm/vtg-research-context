@@ -6,7 +6,6 @@ import signal
 import subprocess
 import sys
 import time
-import traceback
 from pathlib import Path
 
 from rollout_tree_build import (LOGS, META, MODEL_NAME, PROJECT, VALID, now, read, save, setup)
@@ -66,7 +65,8 @@ def run(stage):
                 t = time.monotonic()
                 if code is not None:
                     break
-                if t-last >= 20 or (state["phase"] != prev_phase and t-last >= 3):
+                if t-last >= 20 or (state["phase"] in ("gpu_smoke", "validating", "publishing")
+                                    and state["phase"] != prev_phase and t-last >= 3):
                     log(state, started, state="running", worker=proc.pid, retries=retry)
                     last, prev_phase = t, state["phase"]
                 mem = memory()
