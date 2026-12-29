@@ -33,3 +33,7 @@
 검증 50쌍에서 배치와 단건의 mIoU는 각각 0.3875와 0.4042였고, 5쌍에서 절대 차이가 5 pp 이상이었다. 이 수치는 전체 900 query나 새 T 배치의 평균 효과를 추정하지 않는다. [첫 분기](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_divergence.json) · [대응 점수](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json)
 
 사용자가 속도를 우선하도록 지시해 7,922개를 저장한 시점부터 2%의 불일치 기준을 진단용으로 전환했다. 그 전에 생성한 응답은 다시 만들지 않는다. 사전 지정 비교에 쓰는 V는 단건을 유지한다. 남은 T는 최대 8 query × 9조건을 묶는다. 입력 길이별로 padding 없이 prompt를 처리하고 시각과 KV cache를 행별로 분리한다. greedy, 512 token 상한과 EOS, 파서, 모델·가중치·dtype은 같다. T의 생성 방식과 query 순서가 함께 바뀌므로 V와 T의 차이를 해석할 때 이 한계를 고려한다.
+
+## 자동 판정 기록
+
+smoke 통과 회차는 1회차다. 수정 채점에서 단건과 달랐던 구간은 8/50개였다. 실제 최대 batch 크기는 V 1, T 72이다. 저장 기준 대비 1.0 pp 경고는 없었다.
