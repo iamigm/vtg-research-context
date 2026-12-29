@@ -6743,3 +6743,30 @@
 
 
 결과표 1406개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-29T22:08:32.831597+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1241개 코드·의존성 파일. 이전 commit: 46655249bf29d92c69d634487d63e7962ebda59d.
+
+추가 18 / 변경 0 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/rollout_tree.py
+- code/experiments/zero-shot/_lib/rollout_tree_build.py
+- code/experiments/zero-shot/_lib/rollout_tree_example.py
+- code/experiments/zero-shot/_lib/rollout_tree_expand.py
+- code/experiments/zero-shot/_lib/rollout_tree_gpu.py
+- code/experiments/zero-shot/_lib/rollout_tree_run.py
+- code/experiments/zero-shot/_lib/rollout_tree_sources.py
+- code/experiments/zero-shot/_lib/rollout_tree_time.py
+- code/experiments/zero-shot/_lib/test_rollout_tree_time.py
+- evidence/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/history.csv
+- evidence/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/queries.csv
+- evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metrics/merge.json
+- evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metrics/merge_below_99.csv
+- evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metrics/merge_coverage.csv
+- conversations/01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.md
+- conversations/01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.md
+- conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md
+
+결과표 1410개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

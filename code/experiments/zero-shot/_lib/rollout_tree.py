@@ -1,0 +1,357 @@
+"""Read the compact rollout store on CPU. No torch, model, or inference imports.
+
+Pass token keys as a sequence, e.g. ("The", " event"), never as re-tokenized
+text. All returned probabilities use the original denominator unless the
+field explicitly describes a conditional quantity. No top-k renormalization.
+"""
+from __future__ import annotations
+
+import csv
+import fcntl
+import json
+import lzma
+import math
+import os
+import re
+import sys
+from collections import Counter, defaultdict
+from contextlib import contextmanager
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+from rollout_tree_time import ROOT, advance
+
+PROJECT = Path(__file__).resolve().parents[1]
+STORE = PROJECT / "artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query"
+RUN = PROJECT / "artifacts/runs/rollout/rollout_tree/pilot/900"
+MODEL = Path("/home/irteam/backbones/models/Qwen3-VL-8B-Instruct")
+DATASETS = ("charades-timelens", "activitynet-timelens", "qvhighlights-timelens")
+VOCAB_SIZE = 151936
+MIN_P = 1e-5
+LIMIT = 32768
+HISTORY_FIELDS = ["date", "experiment", "new_nodes", "total_nodes"]
+# Deep continuations can be present in the source even after an interval ends.
+sys.setrecursionlimit(max(10000, sys.getrecursionlimit()))
+
+
+def now():
+    return datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds")
+
+
+def rounded(p):
+    if not 0 <= p <= 1:
+        raise ValueError(f"non-probability {p!r}")
+    return float(format(p, ".4g"))
+
+
+def probability(edge):
+    return edge[0] if isinstance(edge, list) else edge
+
+
+def token_text(key):
+    # Non-unique single-token strings are incomplete UTF-8 pieces, never
+    # structural time digits. Preserve the distinct keys on every read.
+    return "\ufffd" if re.fullmatch(r"#\d+", key) else key
+
+
+class Codec:
+    """Used only at source ingestion/inference. CPU readers need no tokenizer."""
+    def __init__(self, model=MODEL):
+        from tokenizers import Tokenizer
+        tok = Tokenizer.from_file(str(model / "tokenizer.json"))
+        self.text = [tok.decode([i], skip_special_tokens=False) for i in range(VOCAB_SIZE)]
+        multiplicity = Counter(self.text)
+        self.key = [s if s and multiplicity[s] == 1 and "\ufffd" not in s
+                    and not re.fullmatch(r"#\d+", s) else f"#{i}"
+                    for i, s in enumerate(self.text)]
+        self.ids = {s: i for i, s in enumerate(self.key)}
+        assert len(self.ids) == VOCAB_SIZE
+
+    def compact(self, nodes):
+        """Prefix tuples, never decoded text, determine ancestor identity."""
+        branches = {path: {} for path in nodes}
+        for path, distribution in nodes.items():
+            branch = branches[path]
+            for tid, p in distribution.items():
+                child = branches.get(path + (tid,))
+                if child is not None:
+                    branch[self.key[tid]] = [rounded(p), child]
+                elif p >= MIN_P:
+                    branch[self.key[tid]] = rounded(p)
+        root = branches[()]
+        if count_nodes(root) != len(nodes):
+            raise ValueError("disconnected source prefix")
+        return root
+
+    def top(self, distribution):
+        if len(distribution) != 30:
+            raise ValueError("expected native top 30")
+        return {self.key[i]: rounded(p) for i, p in distribution.items() if p >= MIN_P}
+
+
+def count_nodes(tree):
+    count, stack = 0, [tree]
+    while stack:
+        branch = stack.pop()
+        count += 1
+        stack.extend(e[1] for e in branch.values() if isinstance(e, list))
+    return count
+
+
+def iter_trees(store=STORE, dataset=None):
+    """Stream (sample_key, tree) in cohort order within each dataset."""
+    if dataset is not None and dataset not in DATASETS:
+        raise ValueError(dataset)
+    for name in (dataset,) if dataset else DATASETS:
+        with lzma.open(Path(store) / f"{name}.jsonl.xz", "rt", encoding="utf8") as src:
+            for line in src:
+                record = json.loads(line)
+                yield record["q"], record["tree"]
+
+
+def load_tree(sample_key, store=STORE):
+    for key, tree in iter_trees(store, sample_key.rsplit("_", 1)[0]):
+        if key == sample_key:
+            return tree
+    raise KeyError(sample_key)
+
+
+def _walk(tree, prefix):
+    if isinstance(prefix, str):
+        raise TypeError("prefix must be a sequence of token keys")
+    state, reach = ROOT, 1.
+    for key in prefix:
+        if tree is None or key not in tree:
+            raise KeyError(f"missing edge {key!r} (unknown probability)")
+        edge = tree[key]
+        reach *= probability(edge)
+        state = advance(state, token_text(key))
+        tree = edge[1] if isinstance(edge, list) else None
+    return tree, state, reach
+
+
+def next_tokens(tree, prefix=(), vocab_size=VOCAB_SIZE):
+    """Known next probabilities and full-entropy bounds (nats), up to rounding."""
+    branch, _, reach = _walk(tree, prefix)
+    probs = {key: probability(e) for key, e in (branch or {}).items()}
+    omitted = max(0., 1. - math.fsum(probs.values()))
+    h = -math.fsum(p * math.log(p) for p in probs.values() if p > 0)
+    low = h - (omitted * math.log(omitted) if omitted else 0.)
+    high = low + omitted * math.log(max(1, vocab_size - len(probs)))
+    return dict(probabilities=probs, reach=reach, expanded=branch is not None,
+                unresolved=omitted, stored_entropy_contribution_nats=h,
+                entropy_nats_bounds=(low, high))
+
+
+class Scan:
+    """Incremental mass accounting. A resolved prefix absorbs its whole subtree."""
+    def __init__(self, tree, *, search=False, start_filter=None, prefix=()):
+        branch, state, self.reach = _walk(tree, prefix)
+        self.pairs = defaultdict(float)
+        self.invalid = self.unresolved = self.resolved = 0.
+        self.start_filter = start_filter
+        self.start_unknown = self.selected_unresolved = self.selected_invalid = 0.
+        self.groups = {}  # exact token prefix -> [reach, resolved mass]
+        self.heap = [] if search else None
+        if branch is None or state.invalid or state.pair is not None:
+            self._finish(state, 1., ())
+        else:
+            self.visit(branch, state, 1., tuple(prefix), ())
+
+    def _finish(self, state, mass, groups):
+        if state.pair is not None:
+            self.pairs[state.pair] += mass
+            self.resolved += mass
+            for group in groups:
+                group[1] += mass
+        elif state.invalid:
+            self.invalid += mass
+            if (self.start_filter is not None and state.start is not None
+                    and self.start_filter(state.start)):
+                self.selected_invalid += mass
+        else:
+            self.unresolved += mass
+            if state.start is None:
+                self.start_unknown += mass
+            elif self.start_filter is not None and self.start_filter(state.start):
+                self.selected_unresolved += mass
+
+    def visit(self, branch, state, mass, path, groups):
+        from heapq import heappush
+        stack = [(branch, state, mass, path, groups)]
+        while stack:
+            node, st, w, parent, ancestors = stack.pop()
+            # Four-digit rounding can make a row slightly exceed 1. Never
+            # subtract this excess from genuine unexplored sibling mass.
+            rest = max(0., 1. - math.fsum(map(probability, node.values())))
+            if rest:
+                self._finish(st, rest * w, ancestors)
+            for key, edge in node.items():
+                child = advance(st, token_text(key))
+                weight = w * probability(edge)
+                route = parent + (key,)
+                groups = ancestors
+                if child.group and weight >= .01:
+                    group = [weight, 0.]
+                    self.groups[route] = group
+                    groups = ancestors + (group,)
+                if child.pair is not None or child.invalid:
+                    self._finish(child, weight, groups)
+                elif isinstance(edge, list):
+                    stack.append((edge[1], child, weight, route, groups))
+                else:
+                    self._finish(child, weight, groups)
+                    if self.heap is not None and weight > 0.:
+                        heappush(self.heap, (-weight, route, child, groups, node))
+
+    def expand(self, candidate, distribution):
+        negative, path, state, groups, parent = candidate
+        edge = parent[path[-1]]
+        if isinstance(edge, list):
+            raise ValueError("attempted replacement of a stored distribution")
+        parent[path[-1]] = [edge, distribution]
+        self.unresolved += negative
+        if state.start is None:
+            self.start_unknown += negative
+        self.visit(distribution, state, -negative, path, groups)
+
+    def local_min(self):
+        return min((done / reach for reach, done in self.groups.values()), default=1.)
+
+    def done(self):
+        return self.resolved >= .99 and self.local_min() >= .95
+
+    def totals(self):
+        return dict(resolved=self.resolved, unresolved=max(0., self.unresolved),
+                    invalid=self.invalid, rounding_excess=max(
+                        0., self.resolved + self.unresolved + self.invalid - 1.))
+
+
+def branch_distribution(tree, prefix=()):
+    """Distribution conditional on reaching the given token prefix."""
+    scan = Scan(tree, prefix=prefix)
+    return dict(pairs=dict(scan.pairs), reach=scan.reach, **scan.totals())
+
+
+def pair_distribution(tree):
+    return branch_distribution(tree)
+
+
+def probability_sum(tree, condition):
+    scan = Scan(tree)
+    mass = math.fsum(p for (s, e), p in scan.pairs.items() if condition(s, e))
+    return dict(probability=mass, **scan.totals())
+
+
+def end_distribution(tree, start_condition):
+    """Conditional on known matching starts. Also give absolute missing mass."""
+    scan = Scan(tree, start_filter=start_condition)
+    ends = defaultdict(float)
+    for (s, e), p in scan.pairs.items():
+        if start_condition(s):
+            ends[e] += p
+    known = math.fsum(ends.values()) + scan.selected_unresolved + scan.selected_invalid
+    return dict(end={e: p / known for e, p in ends.items()} if known else None,
+                joint=dict(ends), known_start_mass=known,
+                unresolved_given_known_start=scan.selected_unresolved / known if known else None,
+                invalid_given_known_start=scan.selected_invalid / known if known else None,
+                unknown_start_mass=scan.start_unknown, **scan.totals())
+
+
+def attach(tree, prefix, distribution, *, edge_probability=None):
+    """Attach one native top-30 mapping (token key -> probability) in memory.
+
+    A previously omitted edge requires its original probability. Attach ancestors
+    before children. Existing nodes and all their probabilities are immutable.
+    """
+    if isinstance(prefix, str) or not prefix:
+        raise ValueError("supply a nonempty sequence of exact token keys")
+    parent, _, _ = _walk(tree, prefix[:-1])
+    if parent is None:
+        raise KeyError("parent distribution is unavailable")
+    key = prefix[-1]
+    if isinstance(parent.get(key), list):
+        return False
+    p = parent.get(key, edge_probability)
+    if p is None:
+        raise ValueError("the omitted edge's raw probability is required")
+    if len(distribution) != 30 or not all(isinstance(k, str) for k in distribution):
+        raise ValueError("expected all 30 next-token probabilities keyed by token string")
+    if min(distribution.values()) < 0 or math.fsum(distribution.values()) > 1.00003:
+        raise ValueError("invalid native probabilities")
+    children = {k: rounded(v) for k, v in distribution.items() if v >= MIN_P}
+    parent[key] = [rounded(p), children]
+    return True
+
+
+def encode_record(key, tree):
+    line = json.dumps({"q": key, "tree": tree}, ensure_ascii=False,
+                      allow_nan=False, separators=(",", ":")) + "\n"
+    return lzma.compress(line.encode(), preset=2)
+
+
+def csv_write(path, rows, fields=None):
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with tmp.open("w", encoding="utf8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields or list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    tmp.replace(path)
+
+
+def csv_read(path):
+    with path.open(encoding="utf8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+@contextmanager
+def exclusive(store):
+    store.mkdir(parents=True, exist_ok=True)
+    # Lock the directory descriptor without placing extra files in the store.
+    fd = os.open(store, os.O_DIRECTORY)
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        yield
+    finally:
+        os.close(fd)
+
+
+def append_query(sample_key, additions, *, experiment, input_hash, store=STORE):
+    """Persist additions as (prefix, top30, omitted_edge_p_or_None) triples.
+
+    The caller selects a store matching its model and prompt. This additionally
+    checks the sample's complete tensor digest and holds the writer lock.
+    """
+    store = Path(store)
+    with exclusive(store):
+        rows = csv_read(store / "queries.csv")
+        row = next(r for r in rows if r["sample_key"] == sample_key)
+        if row["input_hash"] != input_hash:
+            raise ValueError("different input tensors")
+        dataset = row["dataset"]
+        target = store / f"{dataset}.jsonl.xz"
+        tmp = target.with_suffix(".xz.tmp")
+        added = None
+        try:
+            with tmp.open("wb") as dst:
+                for key, tree in iter_trees(store, dataset):
+                    if key == sample_key:
+                        added = sum(attach(tree, path, top, edge_probability=p)
+                                    for path, top, p in additions)
+                        if not added:
+                            return 0
+                        scan = Scan(tree)
+                        row.update(nodes=count_nodes(tree), **scan.totals())
+                    dst.write(encode_record(key, tree))
+            if added is None:
+                raise KeyError(sample_key)
+            history = csv_read(store / "history.csv")
+            history.append(dict(date=now(), experiment=experiment, new_nodes=added,
+                                total_nodes=sum(int(r["nodes"]) for r in rows)))
+            tmp.replace(target)
+            csv_write(store / "queries.csv", rows)
+            csv_write(store / "history.csv", history, HISTORY_FIELDS)
+            return added
+        finally:
+            tmp.unlink(missing_ok=True)
+

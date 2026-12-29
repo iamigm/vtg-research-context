@@ -32,6 +32,9 @@ Nested300⊂600⊂900, 데이터셋별300 query. 공간통제v1은 두공간목�
 - [finetuning_Cha-TimeLens_256_BeliefUpdate — 구현하고 H200 1장에서 지금 파일럿을 시작해. 사용자가 이 Ncloud VS Code Codex에 구현과 파일럿 시작을 승인했다. 계획](../conversations/01a2a525-d5b1-7680-9962-05c2d4bf09f9.md) — active
 - [finetuning_Cha-TimeLens_256_BeliefUpdate — 구현하고 H200 1장에서 지금 파일럿을 시작해. 사용자가 이 Ncloud VS Code Codex에 구현과 파일럿 시작을 승인했다. 계획](../conversations/01a2a525-e4d2-7913-bd97-a01be61073a6.md) — active
 - [\# Pointwise 2차: 메모 주입 실험 (pilot 900) — 무인 야간 실행\](../conversations/01a2be09-e069-7272-9caa-89cc18199e43.md) — active
+- [# 실험 명세서: zero-shot baseline rollout tree 통합과 확장](../conversations/01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.md) — active
+- [# 실험 명세서: zero-shot baseline rollout tree 통합과 확장](../conversations/01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.md) — active
+- [# 실험 명세서: zero-shot baseline rollout tree 통합과 확장](../conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md) — active
 ## 코드 백업
 
 아래는 현재 구현의 연결이다. 역사적 실행 revision의 증명은 아니다. 공용 dependency는 [shared](shared.md)를 참조한다.

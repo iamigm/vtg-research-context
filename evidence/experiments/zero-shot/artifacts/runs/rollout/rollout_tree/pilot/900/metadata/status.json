@@ -1,0 +1,33 @@
+{
+  "stage": "merge",
+  "phase": "published",
+  "model": "Qwen3-VL-8B-Instruct",
+  "completed": 900,
+  "total": 900,
+  "percent": 100,
+  "by_dataset": {
+    "charades-timelens": 300,
+    "activitynet-timelens": 300,
+    "qvhighlights-timelens": 300
+  },
+  "by_model": {
+    "Qwen3-VL-8B-Instruct": 900
+  },
+  "nodes": 2414509,
+  "stage_elapsed_seconds": 78.28438131138682,
+  "timestamp": "2026-12-29T22:08:31+09:00",
+  "eta_seconds": 0,
+  "eta_scope": "remaining queries in this stage at observed rate, excluding validation",
+  "state": "complete",
+  "exit_code": 0,
+  "retries": 0,
+  "elapsed_seconds": 79.1552975513041,
+  "memory_bytes": {
+    "anon": 8171233280,
+    "kernel": 2051166208,
+    "file": 159253168128,
+    "file_dirty": 749568,
+    "file_writeback": 0,
+    "limit": 171798691840
+  }
+}
