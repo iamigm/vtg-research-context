@@ -17,7 +17,7 @@
 
 신규 항목에는 사용을 중단한 이유와 그 근거를 함께 기록한다. 정확한 시각을 모르면 원본 부재를 확인한 수집 시각을 적는다. 이미 보관한 사본은 새 코드로 덮어쓰지 않는다.
 
-[현재 웹 IDE 경로](https://github.com/iamigm/vtg-research-context/tree/main) · [실험 목록](https://github.com/iamigm/vtg-research-context/blob/230ff07d7165c518df7ee7ccbb5d71a5fc02d55c/EXPERIMENTS.md) · [수집 기준](https://github.com/iamigm/vtg-research-context/blob/230ff07d7165c518df7ee7ccbb5d71a5fc02d55c/AGENTS.md) · [Qwen 보고서 배포](https://github.com/iamigm/local-ai-studio/tree/main/deploy)
+[현재 웹 IDE 경로](https://github.com/iamigm/vtg-research-context/tree/main) · [실험 목록](https://github.com/iamigm/vtg-research-context/blob/1e7580580e806d87d9b0c8ba00b6971248465c41/EXPERIMENTS.md) · [수집 기준](https://github.com/iamigm/vtg-research-context/blob/1e7580580e806d87d9b0c8ba00b6971248465c41/AGENTS.md) · [Qwen 보고서 배포](https://github.com/iamigm/local-ai-studio/tree/main/deploy)
 
 <!-- result-studio -->
-[보고서·결과 뷰어 및 생성 코드](https://github.com/iamigm/local-ai-studio/tree/17f7bf6440f7c935f7edd093df2aaa4cdbec2af5/vtg)
+[보고서·결과 뷰어 및 생성 코드](https://github.com/iamigm/local-ai-studio/tree/9a4d404b2df1c93c9a8a8fa3dae47e8f6bb093a0/vtg)
