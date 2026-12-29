@@ -2,20 +2,36 @@
   "schema": 1,
   "files": [
     {
+      "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/acceleration.json.measurements",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/acceleration.json.measurements",
+      "sha256": "686d2edb6d64517e0a3f6242d09cfc1b381dac1046416ec277a48ffc1bfb6a06",
+      "bytes": 836,
+      "kind": "extracted_result",
+      "source_sha256": "6af9a005473915f07888a10ffcefc40d30d0fd859a446ba1ffca3b61da121342"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json.measurements",
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/batch_impact.json.measurements",
+      "sha256": "36b189db5ca2c70b19b83fe4063b2287f52baacbc486c8c70bde70bcb3969238",
+      "bytes": 12374,
+      "kind": "extracted_result",
+      "source_sha256": "21d4299300dbb0ad25b4d7013980fbd47aac4ab462fa3dec5124a01736e80e0a"
+    },
+    {
       "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/design.json",
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/design.json",
-      "sha256": "b1d157725f2eb13bae1715fe4ba7a46678fbfdf657fe1aeb51f4c7a0925122c7",
+      "sha256": "b290e592a27b66ef3133046c976dda03d92559c72d67bd31b79792a47504f54b",
       "bytes": 592,
       "kind": "result_file",
-      "source_sha256": "b1d157725f2eb13bae1715fe4ba7a46678fbfdf657fe1aeb51f4c7a0925122c7"
+      "source_sha256": "b290e592a27b66ef3133046c976dda03d92559c72d67bd31b79792a47504f54b"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/postprocess_test.json.measurements",
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/postprocess_test.json.measurements",
-      "sha256": "73c4f7dfce913f2d59fa0a6b5aff4dd7b10375420e2607d0906651ef554fe90c",
+      "sha256": "2a3c7f8f437729098b12428b3224af2a458533f2980a2338a592d61fc5a7bef7",
       "bytes": 670,
       "kind": "extracted_result",
-      "source_sha256": "7ec0e60a765a7a9fdc0bff0f0c12bfa8a278a441c86733b0117b44a4a3a318f2"
+      "source_sha256": "32a4f96edb1b7c3a804527f0427f1ec8bbcee7dc809fd85356cf942368828281"
     },
     {
       "path": "experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/analyses/comparisons.json",

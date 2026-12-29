@@ -15,6 +15,8 @@ def write_live():
 
 본 평가 대상은 19조건 × 900 query입니다. 전체 채점과 CSV 검증을 마치면 이 페이지에 최종 보고서가 표시됩니다. 그 전에는 [실행 상태]({rel(META/'status.json',D)})에서 검증 단계와 완료한 응답 수를 확인할 수 있습니다.
 
+종료 token이 없어도 유효한 구간이 읽히면 tIoU를 계산합니다. 기존 응답에도 같은 기준을 적용합니다. 영상과 메모의 입력, greedy decoding, 최대 512 token은 유지하며 CUDA Graph로 생성 단계를 가속했습니다. 주 비교 세 가지가 있는 V는 단건으로 유지하고, 긴 응답이 많은 T는 실행 도중부터 최대 72개씩 처리합니다. 배치와 단건 차이의 사후 분석은 [판단 기록](DEVIATIONS.md)에 정리했습니다.
+
 [실험 설계](SPEC.md) · [판단 기록](DEVIATIONS.md)
 """)
 def build(final):
@@ -25,12 +27,15 @@ def build(final):
         if (VALID/'smoke_1.json').is_file() and not (META/'inference_complete.json').exists():
             sm=read(VALID/'smoke_1.json')
             lines=['# Pointwise integration · pilot 900 query · 검증 중간 기록',
-                   '이 페이지에는 실행 전 검증 결과만 표시합니다. 본 평가의 분모는 조건별 900 query입니다.',
-                   f"20 query × 19조건에서 {sm['parsed']}/380개({sm['parse_rate']*100:.2f}%)가 파싱됐습니다. 종료 token과 구간 길이 조건까지 만족한 답은 {sm['valid']}/380개입니다. 오류는 {len(sm['errors'])}건입니다.",
+                   '이 페이지는 실행 전 검증과 채점 변경 기록입니다. 본 평가의 분모는 조건별 900 query입니다.',
+                   f"20 query × 19조건에서 {sm['parsed']}/380개({sm['parse_rate']*100:.2f}%)가 파싱됐습니다. 기존에 종료 token까지 요구했을 때 유효한 답은 {sm['valid']}/380개입니다. 오류는 {len(sm['errors'])}건입니다.",
                    f"[smoke 판정]({rel(VALID/'smoke_1.json',D)}) · [실행 상태]({rel(META/'status.json',D)})"]
             if (VALID/'batch_single.json').is_file():
                 ck=read(VALID/'batch_single.json')
-                lines.extend([f"단건과 배치의 구간이 {ck['different']}/50개({ck['rate']*100:.1f}%) 달라 본 실행 최대 batch 크기는 {ck['limit']}입니다.",f"[50개 대응 결과]({rel(VALID/'batch_single.json',D)})"])
+                lines.extend([f"최초 판정에서 단건과 배치의 구간이 {ck['different']}/50개({ck['rate']*100:.1f}%) 달라 최초에는 batch 크기 {ck['limit']}로 실행했습니다.",f"[50개 대응 결과]({rel(VALID/'batch_single.json',D)})"])
+            if (VALID/'rescoring.json').exists():
+                rc=read(VALID/'rescoring.json')
+                lines.append(f"수정 명세에 따라 답이 끝나지 않아도 유효한 구간을 채점합니다. smoke에서 {rc['smoke_valid']}/380개가 유효하고, 배치와 단건의 차이는 {rc['batch_different']}/50개입니다. 사용자 지시로 2% 기준은 진단용으로 전환하고, V는 단건으로 유지하며 남은 T는 최대 72개씩 처리합니다. [재채점 검증]({rel(VALID/'rescoring.json',D)})")
             atomic(D/'APPENDIX.md','\n\n'.join(lines)+'\n')
     old=read(E/'artifacts/maintenance/family_catalog.json')
     smoke=read(META/'manifest.json')['smoke_keys']
