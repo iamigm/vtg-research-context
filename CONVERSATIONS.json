@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T22:08:32.831597+09:00",
+  "observed_at": "2026-12-29T22:13:28.429896+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -809,13 +809,13 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.md",
-      "sha256": "60a4a6e52fe507e42d6dc2eec93ef44130d94c89d6db804d488056ba2ae46f6e",
-      "bytes": 18610,
+      "sha256": "b4f5de601c767242600ae2dbf9f5b04c2bc73c9a95ebd4e0e9e45bcb70420289",
+      "bytes": 18963,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-27-01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.jsonl",
-      "source_modified_at": "2026-12-29T22:08:34.401032+09:00",
-      "messages": 2,
+      "source_modified_at": "2026-12-29T22:09:34.478780+09:00",
+      "messages": 3,
       "last_user_message": "2026-12-29T13:02:28.037Z",
-      "turn_running": true,
+      "turn_running": false,
       "retained_snapshot": false
     },
     {
@@ -826,13 +826,13 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.md",
-      "sha256": "2cea2e54b4eec94e70f7d97ef636ea530cde4d741f942d8bb72d25ef5eca9154",
-      "bytes": 18290,
+      "sha256": "d7a30b714f560e858f61f80361b1074e28efac54c648d60da05017fc39e00a81",
+      "bytes": 18593,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-32-01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.jsonl",
-      "source_modified_at": "2026-12-29T22:08:49.303970+09:00",
-      "messages": 1,
+      "source_modified_at": "2026-12-29T22:13:22.630875+09:00",
+      "messages": 2,
       "last_user_message": "2026-12-29T13:02:32.460Z",
-      "turn_running": true,
+      "turn_running": false,
       "retained_snapshot": false
     },
     {

@@ -1,12 +1,12 @@
 # 실험별 정량 결과표
 
-2026-12-29 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,410개를 아래에 연결했다. 현재 확인한 압축 표 41개를 더하면 총 1,451개다.
+2026-12-29 [실험 목록](../EXPERIMENTS.json)에 포함된 표 1,411개를 아래에 연결했다. 현재 확인한 압축 표 41개를 더하면 총 1,452개다.
 
 [압축 CSV 목록과 복원 방법](SERVER_TABLES.md) · 현재 확인 41개 · 이전 사본 0개 · 사본 없음 0개
 
 이전 사본과 사본이 없는 표는 현재 합계에서 제외했다. 행 수는 열 이름과 빈 줄을 제외한 레코드 수다. 질의 하나에 여러 조건이나 토큰이 대응할 수 있어 표본 수와 다를 수 있다.
 
-## 기준선·숫자 불확실성·후보 탐색 · 63개
+## 기준선·숫자 불확실성·후보 탐색 · 64개
 
 | 실행·분석 경로 | 결과표 | 행 수 | 열 수 |
 | --- | --- | ---: | ---: |
@@ -34,6 +34,7 @@
 | rollout/deterministic/pilot/900 | [start_end_coupling.csv](../evidence/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/start_end_coupling.csv) | 2 | 16 |
 | rollout/rollout_tree/pilot/900 | [merge_below_99.csv](../evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metrics/merge_below_99.csv) | 871 | 9 |
 | rollout/rollout_tree/pilot/900 | [merge_coverage.csv](../evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metrics/merge_coverage.csv) | 900 | 9 |
+| rollout/rollout_tree/pilot/900 | [merge_iou.csv](../evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metrics/merge_iou.csv) | 2 | 9 |
 | uncertainty/span_head/pilot/300 | [paired.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/span_head/pilot/300/metrics/paired.csv) | 600 | 18 |
 | uncertainty/span_head/pilot/300/provenance/aborted_old_cohort/reports | [paired.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/span_head/pilot/300/provenance/aborted_old_cohort/reports/paired.csv) | 20 | 19 |
 | uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis | [candidate_axis.csv](../evidence/experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/full/9404/digit_correctness/blue_analysis/metrics/candidate_axis.csv) | 24 | 14 |
