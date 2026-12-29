@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-29T09:00:00.000872+09:00",
+  "observed_at": "2026-12-29T12:00:00.004839+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -59,8 +59,8 @@
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/metadata/status.json",
-      "source_modified_at": "2026-12-29T08:59:53.123128+09:00",
-      "sha256": "de01cf62a739ff5ac82c14ae8cc72d42096ad778c9f03ecd9847f35e41133e3d"
+      "source_modified_at": "2026-12-29T12:00:05.286983+09:00",
+      "sha256": "a71a1967436196e791b745260b10f96d3881222bd37cf08773aaafce44b9dcf5"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/query/pointwise_probe/pilot/900/metadata/status.json",

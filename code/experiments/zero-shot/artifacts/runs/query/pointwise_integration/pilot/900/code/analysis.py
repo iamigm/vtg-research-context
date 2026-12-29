@@ -1,5 +1,6 @@
 """Evaluate the frozen 900 queries, retain the full answer table and audit the export."""
 from study import *
+from scoring import evaluated,rescore,score_fields
 import numpy as np
 from pointwise_probe_analysis import DATASETS,DATASET_LABEL
 from collections import Counter, defaultdict
@@ -13,8 +14,7 @@ def bounds(pair):
 def one(q,r,m):
     mode,c=m.split('+');k=q['sample_key']
     assert r['method']==m and r['sample_key']==k and r['config']==digest(CONFIG)
-    parsed=parse_result(r['raw'],r['eos'])
-    assert all(r[f]==parsed[f] for f in parsed)
+    r=evaluated(r)
     pair=r['pair'];rule=q['rules'].get(c)
     start,end=bounds(pair);s,e=bounds(rule and rule['pair'])
     return dict(sample_key=k,dataset=q['dataset'],input_mode=mode,condition=c,model_output=r['raw'],
@@ -23,7 +23,8 @@ def one(q,r,m):
         input_tokens=r['input_tokens'],seconds=r['seconds'],query=q['query'],duration=q['duration'],gt_start=q['gt'][0],gt_end=q['gt'][1],
         stored_greedy_iou=q['greedy_iou'],parse_ok=int(r['parse_ok']),stopped_on_eos=int(r['eos']),valid=int(r['valid']),
         visual_tokens=r['visual_tokens'],output_tokens=len(r['ids']),batch_size=r['batch_size'],computed_input_tokens=r['computed_input_tokens'],
-        label_errors=rule['errors'] if rule else '',sample_order=q['order'])
+        label_errors=rule['errors'] if rule else '',sample_order=q['order'],scoring=r['scoring'],
+        decoder=r.get('decoder','eager'),readable_without_eos=int(r['valid'] and not r['eos']))
 def scores(v):
     v=np.asarray(v)
     return dict(n=len(v),mIoU=float(v.mean()),R03=float(100*(v>=.3).mean()),R05=float(100*(v>=.5).mean()),
@@ -72,6 +73,7 @@ def summarize(rows,records):
             if m!=SAVED:
                 sub=[records[m][j] for j in ix]
                 summary.update(parse_failures=sum(1-r['parse_ok'] for r in sub),invalid=sum(1-r['valid'] for r in sub),
+                     readable_without_eos=sum(r['readable_without_eos'] for r in sub),
                      missing_eos=sum(1-r['stopped_on_eos'] for r in sub),iou_decoy=mean(r['iou_decoy'] for r in sub),
                      comparisons={a:gains(arr,vals[a][ix]) for a in (BASE,SAVED)})
                 if m!=BASE:
@@ -143,6 +145,10 @@ def audit(rows,summary):
                 a=float(a);b=float(b);lo,hi=gt
                 overlap=max(0,min(b,hi)-max(a,lo))
                 return overlap/((b-a)+(hi-lo)-overlap)
+            parsed=score_fields(row['model_output'],bool(int(row['stopped_on_eos'])))
+            assert int(row['valid'])==parsed['valid'] and int(row['parse_ok'])==parsed['parse_ok']
+            assert list(map(str,bounds(parsed['pair'])))==[row['start'],row['end']]
+            assert int(row['readable_without_eos'])==int(parsed['valid'] and not parsed['eos'])
             v=score(row['start'],row['end'],q['gt'])
             assert abs(v-float(row['iou']))<1e-11 and abs(score(row['start'],row['end'],q['decoy'])-float(row['iou_decoy']))<1e-11
             if m!=BASE:
@@ -160,16 +166,28 @@ def main():
     t0=time.monotonic()
     rows=readqueries();rec={m:[] for m in METHODS}
     assert len(rows)==900
+    rc=rescore(final=True)
     for i,q in enumerate(rows):
         q['order']=i+1
         for m in METHODS:rec[m].append(one(q,read(A/'checkpoints'/m/(q['sample_key']+'.json')),m))
     write_csv(rec)
     summary,comparisons,vals=summarize(rows,rec)
+    summary['scoring']={k:rc[k] for k in ('scoring','totals','restored_prechange','as_of')}
+    for m,items in rec.items():
+        for name in ('valid','readable_without_eos'):
+            assert sum(r[name] for r in items)==rc['by_method'][m].get(name,0)
     assert abs(summary['A_check']['stored']-.5193)<.00005
     write(VALID/'A_check.json',summary['A_check'])
     write(ANS/'summary.json',summary);write(ANS/'comparisons.json',comparisons)
     write(VALID/'answer_audit.json',audit(rows,summary))
-    cost=compute(rows,rec);write(COST/'summary.json',cost)
+    cost=compute(rows,rec)
+    if (COST/'graph.json').exists():cost['graph']=read(COST/'graph.json')
+    cost['batch_policy']=read(META/'batch_handoff.json')['policy']
+    if (COST/'text_batch.json').exists():cost['text_batch']=read(COST/'text_batch.json')
+    cost['decoder_rows']=dict(Counter(r['decoder'] for group in rec.values() for r in group))
+    assert all(r['batch_size']==1 for m,group in rec.items() if m.startswith('V+') for r in group)
+    cost['max_batch_by_mode']={mode:max(r['batch_size'] for m,group in rec.items() if m.startswith(mode+'+') for r in group) for mode in 'VT'}
+    write(COST/'summary.json',cost)
     from reporting import render
     render(rows,rec,summary,comparisons,vals,cost)
     write(VALID/'report.json',dict(timestamp=stamp(),seconds=time.monotonic()-t0,
