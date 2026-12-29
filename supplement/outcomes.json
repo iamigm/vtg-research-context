@@ -21760,7 +21760,7 @@
   ],
   "schema": 1,
   "studio": {
-    "commit": "17f7bf6440f7c935f7edd093df2aaa4cdbec2af5",
+    "commit": "9a4d404b2df1c93c9a8a8fa3dae47e8f6bb093a0",
     "manifest": "ccef789bca5fad2af84298ac499a9f5fe4153e3f",
     "moved": {
       "experiments/_lib/build_index.py": "14dfd15ca0e04fa184040920ba9287b088328af4",
