@@ -5,14 +5,16 @@
       "bytes": 236,
       "kind": "result_file",
       "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/compute_cost/text_batch.json",
-      "sha256": "0292eca8713d4a6e15e45c5ac22961b987562e427082b53b0c665a7036c563b0"
+      "sha256": "0292eca8713d4a6e15e45c5ac22961b987562e427082b53b0c665a7036c563b0",
+      "source_sha256": "0292eca8713d4a6e15e45c5ac22961b987562e427082b53b0c665a7036c563b0"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/compute_cost/wall.json",
       "bytes": 169,
       "kind": "result_file",
       "path": "experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/compute_cost/wall.json",
-      "sha256": "9aff025316e42f91f445a57c0e325e3d2813bbcc7b110fe6efedcc3cff183b25"
+      "sha256": "9aff025316e42f91f445a57c0e325e3d2813bbcc7b110fe6efedcc3cff183b25",
+      "source_sha256": "9aff025316e42f91f445a57c0e325e3d2813bbcc7b110fe6efedcc3cff183b25"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/validation/acceleration.json.measurements",
