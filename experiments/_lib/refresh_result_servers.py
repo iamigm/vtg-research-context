@@ -1,4 +1,5 @@
 """Stop individual experiment viewers and ensure one detached shared server."""
+import argparse
 import json
 import os
 import signal
@@ -15,6 +16,11 @@ LEGACY = {
     'timelens_entropy_integrated_serve.py', 'timelens_digit_correctness_serve.py',
     'timelens_full_digit_serve.py', 'serve_gallery.py', 'serve_report.py',
 }
+parser = argparse.ArgumentParser(description=__doc__)
+action = parser.add_mutually_exclusive_group()
+for option in ('status', 'stop', 'restart'):
+    action.add_argument('--' + option, action='store_true')
+command = parser.parse_args()
 records = []
 shared = []
 for proc in Path('/proc').iterdir():
@@ -27,19 +33,44 @@ for proc in Path('/proc').iterdir():
             continue
         script = scripts[0]
         name = Path(script).name
-        if name == 'serve_index.py':
+        if name == 'serve_index.py' and Path(script).resolve() == (ROOT / '_lib/serve_index.py').resolve():
             shared.append(int(proc.name))
-        elif name in LEGACY or (name == 'serve.py' and 'consistency_v1' in script):
+        elif not (command.stop or command.status) and (
+                name in LEGACY or (name == 'serve.py' and 'consistency_v1' in script)):
             os.kill(int(proc.name), signal.SIGTERM)
             records.append({'pid': int(proc.name), 'script': script, 'action': 'stopped'})
     except (OSError, UnicodeError):
         continue
-# --restart applies changes to the common server without reviving old viewers.
-if '--restart' in sys.argv:
+if command.status:
+    if not shared:
+        raise SystemExit('Result Studio is not running.')
+    with urlopen('http://127.0.0.1:8780/', timeout=4) as response:
+        if response.status != 200 or '실험 목록' not in response.read().decode():
+            raise SystemExit('Result Studio failed its HTTP check.')
+    print(f'Result Studio · port 8780 · PID {shared[0]} · HTTP 200')
+    raise SystemExit(0)
+
+def running(pid):
+    try:
+        return bool(Path('/proc', str(pid), 'cmdline').read_bytes())
+    except FileNotFoundError:
+        return False
+
+
+if command.restart or command.stop:
     for pid in shared:
         os.kill(pid, signal.SIGTERM)
+    for _ in range(50):
+        if not any(running(pid) for pid in shared):
+            break
+        time.sleep(.1)
+    else:
+        raise SystemExit('Result Studio is still stopping.')
     shared = []
-    time.sleep(.3)
+    if command.stop:
+        (STATE / 'servers.json').write_text(json.dumps({'active_server': None}) + '\n')
+        print('Result Studio stopped.')
+        raise SystemExit(0)
 for pid in shared[1:]:
     os.kill(pid, signal.SIGTERM)
 if not shared:

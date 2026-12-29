@@ -353,18 +353,11 @@ def summarize(samples):
             with (relocate_path(OUT/(name+'.csv'))).open('w') as stream:
                 fields=list(dict.fromkeys(k for row in data for k in row))
                 writer=csv.DictWriter(stream, fieldnames=fields);writer.writeheader();writer.writerows(data)
-    body=[]
-    for dataset, group in summaries.items():
-        for order in ORDERS:
-            x=group.get(order)
-            if x:body.append(f"<tr><td>{dataset}</td><td>{order}</td><td>{x['completed']}</td><td>{x['mean_gt_mass']}</td></tr>")
-    page='<!doctype html><meta charset="utf-8"><title>TimeLens input order</title><style>body{font:16px/1.6 system-ui;max-width:1200px;margin:30px auto}td,th{padding:10px;border-bottom:1px solid #ccc}table{border-collapse:collapse}</style><h1>TimeLens: answer → video attention</h1>'
-    page+=f'<p>완료 {len(paired):,} / {len(samples):,} pairs · {len(rows):,} runs · {now()}</p>'
-    page+='<p>Primary: consumed answer rows, layers 8–21, mean heads/tokens. Predictive rows are also saved. Partial results are provisional; compare paired samples.</p>'
-    page+='<p><a href="summary.json">Summary</a> · <a href="sample_metrics.csv">Metrics</a> · <a href="paired_metrics.csv">Paired metrics</a> · <a href="status.json">Status</a></p>'
-    page+='<table><tr><th>Dataset</th><th>Order</th><th>n</th><th>GT attention mass</th></tr>'+''.join(body)+'</table>'
-    page+='<h2>Paired attention plots</h2><ul>'+''.join(f'<li><a href="{r["dataset"]}/{r["sample_key"]}/comparison.png">{r["sample_key"]}</a></li>' for r in paired if (relocate_path(OUT/r['dataset']/r['sample_key']/'comparison.png')).exists())+'</ul>'
-    write_result_text((relocate_path(OUT/'report.html')), page)
+    from attention_reports import input_order_html
+    def has_plot(row):
+        return relocate_path(OUT/row['dataset']/row['sample_key']/'comparison.png').exists()
+    page = input_order_html(summaries, ORDERS, paired, samples, rows, now, has_plot)
+    write_result_text(relocate_path(OUT/'report.html'), page)
     return len(paired), len(rows)
 
 

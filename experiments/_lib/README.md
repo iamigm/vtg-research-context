@@ -1,5 +1,7 @@
 # 실험 디렉터리 관리 도구
 
+뷰어와 보고서의 작성 원본은 [Local AI Studio의 Result Studio](../../local-ai-studio/result-studio/README.md)에 둔다. 이 디렉터리와 프로젝트별 `_lib/`에서 [배포 목록](../artifacts/maintenance/result_studio_deployment.json)에 포함된 파일은 실행본이다. 원본을 변경한 뒤 `local-ai-studio/`에서 `./manage.sh result-studio deploy`와 `./manage.sh result-studio check`를 실행한다.
+
 결과 경로 변환, 정리 검증, 뷰어 검증을 위한 공통 코드다. 가상환경과 외부 의존성은 [별도 공통 자원](../_shared/README.md)에 둔다. 실험별 구현은 각 실험의 `_lib/`에 둔다.
 
 - `result_layout.py`: 기존 경로를 정리된 실제 위치로 해석
@@ -27,3 +29,13 @@
 - `check_bookmark_refresh.py`: 전체 실험 접근성, 고정·정렬·검색, 범위·분석·appendix 문서 전환, index/실험 새로고침 독립성, 선택 상태 유지와 모바일 검증. 최신 결과는 `../artifacts/maintenance/bookmark_refresh_validation.json`에 기록한다.
 
 - `report_appendices.py`: 의미별 section 선택으로 핵심 MD와 `APPENDIX.md`를 분리한다. `build_index.py`에서 실행하며 모든 원문 section·수치·링크를 순서 주석으로 보존한다. 기존 상세 MD도 대표 뷰의 `appendix` 메뉴에서 탐색한다.
+
+## 결과 행 순서
+
+기본값은 묶음별로 부모 직후에 자손을 두고 같은 단계에서 자연 알파벳순으로 표시한다. 수동 순서를 우선한다. 새 화면의 묶음과 부모는 `data-result-group`과 `data-result-parent`로 연결한다.
+
+상세 뷰어는 공통 진입점 `history_controls.js`에서 `result_rows.js`와 `result_rows.css`를 불러온다. 비교 구간의 점 손잡이를 드래그하거나 포커스한 다음 방향키, Home, End로 이동한다. 표와 카드에서는 **행 순서**를 열고 각 행의 손잡이 또는 화살표로 옮긴 뒤 **적용**한다. **기본 순서**로 복원할 수 있다.
+
+- 순서는 브라우저의 localStorage에 프로젝트·계열·범위·분석·비교 영역별로 저장한다. 같은 분석의 pilot 규모와 query 사이에는 순서를 공유한다. 실제 점수와 입력, 원본 예측 및 다운로드 파일은 바뀌지 않는다.
+- 새 구간 비교 영역에는 `data-result-order="영역 식별자"`, 그 직계 자식 중 이동할 행에만 `data-result-row="방법 식별자"`를 지정한다. 식별자는 query마다 달라지는 수치와 분리한다. 축과 범례에는 지정하지 않는다. 기존 DOM 형식의 대응 규칙은 `result_rows.js`에서 관리한다.
+- 통합 서버 8780이 실행 중일 때 `experiments/`에서 `_shared/timelens/.venv_recovered/bin/python -B _lib/check_result_rows.py`를 실행하면 전체 catalog의 상세 화면과 대표 뷰 내 모바일·데스크톱 조작을 확인한다. `--embedded`는 대표 뷰의 상세 조작만 검사한다.

@@ -1,20 +1,130 @@
 # Pointwise integration · Zero-shot · pilot 900 query
 
-문장에 적힌 사건이 영상의 어느 구간에서 일어나는지 Qwen3-VL-8B-Instruct에 물었다. 영상만 보고 답하는 A와, 64개 시점의 메모를 함께 읽는 V, 영상 없이 길이와 메모만 읽는 T를 비교했다. 같은 메모에서 연속한 시점의 점수 합이 가장 큰 구간을 택하는 1차 규칙 R1도 평가했다.
+Qwen3-VL-8B-Instruct가 문장에 묘사된 사건의 시작과 끝을 영상에서 찾는 실험이다. 1차에서는 영상 전체를 보고 구간(span)을 직접 생성하거나, 64개 시각에서 사건이 진행 중인지 따로 분류한 뒤 하나의 span으로 묶었다. 2차 Pointwise integration에서는 이 분류 결과를 prompt에 text로 넣으면 모델이 더 정확한 span을 생성하는지 확인했다.
 
-세 데이터셋에서 각 300개씩 고정한 900 query와 고유 영상 892개를 썼다. V 10조건과 T 9조건을 합쳐 17,100개 응답을 채점했다. 구간이 무효인 응답도 0점으로 분모에 포함했다.
+Charades-TimeLens, ActivityNet-TimeLens, QVHighlights-TimeLens에서 각 300개씩 고정한 pilot 900 query와 고유 영상 892개를 썼다. 영상이 있는 V 10조건과 영상 없이 text만 주는 T 9조건에서 총 17,100개 응답을 평가했다. 1차와 2차는 같은 query를 썼다.
 
-영상만 본 A의 mIoU는 0.5183였다. 같은 모델이 한 장씩 보고 판단한 메모를 넣으면 0.5175로 -0.08 pp, 정답에서 만든 메모는 0.6043로 +8.60 pp, 가짜 메모는 0.5171로 -0.12 pp 차이가 났다.
+## 영상에 timestamp별 분류 결과를 더하면 더 정확해졌나?
 
-## 무엇을 어떻게 셌나
+영상과 query만 사용한 Direct span generation의 2차 재실행(V+none)에서 mIoU는 0.5183였다. 각 시각에 가장 가까운 frame 한 장에서 얻은 label을 추가하면 0.5175로 -0.08 pp 차이였다. 영상 전체로 분류한 label을 추가한 조건은 0.5254였다. 정답 구간(GT)에서 만든 label을 넣으면 0.6043로 +8.60 pp, 가짜 구간의 label을 넣으면 0.5171로 -0.12 pp 차이가 났다.
 
-정답 구간(GT)과 예측의 시간 교집합 길이를 합집합 길이로 나눈 값이 tIoU다. mIoU는 query별 tIoU 평균(0–1), R@τ는 반올림 전 tIoU가 τ 이상인 query 수를 전체 query 수로 나눈 백분율이다. 값이 높을수록 GT와 잘 맞는다. Δ는 비교 조건에서 기준을 뺀 차이이며 mIoU 차이는 100을 곱해 pp로 쓴다.
+tIoU는 예측과 GT가 겹치는 시간 ÷ 두 구간의 합집합 길이다. mIoU는 query별 tIoU의 평균(0–1), R@τ는 반올림 전 tIoU가 τ 이상인 query 수 ÷ 전체 평가 query 수 × 100(%)이다. 모두 높을수록 좋다. 유효한 span이 없으면 0점으로 분모에 포함한다. Δ는 비교 방법에서 각 표에 명시한 대조 조건을 뺀 차이다. mIoU 차이는 100을 곱해 pp로 표시한다.
 
-truth는 GT의 시점별 정답, own-single은 한 장씩 보여 준 1차 답, own-B는 영상 전체와 시각을 보여 준 1차 답이다. own-single-prob는 한 장씩 본 모델의 yes 확률이다. decoy는 GT와 길이가 같고 겹침을 최소화한 가짜 구간이다. flip은 truth의 각 라벨을 지정 확률로 뒤집는다.
+## 1차에서 네 조건은 무엇을 입력받고 무엇을 출력했나?
 
-## 사전 지정한 세 비교에서 차이는 얼마나 컸나
+Qwen3-VL-8B-Instruct에 system prompt 없이 user turn 하나로 묻는다. 영상이나 이미지가 있으면 text보다 먼저 넣는다. 네 조건 모두 각 출력 위치에서 확률이 가장 높은 token을 사용한다. A는 문장을 생성한다. B와 두 C 조건은 첫 생성 위치의 token distribution만 계산하고 문장을 생성하지 않는다.
 
-기준 A는 재실행 V+none이다. 저장 Greedy의 원본 mIoU는 0.5193이며 재실행 차이는 -0.10 pp다. 두 답의 유효 구간이 다른 query는 179/900개다. 절대 차이는 경고 기준 1.0 pp 이내다.
+| 조건 | 방법 | visual context | query당 질문 | 모델 출력 |
+| --- | --- | --- | --- | --- |
+| A | Direct span generation | full video | 1회 | span |
+| B | Frame-level classification, full-video context | full video | 64회 | timestamp별 label, P(yes) |
+| C-single | Frame-level classification, single-frame context | 가장 가까운 frame 1장 | 64회 | timestamp별 label, P(yes) |
+| C-grid | Frame-level classification, local-grid context | 앞뒤 ±0.5초의 3×3 grid | 64회 | timestamp별 label, P(yes) |
+
+B, C-single, C-grid는 길이 D초인 영상을 64등분하고 각 칸의 중앙을 묻는다. i = 1,…,64일 때 tᵢ = (i − 0.5) × D / 64다. 실제 timestamp는 0.1초 단위로 반올림한다. 반올림 전 간격은 30초 영상에서 약 0.47초, 180초 영상에서 약 2.81초다. 이 64개는 질문할 시각이며 A와 B의 영상 frame 수는 길이에 따라 달라진다.
+
+### A · Direct span generation
+
+- **입력** 목표 2 FPS, frame당 목표 약 100,352 pixel인 영상 전체와 사건을 설명한 문장. 두 frame씩 시간축으로 병합하고 각 쌍에 `<1.3 seconds>` 같은 timestamp token을 붙인다.
+- **처리** query당 1회 묻는다. 모델이 시작과 끝을 한 문장으로 생성한다. 중간 label이나 temporal grouping은 없다.
+- **출력** 예를 들어 “The event happens in 12.0 - 18.5 seconds”에서 숫자 두 개를 읽으면 12.0–18.5초가 최종 span이다.
+
+`Please find the visual event described by the sentence '{query}', determining its starting and ending times. The format should be: 'The event happens in <start time> - <end time> seconds'.`
+
+### B · Frame-level classification, full-video context
+
+- **입력** A와 같은 영상 tensor와 사건 설명. 질문에 한 번에 하나씩 tᵢ초를 숫자로 적는다.
+- **처리** query당 64회 묻는다. 영상의 timestamp token으로 해당 시각을 찾아 사건이 진행 중인지 판단한다. 64개 대화는 독립적이다.
+- **출력** label 64개와 frame-level score 64개를 저장한다. label에 temporal grouping을 적용해 span을 얻는다.
+
+`Is the event described by '{query}' in progress at {t} seconds of the video? Answer with one word: yes, no, or unclear.`
+
+### C-single · Frame-level classification, single-frame context
+
+- **입력** tᵢ에 가장 가까운 원본 frame 한 장과 사건 설명. 영상 전체나 숫자로 된 시각은 주지 않는다.
+- **처리** query당 64회 묻는다. 그 이미지에서 사건이 진행 중인지 묻는다. 각 이미지를 별도의 대화에서 평가한다.
+- **출력** label 64개와 frame-level score 64개를 저장한다. label에 temporal grouping을 적용해 span을 얻는다.
+
+`Is the event described by '{query}' in progress in this image? Answer with one word: yes, no, or unclear.`
+
+### C-grid · Frame-level classification, local-grid context
+
+- **입력** tᵢ 전후 ±0.5초에서 0.125초 간격으로 고른 frame 9장을 시간순으로 붙인 3×3 이미지 한 장과 사건 설명. 가운데 칸은 C-single과 같은 원본 frame이다.
+- **처리** query당 64회 묻는다. 주변 칸을 함께 보고 가운데 칸의 순간을 판단한다. 영상 밖이거나 같은 frame이 중복되는 칸은 회색으로 비운다.
+- **출력** label 64개와 frame-level score 64개를 저장한다. label에 temporal grouping을 적용해 span을 얻는다. 2차 입력에는 쓰지 않았다.
+
+`This image is a 3 by 3 grid of consecutive video frames in time order from top left to bottom right. Is the event described by '{query}' in progress at the moment shown in the center cell? Answer with one word: yes, no, or unclear.`
+
+B와 두 C 조건은 query마다 서로 독립적인 질문 64개를 처리한다. 다른 timestamp의 질문과 답은 볼 수 없다. 첫 생성 위치의 token distribution에서 가장 확률이 높은 token을 yes, no, unclear 중 하나로 분류한다. 이것이 frame-level classification의 label이다. 별도로 전체 어휘의 softmax에서 yes의 대소문자와 앞 공백을 달리한 6개 첫 token의 확률을 더한 P(yes)를 frame-level score로 저장한다. label은 P(yes)를 50%에서 나눠 만든 값과 다를 수 있다.
+
+## 64개 label은 어떻게 span 하나가 되나?
+
+B, C-single, C-grid에서는 모델 호출을 여기서 마친다. 고정된 temporal grouping(R1)이 아래 순서로 span을 계산한다.
+
+1. 64개 label을 시간순으로 놓고 yes는 +1, no는 −1, unclear는 0으로 바꾼다.
+2. 연속된 timestamp 묶음 중 합이 가장 큰 하나를 고른다. 합이 같으면 더 긴 묶음, 길이도 같으면 더 이른 묶음을 택한다.
+3. 첫 timestamp와 바로 앞 timestamp의 중간을 시작으로, 마지막 timestamp와 바로 뒤 timestamp의 중간을 끝으로 잡는다. 영상 양 끝에서는 0초와 D초를 쓴다.
+4. 최대 합이 0 이하면 span이 없다. 해당 query의 tIoU는 0이고 평가 분모에 포함한다.
+
+### C-grid에서 중간에 no가 있어도 한 구간으로 묶이는 예
+
+길이 177.56초인 영상에서 남자가 초콜릿 파이를 양손으로 들어 카메라에 보여 주는 사건의 GT는 132–145초다. 아래는 전체 64개 중 49–58번이다. 번호는 1부터 세며, 0부터 세면 48–57번이다. [이 query의 49번 timestamp 열기](../../viewer.html?view=pilot%2F900%2Fdetail.html#key=activitynet-timelens_02911&method=V%2Bown-single&stage=1&timestamp=49)
+
+| timestamp 번호 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 시각 (초) | 134.6 | 137.3 | 140.1 | 142.9 | 145.7 | 148.4 | 151.2 | 154.0 | 156.8 | 159.5 |
+| C-grid label | yes | yes | no | yes | yes | yes | no | no | no | yes |
+| 누적 합 | 1 | 2 | 1 | 2 | 3 | 4 | 3 | 2 | 1 | 2 |
+
+49–54번에는 yes 5개와 no 1개가 있어 합이 4다. 58번까지 늘리면 2로 줄어든다. 전체에서 선택된 49–54번의 시작은 (131.8 + 134.6) / 2 = 133.2초, 끝은 (148.4 + 151.2) / 2 = 149.8초다. GT와 겹치는 시간은 11.8초, 합집합은 17.8초여서 tIoU는 0.6629다.
+
+### 조건을 바꿀 때 무엇이 함께 달라지나?
+
+| 비교 | 같은 것 | 달라지는 것 |
+| --- | --- | --- |
+| A ↔ B | 같은 영상 tensor | span을 한 번에 묻고 모델이 생성하는지, timestamp별로 묻고 temporal grouping으로 합치는지가 달라진다. |
+| B ↔ C-single | 사건 진행 여부를 묻는 방식과 temporal grouping | 영상 전체와 숫자로 적은 시각을 주던 입력이 해당 frame 한 장으로 바뀐다. visual context와 spatial resolution도 달라진다. |
+| C-single ↔ C-grid | 중앙의 원본 frame, canvas 크기와 temporal grouping | 앞뒤 ±0.5초가 추가된다. 중앙 frame이 한 칸으로 작아지고 질문도 가운데 칸을 지정한다. |
+
+B의 오류에는 사건을 알아보지 못한 경우와 숫자로 주어진 시각을 영상에서 찾지 못한 경우가 섞인다. 두 C 조건의 이미지 canvas는 A와 B의 한 frame보다 가로·세로가 각각 2배다. C-grid는 이 면적을 아홉 칸이 나눠 쓴다. 따라서 B와 C의 성능 차이를 visual context만의 효과로 해석하기 어렵다.
+
+### 같은 pilot 900 query의 1차 결과
+
+A는 저장된 Direct span generation의 예측을 썼다. B, C-single, C-grid는 각각 64개 label에 R1을 적용했다. 마지막 행은 GT 안의 timestamp에만 yes를 부여한 진단 결과다.
+
+| 1차 방법 | query | mIoU | R@0.3 (%) | R@0.5 (%) | R@0.7 (%) |
+| --- | --- | --- | --- | --- | --- |
+| A · 저장 결과 | 900 | 0.5193 | 67.67 | 54.56 | 39.67 |
+| B + R1 | 900 | 0.3872 | 49.67 | 35.00 | 23.56 |
+| C-single + R1 | 900 | 0.3607 | 47.00 | 36.11 | 26.67 |
+| C-grid + R1 | 900 | 0.3420 | 44.44 | 34.33 | 23.89 |
+| GT label에 grouping을 적용한 upper bound | 900 | 0.8993 | 99.00 | 96.89 | 93.00 |
+
+GT label에 grouping을 적용한 upper bound는 mIoU 0.8993로, 100점 척도에서 89.9점이다. GT label이 정확해도 64개 timestamp 사이에서 경계가 달라진다. GT 안에 timestamp가 하나도 없는 9/900개는 span이 없다. 이 값은 이 sampling과 R1에 한정한 참조값이다.
+
+## 2차에서는 어떤 정보를 prompt에 넣었나?
+
+2차에서는 B의 label(own-B), C-single의 label(own-single) 또는 frame-level score(own-single-prob)를 prompt에 text로 넣는다. 각 줄에는 “12.3s: yes” 또는 “12.3s: 83%”처럼 시각과 값이 들어간다. GT label(truth), 가짜 구간의 label(decoy), GT label을 확률적으로 뒤집은 조건(flip)도 비교한다. V와 T는 조건별로 query당 한 번씩 새 문장을 생성하고 그 문장에서 시작·끝을 읽는다. R1의 span을 prompt에 주지 않는다.
+
+| 비교 방법 | 입력 → 처리 → 출력 |
+| --- | --- |
+| V · 영상과 text | 영상 전체 → timestamp별 label 또는 score를 적은 text → 사건 구간을 묻는 질문 순으로 넣는다. V+none은 이 text를 생략하고 A를 재실행한다. |
+| T · text만 | 영상 길이 → V와 같은 64줄의 text → 사건 구간을 묻는 질문 순으로 넣는다. 영상은 제공하지 않는다. |
+| R1 · temporal grouping | 같은 64개 label을 숫자로 바꿔 span을 계산한다. 모델을 다시 호출하지 않는다. V와 T가 생성한 span과 별도로 비교한다. |
+
+V+own-single은 영상과 C-single의 label을, T+own-single은 영상 길이와 같은 label을 받는다. 두 조건 모두 query를 받는다. V+none은 별도 label과 score를 생략한 Direct span generation이다. C-grid의 출력은 1차 비교에만 썼다.
+
+own-single-prob는 P(yes)를 정수 %로 반올림한 값을 그대로 모델에 준다. 이 값으로 R1을 계산할 때만 50%를 decision threshold로 사용한다. 50% 초과는 yes, 미만은 no, 정확히 50%는 unclear다.
+
+### 같은 label 64개가 서로 다른 결과로 이어진 예
+
+초콜릿 파이 영상에서 C-single은 64개 timestamp에 모두 no로 답했다. R1은 합이 양수인 묶음을 찾지 못해 span이 없다. 영상과 이 label을 함께 받은 V+own-single은 133.0–141.0초를 생성했다.
+
+영상 없이 길이와 같은 label을 받은 T+own-single은 사건이 일어나지 않았다고 답했다. 그런데 설명에 첫 시각과 마지막 시각을 썼고 파서가 이를 1.4–176.2초로 읽어 채점했다. 이 사례에서는 원문 답과 채점에 쓰인 span이 다르다. [T+own-single 응답 원문 열기](../../viewer.html?view=pilot%2F900%2Fdetail.html#key=activitynet-timelens_02911&method=T%2Bown-single)
+
+## 사전 지정한 세 비교에서 차이는 얼마나 컸나?
+
+주 비교에서는 A를 2차에서 다시 실행한 V+none과 비교한다. 1차에 저장한 A의 mIoU는 0.5193(51.9점), V+none은 0.5183다. 재실행과 저장 결과의 차이는 -0.10 pp다. 두 답의 유효 구간이 다른 query는 179/900개다. 절대 차이는 경고 기준 1.0 pp 이내다.
 
 | 비교 | V 조건 | 기준 | Δ mIoU (pp) | 대응 95% 구간 (pp) |
 | --- | --- | --- | --- | --- |
@@ -25,11 +135,13 @@ truth는 GT의 시점별 정답, own-single은 한 장씩 보여 준 1차 답, o
 | P2 | V+truth | A (stored) | +8.50 | +6.78 ~ +10.30 |
 | P3 | V+decoy | A (stored) | -0.22 | -1.66 ~ +1.28 |
 
+V+own-single과 V+decoy의 95% 구간은 0을 포함했다. V+truth는 두 비교 모두에서 구간 전체가 0보다 컸다. GT에서 만든 label의 효과를 모델이 스스로 얻은 label에도 기대할 수 있는지는 이 결과만으로 판단하기 어렵다.
+
 고유 영상을 복원 추출하고 같은 영상에 속한 query와 두 방법의 답을 함께 유지했다. seed 42의 10,000회 차이 분포에서 2.5·97.5 백분위수를 사용했다. 각 구간은 개별 비교의 불확실성을 나타낸다. 다중비교 보정은 하지 않았다. 아래는 보조 분석이다.
 
-## 전체 조건의 성능은 어땠나
+## 전체 조건의 성능은 어땠나?
 
-아래 Δ는 재실행 A 대비다. 파싱 실패는 A의 파서가 시각 두 개를 읽지 못한 경우다. 종료 token(EOS)이 없어도 0 ≤ 시작 < 끝인 유한한 구간을 읽으면 채점했다. 무효 합계에는 파싱 실패와 이 조건을 만족하지 않는 구간을 센다. 저장 기준의 오류 항목은 재생성 집계에서 제외했다.
+아래 Δ는 V+none 대비다. A (stored)는 1차에서 저장한 A다. 파싱 실패는 A의 파서가 시각 두 개를 읽지 못한 경우다. 종료 token(EOS)이 없어도 0 ≤ 시작 < 끝인 유한한 구간을 읽으면 채점했다. 무효 합계에는 파싱 실패와 이 조건을 만족하지 않는 구간을 센다. 1차에 저장한 A의 오류 항목은 재생성 집계에서 제외했다.
 
 | 조건 | query | mIoU | Δ pp | R@0.3 % (Δ pp) | R@0.5 % (Δ pp) | R@0.7 % (Δ pp) | 파싱 실패 | 미종료 | 미종료 중 채점 | 무효 합계 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,27 +166,29 @@ truth는 GT의 시점별 정답, own-single은 한 장씩 보여 준 1차 답, o
 | T+flip30 | 900 | 0.0807 | -43.76 | 9.56 (-58.22) | 5.33 (-49.11) | 3.44 (-35.67) | 9 | 680 | 578 | 113 |
 | T+flip40 | 900 | 0.0832 | -43.51 | 9.78 (-58.00) | 6.22 (-48.22) | 4.00 (-35.11) | 12 | 729 | 614 | 127 |
 
-![메모별 V, T, R1의 mIoU 및 재실행 A](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/conditions.png)
+![frame-level label 또는 score에 따른 V, T, R1의 mIoU와 V+none](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/conditions.png)
 
-정확한 메모에서 R1은 0.8993, V는 0.6043, T는 0.8097다. V와 R1 사이에는 -29.50 pp 차이가 있다. truth는 GT에서 만든 진단용 메모라 실제 배포 시의 성능으로 볼 수 없다.
+GT label을 사용할 때 R1의 mIoU는 0.8993, V는 0.6043, T는 0.8097다. V와 R1 사이에는 -29.50 pp 차이가 있다. truth는 GT를 알아야 만들 수 있으므로 실제 배포 성능으로 해석할 수 없다.
 
-## 같은 메모에서 영상과 규칙은 어떤 차이를 만들었나
+## 같은 label 또는 score를 사용해도 모델과 temporal grouping이 다른 span을 고르나?
+
+C-single의 label을 썼을 때 V는 T보다 24.24 pp 높았다. GT label에서는 반대로 T가 V보다 20.54 pp 높았다. 어떤 label을 넣는지에 따라 두 방법의 순서가 달랐다.
 
 모델↔R1은 두 예측 구간 사이의 tIoU 평균이다. 어느 한쪽에라도 유효한 구간이 없으면 0점이다. 높으면 두 답이 비슷하다는 뜻이며 모델이 실제로 같은 계산을 했다는 증거는 아니다. V−T에는 영상 유무와 질문 문구가 함께 바뀐 효과가 담긴다.
 
-| 메모 | R1 mIoU | R1 없음 | V↔R1 | T↔R1 | V−T (pp) |
-| --- | --- | --- | --- | --- | --- |
-| truth | 0.8993 | 9 | 0.6012 | 0.7953 | -20.54 |
-| own-single | 0.3607 | 197 | 0.3609 | 0.3462 | +24.24 |
-| own-B | 0.3872 | 81 | 0.4089 | 0.6284 | +17.36 |
-| own-single-prob | 0.3615 | 197 | 0.3577 | 0.3182 | +24.63 |
-| decoy | 0.1016 | 18 | 0.1111 | 0.7804 | +42.01 |
-| flip10 | 0.7829 | 0 | 0.5254 | 0.2690 | +30.78 |
-| flip20 | 0.6558 | 0 | 0.4419 | 0.1391 | +41.74 |
-| flip30 | 0.4984 | 0 | 0.3471 | 0.0866 | +44.28 |
-| flip40 | 0.3325 | 0 | 0.2455 | 0.0962 | +42.82 |
+| label 또는 score의 출처 | R1 mIoU | R@0.3 (%) | R@0.5 (%) | R@0.7 (%) | R1 span 없음 (개) | V↔R1 | T↔R1 | V−T (pp) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| truth | 0.8993 | 99.00 | 96.89 | 93.00 | 9 | 0.6012 | 0.7953 | -20.54 |
+| own-single | 0.3607 | 47.00 | 36.11 | 26.67 | 197 | 0.3609 | 0.3462 | +24.24 |
+| own-B | 0.3872 | 49.67 | 35.00 | 23.56 | 81 | 0.4089 | 0.6284 | +17.36 |
+| own-single-prob | 0.3615 | 47.22 | 36.11 | 26.78 | 197 | 0.3577 | 0.3182 | +24.63 |
+| decoy | 0.1016 | 12.56 | 10.22 | 7.89 | 18 | 0.1111 | 0.7804 | +42.01 |
+| flip10 | 0.7829 | 90.22 | 86.00 | 77.78 | 0 | 0.5254 | 0.2690 | +30.78 |
+| flip20 | 0.6558 | 80.11 | 72.22 | 61.00 | 0 | 0.4419 | 0.1391 | +41.74 |
+| flip30 | 0.4984 | 64.89 | 53.89 | 41.78 | 0 | 0.3471 | 0.0866 | +44.28 |
+| flip40 | 0.3325 | 46.78 | 32.56 | 21.67 | 0 | 0.2455 | 0.0962 | +42.82 |
 
-## 가짜 구간을 얼마나 따랐나
+## 가짜 구간을 얼마나 따랐나?
 
 GT와 decoy가 겹치는 query는 153/900개다. 이 때문에 가짜 구간과의 일치도 일부는 GT와의 겹침에서도 생긴다.
 
@@ -85,15 +199,15 @@ GT와 decoy가 겹치는 query는 153/900개다. 이 때문에 가짜 구간과�
 
 ![두 입력 방식에서 모델과 GT 및 가짜 구간의 평균 tIoU](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/decoy.png)
 
-가짜 구간과의 평균 tIoU는 V에서 0.1121, T에서 0.7896다. 같은 메모를 줬을 때 두 입력 방식의 차이는 -67.76 pp다.
+가짜 구간과의 평균 tIoU는 V에서 0.1121, T에서 0.7896다. 같은 decoy label을 줬을 때 두 입력 방식의 차이는 -67.76 pp다.
 
-## 메모 오류가 어느 정도일 때 A와 만났나
+## GT label을 얼마나 뒤집으면 V+none과 mIoU가 같아지나?
 
-![지정 반전 확률에 따른 mIoU와 실제 메모의 오류율 위치](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/flip_curve.png)
+![지정 반전 확률에 따른 mIoU와 B와 C-single의 실제 label 오류율](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/flip_curve.png)
 
-선의 가로축은 지정 반전 확률이다. 마름모와 삼각형은 실제 라벨 오류율을 사용한다. 오류율은 64개 시점에서 truth와 다른 답의 총수 ÷ 전체 시점 수이며 unclear도 오류로 센다. 실제 메모의 오류는 독립 반전과 양상이 다를 수 있다.
+선의 가로축은 지정 반전 확률이다. 마름모와 삼각형은 실제 label 오류율을 사용한다. 오류율은 GT label과 다른 답의 총수 ÷ 전체 timestamp 수(900 × 64 = 57,600개)이며 unclear도 오류로 센다. 모델이 분류한 label의 오류는 독립 반전과 양상이 다를 수 있다.
 
-| 조건 | 실제 오류율 (%) | 라벨 정확도 (%) | V mIoU | T mIoU | R1 mIoU |
+| 조건 | 실제 오류율 (%) | label 정확도 (%) | V mIoU | T mIoU | R1 mIoU |
 | --- | --- | --- | --- | --- | --- |
 | truth | 0.00 | 100.00 | 0.6043 | 0.8097 | 0.8993 |
 | flip10 | 9.87 | 90.13 | 0.5649 | 0.2572 | 0.7829 |
@@ -103,17 +217,21 @@ GT와 decoy가 겹치는 query는 153/900개다. 이 때문에 가짜 구간과�
 | own-single | 17.15 | 82.85 | 0.5175 | 0.2751 | 0.3607 |
 | own-B | 26.65 | 73.35 | 0.5254 | 0.3519 | 0.3872 |
 
-인접한 두 측정값 사이를 직선으로 이은 근사치다. 교점은 실제 메모에 요구되는 보편적인 정확도 기준으로 해석할 수 없다.
+V의 mIoU는 반전 확률 30%에서 0.5235, 40%에서 0.5114였다. 이 두 확률 사이에서 V+none과 만난다. 
 
-| 방법 | A와 만나는 반전 확률 | A를 넘은 지정 확률 |
+아래 교점은 인접한 두 측정값 사이를 직선으로 이은 근사치다. 교점은 실제 frame-level classification에 요구되는 보편적인 정확도 기준으로 해석할 수 없다.
+
+| 방법 | V+none과 같은 반전 확률 | V+none을 넘은 지정 확률 |
 | --- | --- | --- |
 | V | 34.25% (기대 정확도 65.75%) | 0%, 10%, 20%, 30% |
 | T | 5.27% (기대 정확도 94.73%) | 0% |
 | R1 | 28.73% (기대 정확도 71.27%) | 0%, 10%, 20% |
 
-## 같은 평균 속에 개선과 악화가 얼마나 섞여 있나
+## 같은 평균 속에 개선과 악화가 얼마나 섞여 있나?
 
-각 query의 tIoU가 A보다 0.05 이상 높거나 낮은 횟수를 센다. 가운데 열은 절대 차이 0.05 미만이며 정확한 동률도 포함한다. 표준편차는 query 간 분산의 제곱근이며 평균의 오차가 아니다.
+V+own-single의 평균 차이는 -0.08 pp였다. 하지만 V+none보다 5 pp 이상 개선된 query는 192/900개, 5 pp 이상 악화된 query는 244/900개였다.
+
+각 query의 tIoU가 V+none보다 0.05 이상 높거나 낮은 횟수를 센다. 가운데 열은 절대 차이 0.05 미만이며 정확한 동률도 포함한다. 표준편차는 query 간 분산의 제곱근이며 평균의 오차가 아니다.
 
 | 조건 | +5 pp 이상 | ±5 pp 미만 | −5 pp 이하 | 정확한 동률 | 표준편차 | 25·50·75 백분위수 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -137,39 +255,39 @@ GT와 decoy가 겹치는 query는 153/900개다. 이 때문에 가짜 구간과�
 | T+flip30 | 56 | 143 | 701 | 103 | 0.1946 | 0.0000 / 0.0000 / 0.0363 |
 | T+flip40 | 53 | 145 | 702 | 105 | 0.2030 | 0.0000 / 0.0000 / 0.0415 |
 
-## 개별 답은 어떻게 달라졌나
+## 개별 답은 어떻게 달라졌나?
 
-아래 사례는 결과를 확인한 뒤 변화가 가장 큰 query를 골라 본 사후 분석이다. 사례의 크기를 전체 효과로 해석하지 않는다. 링크를 열면 원본 영상, 메모, 원문 답을 대조할 수 있다.
+아래 사례는 결과를 확인한 뒤 변화가 가장 큰 query를 골라 본 사후 분석이다. 사례의 크기를 전체 효과로 해석하지 않는다. 링크를 열면 원본 영상, prompt에 넣은 frame-level label 또는 score, 응답 원문을 대조할 수 있다.
 
-### V+own-single과 A의 차이가 가장 큰 사례
+### V+own-single이 V+none보다 가장 많이 개선된 사례
 
 [activitynet-timelens_01723](../../viewer.html?view=pilot%2F900%2Fdetail.html#key=activitynet-timelens_01723&method=V%2Bown-single) · A man is standing on a black stage
 
-이 query에서 A의 tIoU는 0.0123, V+own-single의 tIoU는 0.9833다. 차이는 +97.10 pp다.
+이 query에서 V+none의 tIoU는 0.0123, V+own-single의 tIoU는 0.9833다. 차이는 +97.10 pp다.
 
-![V+own-single과 A의 차이가 가장 큰 사례](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_gain.png)
+![V+own-single이 V+none보다 가장 많이 개선된 사례](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_gain.png)
 
-### V+own-single과 A의 차이가 가장 작은 사례
+### V+own-single이 V+none보다 가장 많이 악화된 사례
 
 [activitynet-timelens_03113](../../viewer.html?view=pilot%2F900%2Fdetail.html#key=activitynet-timelens_03113&method=V%2Bown-single) · A person appears in front of the camera riding a small green boat
 
-이 query에서 A의 tIoU는 1.0000, V+own-single의 tIoU는 0.0000다. 차이는 -100.00 pp다.
+이 query에서 V+none의 tIoU는 1.0000, V+own-single의 tIoU는 0.0000다. 차이는 -100.00 pp다.
 
-![V+own-single과 A의 차이가 가장 작은 사례](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_loss.png)
+![V+own-single이 V+none보다 가장 많이 악화된 사례](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_loss.png)
 
 ### 가짜 구간과 GT에 대한 V+decoy 일치도 차이가 가장 큰 사례
 
 [activitynet-timelens_03675](../../viewer.html?view=pilot%2F900%2Fdetail.html#key=activitynet-timelens_03675&method=V%2Bdecoy) · A man applies plaster to a wall with tools
 
-이 query에서 A의 tIoU는 0.4752, V+decoy의 tIoU는 0.0000다. 가짜 구간과의 tIoU는 0.9780다.
+이 query에서 V+none의 tIoU는 0.4752, V+decoy의 tIoU는 0.0000다. 가짜 구간과의 tIoU는 0.9780다.
 
 ![가짜 구간과 GT에 대한 V+decoy 일치도 차이가 가장 큰 사례](../../../../../artifacts/runs/query/pointwise_integration/pilot/900/figures/timeline_decoy.png)
 
-## 데이터셋별로 같은 결과가 나왔나
+## 데이터셋별로 같은 결과가 나왔나?
 
 ### Charades-TimeLens · 300 query · 고유 영상 296개
 
-재실행 A 대비 mIoU 차이는 V+own-single -2.21 pp, V+truth +10.46 pp, V+decoy -1.90 pp다.
+V+none 대비 mIoU 차이는 V+own-single -2.21 pp, V+truth +10.46 pp, V+decoy -1.90 pp다.
 
 | 조건 | query | mIoU | Δ pp | R@0.3 % (Δ pp) | R@0.5 % (Δ pp) | R@0.7 % (Δ pp) | 파싱 실패 | 미종료 | 미종료 중 채점 | 무효 합계 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -196,7 +314,7 @@ GT와 decoy가 겹치는 query는 153/900개다. 이 때문에 가짜 구간과�
 
 ### ActivityNet-TimeLens · 300 query · 고유 영상 297개
 
-재실행 A 대비 mIoU 차이는 V+own-single +0.90 pp, V+truth +9.26 pp, V+decoy +1.31 pp다.
+V+none 대비 mIoU 차이는 V+own-single +0.90 pp, V+truth +9.26 pp, V+decoy +1.31 pp다.
 
 | 조건 | query | mIoU | Δ pp | R@0.3 % (Δ pp) | R@0.5 % (Δ pp) | R@0.7 % (Δ pp) | 파싱 실패 | 미종료 | 미종료 중 채점 | 무효 합계 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -223,7 +341,7 @@ GT와 decoy가 겹치는 query는 153/900개다. 이 때문에 가짜 구간과�
 
 ### QVHighlights-TimeLens · 300 query · 고유 영상 299개
 
-재실행 A 대비 mIoU 차이는 V+own-single +1.06 pp, V+truth +6.08 pp, V+decoy +0.22 pp다.
+V+none 대비 mIoU 차이는 V+own-single +1.06 pp, V+truth +6.08 pp, V+decoy +0.22 pp다.
 
 | 조건 | query | mIoU | Δ pp | R@0.3 % (Δ pp) | R@0.5 % (Δ pp) | R@0.7 % (Δ pp) | 파싱 실패 | 미종료 | 미종료 중 채점 | 무효 합계 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

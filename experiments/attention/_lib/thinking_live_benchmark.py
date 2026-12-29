@@ -87,10 +87,8 @@ def report(records,done=False):
   a=[r['seconds'] for r in rows if r['mode']=='replay'];b=[r['seconds'] for r in rows if r['mode']=='live']
   if a and b:groups[order]={'replay_mean_seconds':statistics.mean(a),'live_mean_seconds':statistics.mean(b),'speedup':statistics.mean(a)/statistics.mean(b),'replay_trials':len(a),'live_trials':len(b)}
  pilot.write(relocate_path(OUT/'results.json'),dict(complete=done,trials=records,groups=groups,conditions='Shares GPU via MPS with four production workers; timings are preliminary and include per-trial validation. Input preparation and model load excluded. ABBA per input order.'))
- lines=['# 생성 중 attention 추출 속도 비교','',f'완료된 trial: {len(records)}/8','', '동일한 모델·입력·seed·생성 한도·FP32 저장 설정. 원본 4개 작업과 GPU를 공유하므로 독점 GPU 속도나 전체 실험 ETA를 확정하지 않는다. replay/live/live/replay 순서로 시간 변화의 영향을 줄인다. 전처리와 모델 로드 시간은 제외하고 생성·attention 계산·파일 저장·검증을 포함한다.','', '| 입력 순서 | replay 평균(초) | live 평균(초) | 배속 |','|---|---:|---:|---:|']
- for k,v in groups.items():lines.append(f"| {k} | {v['replay_mean_seconds']:.2f} | {v['live_mean_seconds']:.2f} | {v['speedup']:.3f}× |")
- lines+=['','video_query는 최대 128토큰, query_video는 최대 512토큰으로 제한한 부분 trace 벤치마크다. 전체 답변 길이 실험과 구분한다. 모든 방식은 실제 sampling을 수행하며 원본 token IDs 동일성과 상세/요약 attention 오차를 확인한다.']
- write_result_text((relocate_path(OUT/'REPORT.md')), '\n'.join(lines)+'\n')
+ from attention_reports import benchmark_summary
+ write_result_text(relocate_path(OUT/'REPORT.md'), benchmark_summary(records, groups))
 
 def main():
  import torch,decord
