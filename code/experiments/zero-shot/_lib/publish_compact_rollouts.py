@@ -1,17 +1,14 @@
 """Publish verified compressed storage. Keep the rollback copy until the final audit."""
 import argparse
 import concurrent.futures as cf
-from contextlib import contextmanager
 import fcntl
 import gzip
 import json
 import os
 from pathlib import Path
-import sys
 import time
-import traceback
 from compact_rollouts import RUNS, DEST, WORK, ROOT, DET, ATTR, RECO, STOCH, atomic, now, require
-from rollout_storage import ArchivePath, digest, encode, read_bytes, packed_path
+from rollout_storage import digest, encode, packed_path
 
 BACKUP = DEST/'pending_removal'
 CORE = ('search', 'reconsideration', 'stochastic', 'deterministic')

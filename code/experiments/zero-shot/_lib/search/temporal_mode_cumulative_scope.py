@@ -13,7 +13,7 @@ _configured=False
 
 
 def json_read(path):
-    return json.loads(_relocate_path(Path(path)).read_text())
+    return json.loads(Path(_relocate_path(Path(path))).read_text())
 
 
 def source_config():

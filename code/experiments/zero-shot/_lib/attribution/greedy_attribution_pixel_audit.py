@@ -19,7 +19,6 @@ from experiment_paths import source_file
 
 import argparse
 import contextlib
-import gzip
 import json
 import time
 from pathlib import Path

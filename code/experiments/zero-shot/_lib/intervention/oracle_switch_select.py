@@ -13,7 +13,6 @@ from attribution.greedy_attribution_core import read, sha, stored_path
 from result_layout import original_path
 import argparse
 import collections
-import gzip
 import hashlib
 import json
 import math
