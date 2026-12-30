@@ -58,7 +58,7 @@ def build():
     summary=dict(queries=300,runs=len(records),steps=steps_total,groups=groups)
     write_result_text((relocate_path(OUT/'summary.json')), json.dumps(summary,indent=2)+'\n')
     lines=['# TimeLens stochastic rollout: top-k vs top-p','',f'동일 pilot 300개 × 두 모델 × 두 sampling 방식 × {config["rollouts_per_variant"]}회 = {len(records):,}개 응답, {steps_total:,}개 생성 단계. 기존 zero-shot과 같은 입력 hash를 확인했다.','',
-        '**두 실험은 top-k만 적용(p=1) / top-p만 적용(k=0)하는 분리 실험이다.** Qwen3 k=20/p=0.8, Qwen2.5 라이브러리 기본 k=50/p=1.0을 사용한다. 모델 카드에서 k와 p를 함께 쓰는 설정 자체의 재현은 아니다. 매 단계에는 truncation 후 유한 score를 가진 후보 전체를 저장했다. 고정 top-30 기록은 하지 않는다.','',
+        '**두 실험은 top-k만 적용(p=1) / top-p만 적용(k=0)하는 분리 실험이다.** Qwen3 k=20/p=0.8, Qwen2.5 라이브러리 기본 k=50/p=1.0을 사용한다. 모델 카드에서 k와 p를 함께 쓰는 설정 자체의 재현은 아니다. 측정 시 truncation 후 유한 score를 가진 후보 전체를 저장했다. Qwen2.5 top-p는 이후 상위 30개와 선택한 토큰 확률, 전체 entropy 및 나머지 확률합으로 압축했다.','',
         'Qwen3 [모델 카드](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)는 일반 태스크에 temperature=0.7, top_k=20, top_p=0.8, repetition_penalty=1.0, presence_penalty=1.5를 제시한다. Presence penalty는 이미 생성된 토큰에 한 번씩 차감한다. 최대 길이는 zero-shot과 비교하도록 512토큰을 유지했다.','',config['qwen25_setting_note'],'',
         '설정 원문과 retrieval 시각/해시는 `sources/`에 보존했다. 실제 설정은 [config.json](config.json)에 기록했다. 각 sample/rollout의 seed는 sample ID·rollout 번호·42에서 SHA-256으로 결정하며 두 방식과 모델 사이에 동일하게 대응시켰다. 동일 seed는 서로 다른 분포에서 동일 응답을 보장하지 않는다.','',
         '| 모델 | 방식 | 벤치마크 | baseline mIoU (%) | rollout 평균 mIoU (%) | baseline R@.5 (%) | rollout 평균 R@.5 (%) | oracle any-of-5 R@.5 (%) | 평균 고유 응답 수 |','|---|---|---|---:|---:|---:|---:|---:|---:|']

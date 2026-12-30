@@ -45,7 +45,7 @@ CONFIG = dict(family='rollout/temporal_mode_search', queries=600, model=str(MODE
 
 
 def read(path):
-    return json.loads(_relocate_path(Path(path)).read_text())
+    return json.loads(Path(_relocate_path(Path(path))).read_text())
 
 
 def write(path, value):
@@ -61,7 +61,7 @@ def digest(value):
 
 
 def sha(path):
-    return hashlib.sha256(_relocate_path(Path(path)).read_bytes()).hexdigest()
+    return hashlib.sha256(Path(_relocate_path(Path(path))).read_bytes()).hexdigest()
 
 
 def stamp():

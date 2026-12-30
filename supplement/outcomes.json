@@ -22602,8 +22602,8 @@
   },
   "schema": 1,
   "studio": {
-    "commit": "1f41d88b8688ce224deac1a4072f5c49638052d1",
-    "manifest": "1e2bc83fa4e68363dffa6f09c6b7e9083e26c104",
+    "commit": "d1b34136a9ff8faac52d8c0b0b80068190c28c18",
+    "manifest": "22fa3232807bdd6eb01d905796ad66c20aa1297f",
     "moved": {
       "experiments/_lib/build_index.py": "a8818c513ce533e7d3359cf6980d9683afd07fbe",
       "experiments/_lib/check_bookmark_refresh.py": "a49c2bcf02a2eab4c856a8491867462049e300e3",
@@ -23116,7 +23116,7 @@
       "experiments/zero-shot/_lib/probability_completion_viewer.css": "b3a41d38ca0f8a168ed0980c5edae2040d7caaa2",
       "experiments/zero-shot/_lib/probability_completion_viewer.js": "84e5448847ef42ab3050d49e394acd4d4c86c4a5",
       "experiments/zero-shot/_lib/probability_compute_appendix.py": "9d1582144e2f13ba9ff17b9d29daecb276ab18a8",
-      "experiments/zero-shot/_lib/publish_compact_rollouts.py": "13720fdc5c41928213fcf7992c8ef31c94ef9c84",
+      "experiments/zero-shot/_lib/publish_compact_rollouts.py": "2cdb2fc7738cc45c539dd447a43780ce408b3d1e",
       "experiments/zero-shot/_lib/publish_token_viewer.py": "8a678058a1e01aa2a50f44de066c0f7ab882b1c4",
       "experiments/zero-shot/_lib/rollout/rollout_pilot_html_watch.py": "5b05e9487ee93dc13b8c79b91bc3b87c378c9e4b",
       "experiments/zero-shot/_lib/rollout/timelens_rollout_serve.py": "da36e4d04e3b65082e3b5057fd8d316d603f001d",
@@ -23166,7 +23166,7 @@
       "experiments/zero-shot/_lib/timelens_mmco_diagnose.py": "e6ecabb500a76de06fb2f93860c78dc5863883d4",
       "experiments/zero-shot/_lib/timelens_numeric_uncertainty.py": "8bdcfacbecb247005710035e865d44be495d7fb6",
       "experiments/zero-shot/_lib/timelens_prefix_entropy.py": "539a569af3ce6d2c6db3cf937f8da34a68fe3764",
-      "experiments/zero-shot/_lib/timelens_rollout_report.py": "fec39fcd3ef2264a5226f15f019a6403c2f9ae3d",
+      "experiments/zero-shot/_lib/timelens_rollout_report.py": "d430cb02cf84d71b51bca0a1fb99032d0a6e1a14",
       "experiments/zero-shot/_lib/timelens_span_markdown.py": "c87550e27ce7a2249df1821f7ea4321ba661fbfa",
       "experiments/zero-shot/_lib/timelens_span_report.py": "d48df508d319bd134bce925fb0eeae7ee616c3c3",
       "experiments/zero-shot/_lib/timelens_top30_report.py": "2402f4cfb5f4149cdd8e0f2eb9d025fdd6e1baba",

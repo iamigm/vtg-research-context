@@ -7914,3 +7914,26 @@
 - 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/REPORT.md
 
 결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-31T04:25:10.881185+09:00
+
+원본 파일 직접 관찰: 24개 실행, 1262개 코드·의존성 파일. 이전 commit: 4d553c55138d51993d38796c558afeeab4606a73.
+
+추가 2 / 변경 12 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/finish_compact_rollouts.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_compact_storage.py
+- code/experiments/zero-shot/_lib/compact_rollouts.py
+- code/experiments/zero-shot/_lib/publish_compact_rollouts.py
+- code/experiments/zero-shot/_lib/timelens_rollout_report.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_core.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_pixel_audit.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_select.py
+- code/experiments/zero-shot/_lib/rollout/rollout_distribution_integrate.py
+- code/experiments/zero-shot/_lib/search/event_tree_core.py
+- code/experiments/zero-shot/_lib/search/probability_budget_core.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_core.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_cumulative_scope.py
+- reports/experiments/zero-shot/artifacts/README.md
+
+결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

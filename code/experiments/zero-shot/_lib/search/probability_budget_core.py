@@ -13,12 +13,12 @@ BUDGETS=[512,1024,2048]
 # Family is part of the frozen generation hash.
 CONFIG=dict(family='rollout/probability_budget',queries=900,stages=[300,900],methods=METHODS,budgets=BUDGETS,default_budget=1024,per_query_per_method_cap=2048,early_stop_unseen_valid_mass=.01,top_p=.99,absolute_floor=.01,temperature=1.,sampling=False,inference_seeds=None,frame_sampling_fps=2,input_order='video_query',input_policy='reuse original frame IDs, PTS, HxW and tensor hashes',branch_policy='integer digits and decimal separator only; all other positions greedy; no fractional branch entropy',grammar='no extra grammar mask',clipping='[0,actual metadata duration]; require start<end and EOS; do not sort reversed endpoints',levin='global priority log(answer token depth) minus native log path probability; compare every token, including greedy positions',allocation='native frontier mass weighted service credits; root first numeric fork defines disjoint fixed groups; best native prefix then greedy completion within group',allocation_quantum=32,novelty_lambda=.1,novelty='native-mass-weighted mean of 1-max temporal IoU against completed intervals in other groups; unknown=0 bonus; native mass never divided by candidate count',kv_suffix_cache_bytes=8*2**30,checkpoint_policy='one cumulative search; actual decoder input positions including all replay; partial prefix materialization remains pending',entropy='exact clipped endpoint pair, conditional on observed valid mass; no entropy rebinning',scope='candidate proposal only; native-mass answer is a diagnostic proxy, not an independent verifier',prefill='shared once per query; attributed once per standalone method comparison; separately measured',time_limit=None)
 def stamp():return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat()
-def read(p):return json.loads(_relocate_path(Path(p)).read_text())
+def read(p):return json.loads(Path(_relocate_path(Path(p))).read_text())
 def write(p,v):
  p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);tmp=p.with_name(p.name+f'.{os.getpid()}.tmp');tmp.write_text(json.dumps(v,ensure_ascii=False,allow_nan=False)+'\n');tmp.replace(p)
 def sha(p):
  h=hashlib.sha256()
- with _relocate_path(Path(p)).open('rb') as f:
+ with Path(_relocate_path(Path(p))).open('rb') as f:
   for chunk in iter(lambda:f.read(4*1024*1024),b''):h.update(chunk)
  return h.hexdigest()
 def digest(v):return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':')).encode()).hexdigest()

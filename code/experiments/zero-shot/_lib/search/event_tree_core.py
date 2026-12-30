@@ -29,11 +29,11 @@ CONFIG=dict(family='rollout/event_tree_search',queries=900,cohort=str(COHORT),mo
  event_identity='temporal occurrence proxy, not semantic ground truth; same-context token trie nested in context/action search tree',
  version_identity='event_proposal_then_boundary_backtracking')
 
-def read(p):return json.loads(relocate_path(Path(p)).read_text())
+def read(p):return json.loads(Path(relocate_path(Path(p))).read_text())
 def write(p,value):
  p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);t=p.with_suffix(p.suffix+'.tmp');t.write_text(json.dumps(value,ensure_ascii=False,allow_nan=False)+'\n');t.replace(p)
 def signature(x):return hashlib.sha256(json.dumps(x,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-def sha(p):return hashlib.sha256(relocate_path(Path(p)).read_bytes()).hexdigest()
+def sha(p):return hashlib.sha256(Path(relocate_path(Path(p))).read_bytes()).hexdigest()
 def stamp():
  import datetime
  return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat()
