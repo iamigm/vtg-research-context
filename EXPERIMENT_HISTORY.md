@@ -6923,3 +6923,15 @@
 - conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md
 
 결과표 1413개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-30T18:00:00.002227+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1250개 코드·의존성 파일. 이전 commit: 3ad609670072fb13ae9d8d9aa96b319de2222c8b.
+
+추가 0 / 변경 3 / 현재 원본에서 사라짐 0. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/rollout_tree_precision.py
+- code/experiments/zero-shot/_lib/rollout_tree_precision_other.py
+- evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/status.json
+
+결과표 1413개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
