@@ -144,7 +144,7 @@ class GraftTests(unittest.TestCase):
         codec.key = ["#0", "#1", "1", "2", "3"]
         nodes = {(): {0: .9, 1: 1e-8, 2: 1e-8}, (0,): {3: .123456}, (1,): {4: 1.}}
         tree = codec.compact(nodes)
-        self.assertEqual(tree, {"#0": [.9, {"2": .1235}], "#1": [1e-8, {"3": 1.}]})
+        self.assertEqual(tree, {"#0": [.9, {"2": .123456}], "#1": [1e-8, {"3": 1.}]})
         self.assertEqual(rt.count_nodes(tree), 3)
         self.assertRaises(ValueError, codec.compact, {(): {0: 1.}, (1,): {2: 1.}})
 
@@ -153,7 +153,7 @@ class GraftTests(unittest.TestCase):
         raw = top30({" - 2.0": .123456, "thin": 1e-5, "omitted": .99999e-5})
         self.assertTrue(rt.attach(tree, ("1",), raw, edge_probability=.1))
         raw[" - 2.0"] = .9
-        self.assertEqual(tree, {"1": [.8, {" - 2.0": .1235, "thin": 1e-5}]})
+        self.assertEqual(tree, {"1": [.8, {" - 2.0": .123456, "thin": 1e-5}]})
         saved = deepcopy(tree)
         self.assertFalse(rt.attach(tree, ("1",), top30({"3": .5})))
         self.assertEqual(tree, saved)

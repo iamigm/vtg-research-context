@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-30T16:26:24.557538+09:00",
+  "observed_at": "2026-12-30T16:36:54.231027+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -809,13 +809,13 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.md",
-      "sha256": "2dae42232143398c8a4a68b1930611bc5739b97810cb11baaf880ecb037aeecb",
-      "bytes": 19732,
+      "sha256": "069a240331a04b1b4aaa4bd83f9523fd56fa25480ba5681fa0f81bc9f1cb7d21",
+      "bytes": 20175,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-27-01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.jsonl",
-      "source_modified_at": "2026-12-30T16:32:12.322463+09:00",
-      "messages": 5,
+      "source_modified_at": "2026-12-30T16:35:39.316618+09:00",
+      "messages": 6,
       "last_user_message": "2026-12-29T13:02:28.037Z",
-      "turn_running": true,
+      "turn_running": false,
       "retained_snapshot": false
     },
     {
@@ -826,11 +826,11 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.md",
-      "sha256": "d7a30b714f560e858f61f80361b1074e28efac54c648d60da05017fc39e00a81",
-      "bytes": 18593,
+      "sha256": "227a1bbe82946d1d72e81ff49edc60d7feac01175cedbde6c9af90c40f146d09",
+      "bytes": 18912,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-32-01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.jsonl",
-      "source_modified_at": "2026-12-30T16:32:10.327471+09:00",
-      "messages": 2,
+      "source_modified_at": "2026-12-30T16:37:09.514250+09:00",
+      "messages": 3,
       "last_user_message": "2026-12-29T13:02:32.460Z",
       "turn_running": true,
       "retained_snapshot": false
@@ -843,11 +843,11 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md",
-      "sha256": "5d423290773f56346c0ebad513240ff7e7f5dfc4cc49b6fbab7ec99465ecee64",
-      "bytes": 19579,
+      "sha256": "c19450f4431f418d5dda0002465bad337171d187e82a73e1ed068dd7d00d85f0",
+      "bytes": 20066,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-37-01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.jsonl",
-      "source_modified_at": "2026-12-30T16:32:13.415458+09:00",
-      "messages": 4,
+      "source_modified_at": "2026-12-30T16:37:04.105272+09:00",
+      "messages": 5,
       "last_user_message": "2026-12-29T13:02:37.694Z",
       "turn_running": true,
       "retained_snapshot": false

@@ -21759,11 +21759,11 @@
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/precision_input.json.measurements",
-      "bytes": 1937,
+      "bytes": 1938,
       "kind": "extracted_result",
       "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/precision_input.json.measurements",
-      "sha256": "9f9773fd5c4ea13bc2771b264661f3f1ae8873a3cf539ebca2da205ae55e289a",
-      "source_sha256": "b646c1f52e8477b38a394ede48d933e54ad7fc9dcf1288fae29ae5dbd3df2899"
+      "sha256": "b5503cd2b31a0e1528a8e75760c20fbefe39a73c0d7fa94d8df8f61fc06531e9",
+      "source_sha256": "67e30d33ad561a2064096a38908f54eca2ac7350b55391b2988825a2d0953629"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
