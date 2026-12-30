@@ -1,35 +1,32 @@
 {
   "stage": "precision",
-  "phase": "precision_replay",
+  "phase": "verifying_iou_example",
   "model": "Qwen3-VL-8B-Instruct",
-  "completed": 832,
+  "completed": 900,
   "total": 900,
-  "percent": 92.44444444444444,
+  "percent": 100.0,
   "by_dataset": {
     "charades-timelens": 300,
     "activitynet-timelens": 300,
-    "qvhighlights-timelens": 232
+    "qvhighlights-timelens": 300
   },
   "by_model": {
-    "Qwen3-VL-8B-Instruct": 832
+    "Qwen3-VL-8B-Instruct": 900
   },
-  "nodes": 8847129,
-  "stage_elapsed_seconds": 12987.564326889813,
-  "timestamp": "2026-12-31T00:00:08+09:00",
-  "eta_seconds": 3024.5012816044773,
+  "nodes": 9668865,
+  "stage_elapsed_seconds": 15749.211532685906,
+  "timestamp": "2026-12-31T00:46:23+09:00",
+  "eta_seconds": 0.0,
   "eta_scope": "remaining queries in this stage at observed rate, excluding validation",
-  "sample_key": "qvhighlights-timelens_00719",
-  "replay_total": 10132,
-  "active_replayed": 8933,
   "state": "running",
   "worker": 2027940,
   "retries": 2,
-  "elapsed_seconds": 26518.953321315348,
+  "elapsed_seconds": 29294.090325128287,
   "memory_bytes": {
-    "anon": 20863090688,
-    "kernel": 2149486592,
-    "file": 147429310464,
-    "file_dirty": 514162688,
+    "anon": 20551294976,
+    "kernel": 2153406464,
+    "file": 147686973440,
+    "file_dirty": 513511424,
     "file_writeback": 0,
     "limit": 171798691840
   }
