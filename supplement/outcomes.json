@@ -21775,11 +21775,11 @@
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
-      "bytes": 669,
+      "bytes": 2060,
       "kind": "extracted_result",
       "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
-      "sha256": "99cef2416c5b57fb1e9bdbbe988936b48a380a3cdab37116b13ef0d385942aa5",
-      "source_sha256": "1077f848e77d83e9633a240479b15a122fdc423e0a4b8d6b77ae47a166ff5c47"
+      "sha256": "f07d838b8b8afc599b13df5ed370b8581e00b2fde0e37324be7d3a3230fda567",
+      "source_sha256": "c4e38d18f3a79c4ccfc8ddb9ca2f39faaa770ef51daeb2c658bba699304cd9d3"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/expand_complete.json.measurements",
