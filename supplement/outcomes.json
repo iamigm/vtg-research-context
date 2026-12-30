@@ -1,6 +1,526 @@
 {
   "files": [
     {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/activitynet-timelens_00812.json.measurements",
+      "bytes": 47644,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/activitynet-timelens_00812.json.measurements",
+      "sha256": "698e00d80f65565854bccd9ba4a37d8d7a20d0cc8736c41a12507947f3a54734",
+      "source_sha256": "0532c449154e506f85e4d7a8bf1efa527969d343141f4472896c7a7b4cf093a4"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/charades-timelens_00810.json.measurements",
+      "bytes": 47671,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/charades-timelens_00810.json.measurements",
+      "sha256": "6f40fc186359d40a6cd4b4d7b082fea84261a4cfcbac91d85334626e64d16937",
+      "source_sha256": "77fe3a2cb37f47cd6f60060b3f81598826d30fec8663fbdc8694b24bc5d3b23c"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/qvhighlights-timelens_00229.json.measurements",
+      "bytes": 47702,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/qvhighlights-timelens_00229.json.measurements",
+      "sha256": "705c8d52aae06bce2894658705e17a6f7ddd92fa86546b6a8a6a5d39efbe0822",
+      "source_sha256": "6ccb6f459ab18bbdc3d51a142f650cbb84a9f8f39d053cbc47cd8257bbca53e1"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00197.json.measurements",
+      "bytes": 62217,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00197.json.measurements",
+      "sha256": "4f7b91c0ca2d045379970f9afd1fc34e74f3ab0b78675e03112147cd6ba45520",
+      "source_sha256": "65755630f3bc2f47fc8161d89936ad32171c34d10f1ef74fdc73398e48dc127d"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00386.json.measurements",
+      "bytes": 61351,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00386.json.measurements",
+      "sha256": "65fff44486156136e3fff4ab1366dc7444f6b024925963939c94ce01de4eaec3",
+      "source_sha256": "73a7b61c87deaad44a258ec52fc0e4c92b49b80988f17018c0bc915f765239fe"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00477.json.measurements",
+      "bytes": 62128,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00477.json.measurements",
+      "sha256": "bbc55520fee2f64956357b86257ddcef106ceca0df4d6b7f1642e2b437a50ebb",
+      "source_sha256": "8761505b54434d70882d374269e4d99a1154f96e3f58932a9dc2bbd5fe6cd027"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00530.json.measurements",
+      "bytes": 61646,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00530.json.measurements",
+      "sha256": "6a36f475aeff67f9707fcdaa8ddac4d1239192a4c26f6336b8d02e693c257d9f",
+      "source_sha256": "71d67ca8dcadc1d48b1b9f3f6db77dff41ad2c9555ba6dd4d1f2f175fe6d934b"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00630.json.measurements",
+      "bytes": 62158,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00630.json.measurements",
+      "sha256": "2592f6fa92b053cba9bdc5fc406a9616e24a2d2564083690df6a27c9dbe6b181",
+      "source_sha256": "dcd65eaa43a8cc4ff856ffcc0c4ab47d637af3032b46eea23ce2e29bb3b51d55"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00696.json.measurements",
+      "bytes": 61333,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00696.json.measurements",
+      "sha256": "13ab7a327810660f49e47a9cd240d4774bc13598ac6d667cc2e8c504b3a21cdc",
+      "source_sha256": "10e6d37cbac74bc429a967422e7e4696bf30d35a917faa36d10b63cbc798bcd7"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_01426.json.measurements",
+      "bytes": 61573,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_01426.json.measurements",
+      "sha256": "de63654005fba4b9aa104f782a973253b832e1c7ab436c20e9462b3f694942bf",
+      "source_sha256": "39cbd0fc35ea01ea9f5c30060729c6f3e32f9246e84dcbb7bcd84612246d73d3"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_01450.json.measurements",
+      "bytes": 61802,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_01450.json.measurements",
+      "sha256": "58f80259dd3c50d9038d786c06a3485329c6267371ab8b7d330767f842a8e260",
+      "source_sha256": "374a8cf186b67227a57d4b1e6347ce3efdf8b19961a51353b01530d5d9f88ff0"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02222.json.measurements",
+      "bytes": 61711,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02222.json.measurements",
+      "sha256": "552e5465ab9197570bd716a0fd9011c25b52f77f1fc27cc9d06187f2cfcccf7c",
+      "source_sha256": "2329d9dc756f9643c5f805d74516a00481b8a1561245d9d7dc0ba221db1c84c4"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02279.json.measurements",
+      "bytes": 61865,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02279.json.measurements",
+      "sha256": "c501d1958647c0c7958e60b0562098a0c2ba1b5b414b7876f83b67f5d3f25c43",
+      "source_sha256": "f23751c4cbd3f90b2e90c68323c0873c83507c71f5baa95ede1bcac3e754b44a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02301.json.measurements",
+      "bytes": 61939,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02301.json.measurements",
+      "sha256": "5c5c6ba6e3d3d2ee1e831b2098f55ffd8372648f202b86ce26e56bcf5935964f",
+      "source_sha256": "643cb4c9bc15569c1b137515bba7bdafc177a3e41ae252d5201bf4bf59ed52a8"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02330.json.measurements",
+      "bytes": 61617,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_02330.json.measurements",
+      "sha256": "ae9223cbcf15363daf0c71a0914b46bb6bfe194b8742f8a7f1956ba64aa871af",
+      "source_sha256": "e0cdb1d0834b69d997b7291cef3c6f719a70cc0e3e3efda8033e1cd77ac3f31a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03033.json.measurements",
+      "bytes": 90104,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03033.json.measurements",
+      "sha256": "e5f583fe7e7e8541b48d71e7d553a8b102958c5b93ea669fc01c9adaea38b27a",
+      "source_sha256": "64423cea8ae954caf86aa55f119586d613d95c30a4c59c15dda1e09296cda69c"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03287.json.measurements",
+      "bytes": 61362,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03287.json.measurements",
+      "sha256": "445abc5d0e24ad949fe3f07b27f496eff3a70800a682b85adbcd0f8c819f0dbc",
+      "source_sha256": "c852ea931cdff793ade93d06f25f53cb7260550d7059235a58952869ee2401e2"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03353.json.measurements",
+      "bytes": 61977,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03353.json.measurements",
+      "sha256": "02df206a3fe745d39913bc96393f6aa2fbde789c644bfc40124a60a8b3c5191e",
+      "source_sha256": "6cdacb3b9bc1f9bde558d2d95ce04cca99db96c84a2527bbc6a8dc9c07131ab7"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03599.json.measurements",
+      "bytes": 61847,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03599.json.measurements",
+      "sha256": "91c86853024b482b8b71822f09d838df614a94df057da1f4af8fbfa1406b54d8",
+      "source_sha256": "f3477a2ca8a216433dc8099f46d3101d868c45790657c145ade99cfe5730340a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03619.json.measurements",
+      "bytes": 61611,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03619.json.measurements",
+      "sha256": "eb2f5ce28d9515022ffe6c95299290dfd093a16df78c86b4bc87d172840d1cde",
+      "source_sha256": "201f091bd9fd07d6f955d1ee865685d7fb7c4d1590d8f65ac934a553906bdbce"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03720.json.measurements",
+      "bytes": 62034,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_03720.json.measurements",
+      "sha256": "885bc3429a46d0d676fa107b101dffb7d66771615229feefb936f01f723b6a9b",
+      "source_sha256": "1001e641fc3dfec94e19dbf89c97996b6a70ea9392a731bed32085da721553a8"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_04182.json.measurements",
+      "bytes": 90198,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_04182.json.measurements",
+      "sha256": "ee207e471ff0590e04b1ee9387cd0cd5104aaa1a14815e5bf1c1cd42aea9e9c0",
+      "source_sha256": "12d1d78c09c9988c0d543a97a64fabf048057cf5e79775a07bb786c2b16254fc"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_04203.json.measurements",
+      "bytes": 62301,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_04203.json.measurements",
+      "sha256": "95eb61f2d350cad1fcdf2ae80a83497071a757a2080796f661f395fd93e313ae",
+      "source_sha256": "dd59a5fb3ccd834028a440e6bc5bdec11f2c13d7813ed9545916979973e321c3"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00171.json.measurements",
+      "bytes": 61816,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00171.json.measurements",
+      "sha256": "71db410c185b11971870251bfe9473fef7f8e2e3c449c2e4816523f42066c86a",
+      "source_sha256": "c9c5673018cf314a552584090aa15751f2034a08e40d118891021b9eb25982b7"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00216.json.measurements",
+      "bytes": 61982,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00216.json.measurements",
+      "sha256": "dd0329d9dfd216cfd0933d3c19f70f1f5748e8203a29da2759c2e47c8f902844",
+      "source_sha256": "f1de79447c98a630b457f4f744d4e0259f41987b61791e23680d640eb72cfff4"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00268.json.measurements",
+      "bytes": 62085,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00268.json.measurements",
+      "sha256": "df1f4fc27a793cdf1c9fad9b3411c05831e0cce0d63c9d9f9df86b16a1dd4349",
+      "source_sha256": "c09c9128c6b5d446facff1c1b8ec1dd8abe260f39baaf300cb386cf63d6de281"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00435.json.measurements",
+      "bytes": 62017,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00435.json.measurements",
+      "sha256": "39b76830eac786ba2bab31606bc04fceae33c430090d43d12ac7d0299d806c19",
+      "source_sha256": "ce7e615e88a258701741d73b34b0f40a612c3240326773daa245b66fbc6fac45"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00470.json.measurements",
+      "bytes": 61972,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00470.json.measurements",
+      "sha256": "f040ed8736c86de738a496162d1b754768edec50d2d28a07c3116c5fa12d99db",
+      "source_sha256": "15c62c4a1d922eb40e3b6a5b7aca721eeab399300a1def91b6327599626b2558"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00548.json.measurements",
+      "bytes": 62102,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00548.json.measurements",
+      "sha256": "7094b96914a2b2d06ec8d2726e2fb78364adf9716c11d3027a9857af964d9b11",
+      "source_sha256": "538c7dd76bbb1884373b4188bd9fda0716c66e90d32016020a5f1566fbb35819"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00621.json.measurements",
+      "bytes": 62105,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00621.json.measurements",
+      "sha256": "dea57423d1d4738fb2aac37c49c529534a20bf060823e4874b237fb541c95a0e",
+      "source_sha256": "38c2e5ef36fc79ccf10637623bdd88eb2b68b6e8d2881558aaaa04f9c6326973"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00859.json.measurements",
+      "bytes": 62319,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00859.json.measurements",
+      "sha256": "ebcdd8013bdb52b50db4c91460428d7b3dbe2d77a059cf08eb3ed550927b7c8e",
+      "source_sha256": "c3fce9b50569ee70a9b23a1bd45697253b4c04876076ea94fffcfceb18847a22"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00934.json.measurements",
+      "bytes": 61971,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_00934.json.measurements",
+      "sha256": "d372a4f4ca88ea6c3ff1b5fc5e51581d292fceade654d71fb88fa92c9b4f6704",
+      "source_sha256": "c008f630a0fdbc1fc349ffa6c5072b4536b7cf09ea1247e4f06a53fdaad984ac"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01179.json.measurements",
+      "bytes": 61929,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01179.json.measurements",
+      "sha256": "eee4eee388dc4b64450e451487edc7b5dd891e5179a9556445b07c78016428c2",
+      "source_sha256": "6ac46dbe89b4fb132fdd7b6f48db95bee75ffbb98f40085ea5753e9878b5e2a3"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01249.json.measurements",
+      "bytes": 89995,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01249.json.measurements",
+      "sha256": "396e83ce9610cc5ec0057aab4a982def4b5344e17851d7a9ebee8d4e8f4e8ac2",
+      "source_sha256": "5d9a5c36abbd9c343eead6cbdacfde997a61aa040d8823a6f35a9ca0a2acc2b6"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01270.json.measurements",
+      "bytes": 61739,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01270.json.measurements",
+      "sha256": "ef662e426c1721c440c1b9ecbd15d7d20d7d0060348b4b1d3a8d5c1cb180f099",
+      "source_sha256": "a168fdd312864e5d6c9f28a153b7138069d27e6c47dbf42b867b7ea01c409b92"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01471.json.measurements",
+      "bytes": 62462,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01471.json.measurements",
+      "sha256": "febf0544bfc0e870e191743de91a8598ae05f69bf9bcc8206e16bcafb79f072b",
+      "source_sha256": "bf4f3d11b8e818889aa3ceb60bac2b2c7735c6441f8d510af9820b5e6da31069"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01558.json.measurements",
+      "bytes": 89886,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01558.json.measurements",
+      "sha256": "de1930992cc5df7713d363de508c8bb5b2c4e1828216eae12b035dee74848650",
+      "source_sha256": "ada946616ca77d0bb0a178bee11e2d30227d13b6d23f87985b0af88122207f65"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01858.json.measurements",
+      "bytes": 62628,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_01858.json.measurements",
+      "sha256": "e735602062b0392849ff442e750a02c841d53ed98e4a6ee24b7451b9f13292ec",
+      "source_sha256": "9e9f122c50fe29322c1052f76a9327662a9c41ee5f81f04f575b9dcb5de5d9b6"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_02259.json.measurements",
+      "bytes": 62382,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_02259.json.measurements",
+      "sha256": "af61054f7700722816464b23dc5f343eb2e7f85647a7f8b9a525e22a4fd9a726",
+      "source_sha256": "0631a98acf04a3f316d432e9c41d9408da4fa3b6419020d92dbc428c44ce77de"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_02575.json.measurements",
+      "bytes": 62284,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_02575.json.measurements",
+      "sha256": "576906f560a9659d57e2f88746582a45fb9636d2a2717c5a165e4028cf5ec3b4",
+      "source_sha256": "91d3b0672e54ef026446456460ea91bb7f7dbe0415c348fbc984f1357312b90a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_02989.json.measurements",
+      "bytes": 62054,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_02989.json.measurements",
+      "sha256": "b2777cf82ddf539872ccb3ea350b1689fcfc5a188a1a532fe5188d26bdd4074a",
+      "source_sha256": "50e2ec7335a5d4d1b9a36e45531d750920f6885d73f5b35c705422f148ee7fee"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_03021.json.measurements",
+      "bytes": 61423,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_03021.json.measurements",
+      "sha256": "2422f40c3390fc8c324751b5730eb8b984de652cb234a3076f71a48cad57a644",
+      "source_sha256": "cadc0a72da473e58c37893e6409a491b6661c2037be2cc5ac9ee9eb1bec22218"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_03305.json.measurements",
+      "bytes": 61844,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/charades-timelens_03305.json.measurements",
+      "sha256": "ea4356d5366867bd241f0c63fece11ead8e8a7e94a5baf88de43ef1fac93cab4",
+      "source_sha256": "b60e4a99b9610e4e653c05d783d381ae6d6e256736d6e7799550d53f13537227"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00127.json.measurements",
+      "bytes": 62010,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00127.json.measurements",
+      "sha256": "414319b14cd2c5e4dfd8bd53f36d85ed9dbb8520ce87daf94191747ac718af2a",
+      "source_sha256": "de9d220c3c8dc5dbc99f9b7d740f9f7d6da4a930bb852bfb2598c5a2b45e25ab"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00164.json.measurements",
+      "bytes": 61637,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00164.json.measurements",
+      "sha256": "ef5c55c75f95d1ac197876c10b37cf17be278a399d141b2fbc981ac7bd69e3fc",
+      "source_sha256": "d07242631d1e3099ddd18d76d64720916e7fe845b8fb4e05b3d1dbac90a0bb2c"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00199.json.measurements",
+      "bytes": 90035,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00199.json.measurements",
+      "sha256": "6f0d249cffd986189bcfbdb665183589f33f26bd8ec5d8b42d730c493adb09b9",
+      "source_sha256": "f0f4b1eac07df2db930bbe0201d87937d49cdb4773b431e8d280deca0e05d638"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00213.json.measurements",
+      "bytes": 61687,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00213.json.measurements",
+      "sha256": "ce49b513602ee4202bb77880dc051070de73e2bc3aefc27e1b4c0b20fc726730",
+      "source_sha256": "19c1b8199586e272678c7e1c655e92d85c3def396254bf6e1e82d5fe9b5202fe"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00510.json.measurements",
+      "bytes": 61890,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00510.json.measurements",
+      "sha256": "6c79165c80b2962cca29d30d2c6d77e5ec6c7f6aa209c87a110c0228e4a01961",
+      "source_sha256": "be2ee02a8f6a4e51c94458916d6a56107c020f5d86fc073817e0a3e792a70b7b"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00517.json.measurements",
+      "bytes": 62052,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00517.json.measurements",
+      "sha256": "d34cec13fd3cd6fedff17133d106d5b2e86fcaad06b7f89d87f99b2a2287b98b",
+      "source_sha256": "ee6f009bcb4845cecc3db66cf1c95f48f051aa51169966c8bc3e73b6710c1006"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00535.json.measurements",
+      "bytes": 62172,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00535.json.measurements",
+      "sha256": "7a48ac1b216585f4c2a381ae0a14af491cc7049031fb22203644a25701c2be85",
+      "source_sha256": "346cdae0fff7797dcdd0ae4b2706709a99c5a85e68865a2541826f9e92949f75"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00561.json.measurements",
+      "bytes": 89667,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00561.json.measurements",
+      "sha256": "ed4e17c96c552b4798e3d96f19921d331a7eae5bd04efb2b5e5b87c5566c55f9",
+      "source_sha256": "297a76a3bb2ef07f16a2b8f091780dab6d3748f2e58203ad79988921b2320545"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00665.json.measurements",
+      "bytes": 62097,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00665.json.measurements",
+      "sha256": "3d97002d46753fa17bbe6c402498b45b425d22179acad1c99e37ee22f1dcd3db",
+      "source_sha256": "e63d1585d9e6e04102b6eda26984ef5c683f6dd617aa2c5c9b82e1cddfeefd28"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00809.json.measurements",
+      "bytes": 61810,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00809.json.measurements",
+      "sha256": "6ea6cf9a60faf61395cca68fc3dfe98e337008159aea521fff3ada0b1cff0df0",
+      "source_sha256": "bc5beeeaddfa4c46163fe875d5245042889dc56e59ce86355762341cc4ace6ab"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00859.json.measurements",
+      "bytes": 61916,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00859.json.measurements",
+      "sha256": "202826b0c66bd76d3bb8b81ffb01ae1193cc1f4f7f07633f4f72eaf194d8e95f",
+      "source_sha256": "c53af17bfd6ca99c30c300a881f21815f93518d78509435afabb822333e0d6ce"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00868.json.measurements",
+      "bytes": 61933,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00868.json.measurements",
+      "sha256": "dbde7eb041c5bd58684df97f69568cc976ec5190eedba96c856db7c6f12f6551",
+      "source_sha256": "2e914b9ec029e696db9e1f15cbb6c20dfa55f3545f7503c37e34c1da26a5f088"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00942.json.measurements",
+      "bytes": 61831,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_00942.json.measurements",
+      "sha256": "2dc885fd8841733ea12fcf4f7a90e150aa802103541d3df9ad69a70d3bb37f4a",
+      "source_sha256": "0d8accb02c2b7b2ddbdfe75eeb47d64a1102da909fe0627a7c9164f40e0e5514"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01058.json.measurements",
+      "bytes": 61727,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01058.json.measurements",
+      "sha256": "7eb8c005a7cb4521452553f2ca3bed32668298f1fce4f465d5a827c6f4db66c0",
+      "source_sha256": "b8a702a34199985fc8ab37de45724cd5e4fb4e5e734bd985b76a0b0e7da53e29"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01248.json.measurements",
+      "bytes": 61766,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01248.json.measurements",
+      "sha256": "904957c4874bf103d343e47dcb57caae529c645ff318b71bd78a6cc5d7831e1e",
+      "source_sha256": "d9e0fa56177252d65b1d24c03007588d99318febaf5eb3ccd82ca4d6622170b9"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01322.json.measurements",
+      "bytes": 61983,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01322.json.measurements",
+      "sha256": "fa73e6d8bb0d9d9e654911ff79a01da865668a68169c9f71be644dabffdedbf2",
+      "source_sha256": "6eb51065e6138773bc39ae517f0dbcea7a733088e66d9a1646f843fd66517db2"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01397.json.measurements",
+      "bytes": 61770,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01397.json.measurements",
+      "sha256": "0207b59ef5cfab0984303f98816fbb89a33be3cc2e983845296f786fa110df48",
+      "source_sha256": "67e963d53b3943e40e0ee5d4c1fe38c5de9d830bac17d4d19fe8e46e81c73224"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01445.json.measurements",
+      "bytes": 61995,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01445.json.measurements",
+      "sha256": "3cbb7bb766dd433d825671f9e625c967416fdb318ec06d3627e232257b69cf33",
+      "source_sha256": "b69d9970365c19e14b4ae5e78d391bcdda820e1b6ce3f242870c5a0668bbfee9"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01471.json.measurements",
+      "bytes": 62304,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01471.json.measurements",
+      "sha256": "b4b47617ca6b72dd184c70aa651b4f1281b959f1aa6f788581d347996bffe4dc",
+      "source_sha256": "339ba27845f69a0b13de3166ba24ac62717fe44d557c9d1739d13aad80936d2c"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01489.json.measurements",
+      "bytes": 61799,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01489.json.measurements",
+      "sha256": "a3fe9c05f78aa1a7e9eef06c6d329b14d356d13288d2540a73d5818a0a99bfa2",
+      "source_sha256": "52293b49d23b542ba62451ed6c3f2c30be64939614acbe3ff96c8c67eeb9543d"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_summary.json.measurements",
+      "bytes": 44597,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_summary.json.measurements",
+      "sha256": "08ee2c60cc1297b702e9b23a55750e34658f328b73a67b7195de3cefb869ec78",
+      "source_sha256": "47a0f01f584a1447d9a78b3ab580f1981c4747c67c1eaa357a9cc62027dadf26"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/validation/helpers.json.measurements",
+      "bytes": 620,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/validation/helpers.json.measurements",
+      "sha256": "cb53ca0ff1eb0f01d89595889759510d94794dfeab979ea031c96ac6cceff949",
+      "source_sha256": "7d9e27f12423f78813597c6de33f9eee979d134d581e9e0d5ae533489370e2d1"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/pointwise_integration/pilot/900/compute_cost/text_batch.json",
       "bytes": 236,
       "kind": "result_file",
