@@ -7,6 +7,7 @@ precision, then add only the still-required prefixes under the original cap.
 from __future__ import annotations
 
 import concurrent.futures as futures
+import copy
 import json
 import os
 import time
@@ -14,11 +15,11 @@ from collections import Counter
 from pathlib import Path
 
 from rollout_tree import (
-    STORE, PROJECT, RUN, LIMIT, SIGNIFICANT_DIGITS, Codec, Scan, probability,
+    STORE, LIMIT, SIGNIFICANT_DIGITS, Codec, Scan, probability,
     count_nodes, rounded, csv_read, exclusive, iter_trees, now,
 )
 from rollout_tree_build import (
-    Progress, VALID, META, METRICS, COST, checkpoint, dump_query, read,
+    Progress, VALID, META, COST, dump_query, read,
     resume, save, setup, sha,
 )
 from rollout_tree_sources import samples, merge_query, input_hash
@@ -53,6 +54,9 @@ def restore(tree, sample, info, codec, expected):
     if (meta["input_hash"] != info["input_hash"] or meta["sample_key"] != key
             or len(source) != int(expected["existing_nodes"])):
         raise ValueError(f"baseline source identity changed for {key}")
+    # Keep a snapshot only in memory for reconstructing the original BF16 batch
+    # sequence if the depth-major replay changes a retained probability.
+    original_tree = copy.deepcopy(tree) if int(expected["new_nodes"]) else None
     todo = {}
     stats = Counter(source_nodes=len(source), different_at_four_digits=0, max_replay_delta=0.)
     stack = [((), tree)]
@@ -73,21 +77,22 @@ def restore(tree, sample, info, codec, expected):
     if stats["source_nodes"] + len(todo) != int(info["nodes"]):
         raise ValueError(f"old node count mismatch for {key}")
     stats["replayed_nodes"] = len(todo)
-    return tree, todo, stats
+    return tree, todo, stats, original_tree, int(expected["batch_capacity"] or 128)
 
 
 def compute(task, codec, engine, smoke, progress):
-    from rollout_tree_precision_gpu import replay
+    from rollout_tree_precision_gpu import replay, replay_historical
     key, info, restored, prepared, query = task
     t = time.monotonic()
-    tree, todo, stats = restored.result()
+    tree, todo, stats, original_tree, capacity = restored.result()
     existing = int(info["nodes"])
     session = None
     scan = None
     last = time.monotonic()
+    replayed = 0
     def tick(**details):
         progress.update("precision_replay", sample_key=key, replay_total=stats["replayed_nodes"],
-                        active_replayed=stats["replayed_nodes"]-len(todo), **details)
+                        active_replayed=replayed, **details)
     if not todo:
         scan = Scan(tree, search=True)
     try:
@@ -106,18 +111,40 @@ def compute(task, codec, engine, smoke, progress):
                 smoke = False
             tick()
             edges = {path: tuple(map(codec.ids.__getitem__, node)) for path, node in todo.items()}
+            # Check against the original four-digit grid *before* changing the
+            # working tree. A changed reduction order can perturb BF16 decoding.
+            # In that case use the exact original search batches with this same
+            # video prefill and check every edge again.
+            pending = {}
             for path, native in replay(session, edges, edges):
-                node = todo.pop(path)
-                replace_node(node, native, codec, source=False, stats=stats)
+                node = todo[path]
+                if any(float(format(native[codec.ids[k]], ".4g")) != probability(e)
+                       for k, e in node.items()):
+                    stats["historical_replay"] = 1
+                    stats["fast_nodes_before_fallback"] = replayed
+                    pending.clear()
+                    replayed = 0
+                    tick(historical_replay=True)
+                    break
+                pending[path] = native
+                replayed += 1
                 if time.monotonic() - last >= 6:
                     tick()
                     last = time.monotonic()
-            if todo:
+            if stats["historical_replay"]:
+                for path, native in replay_historical(session, original_tree, edges, codec, capacity):
+                    pending[path] = native
+                    replayed += 1
+                    if time.monotonic() - last >= 6:
+                        tick(historical_replay=True)
+                        last = time.monotonic()
+            if pending.keys() != todo.keys():
                 raise ValueError(f"missing replay paths: {key}")
-            # A difference on the 4-digit grid is logged, not silently patched.
-            # Refuse model or KV drift before accepting any changed result.
-            if stats["max_replay_delta"] > .005:
-                raise ValueError(f"replay mismatch, {key}: {stats}")
+            for path, native in pending.items():
+                replace_node(todo[path], native, codec, source=False, stats=stats)
+            pending.clear()
+            if stats["different_at_four_digits"]:
+                raise ValueError(f"historical replay mismatch, {key}: {stats}")
             scan = Scan(tree, search=True)
             cost = expand(scan, existing, codec, session, tick)
             cost.update(session.cost())
@@ -191,7 +218,9 @@ def main():
             raise ValueError(f"unsupported precision {digits}")
         if digits == 9 and (VALID / "precision.json").exists():
             check = read(VALID / "precision.json")
-            assert check["passed"] and all(sha(STORE / n) == h for n,h in check["sha256"].items())
+            assert check["passed"] and all(sha(STORE / n) == h for n, h in check["sha256"].items())
+            from rollout_tree_precision_publish import cleanup
+            cleanup(check)
             progress.counts.update(Counter(r["dataset"] for r in csv_read(STORE / "queries.csv")))
             progress.nodes = check["nodes"]
             progress.update("complete")

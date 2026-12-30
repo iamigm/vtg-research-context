@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 import fcntl
+import hashlib
 import json
 import lzma
 import math
@@ -19,6 +20,7 @@ from collections import Counter, defaultdict
 from contextlib import contextmanager
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from rollout_tree_time import ROOT, advance
 
@@ -236,7 +238,7 @@ class Scan:
         stack = [(branch, state, mass, path, groups)]
         while stack:
             node, st, w, parent, ancestors = stack.pop()
-            # Four-digit rounding can make a row slightly exceed 1. Never
+            # FP32 reductions and decimal rounding can exceed 1. Never
             # subtract this excess from genuine unexplored sibling mass.
             rest = max(0., 1. - math.fsum(map(probability, node.values())))
             if rest:
@@ -364,19 +366,106 @@ def csv_read(path):
         return list(csv.DictReader(f))
 
 
+def _sync_directory(folder):
+    fd = os.open(folder, os.O_DIRECTORY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
+def _file_hash(path, *, sync=False):
+    digest = hashlib.sha256()
+    with path.open("rb") as src:
+        for block in iter(lambda: src.read(1 << 20), b""):
+            digest.update(block)
+        if sync:
+            os.fsync(src.fileno())
+    return digest.hexdigest()
+
+
+def _publish_files(store, staging, datasets):
+    """Publish validated shards and indexes under the caller's writer lock.
+
+    The directory rename is the commit point. Before it, failures leave the
+    previous store intact. After it, recovery must finish this exact file set.
+    """
+    files = [path for d in datasets for path in dataset_files(staging, d)]
+    files += [staging / "queries.csv", staging / "history.csv"]
+    if (staging / "input.json").exists():
+        files.append(staging / "input.json")
+    if set(files) != set(staging.iterdir()) or any(p.is_symlink() for p in files):
+        raise ValueError("incomplete or unexpected staged rollout files")
+    hashes = {p.name: _file_hash(p, sync=True) for p in files}
+    with (staging / "manifest.json").open("w") as out:
+        json.dump(dict(datasets=list(datasets), files=hashes), out)
+        out.flush()
+        os.fsync(out.fileno())
+    _sync_directory(staging)
+    staging.rename(store / ".pending")
+    _sync_directory(store)
+    _commit_pending(store)
+
+
 def _commit_pending(store):
-    """Roll forward an interrupted append, even if the XZ has already moved."""
+    """Finish an interrupted append or publication, including layout changes."""
     marker = store / ".pending"
     if not marker.exists():
         return
-    dataset = marker.read_text()
-    if dataset not in DATASETS:
-        raise ValueError("bad append transaction")
-    for name in (f"{dataset}.jsonl.xz", "queries.csv", "history.csv"):
-        tmp = store / (name + ".next")
-        if tmp.exists():
-            tmp.replace(store / name)
-    marker.unlink()
+    if marker.is_symlink():
+        raise ValueError("bad rollout transaction marker")
+    if marker.is_file():
+        # Backward compatibility with the original unsharded append journal.
+        dataset = marker.read_text()
+        if dataset not in DATASETS:
+            raise ValueError("bad append transaction")
+        for name in (f"{dataset}.jsonl.xz", "queries.csv", "history.csv"):
+            tmp = store / (name + ".next")
+            if tmp.exists():
+                tmp.replace(store / name)
+        marker.unlink()
+        return
+    manifest = marker / "manifest.json"
+    if not manifest.exists() and not any(marker.iterdir()):
+        marker.rmdir()  # Interrupted after the last durable write.
+        return
+    task = json.loads(manifest.read_bytes())
+    datasets, hashes = task["datasets"], task["files"]
+    if not datasets or any(d not in DATASETS for d in datasets):
+        raise ValueError("bad rollout dataset in pending transaction")
+    expected = {"queries.csv", "history.csv"}
+    if "input.json" in hashes:
+        expected.add("input.json")
+    for d in datasets:
+        if f"{d}.jsonl.xz" in hashes:
+            expected.add(f"{d}.jsonl.xz")
+        else:
+            n = sum(k.startswith(d + ".") for k in hashes)
+            if not 1 <= n <= 999:
+                raise ValueError("bad shard count in pending transaction")
+            expected.update(f"{d}.{i:03d}.jsonl.xz" for i in range(1, n + 1))
+    if (set(hashes) != expected or
+            any(p.name not in expected | {"manifest.json"} for p in marker.iterdir())):
+        raise ValueError("unexpected filenames in pending transaction")
+    # Verify *all* files first. A missing staged file is legitimate only when
+    # the destination has the expected bytes from a previous partial commit.
+    for name, expected_hash in hashes.items():
+        pending = marker / name
+        actual = pending if pending.exists() else store / name
+        if actual.is_symlink() or not actual.is_file() or _file_hash(actual) != expected_hash:
+            raise ValueError(f"incomplete rollout transaction: {name}")
+    for name in hashes:
+        pending = marker / name
+        if pending.exists():
+            pending.replace(store / name)
+    for d in datasets:
+        for path in [store / f"{d}.jsonl.xz", *store.glob(f"{d}.[0-9][0-9][0-9].jsonl.xz")]:
+            if path.name not in hashes:
+                path.unlink(missing_ok=True)
+    _sync_directory(store)
+    manifest.unlink()
+    marker.rmdir()
+    _sync_directory(store)
 
 
 @contextmanager
@@ -390,6 +479,28 @@ def exclusive(store):
         yield
     finally:
         os.close(fd)
+
+
+def _compressed_queries(store, dataset):
+    """Keep unaffected XZ streams byte-for-byte when repacking a dataset."""
+    for path in dataset_files(store, dataset):
+        with path.open("rb") as src:
+            chunk = src.read(65536)
+            while chunk:
+                decoder = lzma.LZMADecompressor(format=lzma.FORMAT_XZ)
+                blob, data = bytearray(), bytearray()
+                while not decoder.eof:
+                    if not chunk:
+                        raise EOFError(f"truncated XZ stream in {path}")
+                    data.extend(decoder.decompress(chunk))
+                    blob.extend(chunk[:len(chunk) - len(decoder.unused_data)])
+                    chunk = decoder.unused_data or src.read(65536)
+                lines = data.splitlines()
+                for line in lines:
+                    record = json.loads(line)
+                    key, tree = record["q"], record["tree"]
+                    # A legacy XZ stream may contain several JSONL records.
+                    yield key, tree, blob if len(lines) == 1 else encode_record(key, tree)
 
 
 def append_query(sample_key, additions, *, experiment, input_hash, store=STORE):
@@ -411,36 +522,37 @@ def append_query(sample_key, additions, *, experiment, input_hash, store=STORE):
         if row["input_hash"] != input_hash:
             raise ValueError("different input tensors")
         dataset = row["dataset"]
-        target = store / f"{dataset}.jsonl.xz"
-        if dataset not in DATASETS:
-            raise ValueError(dataset)
-        tmp = target.with_suffix(".xz.next")
+        expected = [r["sample_key"] for r in rows if r["dataset"] == dataset]
+        if len(set(expected)) != len(expected):
+            raise ValueError("duplicate rollout query")
         added = None
-        try:
-            with tmp.open("wb") as dst:
-                for key, tree in iter_trees(store, dataset):
-                    if key == sample_key:
-                        added = sum(attach(tree, path, top, edge_probability=p)
-                                    for path, top, p in additions)
-                        if not added:
-                            return 0
-                        scan = Scan(tree)
-                        row.update(nodes=count_nodes(tree), **scan.totals())
-                    dst.write(encode_record(key, tree))
+        seen = []
+
+        def streams():
+            nonlocal added
+            for key, tree, blob in _compressed_queries(store, dataset):
+                seen.append(key)
+                if key == sample_key:
+                    added = sum(attach(tree, path, top, edge_probability=p)
+                                for path, top, p in additions)
+                    if added:
+                        row.update(nodes=count_nodes(tree), **Scan(tree).totals())
+                        blob = encode_record(key, tree)
+                yield blob
+
+        with TemporaryDirectory(dir=store, prefix=".append-") as folder:
+            staging = Path(folder)
+            write_shards(staging, dataset, streams(), limit=MAX_SHARD_BYTES)
             if added is None:
                 raise KeyError(sample_key)
+            if seen != expected:
+                raise ValueError("rollout shards disagree with queries.csv")
+            if not added:
+                return 0
             history = csv_read(store / "history.csv")
             history.append(dict(date=now(), experiment=experiment, new_nodes=added,
                                 total_nodes=sum(int(r["nodes"]) for r in rows)))
-            csv_write(store / "queries.csv.next", rows)
-            csv_write(store / "history.csv.next", history, HISTORY_FIELDS)
-            marker = store / ".pending.tmp"
-            marker.write_text(dataset)
-            marker.replace(store / ".pending")
-            _commit_pending(store)
+            csv_write(staging / "queries.csv", rows)
+            csv_write(staging / "history.csv", history, HISTORY_FIELDS)
+            _publish_files(store, staging, (dataset,))
             return added
-        finally:
-            if not (store / ".pending").exists():
-                for staged in (tmp, store / "queries.csv.next", store / "history.csv.next"):
-                    staged.unlink(missing_ok=True)
-

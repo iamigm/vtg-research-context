@@ -13,7 +13,7 @@ from collections import defaultdict
 from rollout_tree_gpu import Engine, Session, PAGE, _elapsed, _event, torch
 from rollout_tree import MIN_P
 
-__all__ = ["Engine", "replay"]
+__all__ = ["Engine", "replay", "replay_historical"]
 
 
 def _plan(paths):
@@ -113,3 +113,78 @@ def replay(session: Session, paths, edges):
                 result = _run_batch(session, batch, [chains[p] for p in batch], depth, need, edges)
                 if need:
                     yield from _unpack(batch, *result)
+
+
+def _historical_batches(tree, edges, codec, capacity):
+    """Rebuild the original expansion order from the untouched compact tree.
+
+    The historical four-digit probabilities drive the heap and stop tests.
+    Neither the supplied tree nor its distributions are modified.
+    """
+    from rollout_tree import LIMIT, Scan, count_nodes, probability
+    from rollout_tree_expand import choose
+
+    if capacity < 1:
+        raise ValueError("Original batch capacity must be positive")
+    merged, targets = {}, {}
+    stack = [((), tree, merged)]
+    while stack:
+        path, original, dest = stack.pop()
+        for label, edge in original.items():
+            p = probability(edge)
+            dest[label] = p
+            if isinstance(edge, list):
+                prefix = path + (codec.ids[label],)
+                branch = {}
+                if prefix in edges:
+                    targets[prefix] = branch
+                else:
+                    dest[label] = [p, branch]
+                stack.append((prefix, edge[1], branch))
+
+    if targets.keys() != edges.keys():
+        raise ValueError("Historical replay prefix inventory changed")
+    remaining = LIMIT - count_nodes(merged)
+    scan = Scan(merged, search=True)
+    while not scan.done() and remaining and scan.heap:
+        chosen = choose(scan, min(capacity, remaining))
+        by_depth = defaultdict(list)
+        ordered = []
+        for item in chosen:
+            path = tuple(map(codec.ids.__getitem__, item[1]))
+            if path not in targets:
+                raise ValueError(f"Original search would not expand this path: {path}")
+            ordered.append((item, path))
+            by_depth[len(path)].append(path)
+        yield from by_depth.values()
+        for item, path in ordered:
+            scan.expand(item, targets.pop(path))
+        remaining -= len(chosen)
+    if targets:
+        raise ValueError(f"Unrecovered historical prefixes: {len(targets)}")
+
+
+@torch.inference_mode()
+def _historical_batch(session, batch, edges):
+    started = _event()
+    result = _probabilities(session._logits(batch), batch, edges)
+    session.decode_seconds += _elapsed(started)
+    return result
+
+
+def replay_historical(session: Session, tree, edges, codec, capacity):
+    """Recover original BF16 batch shapes, reusing the existing prefill.
+
+    'tree' is the unchanged four-significant-digit tree. Use the batch
+    capacity recorded by the original expansion, even when this process is
+    configured for a different normal expansion size.
+    """
+    if session.prefixes:
+        session.prefixes.clear()
+        session.resets += 1
+    for batch in _historical_batches(tree, edges, codec, int(capacity)):
+        if len(batch) > session.batch_size:
+            raise torch.cuda.OutOfMemoryError(
+                f"Original {len(batch)}-row batch exceeds current capacity {session.batch_size}")
+        result = _historical_batch(session, batch, edges)
+        yield from _unpack(batch, *result)
