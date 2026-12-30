@@ -40,7 +40,8 @@ def stop(proc):
 
 def run(stage):
     started = time.monotonic()
-    script = "rollout_tree_build.py" if stage == "merge" else "rollout_tree_expand.py"
+    script = {"merge": "rollout_tree_build.py", "expand": "rollout_tree_expand.py",
+              "precision": "rollout_tree_precision.py"}[stage]
     default = dict(stage=stage, phase="launching", model=MODEL_NAME, completed=0, total=900,
                    percent=0, by_dataset={}, by_model={MODEL_NAME: 0}, eta_seconds=None,
                    eta_scope="current stage queries only, excludes validation")
@@ -82,7 +83,8 @@ def run(stage):
         finally:
             stop(proc)
         if code == 0:
-            verified = read(VALID / ("complete.json" if stage == "expand" else "merge.json"))
+            verified = read(VALID / {"merge": "merge.json", "expand": "complete.json",
+                                     "precision": "precision.json"}[stage])
             assert verified["passed"] and verified["queries"] == 900
             log(state, started, state="complete", completed=900, percent=100, eta_seconds=0,
                 exit_code=0, retries=retry)
@@ -96,11 +98,14 @@ def run(stage):
 
 def main():
     args = argparse.ArgumentParser()
-    args.add_argument("stage", nargs="?", default="all", choices=["merge", "expand", "all"])
+    args.add_argument("stage", nargs="?", default="all", choices=["merge", "expand", "all", "precision"])
     stage = args.parse_args().stage
     setup()
     with (META / "supervisor.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if stage == "precision":
+            run(stage)
+            return
         if stage != "expand" and not (VALID / "merge.json").exists():
             run("merge")
         if stage != "merge" and not (VALID / "complete.json").exists():

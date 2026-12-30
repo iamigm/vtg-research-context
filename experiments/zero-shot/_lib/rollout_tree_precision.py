@@ -1,0 +1,224 @@
+"""Replace a completed four-digit pilot with FP32-roundtripping nine-digit edges.
+
+Restore all original merged nodes from native traces. Teacher-force exactly
+the remaining token-ID prefixes. Recheck both coverage criteria at the new
+precision, then add only the still-required prefixes under the original cap.
+"""
+from __future__ import annotations
+
+import concurrent.futures as futures
+import json
+import os
+import time
+from collections import Counter
+from pathlib import Path
+
+from rollout_tree import (
+    STORE, PROJECT, RUN, LIMIT, SIGNIFICANT_DIGITS, Codec, Scan, probability,
+    count_nodes, rounded, csv_read, exclusive, iter_trees, now,
+)
+from rollout_tree_build import (
+    Progress, VALID, META, METRICS, COST, checkpoint, dump_query, read,
+    resume, save, setup, sha,
+)
+from rollout_tree_sources import samples, merge_query, input_hash
+from rollout_tree_expand import expand, verify_merge
+
+STAGE = "precision"
+
+
+def replace_node(node, native, codec, *, source, stats):
+    """Keep the old key set (including tied tokens) and every existing child."""
+    for key, edge in node.items():
+        i = codec.ids[key]
+        p = native[i]
+        old = probability(edge)
+        if float(format(p, ".4g")) != old:
+            if source:
+                raise ValueError(f"source changed for token {key!r}: {old} vs {p}")
+            stats["different_at_four_digits"] += 1
+            stats["max_replay_delta"] = max(stats["max_replay_delta"], abs(old - p))
+        value = rounded(p)
+        if isinstance(edge, list):
+            edge[0] = value
+        else:
+            node[key] = value
+    stats["source_edges" if source else "replayed_edges"] += len(node)
+
+
+def restore(tree, sample, info, codec, expected):
+    """Populate source values on CPU and identify all missing distributions by ID."""
+    meta, source, _, _ = merge_query(sample)
+    key = info["sample_key"]
+    if (meta["input_hash"] != info["input_hash"] or meta["sample_key"] != key
+            or len(source) != int(expected["existing_nodes"])):
+        raise ValueError(f"baseline source identity changed for {key}")
+    todo = {}
+    stats = Counter(source_nodes=len(source), different_at_four_digits=0, max_replay_delta=0.)
+    stack = [((), tree)]
+    while stack:
+        path, node = stack.pop()
+        if path in source:
+            original = source.pop(path)
+            if len(original) != len(node):
+                raise ValueError(f"trace key count mismatch for {key} {path}")
+            replace_node(node, original, codec, source=True, stats=stats)
+        else:
+            todo[path] = node
+        for label, edge in node.items():
+            if isinstance(edge, list):
+                stack.append((path + (codec.ids[label],), edge[1]))
+    if source or len(todo) != int(expected["new_nodes"]):
+        raise ValueError(f"old path inventory mismatch for {key}")
+    if stats["source_nodes"] + len(todo) != int(info["nodes"]):
+        raise ValueError(f"old node count mismatch for {key}")
+    stats["replayed_nodes"] = len(todo)
+    return tree, todo, stats
+
+
+def compute(task, codec, engine, smoke, progress):
+    from rollout_tree_precision_gpu import replay
+    key, info, restored, prepared, query = task
+    t = time.monotonic()
+    tree, todo, stats = restored.result()
+    existing = int(info["nodes"])
+    session = None
+    scan = None
+    last = time.monotonic()
+    def tick(**details):
+        progress.update("precision_replay", sample_key=key, replay_total=stats["replayed_nodes"],
+                        active_replayed=stats["replayed_nodes"]-len(todo), **details)
+    if not todo:
+        scan = Scan(tree, search=True)
+    try:
+        if todo or (not scan.done() and scan.heap and existing < LIMIT):
+            progress.update("prefill", sample_key=key)
+            data = prepared.result() if prepared else engine.prepare(key, query)
+            if input_hash(data[1]["hashes"]) != info["input_hash"]:
+                raise ValueError(f"tensor mismatch for {key}")
+            session = engine.prefill(data)
+            if smoke:
+                progress.update("gpu_smoke", sample_key=key)
+                result = session.smoke()
+                save(VALID / "precision_gpu_smoke.json", result)
+                if not result["passed"]:
+                    raise ValueError("precision GPU smoke failed")
+                smoke = False
+            tick()
+            edges = {path: tuple(map(codec.ids.__getitem__, node)) for path, node in todo.items()}
+            for path, native in replay(session, edges, edges):
+                node = todo.pop(path)
+                replace_node(node, native, codec, source=False, stats=stats)
+                if time.monotonic() - last >= 6:
+                    tick()
+                    last = time.monotonic()
+            if todo:
+                raise ValueError(f"missing replay paths: {key}")
+            # A difference on the 4-digit grid is logged, not silently patched.
+            # Refuse model or KV drift before accepting any changed result.
+            if stats["max_replay_delta"] > .005:
+                raise ValueError(f"replay mismatch, {key}: {stats}")
+            scan = Scan(tree, search=True)
+            cost = expand(scan, existing, codec, session, tick)
+            cost.update(session.cost())
+        else:
+            cost = dict(new_nodes=0, stop="target" if scan.done() else "node_limit",
+                        gpu_seconds=0., prefill_count=0, rounds=0)
+        cost.update(stats)
+        cost.update(existing_nodes=existing, wall_seconds=time.monotonic() - t)
+        if not scan.done() and existing + cost["new_nodes"] != LIMIT:
+            raise ValueError(f"neither stopping criterion met for {key}")
+        if count_nodes(tree) != existing + cost["new_nodes"] or count_nodes(tree) > LIMIT:
+            raise ValueError(f"invalid expanded node count for {key}")
+        return tree, cost, smoke
+    finally:
+        if session is not None:
+            session.close()
+
+
+def run_queries(records, progress):
+    from rollout_tree_precision_gpu import Engine
+    from collections import namedtuple
+    Task = namedtuple("Task", ["key", "info", "restored", "prepared", "query"])
+    rows = {s["sample_key"]: s for s in samples()}
+    info = {r["sample_key"]: r for r in csv_read(STORE / "queries.csv")}
+    costs = {r["sample_key"]: r for r in csv_read(COST / "queries.csv")}
+    assert set(rows) == set(info) == set(costs) and len(rows) == 900
+    progress.update("loading_model")
+    codec = Codec()
+    engine = Engine()
+    smoke = True
+    iterator = ((k, tree) for k, tree in iter_trees(STORE) if k not in records)
+    prefetch = int(os.environ.get("TREE_PREFETCH", "1"))
+    with futures.ThreadPoolExecutor(1) as data_cpu, futures.ThreadPoolExecutor(1) as video_cpu:
+        def schedule():
+            pair = next(iterator, None)
+            if pair is None:
+                return None
+            key, tree = pair
+            row = rows[key]
+            prepared = (video_cpu.submit(engine.prepare, key, row["query"])
+                        if int(costs[key]["new_nodes"]) else None)
+            restored = data_cpu.submit(restore, tree, row, info[key], codec, costs[key])
+            return Task(key, info[key], restored, prepared, row["query"])
+
+        task = schedule()
+        while task:
+            key = task.key
+            task.restored.result()
+            if task.prepared:
+                task.prepared.result()
+            pending = schedule() if prefetch else None
+            tree, cost, smoke = compute(task, codec, engine, smoke, progress)
+            record = dump_query(STAGE, tree, task.info, cost=cost)
+            records[key] = record
+            progress.add(record)
+            progress.update("query_complete", sample_key=key, resolved=record["row"]["resolved"],
+                            replayed=cost["replayed_nodes"], added=cost["new_nodes"],
+                            gpu_seconds=cost["gpu_seconds"])
+            print(now(), key, json.dumps(cost), flush=True)
+            task = pending if prefetch else schedule()
+
+
+def main():
+    setup()
+    if SIGNIFICANT_DIGITS != 9:
+        raise RuntimeError("9-digit writer required")
+    with exclusive(STORE):
+        progress = Progress(STAGE)
+        digits = read(STORE / "input.json")["probability"]["significant_digits"]
+        if digits not in (4, 9):
+            raise ValueError(f"unsupported precision {digits}")
+        if digits == 9 and (VALID / "precision.json").exists():
+            check = read(VALID / "precision.json")
+            assert check["passed"] and all(sha(STORE / n) == h for n,h in check["sha256"].items())
+            progress.counts.update(Counter(r["dataset"] for r in csv_read(STORE / "queries.csv")))
+            progress.nodes = check["nodes"]
+            progress.update("complete")
+            return
+        records = resume(STAGE, progress)
+        if digits == 4:
+            progress.update("checking_predecessor_hashes")
+            old = read(VALID / "expand.json")
+            verify_merge(old)
+            assert old["nodes"] == 9663180
+            assert len(records) <= 900
+            for name in ("rollout_tree_gpu.py", "rollout_tree_sources.py", "rollout_tree_time.py"):
+                assert sha(Path(__file__).with_name(name)) == read(META / "environment.json")["scripts"][name]
+            save(META / "precision_input.json", dict(timestamp=now(), original=old,
+                precision=9, previous=4, prefill="once per query needing inference",
+                source_priority="original merge", batch=int(os.environ.get("ROLLOUT_TREE_BATCH","128")),
+                strategy="replay retained token-ID paths, then top up both original coverage targets",
+                scripts={p.name:sha(p) for p in Path(__file__).parent.glob("rollout_tree*.py")}))
+            if len(records) < 900:
+                run_queries(records, progress)
+        if len(records) != 900:
+            raise ValueError("incomplete checkpoint set")
+        from rollout_tree_precision_publish import publish_precision
+        publish_precision(records, progress, digits)
+        progress.update("complete")
+
+
+if __name__ == "__main__":
+    main()
+

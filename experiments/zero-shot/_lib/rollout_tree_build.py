@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from rollout_tree import (
-    PROJECT, MODEL, RUN, STORE, DATASETS, LIMIT, HISTORY_FIELDS, Codec, Scan,
+    PROJECT, MODEL, RUN, STORE, DATASETS, LIMIT, HISTORY_FIELDS, SIGNIFICANT_DIGITS, Codec, Scan,
     count_nodes, csv_read, csv_write, encode_record, exclusive, iter_trees, now, probability,
 )
 
@@ -89,13 +89,13 @@ def config():
                 frame_plans=str(BASELINE.relative_to(PROJECT) / "inputs/{sample_key}.json"),
                 input_hash="SHA256 of sorted compact JSON of the four input tensor SHA256 digests",
                 probability=dict(temperature=1, softmax="FP32 full vocabulary, no filtering or penalties",
-                                 vocab_size=151936, renormalized=False, significant_digits=4,
+                                 vocab_size=151936, renormalized=False, significant_digits=SIGNIFICANT_DIGITS,
                                  stored="top 30 with p >= 1e-5, plus expanded edges"),
                 token_keys="Unique single-token text including leading space, else #decimal_ID",
                 nodes="Root plus each expanded prefix; existing descendants retained after resolution",
                 mass="Absorb first determined pair at end tenth or integer delimiter; truncate to tenths. "
                      "Unknown includes omitted mass and unexplored edges. No clipping to video or GT. "
-                     "rounding_excess sums positive row overshoots after 4-digit rounding.",
+                     "rounding_excess sums positive row overshoots after 9-digit FP32 round-trip serialization.",
                 stop=dict(resolved=.99, start_reach=.01, resolved_given_start=.95, total_nodes=LIMIT),
                 sources=["deterministic/pilot/900/token_traces",
                          "probability_budget/pilot/900/{search,token_distributions}",

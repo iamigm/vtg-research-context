@@ -1,0 +1,115 @@
+"""Fixed-prefix, one-prefill FP32 probability recovery for the rollout tree.
+
+The original BF16 decoder, including its scalar-compatible reductions, is
+shared with rollout_tree_gpu. Only a batch of vocabulary logits is live.
+The session can be used for ordinary frontier expansion immediately after
+replay; ancestors cached here stay available to Session.predict.
+"""
+from __future__ import annotations
+
+import math
+from collections import defaultdict
+
+from rollout_tree_gpu import Engine, Session, PAGE, _elapsed, _event, torch
+from rollout_tree import MIN_P
+
+__all__ = ["Engine", "replay"]
+
+
+def _plan(paths):
+    """Schedule each distinct KV ancestor once, even across target batches."""
+    requested = set(map(tuple, paths))
+    needed = set()
+    by_depth = defaultdict(list)
+    for path in requested:
+        while path and path not in needed:
+            needed.add(path)
+            by_depth[len(path)].append(path)
+            path = path[:-1]
+    return requested, by_depth, len(needed)
+
+
+def _probabilities(logits, paths, edges):
+    """One full-vocabulary FP32 denominator per row; gather old edges by ID."""
+    old = [tuple(edges.get(path, ())) for path in paths]
+    width = max(map(len, old))
+    selected = None
+    if width:
+        selected = torch.tensor([row + (0,) * (width - len(row)) for row in old],
+                                dtype=torch.long, device=logits.device)
+    probs = logits.float().softmax(-1)
+    values, ids = probs.topk(30, dim=-1, sorted=True)
+    if width:
+        values = torch.cat((values, probs.gather(1, selected)), dim=1)
+    # Transfer only requested probabilities and a small top list. The
+    # unrounded, native denominator is unchanged for ties and low-probability
+    # expanded edges alike.
+    return old, ids.tolist(), values.tolist()
+
+
+def _unpack(paths, old, ids, values):
+    for path, previous, top, row in zip(paths, old, ids, values):
+        if not math.isfinite(row[0]):
+            raise FloatingPointError(f"Nonfinite probability at prefix {path}")
+        results = {i: p for i, p in zip(top, row) if p >= MIN_P}
+        results.update(zip(previous, row[30:]))
+        yield path, results
+
+
+@torch.inference_mode()
+def _run_batch(session, paths, chains, depth, requested, edges):
+    started = _event()
+    if depth:
+        logits = session._forward(paths, chains, range(len(paths)), depth, requested)
+    else:
+        logits = session.root[None]
+    result = _probabilities(logits, paths, edges) if requested else None
+    session.decode_seconds += _elapsed(started)
+    return result
+
+
+def replay(session: Session, paths, edges):
+    """Yield (token_id_prefix, {token_id: fp32_probability}) in depth order.
+
+    'paths' contains the exact prefixes needing distributions (optional root
+    included). 'edges' maps these paths to token IDs that must be retained,
+    even if outside the current top 30 or below 1e-5. New top-30 tokens with
+    p >= 1e-5 are also returned. No GT or scoring inputs are accepted.
+    """
+    requested, by_depth, count = _plan(paths)
+    if max(by_depth, default=0) > session.max_depth:
+        raise ValueError("Replay exceeds the remaining Qwen context")
+    if len(session.prefixes) + count > session.capacity:
+        # One pilot tree has at most 32,768 expanded nodes. Fail explicitly
+        # on a smaller-than-required KV bank instead of silently recomputing.
+        if count > session.capacity:
+            raise torch.cuda.OutOfMemoryError(f"Need {count} KV slots, have {session.capacity}")
+        session.prefixes.clear()
+        session.resets += 1
+
+    if () in requested:
+        result = _run_batch(session, [()], None, 0, True, edges)
+        yield from _unpack([()], *result)
+    chains = {(): ()}
+    for depth in sorted(by_depth):
+        with torch.inference_mode():
+            session._layout(math.ceil((session.offset + depth) / PAGE))
+        kv_only, targets = [], []
+        for path in sorted(by_depth[depth]):
+            parent = chains[path[:-1]]
+            edge = (parent[-1] if parent else -1, path[-1])
+            slot = session.prefixes.get(edge)
+            if slot is None:
+                slot = session.prefixes[edge] = len(session.prefixes)
+                if path not in requested:
+                    kv_only.append(path)
+            chains[path] = parent + (slot,)
+            if path in requested:
+                targets.append(path)
+        size = session.tables.shape[0]
+        for group, need in ((kv_only, False), (targets, True)):
+            for i in range(0, len(group), size):
+                batch = group[i:i + size]
+                result = _run_batch(session, batch, [chains[p] for p in batch], depth, need, edges)
+                if need:
+                    yield from _unpack(batch, *result)
