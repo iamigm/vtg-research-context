@@ -1,3 +1,4 @@
 date,experiment,new_nodes,total_nodes
 2026-12-29T22:08:30+09:00,baseline_merge,0,2414509
 2026-12-30T06:47:38+09:00,baseline_expand,7248671,9663180
+2026-12-31T00:46:08+09:00,baseline_precision_9,5685,9668865

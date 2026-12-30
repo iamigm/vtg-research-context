@@ -116,6 +116,6 @@ python3 supplement/restore_csv.py restored-tables
 
 ## Zero-shot rollout 백업
 
-전체 보존 예외는 experiments/zero-shot/artifacts/common/rollout_tree/다. 같은 입력의 경로와 다음 토큰 확률은 서버 트리에 합치고 유효숫자 4자리 값을 정본으로 쓴다. 입력이 바뀌면 별도 폴더를 사용한다. 생성·읽기 코드와 입력별 input.json, queries.csv, history.csv, 데이터셋별 JSONL XZ를 보존한다. 90,000,000바이트를 넘으면 서버의 질의 순서로 .001.jsonl.xz부터 나누고 Git에도 동일한 파일을 게시한다.
+전체 보존 예외는 experiments/zero-shot/artifacts/common/rollout_tree/다. 같은 입력의 경로와 다음 토큰 확률은 서버 트리에 합치고 input.json에 기록한 자릿수를 따른다. 기존 트리는 4자리를 유지한다. baseline_precision_9 전환은 이전 파일 해시와 질의별 입력, 후보 경로까지 대조한 뒤 같은 폴더에 FP32 복원용 9자리 원본을 보존한다. 입력이 바뀌면 별도 폴더를 사용한다. 생성·읽기 코드와 입력별 input.json, queries.csv, history.csv, 데이터셋별 JSONL XZ를 보존한다. 90,000,000바이트를 넘으면 서버의 질의 순서로 .001.jsonl.xz부터 나누고 Git에도 동일한 파일을 게시한다.
 
 완료 검증과 해시가 일치하는 작업만 한 번 반영한다. 변경되지 않은 파일은 이전 Git 객체를 재사용한다. 실험별 후보는 순서와 종료 토큰까지의 경로를 보존한다. 대응이 확인된 확률 사본은 원래 경로, 대체 경로, 날짜를 트리 README에 기록한 뒤 현재 목록에서만 제외한다. 예측·IoU·점수·선택·비용·통계는 원래 정밀도를 유지한다. 실험별 화면·보고서·그림·PDF와 직접 읽는 자료, 다른 입력의 자료, 서버 원본과 Git 이력을 보존한다.

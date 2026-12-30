@@ -21810,45 +21810,45 @@
     "files": [
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/README.md",
-        "bytes": 3598,
+        "bytes": 3824,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/README.md",
-        "sha256": "da2c4dc74f139e93c0642d67e8e13da6c02a4207cb5f49df473e309b9eedba84"
+        "sha256": "d9f5d8b97c0ffb29e5883ce25d58e846e7f1d4f68cd472b0fbc03b50d08a8f1a"
       },
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/activitynet-timelens.jsonl.xz",
-        "bytes": 47291632,
+        "bytes": 83341780,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/activitynet-timelens.jsonl.xz",
-        "sha256": "fb1d9ab335d79fdeb6a74cd1f4dbb2bdb75fdf3afda925c1aee1ac8c01d3b8bb"
+        "sha256": "d6592cdbdf455db92869ed0e61b2a43a992545c8eabafcf8de7942d77ef26d26"
       },
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/charades-timelens.jsonl.xz",
-        "bytes": 7779716,
+        "bytes": 13236428,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/charades-timelens.jsonl.xz",
-        "sha256": "81ed20d6496418363f04214778e37979ab5cc0c7fa6e946359263cde812b4c28"
+        "sha256": "ffdb9a18fe33b9246864101f56e10235855c5e47630afd6c24777c65926e4539"
       },
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/history.csv",
-        "bytes": 150,
+        "bytes": 211,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/history.csv",
-        "sha256": "38507dd1711cdf46c8445ca714db5848f947725e470aee1da26eb5525b0df205"
+        "sha256": "b9b9db8d3c32c1fd73d0fd5739bb54eb39f7412f2757f90c133bc293ca040930"
       },
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/input.json",
-        "bytes": 3634,
+        "bytes": 3655,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/input.json",
-        "sha256": "ed93265048f6ac0175253c9de25db04c74a8438eed0a3048a84f12c45906add8"
+        "sha256": "70cf32abc88e5e6871bd88415499064b60e032adb0a4ae34c49d8a4c998a9052"
       },
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/queries.csv",
-        "bytes": 238526,
+        "bytes": 238313,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/queries.csv",
-        "sha256": "a0604b6f30620664e62fb58a66f898b5e86e1138caa8768e0a75f6d4afe26ad8"
+        "sha256": "627a600802ef21cb8ee4ce41e425d05c604b83db55068141e58d54e9509bd0f1"
       },
       {
         "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/qvhighlights-timelens.jsonl.xz",
-        "bytes": 47546352,
+        "bytes": 85587316,
         "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/qvhighlights-timelens.jsonl.xz",
-        "sha256": "d1c0b50fa20cfe6bad637c895bda87d6d8ba45c2f75133c252a93a28c18aa094"
+        "sha256": "8a78dcd0c20d534ffe2e319c874de81a1d6592561103fa8ef0752e665404d59b"
       }
     ],
     "inputs": {
@@ -21879,30 +21879,32 @@
           "deterministic/pilot/900",
           "probability_budget/pilot/900",
           "temporal_mode_search/pilot/900/capped_rollouts",
-          "rollout_tree/pilot/900"
+          "rollout_tree/pilot/900",
+          "baseline_precision_9"
         ],
-        "identity": "ed93265048f6ac0175253c9de25db04c74a8438eed0a3048a84f12c45906add8",
-        "receipt": "78c3869dc270da4ff4e8d02d9fff75dd3afda5a91062e0f333b06b326d658071",
+        "identity": "70cf32abc88e5e6871bd88415499064b60e032adb0a4ae34c49d8a4c998a9052",
+        "receipt": "c4e38d18f3a79c4ccfc8ddb9ca2f39faaa770ef51daeb2c658bba699304cd9d3",
+        "significant_digits": 9,
         "stats": {
           "activitynet-timelens": {
-            "branches": 24197093,
-            "bytes": 47291632,
-            "leaves": 19671001,
-            "nodes": 4526392,
+            "branches": 24209217,
+            "bytes": 83341780,
+            "leaves": 19681070,
+            "nodes": 4528447,
             "queries": 300
           },
           "charades-timelens": {
-            "branches": 3593533,
-            "bytes": 7779716,
-            "leaves": 2612730,
-            "nodes": 981103,
+            "branches": 3595764,
+            "bytes": 13236428,
+            "leaves": 2614562,
+            "nodes": 981502,
             "queries": 300
           },
           "qvhighlights-timelens": {
-            "branches": 23046034,
-            "bytes": 47546352,
-            "leaves": 18890649,
-            "nodes": 4155685,
+            "branches": 23065843,
+            "bytes": 85587316,
+            "leaves": 18907227,
+            "nodes": 4158916,
             "queries": 300
           }
         }
@@ -21919,8 +21921,8 @@
   },
   "schema": 1,
   "studio": {
-    "commit": "b8955d2090cdbbac8fa0968da78de13b80a19b8a",
-    "manifest": "e0527f7b55a9eaa016068323d00cb64031b3eab0",
+    "commit": "fa3c373ee96c5cb58ce1ff3470c17d66b362f559",
+    "manifest": "ccef789bca5fad2af84298ac499a9f5fe4153e3f",
     "moved": {
       "experiments/_lib/build_index.py": "14dfd15ca0e04fa184040920ba9287b088328af4",
       "experiments/_lib/check_bookmark_refresh.py": "a49c2bcf02a2eab4c856a8491867462049e300e3",
@@ -22442,7 +22444,6 @@
       "experiments/zero-shot/_lib/rollout_reconsideration_viewer.css": "2a5a67d261563ebc70961ccf382ddf412e8b470b",
       "experiments/zero-shot/_lib/rollout_reconsideration_viewer.js": "9a7880e3c689f36391e85428d88e2e9e425c0a83",
       "experiments/zero-shot/_lib/rollout_reconsideration_viewer_check.py": "f66b190a4e9980b31dd8e457de9d89afebddfbda",
-      "experiments/zero-shot/_lib/rollout_tree_precision_publish.py": "b59f5ae14c787f8a3adee45d852c4fd192da0d46",
       "experiments/zero-shot/_lib/saved_decoding_entropy_links.py": "303705dd58955c7e30464a29f0b52f9303268aba",
       "experiments/zero-shot/_lib/semantic_branch_detail_check.py": "c0b48fac63f82a53256fa306ccee1008e89bec5f",
       "experiments/zero-shot/_lib/semantic_branch_publish.py": "6d5ea7b2d63010cb3f10b760c58cf0fe1bd7719e",
