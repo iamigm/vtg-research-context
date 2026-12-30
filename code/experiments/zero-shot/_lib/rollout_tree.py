@@ -14,6 +14,7 @@ import math
 import os
 import re
 import sys
+import struct
 from collections import Counter, defaultdict
 from contextlib import contextmanager
 from datetime import datetime, timezone, timedelta
@@ -27,6 +28,9 @@ RUN = PROJECT / "artifacts/runs/rollout/rollout_tree/pilot/900"
 MODEL = Path("/home/irteam/backbones/models/Qwen3-VL-8B-Instruct")
 DATASETS = ("charades-timelens", "activitynet-timelens", "qvhighlights-timelens")
 VOCAB_SIZE = 151936
+SIGNIFICANT_DIGITS = 9
+FP32 = struct.Struct("<f")
+MAX_SHARD_BYTES = 90_000_000
 MIN_P = 1e-5
 LIMIT = 32768
 HISTORY_FIELDS = ["date", "experiment", "new_nodes", "total_nodes"]
@@ -41,7 +45,15 @@ def now():
 def rounded(p):
     if not 0 <= p <= 1:
         raise ValueError(f"non-probability {p!r}")
-    return float(format(p, ".4g"))
+    # Nine significant decimal digits suffice for binary32 round trips. Some
+    # callers pass Python doubles; only coerce first if needed at a midpoint.
+    result = float(format(p, ".9g"))
+    packed = FP32.pack(p)
+    if FP32.pack(result) != packed:
+        result = float(format(FP32.unpack(packed)[0], ".9g"))
+        if FP32.pack(result) != packed:
+            raise ValueError("FP32 round trip failed")
+    return result
 
 
 def probability(edge):
@@ -98,6 +110,45 @@ def count_nodes(tree):
     return count
 
 
+def dataset_files(store, dataset):
+    if dataset not in DATASETS:
+        raise ValueError(dataset)
+    folder = Path(store)
+    single = folder / (dataset + ".jsonl.xz")
+    parts = sorted(folder.glob(dataset + ".[0-9][0-9][0-9].jsonl.xz"))
+    if not parts:
+        return [single]
+    if single.exists() or any(p.name != f"{dataset}.{i:03d}.jsonl.xz" for i, p in enumerate(parts, 1)):
+        raise ValueError(f"mixed or incomplete rollout shards for {dataset}")
+    return parts
+
+
+def write_shards(folder, dataset, streams, limit=MAX_SHARD_BYTES):
+    """Pack complete, independently compressed query streams without splitting a row."""
+    if dataset not in DATASETS:
+        raise ValueError(dataset)
+    files = []
+    dst = None
+    try:
+        for blob in streams:
+            if not blob or len(blob) > limit:
+                raise ValueError("invalid compressed query size")
+            if dst is None or dst.tell() + len(blob) > limit:
+                if dst is not None:
+                    dst.close()
+                files.append(folder / f"{dataset}.{len(files)+1:03d}.jsonl.xz")
+                dst = files[-1].open("wb")
+            dst.write(blob)
+    finally:
+        if dst is not None:
+            dst.close()
+    if not files:
+        raise ValueError("empty dataset")
+    if len(files) == 1:
+        files[0] = files[0].replace(folder / f"{dataset}.jsonl.xz")
+    return files
+
+
 def iter_trees(store=STORE, dataset=None):
     """Stream (sample_key, tree) in cohort order within each dataset."""
     if (Path(store) / ".pending").exists():
@@ -106,10 +157,11 @@ def iter_trees(store=STORE, dataset=None):
     if dataset is not None and dataset not in DATASETS:
         raise ValueError(dataset)
     for name in (dataset,) if dataset else DATASETS:
-        with lzma.open(Path(store) / f"{name}.jsonl.xz", "rt", encoding="utf8") as src:
-            for line in src:
-                record = json.loads(line)
-                yield record["q"], record["tree"]
+        for path in dataset_files(store, name):
+            with lzma.open(path, "rt", encoding="utf8") as src:
+                for line in src:
+                    record = json.loads(line)
+                    yield record["q"], record["tree"]
 
 
 def load_tree(sample_key, store=STORE):
@@ -348,6 +400,10 @@ def append_query(sample_key, additions, *, experiment, input_hash, store=STORE):
     """
     store = Path(store)
     with exclusive(store):
+        if (store / "input.json").exists():
+            cfg = json.loads((store / "input.json").read_bytes())
+            if cfg["probability"]["significant_digits"] != SIGNIFICANT_DIGITS:
+                raise ValueError("upgrade existing tree precision before appending")
         rows = csv_read(store / "queries.csv")
         row = next((r for r in rows if r["sample_key"] == sample_key), None)
         if row is None:
