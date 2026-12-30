@@ -18,6 +18,7 @@ from pathlib import Path
 from rollout_tree import (
     PROJECT, MODEL, RUN, STORE, DATASETS, LIMIT, HISTORY_FIELDS, SIGNIFICANT_DIGITS, Codec, Scan,
     count_nodes, csv_read, csv_write, encode_record, exclusive, iter_trees, now, probability,
+    _publish_files, write_shards, MAX_SHARD_BYTES,
 )
 
 COHORT = PROJECT / "artifacts/common/cohorts/nested_pilot_v1/pilot_900/samples.json"
@@ -259,9 +260,11 @@ def publish(stage, samples, records, progress, input_config=None):
     for dataset in DATASETS:
         keys = [s["sample_key"] for s in samples if s["dataset"] == dataset]
         assert len(keys) == len(set(keys)) == 300
-        with (out / f"{dataset}.jsonl.xz").open("wb") as dst:
-            for key in keys:
-                dst.write((checkpoint(stage) / f"{key}.xz").read_bytes())
+        # Discard only incomplete staging shards from an earlier attempt.
+        for old in [out / f"{dataset}.jsonl.xz", *out.glob(f"{dataset}.[0-9][0-9][0-9].jsonl.xz")]:
+            old.unlink(missing_ok=True)
+        write_shards(out, dataset, ((checkpoint(stage) / f"{key}.xz").read_bytes()
+                                    for key in keys), limit=MAX_SHARD_BYTES)
         actual = []
         for key, tree in iter_trees(out, dataset):
             validate_query(tree, records[key])
@@ -297,9 +300,7 @@ def publish(stage, samples, records, progress, input_config=None):
     else:
         assert report["sources"]["deterministic"]["added"] == 199189
     progress.update("publishing")
-    for path in sorted(out.iterdir()):
-        path.replace(STORE / path.name)
-    out.rmdir()
+    _publish_files(STORE, out, DATASETS)
     save(METRICS / f"{stage}.json", report)
     save(VALID / f"{stage}.json", dict(passed=True, timestamp=now(), queries=900,
          nodes=report["nodes"], sha256={k: sha(STORE / k) for k in report["file_bytes"]}))

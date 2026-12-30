@@ -6,8 +6,8 @@
 
 - 일치하면 forcing·sampling·search 모두 같은 tree를 읽고 비어 있는 경로만 추가한다. 가중치·영상·frame·해상도·prompt·입력 순서 중 하나라도 다르면 다른 폴더에 같은 형식을 쓴다. GT는 확장과 분리한다.
 - 실험은 선택 token ID 경로와 순서, 최종 답, 점수와 비용만 보관한다. 확률은 tree에서 읽고 viewer·보고서는 실험마다 따로 둔다. 아래 과거 실행의 저장 규약은 보존된 기존 자료에 해당한다.
-- [baseline pilot 900](common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)은 데이터셋별 `.jsonl.xz` 세 개에 query당 한 줄로 저장한다. JSON의 `q`는 sample_key, `tree`는 첫 답변 token부터의 분포다. 같은 글자라도 ID가 모호하면 `#토큰ID`로 구별한다. 공백도 key의 일부다. 펼친 가지는 `[p, 자식 분포]`, 미확장 가지는 `p`다. 루트와 펼친 가지 하나를 각각 node 하나로 센다.
-- T=1 전체 어휘 softmax에서 top 30 중 p ≥ 1e-5 및 펼친 가지를 유효숫자 4자리로 남긴다. 재정규화하지 않는다. 저장하지 않은 질량과 아직 모르는 가지는 `unresolved`에 포함한다. 매 분포에서 반올림으로 1을 넘는 부분의 가중합은 `rounding_excess`다. `resolved + unresolved + invalid = 1 + rounding_excess`다. 시각 두 개를 읽을 수 있으면 순서와 길이 제약 없이 초 단위로 변환하며 소수 첫째 자리에서 자른다. 구간으로 읽을 수 없는 종료나 잘못된 시계 표기는 `invalid`다.
+- [baseline pilot 900](common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)은 데이터셋별 `.jsonl.xz`에 query당 한 줄로 저장한다. 파일이 90,000,000바이트를 넘으면 query 경계에서 `데이터셋.001.jsonl.xz`, `데이터셋.002.jsonl.xz` 순으로 나눈다. JSON의 `q`는 sample_key, `tree`는 첫 답변 token부터의 분포다. 같은 글자라도 ID가 모호하면 `#토큰ID`로 구별한다. 공백도 key의 일부다. 펼친 가지는 `[p, 자식 분포]`, 미확장 가지는 `p`다. 루트와 펼친 가지 하나를 각각 node 하나로 센다.
+- T=1 전체 어휘 softmax에서 top 30 중 p ≥ 1e-5 및 펼친 가지를 FP32로 다시 읽으면 원래 값이 복원되는 유효숫자 9자리로 남긴다. 끝의 0은 생략한다. 실제 파일의 정밀도는 `input.json`의 `probability.significant_digits`로 확인한다. 재정규화하지 않는다. 저장하지 않은 질량과 아직 모르는 가지는 `unresolved`에 포함한다. 매 분포에서 반올림으로 1을 넘는 부분의 가중합은 `rounding_excess`다. `resolved + unresolved + invalid = 1 + rounding_excess`다. 시각 두 개를 읽을 수 있으면 순서와 길이 제약 없이 초 단위로 변환하며 소수 첫째 자리에서 자른다. 구간으로 읽을 수 없는 종료나 잘못된 시계 표기는 `invalid`다.
 
 ### 모델 없이 읽기와 추가
 
@@ -38,6 +38,12 @@ subtree = branch_distribution(tree, prefix)
 1. deterministic → probability_budget(levin, native_mass, numeric_novelty와 보완 분포) → capped_rollouts(main, tail) 순으로 같은 token ID prefix의 첫 top 30을 채택한다. 빈도는 쓰지 않는다. `metrics/merge.json`의 paths는 후보·완성 leaf·종류별 고유 ID 열 수다. token_distributions는 경로를 추가하지 않는 분포 보완 자료다. positions는 물리적으로 저장된 top 30 개수이며 main과 tail의 공통 분포는 한 번만 센다. added는 우선순위 적용 후 처음 추가된 node 수다. 기존 FP32 벡터까지 포함한 원본 크기와 tree 크기를 구분한다.
 2. 도달 확률이 큰 미확장 경로부터 전역으로 뽑은 후 같은 깊이끼리 묶는다. 영상과 prompt는 추론이 필요한 query당 한 번 prefill하고 KV를 공유한다. 전체 확정률 ≥99%와 도달 확률 ≥1%인 각 시작 정수부·첫째 자리 prefix 내부 확정률 ≥95%를 모두 통과하거나, 기존 node 포함 32,768개에 도달하면 멈춘다. 종료 시각 첫째 자리가 정해진 경로는 그 아래 기존 분포를 보존하고 추가로 펼치지 않는다.
 3. `metrics/{merge,expand}.json`, `*_coverage.csv`, `*_below_99.csv`는 단계별 집계와 잔여 확률이다. `compute_cost/queries.csv`는 새 node 수, CUDA event로 측정한 prefill·decode 시간과 별도 검증 비용이다. `metrics/expand_iou.csv`의 세 열은 greedy IoU 0.5 기준 그룹별 query 평균 원확률이며 미확정분을 제외하고 재정규화하지 않는다. [예시 코드](../_lib/rollout_tree_example.py)는 최종 공개된 tree와 CSV만 읽는다. `validation/complete.json`은 기존 확률 보존, 재독 검증, 예시 계산 및 registry 등록까지 끝난 뒤 기록한다.
+
+### 4자리 pilot의 9자리 교체
+
+`tmux new-session -d -s rollout-tree-precision '.venv/bin/python -u _lib/rollout_tree_run.py precision'`으로 시작·재개한다. 기존의 `merge`와 `expand` 기록은 4자리 실행 이력으로 보존한다. 원래 FP32 분포가 있으면 동일 우선순위로 복원한다. 나머지 기존 경로는 token ID를 고정해 깊이별로 다시 계산한다. 기존 값과 유효숫자 4자리에서 차이가 나면 같은 prefill에서 원래 탐색 배치와 순서를 복원해 다시 대조한다. 바뀐 정밀도에서 확정률 기준이 부족하면 같은 한도 안에서만 추가로 확장한다.
+
+검증 전에는 기존 tree가 계속 제공된다. 900개 query의 입력, 기존 경로·확률, node 수, 질량, 종료 조건을 전수 대조하고 IoU 예시를 계산한 뒤 로컬 폴더를 한 번에 교체한다. `history.csv`의 `new_nodes`에는 새로 펼친 node만 센다. 복원·재추론·추가 개수와 GPU 시간은 `compute_cost/precision.csv`, 집계는 `metrics/precision.json`, 검증은 `validation/precision.json`에 기록한다. 정밀도 조사 결과는 `validation/precision_{predecessor,sources,other}.json`에 있다.
 
 ## Token uncertainty · top-30 renormalized entropy
 

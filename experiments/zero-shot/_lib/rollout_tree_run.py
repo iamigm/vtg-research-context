@@ -49,7 +49,9 @@ def run(stage):
     for retry in range(4):
         env = dict(os.environ, OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1",
                    TOKENIZERS_PARALLELISM="false", TREE_WORKERS=str(max(1, 8 >> retry)),
-                   ROLLOUT_TREE_BATCH=str(max(8, int(os.environ.get("ROLLOUT_TREE_BATCH", "128")) >> retry)),
+                   # Historical BF16 replay must preserve the original batch shapes.
+                   ROLLOUT_TREE_BATCH=("128" if stage == "precision" else
+                                       str(max(8, int(os.environ.get("ROLLOUT_TREE_BATCH", "128")) >> retry))),
                    TREE_PREFETCH=str(int(retry < 2)))
         worker_state = META / "worker.json"
         worker_state.unlink(missing_ok=True)
