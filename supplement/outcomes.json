@@ -21737,11 +21737,11 @@
       "source_commit": "af8803e96f3e067c62377c8556601fb9f44be496"
     },
     {
-      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz",
-      "bytes": 3893802,
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/candidate_paths.csv.gz",
+      "bytes": 4122281,
       "kind": "verified_measurement",
-      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz",
-      "sha256": "732db2b3dcf11f26c01a9c39e00504d94fc6f80ddb2f2a428976438dd5876d45"
+      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/candidate_paths.csv.gz",
+      "sha256": "e34b50f6a7ea172cfa310aa64e33f50ebfa29377b6a91e3fb277c58188875fed"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_predictions.csv.gz",
@@ -21756,11 +21756,130 @@
       "kind": "verified_measurement",
       "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_sources.csv.gz",
       "sha256": "f26c9c53be77797fabd33f7180f626ac0e7c60fbec2a0177b3de2f2e62174052"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
+      "bytes": 669,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
+      "sha256": "99cef2416c5b57fb1e9bdbbe988936b48a380a3cdab37116b13ef0d385942aa5",
+      "source_sha256": "1077f848e77d83e9633a240479b15a122fdc423e0a4b8d6b77ae47a166ff5c47"
     }
   ],
+  "rollout_tree": {
+    "files": [
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/README.md",
+        "bytes": 3598,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/README.md",
+        "sha256": "da2c4dc74f139e93c0642d67e8e13da6c02a4207cb5f49df473e309b9eedba84"
+      },
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/activitynet-timelens.jsonl.xz",
+        "bytes": 47291632,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/activitynet-timelens.jsonl.xz",
+        "sha256": "fb1d9ab335d79fdeb6a74cd1f4dbb2bdb75fdf3afda925c1aee1ac8c01d3b8bb"
+      },
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/charades-timelens.jsonl.xz",
+        "bytes": 7779716,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/charades-timelens.jsonl.xz",
+        "sha256": "81ed20d6496418363f04214778e37979ab5cc0c7fa6e946359263cde812b4c28"
+      },
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/history.csv",
+        "bytes": 150,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/history.csv",
+        "sha256": "38507dd1711cdf46c8445ca714db5848f947725e470aee1da26eb5525b0df205"
+      },
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/input.json",
+        "bytes": 3634,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/input.json",
+        "sha256": "ed93265048f6ac0175253c9de25db04c74a8438eed0a3048a84f12c45906add8"
+      },
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/queries.csv",
+        "bytes": 238526,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/queries.csv",
+        "sha256": "a0604b6f30620664e62fb58a66f898b5e86e1138caa8768e0a75f6d4afe26ad8"
+      },
+      {
+        "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/qvhighlights-timelens.jsonl.xz",
+        "bytes": 47546352,
+        "path": "experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/qvhighlights-timelens.jsonl.xz",
+        "sha256": "d1c0b50fa20cfe6bad637c895bda87d6d8ba45c2f75133c252a93a28c18aa094"
+      }
+    ],
+    "inputs": {
+      "qwen3vl8b-instruct_fps2_px100352_video-query": {
+        "candidates": {
+          "by_dataset": {
+            "activitynet-timelens": {
+              "queries": 300,
+              "rows": 140055,
+              "unique_paths": 53385
+            },
+            "charades-timelens": {
+              "queries": 300,
+              "rows": 52377,
+              "unique_paths": 18705
+            },
+            "qvhighlights-timelens": {
+              "queries": 300,
+              "rows": 128485,
+              "unique_paths": 47938
+            }
+          },
+          "queries": 900,
+          "rows": 320917,
+          "unique_paths": 120028
+        },
+        "experiments": [
+          "deterministic/pilot/900",
+          "probability_budget/pilot/900",
+          "temporal_mode_search/pilot/900/capped_rollouts",
+          "rollout_tree/pilot/900"
+        ],
+        "identity": "ed93265048f6ac0175253c9de25db04c74a8438eed0a3048a84f12c45906add8",
+        "receipt": "78c3869dc270da4ff4e8d02d9fff75dd3afda5a91062e0f333b06b326d658071",
+        "stats": {
+          "activitynet-timelens": {
+            "branches": 24197093,
+            "bytes": 47291632,
+            "leaves": 19671001,
+            "nodes": 4526392,
+            "queries": 300
+          },
+          "charades-timelens": {
+            "branches": 3593533,
+            "bytes": 7779716,
+            "leaves": 2612730,
+            "nodes": 981103,
+            "queries": 300
+          },
+          "qvhighlights-timelens": {
+            "branches": 23046034,
+            "bytes": 47546352,
+            "leaves": 18890649,
+            "nodes": 4155685,
+            "queries": 300
+          }
+        }
+      }
+    },
+    "replaced": {
+      "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz": {
+        "date": "2026-12-30",
+        "folder": "qwen3vl8b-instruct_fps2_px100352_video-query",
+        "original_sha256": "732db2b3dcf11f26c01a9c39e00504d94fc6f80ddb2f2a428976438dd5876d45",
+        "refs_sha256": "e34b50f6a7ea172cfa310aa64e33f50ebfa29377b6a91e3fb277c58188875fed"
+      }
+    }
+  },
   "schema": 1,
   "studio": {
-    "commit": "9a4d404b2df1c93c9a8a8fa3dae47e8f6bb093a0",
+    "commit": "fdf915db78468d626a878ae6405a5b8b0f93df67",
     "manifest": "ccef789bca5fad2af84298ac499a9f5fe4153e3f",
     "moved": {
       "experiments/_lib/build_index.py": "14dfd15ca0e04fa184040920ba9287b088328af4",
