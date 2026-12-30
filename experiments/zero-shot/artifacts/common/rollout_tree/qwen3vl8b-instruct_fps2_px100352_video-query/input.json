@@ -48,12 +48,12 @@
     "softmax": "FP32 full vocabulary, no filtering or penalties",
     "vocab_size": 151936,
     "renormalized": false,
-    "significant_digits": 4,
+    "significant_digits": 9,
     "stored": "top 30 with p >= 1e-5, plus expanded edges"
   },
   "token_keys": "Unique single-token text including leading space, else #decimal_ID",
   "nodes": "Root plus each expanded prefix; existing descendants retained after resolution",
-  "mass": "Absorb first determined pair at end tenth or integer delimiter; truncate to tenths. Unknown includes omitted mass and unexplored edges. No clipping to video or GT. rounding_excess sums positive row overshoots after 4-digit rounding.",
+  "mass": "Absorb first determined pair at end tenth or integer delimiter; truncate to tenths. Unknown includes omitted mass and unexplored edges. No clipping to video or GT. rounding_excess sums positive row overshoots after 9-digit FP32 round-trip serialization.",
   "stop": {
     "resolved": 0.99,
     "start_reach": 0.01,

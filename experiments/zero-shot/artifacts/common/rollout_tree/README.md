@@ -3,7 +3,7 @@
 
 입력별 폴더의 input.json에 모델, 가중치 식별값, 프롬프트와 전처리 조건이 있다. queries.csv는 질의 순서와 입력 텐서 해시, history.csv는 작업별 추가량과 누적 노드 수를 기록한다. 입력 조건이나 동일 키의 입력 해시가 바뀌면 새 폴더를 쓴다.
 
-데이터셋의 .jsonl.xz를 번호 순으로 열어 한 줄씩 읽는다. q는 sample_key이고 tree는 루트의 다음 토큰 분포다. 각 키는 토큰 문자열이며 충돌하는 키는 #토큰ID다. 값이 [p, children]이면 p는 이 가지의 조건부 확률이고 children은 다음 분포다. 숫자만 있으면 그 아래 분포가 저장되지 않았다. 누락된 확률을 0으로 채우거나 남은 질량을 정규화하지 않는다. 트리의 확률 정본은 유효숫자 4자리다. 나머지 측정값은 원래 정밀도를 유지한다.
+데이터셋의 .jsonl.xz를 번호 순으로 열어 한 줄씩 읽는다. q는 sample_key이고 tree는 루트의 다음 토큰 분포다. 각 키는 토큰 문자열이며 충돌하는 키는 #토큰ID다. 값이 [p, children]이면 p는 이 가지의 조건부 확률이고 children은 다음 분포다. 숫자만 있으면 그 아래 분포가 저장되지 않았다. 누락된 확률을 0으로 채우거나 남은 질량을 정규화하지 않는다. 입력 폴더마다 input.json의 probability.significant_digits를 확인한다. baseline_precision_9 전환을 검증한 트리는 FP32를 복원할 수 있는 9자리 원본을 쓴다. 이전 4자리 원본은 전환 전 Git 이력에 남아 있다. 나머지 측정값은 원래 정밀도를 유지한다.
 
 ```python
 import json, lzma
@@ -32,13 +32,13 @@ def probabilities(tree, token_path):
 
 #### [qwen3vl8b-instruct_fps2_px100352_video-query](qwen3vl8b-instruct_fps2_px100352_video-query/)
 
-deterministic/pilot/900 · probability_budget/pilot/900 · temporal_mode_search/pilot/900/capped_rollouts · rollout_tree/pilot/900
+deterministic/pilot/900 · probability_budget/pilot/900 · temporal_mode_search/pilot/900/capped_rollouts · rollout_tree/pilot/900 · baseline_precision_9
 
 | 데이터셋 | 질의 | 가지 | 노드 | 말단 | XZ 바이트 |
 |---|---:|---:|---:|---:|---:|
-| activitynet-timelens | 300 | 24197093 | 4526392 | 19671001 | 47291632 |
-| charades-timelens | 300 | 3593533 | 981103 | 2612730 | 7779716 |
-| qvhighlights-timelens | 300 | 23046034 | 4155685 | 18890649 | 47546352 |
+| activitynet-timelens | 300 | 24209217 | 4528447 | 19681070 | 83341780 |
+| charades-timelens | 300 | 3595764 | 981502 | 2614562 | 13236428 |
+| qvhighlights-timelens | 300 | 23065843 | 4158916 | 18907227 | 85587316 |
 
 Probability Budget 900 · 후보 320,917행 · 질의별 토큰 ID 경로 합계 120,028개 (무효 판정 포함)
 
