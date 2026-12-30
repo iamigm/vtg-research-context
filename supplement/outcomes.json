@@ -21772,6 +21772,14 @@
       "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
       "sha256": "99cef2416c5b57fb1e9bdbbe988936b48a380a3cdab37116b13ef0d385942aa5",
       "source_sha256": "1077f848e77d83e9633a240479b15a122fdc423e0a4b8d6b77ae47a166ff5c47"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/precision_impact_418.json.measurements",
+      "bytes": 18958,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/precision_impact_418.json.measurements",
+      "sha256": "9db68d68ef89d95cb575eb63eefcd53abcc57900451833f49b89246945f48a7b",
+      "source_sha256": "cde37726970a36018d6fad0111689b40d32529e7845ce9fc1129f89a58785625"
     }
   ],
   "rollout_tree": {
