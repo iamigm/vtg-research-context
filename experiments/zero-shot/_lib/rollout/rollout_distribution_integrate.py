@@ -22,7 +22,7 @@ def append_distribution_summary(report,out):
  block=f'''\n<!-- rollout-distributions:start -->
 ## 토큰 분포와 generation step 확률의 곱
 
-기존{n}개 rollout 실험에 토큰 분포 측정을 통합했다. 별도 분포 실험이 아니라 동일 코호트의 기존 HTML에서 확인한다. 총{n}개 질문, {result['prefixes']:,}개 고유 prefix의 전체 어휘 FP32 확률을 기록했다. 참조하는 압축 원자료 크기는 {size:.2f}GiB다. 원래 응답·평가 수치는 유지했다.
+기존{n}개 rollout 실험에 토큰 분포 측정을 통합했다. 별도 분포 실험이 아니라 동일 코호트의 기존 HTML에서 확인한다. 총{n}개 질문, {result['prefixes']:,}개 고유 prefix의 전체 어휘 FP32 확률을 기록했다. 측정 당시 압축 배열 크기는 {size:.2f}GiB였다. 현재는 상위 30개와 실제 경로의 확률, 전체 어휘 entropy를 보관한다. 원래 응답·평가 수치는 유지했다.
 
 조건부 토큰 확률은 P(다음 토큰 | 영상·질문·현재 prefix)이다. 누적 경로 확률은 각 generation step의 조건부 확률을 곱한 값이고, 전체 응답 확률은 EOS까지 포함한다. 부모에서 선택한 토큰을 서로 다른 색으로 표시하고, 각 토큰을 붙인 뒤의 자식 분포는 같은 색으로 비교한다. 표시한 상위 토큰 안에서 재정규화하지 않으며 나머지 확률도 표시한다.
 

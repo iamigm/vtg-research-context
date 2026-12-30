@@ -15,6 +15,20 @@
 
 과거 실행의 `code/` 사본과 해시가 고정된 설정·출처는 실행 당시 경로를 유지한다. 예전 경로를 읽는 Python 코드는 `result_layout.relocate_path(Path(path))`를 사용한다. [이동 기록](../../artifacts/maintenance/layout.json)을 통해 기존 viewer 주소도 새 위치로 연결한다.
 
+## Pilot 압축 자료 읽기
+
+[검증 결과](maintenance/rollout_compaction/validation.json)와 자료별 `*.manifest.json.gz`에 원본 및 교체 파일의 SHA-256과 바이트 수를 기록했다. 이 절은 기존 pilot에 적용된다. 실행 당시 보고서와 코드 사본, `file`·`bytes`·`sha256`은 변환 전 자료를 설명한다. 공용 rollout tree 6개 파일의 내용과 확률 정밀도는 그대로다.
+
+- **Search pilot 900**의 probability budget `search/<sample>/<method>.json`, event tree `responses/*.json`, temporal mode `capped_rollouts/responses/*.json`은 원래 JSON 바이트 그대로 gzip으로 압축했다.
+- **Deterministic pilot 900**의 `token_traces/<sample>/index.json`에 prefix별 `top` 30개와 `observed`, `top30_mass`, `total_probability`, 전체 어휘 `entropy_nats`, 누적 로그 확률을 보관한다. `token_traces/storage.json`에 index 해시를 둔다. 전체 어휘 배열은 제거했다.
+- **Reconsideration**의 `reconsideration/token_traces/<sample>/summary.json.gz`는 예전 `.f32.gz` 파일의 basename을 키로 쓴다. 값은 `top30`의 `[token_id, probability]` 목록, `entropy_nats`, `omitted_mass`, `source_sha256`이다. 원래 `responses/`의 probe별 변화량과 JS divergence는 그대로다.
+- **Stochastic pilot 300**의 Qwen2.5 `samples/records/qwen25/<sample>/top_p_*.json.gz`는 raw와 prefilter가 같은 경우만 변환했다. step별로 선택한 토큰·확률과 기존 통계, `top30`, `entropy_nats`, `omitted_mass`를 읽는다. Qwen3와 top-k 기록은 그대로다.
+- **Greedy attribution pilot 900**의 `targets/<sample>/*.gattr`는 시각 token의 실제 위치로 context에서 frame map을 복원한다. pixel map은 little-endian FP32로 무손실 압축했다. 복원한 원래 gzip 바이트의 SHA-256을 매번 확인한다. RGB frame과 patch 해상도는 유지했다.
+
+보존한 토큰 확률은 원래 분모를 사용한다. 미저장 토큰의 개별 확률, 임의의 새 전체 어휘 비교값은 복원할 수 없다. 저장 범위 밖의 확률을 0으로 취급하지 않는다. 전체 어휘 entropy는 해당 실험에서 보존한 값이며 공용 tree에서 계산하는 entropy 범위와 구분한다.
+
+`PYTHONPATH=_lib`에서 [rollout_storage](../_lib/rollout_storage.py)의 `ArchivePath(기존_json_경로).read_bytes()`와 `.glob("*.json")`으로 search와 stochastic 자료를 읽는다. 예전 attribution `.json.gz` 경로에 `target_json(path)`을 적용하면 JSON 객체, `read_bytes(path)`를 적용하면 원본 gzip 바이트가 나온다. Result Studio는 같은 논리 경로를 제공한다. 일반 파일 시스템 도구로는 변경된 확장자를 사용한다.
+
 ## Rollout tree
 
 [Zero-shot의 공용 tree 규칙](../AGENTS.md#rollout-tree-재사용)에 따라 먼저 `common/rollout_tree/<입력 조건>/input.json`의 가중치 SHA-256·prompt와 `queries.csv`의 query별 입력 hash를 비교한다. 입력 hash는 input_ids, attention_mask, pixel_values_videos, video_grid_thw의 SHA-256을 키순·공백 없는 JSON으로 직렬화한 뒤 다시 SHA-256을 계산한 값이다. 기존 입력의 frame ID·PTS·padding·H×W는 `input.json`의 frame_plans에서 확인한다.
@@ -230,7 +244,7 @@ The original300 is preserved as the exact prefix of600 and900. The expansion bal
 
 ## Rollout token distribution와 cumulative path probability
 
-`runs/rollout/deterministic/pilot/900/token_traces/<sample>/index.json`은 저장된 각 후보의 generation step을 정확한 prefix 분포에 연결한다. 같은 prefix는 샘플 내에서 한 번만 저장한다. `<prefix-hash>.f32.gz`는 전체 어휘 순서의 little-endian FP32 확률이며, `vocab.json`이 토큰 ID를 설명한다. index의 top30/observed는 표시용 부분집합으로 재정규화하지 않는다. `prefix_log_probability`는 해당 prefix까지 generation step 확률의 로그 합이고 전체 응답은 EOS를 포함한다. 재측정은 `_lib/rollout/rollout_token_distributions.py`, 현재2분할 운영은 `_lib/rollout/rollout_distribution_parallel.py`다. 입력 hash·greedy suffix·강제 토큰 확률·전체 응답 확률 곱을 원자료와 대조한다. 원래 응답/점수는 수정하지 않는다. 상태는 `common/metadata/distribution_status.json`, 로그는 `logs/distribution_capture.log`와 worker별 로그다. HTML은 완료된 샘플부터 자동 표시하며 `_lib/rollout_distribution_viewer_check.py`로 분포와 누적곱·전체 어휘 검색을 검증한다.
+`runs/rollout/deterministic/pilot/900/token_traces/<sample>/index.json`은 저장된 각 후보의 generation step을 정확한 prefix 분포에 연결한다. 같은 prefix는 샘플 내에서 한 번만 저장한다. `<prefix-hash>.f32.gz`는 측정 당시 배열 이름이며, `vocab.json`이 토큰 ID를 설명한다. index의 top30/observed는 표시용 부분집합으로 재정규화하지 않는다. `prefix_log_probability`는 해당 prefix까지 generation step 확률의 로그 합이고 전체 응답은 EOS를 포함한다. 재측정은 `_lib/rollout/rollout_token_distributions.py`, 현재2분할 운영은 `_lib/rollout/rollout_distribution_parallel.py`다. 입력 hash·greedy suffix·강제 토큰 확률·전체 응답 확률 곱을 원자료와 대조한다. 원래 응답/점수는 수정하지 않는다. 상태는 `common/metadata/distribution_status.json`, 로그는 `logs/distribution_capture.log`와 worker별 로그다. HTML은 완료된 샘플부터 자동 표시하며 `_lib/rollout_distribution_viewer_check.py`로 분포와 누적곱·보관한 토큰 검색을 검증한다.
 
 분포 측정 완료 후 `_lib/rollout/rollout_distribution_integrate.py`가 원래900개 REPORT.md와 viewer.html에 검증 결과를 통합한다. 실행 중인 측정에는 `--wait` 후처리를 연결했다. 별도 분포 실험 run이나 페이지를 생성하지 않으며 DISTRIBUTIONS.md가 임시로 생기면 기존 REPORT.md로 통합 후 제거한다. 원자료는 기존 run의 token_traces category에 유지한다. 통합 상태는 기존 common/metadata/status.json의 token_distributions와 common/metadata/distribution_integration.json, 로그는 logs/distribution_integration.log다.
 
@@ -246,7 +260,7 @@ rollout도 같은 계층으로 통합했다. 기존 FPS 임시 링크는 제거�
 
 뷰어의 기본 흐름은 샘플 선택 → 정답·분기 전후 구간 비교 → 바꾼 토큰과 조건화된 다음 token distribution다. 목록은 분기별 중복 행을 샘플당 카드 하나로 묶으며 각 카드의 대표 변경은 현재 정렬·필터에 따른다. greedy 응답과 분기 직전 부모가 다르면 구분해서 표시한다. 최종 후보 선택기는 접힌 보조 분석이며, 선택기 설정을 바꿔도 확인 중인 분기는 유지한다. 기본 분포는 실제 분기 위치에 자동 정렬되고 두 경로의 전체 응답 확률(EOS 포함)을 함께 표시한다. 분포 위의 디코딩 토큰 버튼으로 위치를 선택하며 분포·후속 경로가 함께 갱신된다. 검색·데이터셋·샘플 정렬은 나란히 표시하고 변화 유형 선택과 독립적으로 유지한다. 초기 화면은 모든 샘플, ID순이다.
 
-Rollout UI는 공통 prefix/분기 이후 경로의 토큰별 확률과 누적곱을 가로 두 줄로 표시한다. top-k/top-p는 원래 전체 어휘 확률 기준이며, 상위30개로 부족하면 FP32 전체 배열을 읽는다. 경로 토큰의 추가 표시를 별도 표시하고 검색 시 전체 어휘를 사용한다. 수치 필터는 greedy/부모/분기 IoU와 두 기준 ΔIoU, 분기 토큰 순번, 대체 토큰 확률의 min/max다. 영상·응답 원문 검토를 하나로 합쳤다. 응답 쌍 선택과 디코딩 위치 선택을 구분한다.
+Rollout UI는 공통 prefix/분기 이후 경로의 토큰별 확률과 누적곱을 가로 두 줄로 표시한다. top-k/top-p는 원래 전체 어휘 확률 기준이며, top-k는 최대 30개다. top-p가 보관 범위를 넘으면 화면에 표시한다. 경로 토큰을 별도 표시하고 보관한 토큰만 검색한다. 수치 필터는 greedy/부모/분기 IoU와 두 기준 ΔIoU, 분기 토큰 순번, 대체 토큰 확률의 min/max다. 영상·응답 원문 검토를 하나로 합쳤다. 응답 쌍 선택과 디코딩 위치 선택을 구분한다.
 
 ## Deterministic rollout / reconsideration
 
@@ -287,7 +301,7 @@ Viewer는 상세 계측 분기 → direct conditional rollout의 구간 비교 �
 영상 overlay는 기존 영상 URL과 저장된 pixel/visual map을 재사용한다. 재생 시 가장 가까운 실제 source timestamp를 사용하고, visual pair의 두 실제 frame 및 temporal packing의 중복 input slot을 따로 확인할 수 있다. 수치·색상·시간 대응의 정의는 생성되는 MD 보고서를 따른다. `validation/pixel_sum_audit.json`이 있으면 해당 target의 backward 반복 한계를 보고서와 분기 설명에 함께 표시한다. 저장 원자료의 수치 일관성과 backward 반복 재현성을 구분한다. CPU integrity 검사가 별도로 실행 중일 때는 `_lib/attribution/greedy_attribution_resume.py --validator-pid <PID> --scope <N>`를 detached로 실행해 통과 후 보고서·viewer gate와 다음 pilot을 자동으로 이어갈 수 있다.
 
 - `queries/`: 원래 sample·입력 hash·greedy token·고정 top-30·target metadata.
-- `targets/<sample>/`: target별 전체 입력·pixel patch gradient와 선택층 message를 gzip JSON으로 저장한다.
+- `targets/<sample>/`: target별 전체 입력·pixel patch gradient와 선택층 message를 `.gattr`로 무손실 보관한다.
 - `arrays/`: 고정 top-30 ID·원래 probability·계측 probability·입력 group별 방향 선별값. Top-30 밖은 추적하지 않으며 확률을 재정규화하지 않는다.
 - 실행: `.venv/bin/python _lib/attribution/greedy_attribution_manage.py launch`. 보고서 재생성: `.venv/bin/python _lib/greedy_attribution_report.py --allow-partial`. 검증은 `_lib/attribution/greedy_attribution_check.py`를 사용한다. 원래 deterministic input·response·media를 참조하며 복제하지 않는다.
 

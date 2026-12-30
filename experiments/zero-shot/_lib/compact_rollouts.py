@@ -237,7 +237,7 @@ def files_for(mode):
 
 if __name__ == '__main__':
     mode = sys.argv[1]
+    require(not (DEST/(mode+'.switch.json')).exists(), 'Already published or switching. Do not restage.')
     files = files_for(mode)
     require(len(files)==dict(search=4500, stochastic=1500).get(mode,900), (mode,len(files)))
     stage(mode,files,int(sys.argv[2]))
-

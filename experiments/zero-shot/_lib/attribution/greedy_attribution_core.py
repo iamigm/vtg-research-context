@@ -1,6 +1,6 @@
 """Cumulative greedy attribution: frozen configuration, inputs and scalar metrics."""
 from result_layout import relocate_path
-from rollout_storage import read_bytes as read_archive, target_json
+from rollout_storage import read_bytes as read_archive
 import collections, datetime, hashlib, json, os, re
 from pathlib import Path
 
