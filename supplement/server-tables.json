@@ -1,7 +1,7 @@
 {
-  "manifest_observed_at": "2026-12-24T10:41:55.505432+09:00",
-  "verified_at": "2026-12-24T01:42:12+00:00",
-  "scope": "Lossless VTG result tables. Retained files are historical only. Rows exclude header and blank lines.",
+  "manifest_observed_at": "2026-12-31T04:14:52.374549+09:00",
+  "verified_at": "2026-12-30T19:15:17+00:00",
+  "scope": "Current compressed result tables. Rows exclude header and blank lines.",
   "previous_manifest_sha256": "57ae1d6a989035e6784222431b7253f62f136a0fee30faa85bc14d63fac0d8c9",
   "previous_manifest": {
     "manifest_observed_at": "2026-12-03T15:00:00.004361+09:00",
@@ -296,36 +296,6 @@
       "gzip_sha256": "2b8d467315b91898dd682518db184435513c28f9d17277ea6ee09c51d2d83a39"
     },
     {
-      "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/per_query.csv",
-      "bytes": 3131026,
-      "sha256": "0fc5241360143645759becfb11fdbf1f24592337aa3e68349db1064507c2ffb3",
-      "rows": 9900,
-      "columns": 24,
-      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/per_query.csv.gz",
-      "gzip_bytes": 264603,
-      "gzip_sha256": "b799e6a5803a31e39670f61260ebe5e98b982ce38ed6eb896b88a5355369cd2d"
-    },
-    {
-      "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/per_query.csv",
-      "bytes": 6318400,
-      "sha256": "d5c3c12ff0748bf02e244295dd53717b1717a55de8162475976640533037375c",
-      "rows": 19800,
-      "columns": 24,
-      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/per_query.csv.gz",
-      "gzip_bytes": 537516,
-      "gzip_sha256": "81105a2d3b7d427d14f9207bb4ae5ab0c7038884128360053099cd5cda9aa2e3"
-    },
-    {
-      "path": "experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/per_query.csv",
-      "bytes": 9499218,
-      "sha256": "a3ed25a6ba152aadb36ecf786e101f1c8bbf2033ad3552bb5c8b1b68c9103376",
-      "rows": 29700,
-      "columns": 24,
-      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/per_query.csv.gz",
-      "gzip_bytes": 814911,
-      "gzip_sha256": "b46aabacb8a8df1cc4d952ccc315f7480d665c0cda8a7b6ae43b85caeabf07a9"
-    },
-    {
       "path": "experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/metrics/per_sample.csv",
       "bytes": 1534743,
       "sha256": "70c8743edd37cb310995f3c0a78d2e0fa8e7c14ef8b778a9fde62d22f46fc515",
@@ -506,26 +476,6 @@
       "gzip_sha256": "e4a8ad50606ad092a62c2bfd697d581ab4f91c02aa0428c6405deab3f5ca3dfe"
     },
     {
-      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/compute_cost/statistics/query_costs.csv",
-      "bytes": 7508816,
-      "sha256": "2ed87f7064cc184d92073fa1b5688f87b2da20ce2c4a3acd33f30abff9dc5961",
-      "rows": 76500,
-      "columns": 7,
-      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/compute_cost/statistics/query_costs.csv.gz",
-      "gzip_bytes": 785658,
-      "gzip_sha256": "55a17acf806c8350bd249475d885b71ef3c933474519e22904a6426064991ed2"
-    },
-    {
-      "path": "experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/compute_cost/statistics/query_costs.csv",
-      "bytes": 22525473,
-      "sha256": "1887682d6d65d2ff311aafbf0f453885f43eba5afe268aad731427ecaca00a5e",
-      "rows": 229500,
-      "columns": 7,
-      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/compute_cost/statistics/query_costs.csv.gz",
-      "gzip_bytes": 2385559,
-      "gzip_sha256": "2d1dbb7be7b9cdf94033b33378c483c43d798c4379bd1eae1a61697f53ae62b5"
-    },
-    {
       "path": "experiments/zero-shot/artifacts/runs/uncertainty/token_analysis/pilot/300/integrated/sources/digit_role_entropy/per_step_roles.csv",
       "bytes": 1408183,
       "sha256": "60c193fa3b5d79978b1cbdf04b68699662204f40951a764837c07ccf466b4686",
@@ -584,6 +534,56 @@
       "archive": "supplement/server-tables/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/metrics/samples.csv.gz",
       "gzip_bytes": 194007,
       "gzip_sha256": "eb048aabe2cbe216e4ba9a7a9df2a676b1359532470e6521488b6c704dadb13e"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/300/metrics/per_query.csv",
+      "bytes": 3131026,
+      "sha256": "0fc5241360143645759becfb11fdbf1f24592337aa3e68349db1064507c2ffb3",
+      "rows": 9900,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/300/metrics/per_query.csv.gz",
+      "gzip_bytes": 264603,
+      "gzip_sha256": "b799e6a5803a31e39670f61260ebe5e98b982ce38ed6eb896b88a5355369cd2d"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/600/metrics/per_query.csv",
+      "bytes": 6318400,
+      "sha256": "d5c3c12ff0748bf02e244295dd53717b1717a55de8162475976640533037375c",
+      "rows": 19800,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/600/metrics/per_query.csv.gz",
+      "gzip_bytes": 537516,
+      "gzip_sha256": "81105a2d3b7d427d14f9207bb4ae5ab0c7038884128360053099cd5cda9aa2e3"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/per_query.csv",
+      "bytes": 9499218,
+      "sha256": "a3ed25a6ba152aadb36ecf786e101f1c8bbf2033ad3552bb5c8b1b68c9103376",
+      "rows": 29700,
+      "columns": 24,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/per_query.csv.gz",
+      "gzip_bytes": 814911,
+      "gzip_sha256": "b46aabacb8a8df1cc4d952ccc315f7480d665c0cda8a7b6ae43b85caeabf07a9"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/300/compute_cost/statistics/query_costs.csv",
+      "bytes": 7508816,
+      "sha256": "2ed87f7064cc184d92073fa1b5688f87b2da20ce2c4a3acd33f30abff9dc5961",
+      "rows": 76500,
+      "columns": 7,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/300/compute_cost/statistics/query_costs.csv.gz",
+      "gzip_bytes": 785658,
+      "gzip_sha256": "55a17acf806c8350bd249475d885b71ef3c933474519e22904a6426064991ed2"
+    },
+    {
+      "path": "experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/compute_cost/statistics/query_costs.csv",
+      "bytes": 22525473,
+      "sha256": "1887682d6d65d2ff311aafbf0f453885f43eba5afe268aad731427ecaca00a5e",
+      "rows": 229500,
+      "columns": 7,
+      "archive": "supplement/server-tables/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/compute_cost/statistics/query_costs.csv.gz",
+      "gzip_bytes": 2385559,
+      "gzip_sha256": "2d1dbb7be7b9cdf94033b33378c483c43d798c4379bd1eae1a61697f53ae62b5"
     }
   ],
   "pending": []

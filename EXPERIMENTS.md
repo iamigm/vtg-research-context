@@ -1,6 +1,6 @@
 # VTG 실험 History
 
-관찰: 2026-12-31T03:21:45.963739+09:00
+관찰: 2026-12-31T04:14:52.374549+09:00
 
 실험 보고서를 원본 근거로 정리했다. 실험 재실행 없이 보고된 수치를 인용하며, 완료·진행중·폐기를 구분한다. 코드 원본경로·SHA-256·파일수정시각·수집시각은 [manifest](EXPERIMENTS.json)에 기록한다. 현재 코드를 역사적 실행 당시 코드와 동일하다고 단정하지 않는다.
 
@@ -64,8 +64,8 @@ Charades·QVHighlights 각100 query. Qwen2.5 native / TimeLens-7B식 입력 / Qw
 
 ### [Zero-shot rollout tree](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/README.md)
 
-- deterministic/pilot/900 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
-- probability_budget/pilot/900 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
-- temporal_mode_search/pilot/900/capped_rollouts · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
-- rollout_tree/pilot/900 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
+- rollout/deterministic/pilot/900 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
+- search/probability_budget/pilot/900 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
+- search/temporal_mode_search/pilot/900/capped_rollouts · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
+- rollout/rollout_tree/pilot/900 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)
 - baseline_precision_9 · [입력별 트리](supplement/measurements/experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/)

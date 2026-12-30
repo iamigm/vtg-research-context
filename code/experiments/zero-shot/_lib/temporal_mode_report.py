@@ -8,7 +8,7 @@ import os
 import random
 import shutil
 from pathlib import Path
-from temporal_mode_core import *
+from search.temporal_mode_core import *
 
 
 def specification():
@@ -244,7 +244,7 @@ def report():
         for method, interval in bootstrap(rows).items():
             lines.append(f'- {method}: [{interval[0]:+.4f},{interval[1]:+.4f}]')
     lines += ['', '## 재현과 검증', '', '[실행 명세](SPEC.md). [상세 결과](detail.html). '
-              '원자료는 동일 상대 경로의 artifacts/runs/rollout/temporal_mode_search/pilot/600에 저장한다. '
+              '원자료는 동일 상대 경로의 artifacts/runs/search/temporal_mode_search/pilot/600에 저장한다. '
               '관측 mass는 전체 posterior가 아닌 lower bound이며 MI는 추정치다. 미탐색·미달 continuation 수와 실패 상태를 원자료에 표시한다.']
     RESULT.mkdir(parents=True, exist_ok=True)
     (RESULT/'REPORT.md').write_text('\n'.join(lines)+'\n')

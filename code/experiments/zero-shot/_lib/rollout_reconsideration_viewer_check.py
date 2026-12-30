@@ -2,7 +2,7 @@
 import json,re,sys
 from pathlib import Path
 from deterministic_rollout_viewer_check import sync_playwright,ROOT
-from rollout_reconsideration import OUT,SOURCE,COHORT,read,write,diverse,interval,iou
+from rollout.rollout_reconsideration import OUT,SOURCE,COHORT,read,write,diverse,interval,iou
 sys.path.insert(0,str(ROOT.parent/'_lib'))
 from family_view_test_utils import select_view
 URL='http://127.0.0.1:8780/zero-shot/results/rollout/deterministic/'

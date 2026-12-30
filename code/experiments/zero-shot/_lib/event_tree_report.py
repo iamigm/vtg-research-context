@@ -1,6 +1,6 @@
 """Reports and shared-view integration for event proposal → boundary search."""
-from event_tree_core import *
-from rollout_method_docs import formalize, refresh_spec
+from search.event_tree_core import *
+from rollout.rollout_method_docs import formalize, refresh_spec
 import collections,csv,itertools,subprocess,sys
 
 LABELS={'likelihood_best_first':'Likelihood best-first','value_best_first':'Value best-first','value_beam':'Value beam','diverse_beam':'Diverse beam','uct':'UCT + progressive widening','puct':'PUCT + progressive widening','neural_controller':'Neural controller','self_refine':'Self-Refine','submodular_coverage':'Submodular coverage','reward_balanced':'Reward-balanced allocation','sequential_halving':'Sequential halving','nucleus_frontier':'Candidate nucleus frontier','typicality_frontier':'Candidate typicality frontier','commit_then_refine':'Commit then refine','token_seed_best_first':'Token-seed best-first'}
@@ -96,7 +96,7 @@ confirmed model contradiction 수, 실제 다른 event node로 이동한 수, �
 
 ## 실행·보존
 
-원자료는 artifacts/runs/rollout/event_tree_search/pilot/900에 한 번 저장하고300·600은 참조한다. 신규900 query의 canonical family이며 기존 deterministic/reconsideration 데이터를 덮어쓰지 않는다. 공통 서버8780과 계열 대표 viewer 하나를 사용한다. 고정 첫300/600이 모두 완료되면 MD·interactive viewer·검증·공통 index 갱신을 자동 수행하며900 완료 후 최종 보고와 검증을 자동 수행한다. 실행 상태와 오류는 heartbeat log와 metadata/status.json에 남긴다.
+원자료는 artifacts/runs/search/event_tree_search/pilot/900에 한 번 저장하고300·600은 참조한다. 신규900 query의 canonical family이며 기존 deterministic/reconsideration 데이터를 덮어쓰지 않는다. 공통 서버8780과 계열 대표 viewer 하나를 사용한다. 고정 첫300/600이 모두 완료되면 MD·interactive viewer·검증·공통 index 갱신을 자동 수행하며900 완료 후 최종 보고와 검증을 자동 수행한다. 실행 상태와 오류는 heartbeat log와 metadata/status.json에 남긴다.
 '''
 
 def cost(records,refs):return {name:sum(records[k]['cost'].get(name,0) for k in refs) for name in ('decoder_input_tokens','model_seconds','forward_calls','generated_tokens') }|dict(model_evaluations=len(refs))
@@ -231,7 +231,7 @@ def report(n,refresh=True):
   write(out/'validation/view_links.json',dict(passed=True,checks=checks))
   if n==900:
    from artifact_store import register
-   register('event_tree_search.pilot900.responses','rollouts',OUT/'responses','Fixed pilot900: model-generated event proposals,15 deterministic search policies,two token budgets,visual contradiction backtracking; raw context/token probabilities and model-call costs.',producer='event_tree_runtime.py',cohort=str(COHORT),state='available')
+   register('event_tree_search.pilot900.responses','rollouts',OUT/'responses','Fixed pilot900: model-generated event proposals,15 deterministic search policies,two token budgets,visual contradiction backtracking; raw context/token probabilities and model-call costs.',producer='_lib/search/event_tree_runtime.py',cohort=str(COHORT),state='available')
    register('event_tree_search.pilot900.metrics','analyses',OUT/'metrics','Pilot900 performance,proposal oracle curves,paired-video bootstrap,and exact submodular coverage audits.',producer='event_tree_report.py',cohort=str(COHORT),state='available',depends_on=['event_tree_search.pilot900.responses'])
  print(json.dumps(dict(stage='report_complete',queries=n,report=str(dest/'REPORT.md'))),flush=True)
 

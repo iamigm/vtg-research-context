@@ -29,6 +29,15 @@ def check_inventory():
     families={f['href'] for f in catalog['families']}
     files={str(p.relative_to(ROOT)) for project in PROJECTS
            for p in (ROOT/project/'results').rglob('*.html')}
+    for topic, names in {
+        'rollout': ('deterministic', 'stochastic'),
+        'search': ('probability_budget', 'temporal_mode_search', 'event_tree_search'),
+        'attribution': ('greedy_attribution',),
+        'intervention': ('oracle_switch', 'oracle_switch_controls'),
+    }.items():
+        for name in names:
+            target = f'zero-shot/results/{topic}/{name}/viewer.html'
+            assert target in families and (ROOT/target).is_file(), target
     registered=families | set(details())
     assert files==registered, ('unlisted',files-registered,'missing',registered-files)
     print('PASS inventory', len(families), 'families +',len(files-families),'details',flush=True)
@@ -101,7 +110,9 @@ def check_views(browser):
                 assert page.locator('#run option').evaluate_all('nodes=>nodes.map(n=>n.value)')==['B','C-grid','C-single']
                 assert page.locator('#lanes .lane[data-code]+.strip').count()==3
             required=any(k in path for k in ['/results/query/','/input_order/overview/','/uncertainty/token_analysis/',
-                   '/rollout/','/mtla/pilot/300/dynamics/']) or path.startswith('fine-tuning/')
+                   '/rollout/','/mtla/pilot/300/dynamics/']) or path.startswith((
+                       'fine-tuning/', 'zero-shot/results/search/',
+                       'zero-shot/results/attribution/', 'zero-shot/results/intervention/'))
             if required:
                 page.wait_for_selector('.ro-tools .ro-open',state='visible',timeout=12000)
             page.wait_for_timeout(300)

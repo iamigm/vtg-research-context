@@ -1,6 +1,6 @@
 """End-to-end evidence and overhead; never confuse proposal oracle with final answers."""
 import html,os
-from probability_completion_core import *
+from search.probability_completion_core import *
 def f(v,k=4):return f'{v:.{k}f}' if v is not None and math.isfinite(v) else '—'
 def metrics(values):return [sum(values)/len(values)]+[sum(v>=t for v in values)/len(values) for t in (.3,.5,.7)] if values else [None]*4
 def mcell(vals,base):return ' | '.join(f'{v:.4f} ({100*(v-b):+.2f})' if v is not None else '—' for v,b in zip(vals,base))
@@ -47,12 +47,12 @@ def report():
  state=read(OUT/'metadata/status.json');active=state.get('active_queries',300);rows=read(COHORT)
  for count in [300]+([900] if active>=900 else []):
   data=[];catalog=[]
-  parent_catalog=read(ROOT/f'artifacts/runs/rollout/probability_budget/pilot/{300 if count==300 else 900}/web/samples.json');lookup={r['key']:r for r in parent_catalog}
+  parent_catalog=read(ROOT/f'artifacts/runs/search/probability_budget/pilot/{300 if count==300 else 900}/web/samples.json');lookup={r['key']:r for r in parent_catalog}
   for row in rows[:count]:
    path=OUT/'queries'/f'{row["sample_key"]}.json';d=read(path) if path.exists() else None;catalog.append(dict(lookup[row['sample_key']],complete=bool(d and d.get('complete'))))
    if d and d.get('complete'):data.append((row,d,read(PARENT/'queries'/f'{row["sample_key"]}.json')))
   if not data:continue
-  result=ROOT/f'results/rollout/probability_budget/pilot/{count}/end_to_end';artifact=ROOT/f'artifacts/runs/rollout/probability_budget/pilot/{count}/end_to_end';result.mkdir(parents=True,exist_ok=True);write(artifact/'web/samples.json',catalog)
+  result=ROOT/f'results/search/probability_budget/pilot/{count}/end_to_end';artifact=ROOT/f'artifacts/runs/search/probability_budget/pilot/{count}/end_to_end';result.mkdir(parents=True,exist_ok=True);write(artifact/'web/samples.json',catalog)
   base=metrics([iou(q['greedy']['span'],r['span'][0]) for r,d,q in data]);gate=OUT/'validation'/f'pilot{count}.json';verified=gate.exists() and read(gate).get('reports_and_viewer_verified',False)
   if verified:
    proposal_gate=PARENT/'validation'/f'pilot{count}.json'

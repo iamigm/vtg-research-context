@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-31T03:21:45.963739+09:00",
+  "observed_at": "2026-12-31T04:14:52.374549+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -38,6 +38,16 @@
       "sha256": "e4e6f020381945391b81020998904f7b9520f09e6d95b48c25ff7dca5964114f"
     },
     {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/metadata/status.json",
+      "source_modified_at": "2026-11-16T16:02:17.242512+09:00",
+      "sha256": "01a9909a8195a875ac9a4675e077382bb4185d6676181519ad4a5895a34bc46d"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/metadata/status.json",
+      "source_modified_at": "2026-11-13T08:47:47.140609+09:00",
+      "sha256": "99f4e014896a9cf441f651449bd2f774e77d59b10fd625a594b899049238e4e1"
+    },
+    {
       "path": "evidence/experiments/zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metadata/status.json",
       "source_modified_at": "2026-11-02T19:28:59.798582+09:00",
       "sha256": "cb4146ad51ec2c0104f2a21122f3d85ff72164b85dd555b866b38d45e9c56c85"
@@ -46,6 +56,16 @@
       "path": "evidence/experiments/zero-shot/artifacts/runs/baseline/input_order/overview/consistency/metadata/status.json",
       "source_modified_at": "2026-10-23T21:20:18.505846+09:00",
       "sha256": "a29ea15359ec2ef423012b4c55a377d22c66113908ed9b9be58798d7ea7413e7"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/metadata/status.json",
+      "source_modified_at": "2026-11-13T18:09:42.743636+09:00",
+      "sha256": "53fa8982c088ca1eacf86acc78bfb6ebc6f63de5a38196caaa25b9f9271390f9"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/status.json",
+      "source_modified_at": "2026-11-13T20:19:27.570331+09:00",
+      "sha256": "a9e5f057ea7819563614a6cd6882cf1957377a687f42c7856ee529d913ac2876"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/operations/mmco_diagnosis/pilot/300/metadata/status.json",
@@ -98,46 +118,6 @@
       "sha256": "56f0059abd6bb9bd1569f9c0bef3c1d7773f90cb57167ad00e867a457cfe3de6"
     },
     {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metadata/status.json",
-      "source_modified_at": "2026-11-05T13:22:50.493615+09:00",
-      "sha256": "4386b6883eee34844daf3e7af9cabf956b67aa566b4822662ea87ae24871e53d"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/metadata/status.json",
-      "source_modified_at": "2026-11-16T16:02:17.242512+09:00",
-      "sha256": "01a9909a8195a875ac9a4675e077382bb4185d6676181519ad4a5895a34bc46d"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/status.json",
-      "source_modified_at": "2026-11-13T08:47:47.140609+09:00",
-      "sha256": "99f4e014896a9cf441f651449bd2f774e77d59b10fd625a594b899049238e4e1"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/metadata/status.json",
-      "source_modified_at": "2026-11-13T18:09:42.743636+09:00",
-      "sha256": "53fa8982c088ca1eacf86acc78bfb6ebc6f63de5a38196caaa25b9f9271390f9"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/status.json",
-      "source_modified_at": "2026-11-13T20:19:27.570331+09:00",
-      "sha256": "a9e5f057ea7819563614a6cd6882cf1957377a687f42c7856ee529d913ac2876"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/metadata/status.json",
-      "source_modified_at": "2026-11-10T07:52:59.628052+09:00",
-      "sha256": "cd878dfa11ec56cf23f7ceacc2e2eeb775f9a1ff6bda374c9a919df0310e9ac8"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/metadata/status.json",
-      "source_modified_at": "2026-11-11T10:27:19.775255+09:00",
-      "sha256": "4ae600f6a8c38ff47f79ab729c63b0aeaa00d6f78e882a15e52d3891bba7eb9b"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/status.json",
-      "source_modified_at": "2026-11-10T07:52:49.232091+09:00",
-      "sha256": "ead8494a796f6ddbb188e83d5f0da1f9ca1a518c2692f69e0e97159e1832d879"
-    },
-    {
       "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/status.json",
       "source_modified_at": "2026-12-31T00:51:02.364449+09:00",
       "sha256": "2d23cf7704464fe39d284c2f5bfe4b51d22bc308b6d235697d2e16a12a6df594"
@@ -146,26 +126,6 @@
       "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/stochastic/pilot/300/metadata/status.json",
       "source_modified_at": "2026-10-21T10:29:40.703112+09:00",
       "sha256": "27a8f1085c4cdb6807d01cca3c4c6b2d4c746d2d62bb9f1e366cc3861ba0a519"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/metadata/status.json",
-      "source_modified_at": "2026-11-08T01:23:45.369340+09:00",
-      "sha256": "289831f0e0628846ad649ac0c6532dea66cb719d499c9a7017562f3ec79fac58"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/metadata/status.json",
-      "source_modified_at": "2026-11-07T22:04:22.664273+09:00",
-      "sha256": "9fc34cec158a5ee4dc4d6a2980dfa0aaa5f28beb7b440e11a330bf6fd802ff2a"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metadata/status.json",
-      "source_modified_at": "2026-11-06T19:42:07.280530+09:00",
-      "sha256": "6dbaa0c27ebe21cc9a4a6147be6b5b4d47b7fa582a9424494426ae11ee794146"
-    },
-    {
-      "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metadata/status.json",
-      "source_modified_at": "2026-11-07T22:08:01.453393+09:00",
-      "sha256": "306e2347f6f0d6c6054170099e2dc2f1866a5d7691239b1200bc9d3246b021e0"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/metadata/status.json",
@@ -186,6 +146,46 @@
       "path": "evidence/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metadata/status.json",
       "source_modified_at": "2026-11-02T00:54:16.328641+09:00",
       "sha256": "7bf16c90423e6aa9f977c135b950f3ea1bd8484b4895d4b116abe9ac08250179"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metadata/status.json",
+      "source_modified_at": "2026-11-05T13:22:50.493615+09:00",
+      "sha256": "4386b6883eee34844daf3e7af9cabf956b67aa566b4822662ea87ae24871e53d"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/300/metadata/status.json",
+      "source_modified_at": "2026-11-10T07:52:59.628052+09:00",
+      "sha256": "cd878dfa11ec56cf23f7ceacc2e2eeb775f9a1ff6bda374c9a919df0310e9ac8"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/metadata/status.json",
+      "source_modified_at": "2026-11-11T10:27:19.775255+09:00",
+      "sha256": "4ae600f6a8c38ff47f79ab729c63b0aeaa00d6f78e882a15e52d3891bba7eb9b"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/metadata/status.json",
+      "source_modified_at": "2026-11-10T07:52:49.232091+09:00",
+      "sha256": "ead8494a796f6ddbb188e83d5f0da1f9ca1a518c2692f69e0e97159e1832d879"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metadata/status.json",
+      "source_modified_at": "2026-11-08T01:23:45.369340+09:00",
+      "sha256": "289831f0e0628846ad649ac0c6532dea66cb719d499c9a7017562f3ec79fac58"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metadata/status.json",
+      "source_modified_at": "2026-11-07T22:04:22.664273+09:00",
+      "sha256": "9fc34cec158a5ee4dc4d6a2980dfa0aaa5f28beb7b440e11a330bf6fd802ff2a"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metadata/status.json",
+      "source_modified_at": "2026-11-06T19:42:07.280530+09:00",
+      "sha256": "6dbaa0c27ebe21cc9a4a6147be6b5b4d47b7fa582a9424494426ae11ee794146"
+    },
+    {
+      "path": "evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metadata/status.json",
+      "source_modified_at": "2026-11-07T22:08:01.453393+09:00",
+      "sha256": "306e2347f6f0d6c6054170099e2dc2f1866a5d7691239b1200bc9d3246b021e0"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/uncertainty/span_head/pilot/300/metadata/status.json",

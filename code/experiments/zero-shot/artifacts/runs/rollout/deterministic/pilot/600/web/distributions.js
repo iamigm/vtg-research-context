@@ -19,7 +19,7 @@ async function render(data,candidate){
   let trace=ds.cache.get(data.sample.key);
   if(!trace){const r=await fetch(`${BASE}/${data.sample.key}/index.json`,{cache:'no-store'});if(r.status===404){await pendingStatus(serial);return;}if(!r.ok)throw Error(`분포 자료 로드 실패 (${r.status})`);trace=await r.json();ds.cache.set(data.sample.key,trace);if(ds.cache.size>5)ds.cache.delete(ds.cache.keys().next().value);}
   if(serial!==ds.serial)return;ds.trace=trace;
-  $('distributionStatus').textContent='저장된 응답의 정확한 prefix에서 측정한 확률입니다. ␣는 공백, ↵는 줄바꿈, EOS는 응답 종료입니다.';
+  $('distributionStatus').textContent='상위 30개와 실제 선택한 토큰의 원래 확률을 표시합니다. 나머지 토큰은 검색할 수 없습니다. ␣는 공백, ↵는 줄바꿈, EOS는 응답 종료입니다.';
   await draw(serial);
  }catch(e){if(serial===ds.serial)$('distributionStatus').textContent=e.message;}
 }
@@ -53,32 +53,27 @@ function renderNavigator(){
  $('distributionNavigator').querySelector('[data-position="branch"]').onclick=()=>{setFocus(ds.candidate,branch.position);if(ds.trace)draw(ds.serial);};
 }
 function chooseStep(j){if(!ds.focus)return;setFocus(ds.focus,Math.max(0,Math.min(ds.focus.tokens.length-1,j)));if(ds.trace)draw(ds.serial);}
-async function raw(node){
- const key=ds.data.sample.key+'/'+node.file;if(ds.arrays.has(key))return ds.arrays.get(key);
- const r=await fetch(`${BASE}/${ds.data.sample.key}/${node.file}`);if(!r.ok)throw Error('전체 어휘 확률 로드 실패');
- const values=new Float32Array(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
- if(values.length!==node.vocabulary_size)throw Error('어휘 크기가 저장된 분포와 다릅니다.');ds.arrays.set(key,values);if(ds.arrays.size>20)ds.arrays.delete(ds.arrays.keys().next().value);return values;
-}
-async function ranked(node){
- const key=ds.data.sample.key+'/'+node.file;
- if(ds.ranked.has(key))return ds.ranked.get(key);
- const values=await raw(node),ids=Array.from({length:values.length},(_,i)=>i);ids.sort((a,b)=>values[b]-values[a]||a-b);
- const result={ids,values};ds.ranked.set(key,result);if(ds.ranked.size>10)ds.ranked.delete(ds.ranked.keys().next().value);return result;
-}
-async function vocabulary(){if(!ds.vocab){const r=await fetch(BASE+'/vocab.json');if(!r.ok)throw Error('어휘 목록을 불러오지 못했습니다.');ds.vocab=await r.json();}return ds.vocab;}
 async function rowsFor(node){
- const query=$('distSearch').value,mode=$('distMode').value,k=Math.max(1,Math.min(node.vocabulary_size,Math.floor(Number($('distK').value)||5))),p=Math.max(.000001,Math.min(1,Number($('distP').value)||.95));
- const limit=ds.limits.get(node.file)||80;let selected=[],mass=0,source=null;
- if(query){source=await ranked(node);const vocab=await vocabulary();selected=source.ids.filter(id=>(vocab[id]??'').includes(query)||String(id)===query);for(const id of selected)mass+=source.values[id];}
- else if(mode==='top_k'&&k<=node.top.length){selected=node.top.slice(0,k).map(t=>t.id);mass=node.top.slice(0,k).reduce((a,t)=>a+t.probability,0);}
- else if(mode==='top_p'&&node.top.reduce((a,t)=>a+t.probability,0)>=p){for(const t of node.top){selected.push(t.id);mass+=t.probability;if(mass>=p)break;}}
- else {source=await ranked(node);for(const id of source.ids){selected.push(id);mass+=source.values[id];if(mode==='top_k'?selected.length>=k:mass>=p)break;}}
- const selectedSet=new Set(selected),known=new Map([...node.top,...node.observed].map(t=>[t.id,t]));
- const shown=selected.slice(0,limit);for(const t of node.observed)if(!shown.includes(t.id))shown.push(t.id);
- if(shown.some(id=>!known.has(id)))await vocabulary();
- const rows=shown.map(id=>({id,token:known.get(id)?.token??ds.vocab?.[id]??`<${id}>`,probability:known.get(id)?.probability??source.values[id],contextOnly:!selectedSet.has(id)}));
+ const query=$('distSearch').value, mode=$('distMode').value;
+ const k=Math.max(1,Math.min(node.top.length,Math.floor(Number($('distK').value)||5)));
+ const p=Math.max(.000001,Math.min(1,Number($('distP').value)||.95));
+ let selected=[], mass=0;
+ for (const t of node.top){
+  if(query && !t.token.includes(query) && String(t.id)!==query)continue;
+  selected.push(t);
+  mass+=t.probability;
+  if(!query && (mode==='top_k' ? selected.length>=k : mass>=p))break;
+ }
+ const ids=new Set(selected.map(t=>t.id));
+ const extra=node.observed.filter(t=>!ids.has(t.id));
+ const rows=[...selected,...extra].map(t=>({...t,contextOnly:!ids.has(t.id)}));
  rows.sort((a,b)=>b.probability-a.probability||a.id-b.id);
- Object.assign(rows,{selectionCount:selected.length,selectionMass:mass,extraCount:rows.filter(r=>r.contextOnly).length,hasMore:selected.length>limit,selectionText:query?`검색 일치 ${selected.length}개`:mode==='top_k'?`top-k ${k} → ${selected.length}개`:`top-p ${p} → ${selected.length}개`});return rows;
+ const limited=!query && mode==='top_p' && (mass<p || p===1);
+ const label=query?'저장된 상위 30개에서 검색 일치 '+selected.length+'개':
+  (mode==='top_k'?'top-k '+k:'top-p '+p)+' → '+selected.length+'개';
+ Object.assign(rows,{selectionCount:selected.length,selectionMass:mass,extraCount:extra.length,hasMore:false,
+  selectionText:label+(limited?' · 저장 범위 밖의 후보는 확인할 수 없습니다':'')});
+ return rows;
 }
 function distributionRows(rows,node,colors,clickable=false){
  return '<div class="probability-rows">'+rows.map(row=>{
@@ -103,12 +98,16 @@ async function draw(serial){
  const colorFor=row=>row.index===parent.index?COLORS[0]:row.index===main.index?COLORS[1]:COLORS[(paths.findIndex(x=>x.index===row.index)+2)%COLORS.length];
  const colors=new Map(tokens.map((id,i)=>{const row=paths.find(x=>matchesPrefix(x)&&x.token_ids[j]===id);return [id,row?colorFor(row):COLORS[(i+2)%COLORS.length]];}));
  if(ds.autoK)$('distK').value='5';
- $('distK').max=String(node.vocabulary_size);
+ $('distK').max=String(node.top.length);
+ if(Number($('distK').value)>node.top.length)$('distK').value=String(node.top.length);
  $('distKDefault').textContent=`기본 k = 5${ds.autoK?'':' · 직접 입력한 k 적용 중 (위치를 바꿔도 유지)'}`;
  const rootRows=await rowsFor(node);if(!alive())return;
+ const saved=new Map([...node.top,...node.observed].map(t=>[t.id,t.probability]));
+ const omitted=Math.max(0,node.total_probability-[...saved.values()].reduce((a,b)=>a+b,0));
+ $('distributionStatus').textContent=`상위 30개와 실제 선택한 토큰의 원래 확률입니다. 저장 범위 밖 확률 약 ${shortProbability(omitted)} · 전체 어휘 엔트로피 ${node.entropy_nats.toPrecision(6)} nats. ␣는 공백, ↵는 줄바꿈, EOS는 응답 종료입니다.`;
  let html=`<div class="distribution-children" aria-label="문장에서 토큰 선택">${paths.map(row=>routeSentence(row,colorFor(row))).join('')}</div><div class="distribution-root"><h4>${atBranch?'분기 위치의 분포':'선택한 위치의 분포'}</h4><p class="prefix-caption">아래 prefix 다음에 올 토큰의 확률</p><pre class="dist-prefix">${esc(node.prefix_text||'(응답을 시작하기 전)')}<b>▏</b></pre>${tableHeader()}${distributionRows(rootRows,node,colors,true)}<p class="small">${massNote(rootRows)}</p><p class="root-legend">색이 있는 토큰을 누르면 그 토큰을 선택한 저장 경로로 이동합니다.</p><details ${rootExpanded?'open':''}><summary>같은 prefix의 다른 저장 경로</summary><p class="small">부모·분기 응답을 유지하면서 비교할 경로를 추가합니다.</p><div class="distribution-chips">`;
  for(const id of tokens){const t=node.observed.find(x=>x.id===id),color=colors.get(id),fixed=mainTokens.includes(id);html+=`<label style="border-color:${color};color:${color}"><input type="checkbox" data-child-token="${id}" ${fixed||!ds.disabled.has(id)?'checked':''} ${fixed?'disabled':''}> ${esc(visible(t.token))}</label>`;}
- html+=`</div></details><a class="raw-prob" href="${BASE}/${ds.data.sample.key}/${node.file}" download>현재 분포의 전체 어휘 FP32 확률 다운로드</a></div>`;
+ html+=`</div></details><a class="raw-prob" href="${BASE}/${ds.data.sample.key}/index.json" download>이 질문의 상위 30개 분포와 전체 어휘 entropy 다운로드</a></div>`;
  if(!alive())return;$('distributionTree').innerHTML=html;
  $('distributionTree').querySelectorAll('[data-dist-step]').forEach(button=>button.onclick=()=>{setFocus(ds.data.candidates[Number(button.dataset.traceCandidate)-1],Number(button.dataset.distStep));draw(ds.serial);});
  $('distributionTree').querySelectorAll('[data-child-token]').forEach(input=>input.onchange=()=>{const id=Number(input.dataset.childToken);if(input.checked)ds.disabled.delete(id);else ds.disabled.add(id);draw(ds.serial);});

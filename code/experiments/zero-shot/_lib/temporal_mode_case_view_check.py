@@ -1,9 +1,7 @@
 """Verify actual query navigation, prefix branches, tail hiding, and report figures."""
 import json
-import sys
 from pathlib import Path
 ROOT=next(p for p in Path(__file__).resolve().parents if (p/'_lib').is_dir() and (p/'artifacts').is_dir())
-sys.path.insert(0,str(ROOT/'artifacts/runs/rollout/temporal_mode_search/pilot/600/code'))
 from temporal_mode_view_check import sync_playwright
 
 
@@ -34,13 +32,13 @@ def run():
         page=browser.new_page(viewport=dict(width=1600,height=1100))
         page.on('pageerror',lambda error:errors.append(str(error)))
         for count in (300,600,900):
-            base=ROOT/f'artifacts/runs/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
+            base=ROOT/f'artifacts/runs/search/temporal_mode_search/pilot/{count}/capped_rollouts'
             rows=json.loads((base/'web/samples.json').read_text())
             chosen=[rows[0]]
             if count==900:
                 chosen += [next(r for r in rows if r['dataset']==ds) for ds in sorted({r['dataset'] for r in rows}) if ds!=rows[0]['dataset']]
             for row in chosen:
-                url=f'http://127.0.0.1:8780/zero-shot/results/rollout/temporal_mode_search/pilot/{count}/capped_rollouts/detail.html?sample={row["key"]}'
+                url=f'http://127.0.0.1:8780/zero-shot/results/search/temporal_mode_search/pilot/{count}/capped_rollouts/detail.html?sample={row["key"]}'
                 page.goto(url,wait_until='networkidle');page.wait_for_selector('#path-browser')
                 assert page.locator('#budget-curve,#cost-frontier').count()==0
                 assert page.locator('#query-budget tbody tr').count()==4
@@ -135,7 +133,7 @@ def run():
                     assert 'greedy와' in page.locator('#branch-detail').inner_text()
                     page.locator('[data-mode-group]').first.locator('summary').click()
                 if row==chosen[0]:
-                    result=ROOT/f'results/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
+                    result=ROOT/f'results/search/temporal_mode_search/pilot/{count}/capped_rollouts'
                     page.evaluate('scrollTo(0,0)')
                     page.screenshot(path=str(result/'preview_desktop.png'),full_page=True)
                     page.set_viewport_size(dict(width=390,height=844))
@@ -149,7 +147,7 @@ def run():
                     page.set_viewport_size(dict(width=1600,height=1100))
                 checked.append(dict(scope=count,sample=row['key']))
         # Report tab contains aggregate figures and selected/oracle comparison.
-        page.goto('http://127.0.0.1:8780/zero-shot/results/rollout/temporal_mode_search/viewer.html?view=pilot%2F900%2Fcapped_rollouts%2FREPORT.md',wait_until='networkidle')
+        page.goto('http://127.0.0.1:8780/zero-shot/results/search/temporal_mode_search/viewer.html?view=pilot%2F900%2Fcapped_rollouts%2FREPORT.md',wait_until='networkidle')
         page.locator('#report h1').wait_for()
         assert 'Rollout 예산별 mIoU · 최종 선택과 oracle' in page.locator('#report').inner_text()
         images=page.locator('#report img');assert images.count()>=2
@@ -158,7 +156,7 @@ def run():
             page.wait_for_function('(img)=>img.complete&&img.naturalWidth>0',arg=image.element_handle())
         assert images.evaluate_all('(els)=>els.every(e=>e.complete&&e.naturalWidth>0)')
         # A shared family URL restores the query and the exact filter context.
-        page.goto('http://127.0.0.1:8780/zero-shot/results/rollout/temporal_mode_search/viewer.html',wait_until='networkidle')
+        page.goto('http://127.0.0.1:8780/zero-shot/results/search/temporal_mode_search/viewer.html',wait_until='networkidle')
         frame=page.frame_locator('#detail-frame')
         frame.locator('#path-browser').wait_for()
         frame.locator('.finder-options>summary').click()
@@ -176,7 +174,7 @@ def run():
         assert frame.locator('#dataset').input_value()=='qvhighlights-timelens'
         assert not errors,errors
         browser.close()
-    run=ROOT/'artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts'
+    run=ROOT/'artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts'
     (run/'validation/case_presentation.json').write_text(json.dumps(dict(passed=True,checked=checked,
         conditional_controls_verified=True,default_tail_hidden=True,query_metrics_match=True,
         report_images_loaded=True,case_filters_match_metrics=True,aligned_mode_membership=True,

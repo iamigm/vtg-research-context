@@ -2,9 +2,9 @@
 from result_layout import relocate_path
 import collections,csv,hashlib,json,os,re,shutil,subprocess,sys
 from pathlib import Path
-from deterministic_rollout300 import ROOT,read,write
+from rollout.deterministic_rollout300 import ROOT,read,write
 from deterministic_rollout300_report import interval,overlap,select
-from deterministic_rollout_diagnostics import role_name
+from rollout.deterministic_rollout_diagnostics import role_name
 
 RUN='deterministic_rollout_pilot900_v2'
 OUT=relocate_path(ROOT/'artifacts/runs'/RUN)
@@ -140,7 +140,7 @@ Token 경로·분포 탐색은 토큰 선택과 조건부 token distribution를 
 '''
  text=re.sub(r'\n<!-- rollout-viewer:start -->.*?<!-- rollout-viewer:end -->\n?','',text,flags=re.S)
  report.write_text(text.rstrip()+'\n'+block)
- from rollout_distribution_integrate import append_distribution_summary
+ from rollout.rollout_distribution_integrate import append_distribution_summary
  append_distribution_summary(REPORT,OUT)
  sources=[]
  for suffix in ['.py','.html','.css','.js']:

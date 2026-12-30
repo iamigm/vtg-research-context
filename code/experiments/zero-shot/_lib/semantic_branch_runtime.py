@@ -1,4 +1,5 @@
 """Detached pilot30 runner with fresh single-user video contexts."""
+from experiment_paths import source_file as _source_file
 import os
 for _k in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS'):os.environ[_k]='1'
 os.environ['TOKENIZERS_PARALLELISM']='false'
@@ -37,11 +38,11 @@ def setup():
   provenance=read(OUT/'metadata/provenance.json')
   for entry in provenance['files']:
    if Path(entry['path']).name not in ('semantic_branch_report.py','semantic_branch_check.py'):
-    assert sha(entry['path'])==entry['sha256'] and sha(entry['snapshot'])==entry['sha256'],'Inference source changed after responses exist'
+    assert sha(relocate_path(Path(entry['path'])))==entry['sha256'] and sha(entry['snapshot'])==entry['sha256'],'Inference source changed after responses exist'
   selfcheck();return selection
  files=[]
  for name in ('semantic_branch_core.py','semantic_branch_runtime.py','semantic_branch_report.py','semantic_branch_check.py','probability_budget_inputs.py','probability_budget_core.py','shared_selected_frames.py','adaptive_temporal_sampling.py','fps_spatial_control.py','result_layout.py'):
-  source=ROOT/'_lib'/name
+  source=_source_file(name, __file__)
   if source.exists():
    target=OUT/'code'/name;shutil.copyfile(source,target);files.append(dict(path=str(source),snapshot=str(target),sha256=sha(source)))
  vendor=SHARED/'vendor/TimeLens/evaluation/utils.py';target=OUT/'code/timelens_evaluation_utils.py';shutil.copyfile(vendor,target);files.append(dict(path=str(vendor),snapshot=str(target),sha256=sha(vendor)))
@@ -68,11 +69,11 @@ def selfcheck():
 
 def preflight():
  """CPU-only reads all 30 cached inputs and verifies frame contents before GPU work."""
- from probability_budget_inputs import source_frames
+ from search.probability_budget_inputs import source_frames
  from result_layout import relocate_path
  from adaptive_temporal_sampling import tensorhash
  from transformers import AutoProcessor
- from probability_budget_inputs import processor_input
+ from search.probability_budget_inputs import processor_input
  processor=AutoProcessor.from_pretrained(MODEL,local_files_only=True,do_resize=False)
  records=[]
  for row in read(OUT/'metadata/selection.json')['samples']:
@@ -100,7 +101,7 @@ def wait_gpu(progress,required_gib,stage):
 def infer(model,processor,frames,cache,text,kind,progress,query=None):
  import torch
  from adaptive_temporal_sampling import tensorhash
- from probability_budget_inputs import processor_input
+ from search.probability_budget_inputs import processor_input
  from evaluation.utils import GROUNDER_PROMPT
  plan=cache['plans']['2'];cpu=processor_input(processor,frames,plan['frame_ids'],plan['source_pts'],cache['source_fps'],cache['N'],query=query,direct_text=None if query is not None else text)
  prompt=GROUNDER_PROMPT.format(query) if query is not None else text
@@ -149,7 +150,7 @@ def verify_original_calls():
  write(OUT/'validation/query_normalization_reuse.json',dict(passed=True,original_calls_verified=count,source_manifest_sha256=sha(path),timestamp=stamp()))
 
 def process(row,model,processor,progress):
- from probability_budget_inputs import source_frames
+ from search.probability_budget_inputs import source_frames
  from result_layout import relocate_path
  key=row['sample_key'];destination=OUT/'responses'/f'{key}.json';start=time.monotonic()
  public={k:row[k] for k in ('sample_key','dataset','video_path','query','duration')}
@@ -234,7 +235,7 @@ def worker():
   with (OUT/'metadata/run.lock').open('a') as lock:
    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
    for entry in read(OUT/'metadata/provenance.json')['files']:
-    if Path(entry['path']).name not in ('semantic_branch_report.py','semantic_branch_check.py'):assert sha(entry['path'])==entry['sha256'] and sha(entry['snapshot'])==entry['sha256'],'Scientific code changed while queued'
+    if Path(entry['path']).name not in ('semantic_branch_report.py','semantic_branch_check.py'):assert sha(relocate_path(Path(entry['path'])))==entry['sha256'] and sha(entry['snapshot'])==entry['sha256'],'Scientific code changed while queued'
    check=read(OUT/'validation/cpu_preflight.json');assert check['passed'] and check['config_hash']==digest(CONFIG)
    import torch,transformers
    from transformers import AutoProcessor,AutoModelForImageTextToText
@@ -285,4 +286,3 @@ def launch():
 
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('action',choices=['setup','preflight','launch','worker','validate','selfcheck']);args=parser.parse_args();globals()[args.action]()
-

@@ -4,7 +4,7 @@ import copy
 import json
 import os
 from pathlib import Path
-from temporal_mode_capped_core import *
+from search.temporal_mode_capped_core import *
 import temporal_mode_report as common
 
 

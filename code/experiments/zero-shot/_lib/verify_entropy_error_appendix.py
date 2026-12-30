@@ -74,7 +74,7 @@ def check():
 def check_saved():
     """Open canonical saved-step appendices from the Token uncertainty report."""
     from playwright.sync_api import sync_playwright
-    cases = [('deterministic', '900'), ('oracle_switch_controls', '60')]
+    cases = [('rollout', 'deterministic', '900'), ('intervention', 'oracle_switch_controls', '60')]
     errors, checks = [], []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=['--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage'])
@@ -82,8 +82,8 @@ def check_saved():
         page = context.new_page()
         page.goto(BASE + FAMILY + 'viewer.html?view=full/9404/REPORT.md')
         page.wait_for_selector('#family-app[data-ready="true"]')
-        for family, count in cases:
-            selector = '#report a[href*="rollout/' + family + '/viewer.html"]'
+        for topic, family, count in cases:
+            selector = f'#report a[href*="{topic}/{family}/viewer.html"]'
             page.locator(selector).wait_for()
             with context.expect_page() as popup:
                 page.locator(selector).click()
@@ -96,7 +96,7 @@ def check_saved():
             entry = 'pilot/' + count + '/APPENDIX_ENTROPY.md'
             assert 'APPENDIX_ENTROPY.md' in detail.url
             assert detail.locator('#report table').count() >= 2
-            dest = ROOT / 'results/rollout' / family / 'pilot' / count
+            dest = ROOT / 'results' / topic / family / 'pilot' / count
             detail.evaluate('document.fonts.ready')
             detail.screenshot(path=str(dest / 'preview_entropy.png'))
             detail.set_viewport_size({'width': 390, 'height': 844})

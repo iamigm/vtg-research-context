@@ -2,7 +2,7 @@
 import functools
 import statistics
 
-from temporal_mode_capped_cost import *
+from search.temporal_mode_capped_cost import *
 import temporal_mode_capped_report as original
 
 _report = original.report

@@ -2,7 +2,7 @@
 import os,sys,json,csv
 from urllib.parse import urljoin
 from deterministic_rollout_viewer import OUT,REPORT,WEB,ROOT
-from deterministic_rollout300 import read,write
+from rollout.deterministic_rollout300 import read,write
 SHARED=ROOT.parent/'_shared/timelens'
 sys.path.insert(0,str(SHARED/'browser_deps'))
 os.environ['PLAYWRIGHT_BROWSERS_PATH']=str(SHARED/'browser_cache')

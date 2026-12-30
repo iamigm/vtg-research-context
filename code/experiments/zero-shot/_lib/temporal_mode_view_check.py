@@ -5,7 +5,7 @@ import json
 import os
 import sys
 from urllib.request import Request, urlopen
-from temporal_mode_core import *
+from search.temporal_mode_core import *
 
 SHARED = ROOT.parent/'_shared/timelens'
 sys.path.insert(0, str(SHARED/'browser_deps'))
@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 
 def run():
     base = 'http://127.0.0.1:8780/'
-    scope = base+'zero-shot/results/rollout/temporal_mode_search/pilot/600/'
+    scope = base+'zero-shot/results/search/temporal_mode_search/pilot/600/'
     sample = read(OUT/'web/samples.json')[0]
     errors = []
     with sync_playwright() as pw:

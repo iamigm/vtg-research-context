@@ -28,4 +28,4 @@
 원래 계열·실제 query 범위의 appendix로 연결하며 현재 scope와 합산하지 않는다.
 
 - [다른 decoding 경로 · deterministic pilot 900](../../../../rollout/deterministic/viewer.html?view=pilot%2F900%2FAPPENDIX_ENTROPY.md)
-- [고정 prefix 영상 perturbation · pilot 60](../../../../rollout/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)
+- [고정 prefix 영상 perturbation · pilot 60](../../../../intervention/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)

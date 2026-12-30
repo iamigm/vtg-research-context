@@ -1,11 +1,10 @@
 """Real media, per-token decisions, candidate/plot synchronization and navigation."""
-import argparse,json,sys
-from probability_budget_core import *
+import argparse,json
+from search.probability_budget_core import *
 
 def check(count=300,initial=False,revision=False):
- sys.path.insert(0,str(ROOT/'artifacts/runs/rollout/temporal_mode_search/pilot/600/code'))
  from temporal_mode_view_check import sync_playwright
- errors=[];key=read(COHORT)[0]['sample_key'];result=ROOT/f'results/rollout/probability_budget/pilot/{count}';base=f'http://127.0.0.1:8780/zero-shot/results/rollout/probability_budget/pilot/{count}/detail.html'
+ errors=[];key=read(COHORT)[0]['sample_key'];result=ROOT/f'results/search/probability_budget/pilot/{count}';base=f'http://127.0.0.1:8780/zero-shot/results/search/probability_budget/pilot/{count}/detail.html'
  with sync_playwright() as pw:
   browser=pw.chromium.launch(headless=True,args=['--no-sandbox','--disable-dev-shm-usage']);page=browser.new_page(viewport=dict(width=1600,height=1100));page.on('pageerror',lambda e:errors.append(str(e)))
   if initial:
@@ -52,7 +51,7 @@ def check(count=300,initial=False,revision=False):
   for width in (390,768,1100):
    page.set_viewport_size(dict(width=width,height=844));assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width
   page.set_viewport_size(dict(width=390,height=844));page.screenshot(path=str(result/'preview_mobile.png'),full_page=True)
-  page.goto('http://127.0.0.1:8780/zero-shot/results/rollout/probability_budget/viewer.html',wait_until='networkidle');page.wait_for_selector('#analysis-tabs button');assert '결과' in page.locator('#analysis-tabs').inner_text() and '보고서' in page.locator('#analysis-tabs').inner_text()
+  page.goto('http://127.0.0.1:8780/zero-shot/results/search/probability_budget/viewer.html',wait_until='networkidle');page.wait_for_selector('#analysis-tabs button');assert '결과' in page.locator('#analysis-tabs').inner_text() and '보고서' in page.locator('#analysis-tabs').inner_text()
   assert not errors,errors;browser.close()
  name='viewer_initial.json' if initial else 'viewer_revision.json' if revision else f'viewer_pilot{count}.json'
  write(OUT/'validation'/name,dict(passed=True,scope_queries=count,initial_gpu_fixture_only=initial,completed_scope_required=not(revision or initial),prefix_interaction=True,nonbranch_token_distribution=not initial,fractional_policy_explained=not initial,no_word_highlighting=True,axis_ticks_and_seconds=True,equal_plot_scale=True,plot_candidate_video_path_linked=not initial,method_budget_video_position_preserved=not initial,deep_link=True,video_range=True,mobile_no_overflow=True,page_errors=errors,timestamp=stamp()));print('VIEWER_VALIDATED',count,initial,revision)

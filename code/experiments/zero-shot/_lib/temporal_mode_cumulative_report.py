@@ -8,7 +8,7 @@ import subprocess
 import sys
 import types
 from pathlib import Path
-import temporal_mode_cumulative_scope as scope
+from search import temporal_mode_cumulative_scope as scope
 
 
 def prepare(count):
@@ -150,7 +150,7 @@ def refresh(count,initialize=False):
 
 
 def overview_report():
-    overview=scope.ROOT/'results/rollout/temporal_mode_search/pilot/overview/capped_rollouts'
+    overview=scope.ROOT/'results/search/temporal_mode_search/pilot/overview/capped_rollouts'
     overview.mkdir(parents=True,exist_ok=True)
     lines=['# Temporal mode search · 누적 pilot300·600·900','','고정 cohort는300 ⊂ 600 ⊂ 900이다. 동일 query를 독립 합산하지 않는다. 응답은 pilot900에 한 번 저장한다.','','| Query | 완료 | 보고서 |','|---:|---:|---|']
     for count in (300,600,900):

@@ -1,13 +1,5 @@
 # Zero-shot 평가와 생성 실험
 
-[Greedy attribution · 누적 pilot300→600→900](results/rollout/greedy_attribution/viewer.html): 원래 greedy 경로와 각 step의 고정 top-30 후보를 대상으로 전체 선행 입력 gradient, 입력 group별 민감도, 선택 분기의 signed message를 계측한다. 각 pilot의 report·viewer 검증 후 다음 범위로 확장한다. [실행 상태](artifacts/common/registry/greedy_attribution.live.json).
-
-[Temporal mode search · 누적 pilot300·600·900](results/rollout/temporal_mode_search/viewer.html): 확률적 분기3방법·seed42/43·총 rollout32/64/128/256을 비교한다. 기존600 응답을 보존하고 고정900으로 확장 중이며, pilot300·600은 같은 원자료의 고정 부분집합이다. [누적 보고서](results/rollout/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.md)에서 zero-shot 대비 성능과 independent trace work,main/tail/judge의 실제 CUDA·wall 시간 및 memory를 비교한다. [설계 원리와 기대 효과](results/rollout/temporal_mode_search/shared/design_principles/REPORT.md)에서 방법과 예외 처리를 쉽게 설명한다.
-
-[Event proposal and tree search · pilot900](results/rollout/event_tree_search/viewer.html): 넓은 모델 기반 사건 proposal, boundary refinement, contradiction backtracking을15개 정책·두 search token 예산에서 비교한다. 설계·수식·문헌은 [SPEC.md](results/rollout/event_tree_search/pilot/900/SPEC.md), 실행 상태는 대응 artifacts의 metadata/status.json을 참조한다.
-
-[Branch feedback 후속 실험 설계](results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.md): 재검토 후 실제 conditional rollout을 새로 수행하는 pilot600 설계. 현재 실행 결과와 구분한다.
-
 [전체 실험 목록](../index.html)에서 아래 주제별로 탐색한다. 같은 질문의 선행·후속 실험을 함께 묶고, pilot/full 및 실행 버전은 구분한다. 실행 ID는 유지한다. `<주제>/<실험 계열>/full/` 또는 `pilot/`로 실제 폴더를 나누고, `results/`와 `artifacts/runs/`의 상대 경로를 맞췄다. 전체는 full9404, pilot은 질문 수를 명시한다. 저장·재사용 방법은 [산출물 저장소 안내](artifacts/README.md)를 따른다.
 
 
@@ -27,8 +19,15 @@ results/                         artifacts/runs/도 같은 상대 경로
 │   ├── thinking_vs_instruct/pilot/{300,overview}/
 │   ├── input_order/overview/     전체 full9404·pilot300 비교
 │   └── all_zeroshot/overview/    전체 full9404·pilot300 집계
+├── rollout/{deterministic,stochastic}/
+├── search/{event_tree_search,probability_budget,temporal_mode_search}/
+├── attribution/greedy_attribution/
+├── intervention/{oracle_switch,oracle_switch_controls}/
+├── query/{pointwise_integration,pointwise_probe,semantic_branch_consistency}/
 └── operations/<진단 계열>/{full,pilot,shared}/
 ```
+
+공유하는 [rollout tree](artifacts/common/rollout_tree/)는 입력별로 하나만 둔다. [구축·검증 기록](artifacts/runs/rollout/rollout_tree/pilot/900/)은 원자료 쪽에만 있다. [저장 위치와 코드 사용법](artifacts/README.md#실험별-경로)을 참조한다.
 
 없는 단계의 결과는 만들지 않는다. pilot300 ⊂ pilot600 ⊂ pilot900을 유지하고, 각 실험 계열의 `pilot/overview/`는 등록된 단계의 보고서·동결 코호트를 참조한다. 원자료를 복제하거나 겹치는 질문을 합산하지 않는다. 조건이 다른 버전은 별도 계열로 둔다. 새 단계 등록 후 공통 `build_index.py`가 누적 목록을 자동 갱신한다. Rollout도 같은 구조로 통합했다.
 
@@ -71,11 +70,27 @@ GT를 활용한 프레임 배정은 정답 정보를 사용하는 진단이며 �
 
 ## Rollout
 
-- [Probability budget](results/rollout/probability_budget/viewer.html): LevinTS·native mass·numeric novelty 후보 생성 비교. Query×방법별512·1,024·2,048 decoder 입력 상한,미탐색 질량1% 조기 종료. 후보 생성의 pilot300 완료와 전체 후속 처리의 완료를 구분한다. 같은 viewer의 [End-to-end completion · pilot300](results/rollout/probability_budget/viewer.html?view=pilot%2F300%2Fend_to_end%2Fdetail.html)에서 모든 후보의 독립 crop 검증, 두 모델의 query-free semantic 측정, 검증 전·후 실제 최종 답변을 비교한다. 후속 계산은 pilot300의 보고서·viewer 검증 후 나머지600으로 진행한다.
-- [Deterministic rollout](results/rollout/deterministic/viewer.html): 고정 pilot300·600·900을 같은900개 원자료에서 참조한다. token distribution과 branch search도 같은 뷰에 통합했다.
-- [Stochastic rollout](results/rollout/stochastic/viewer.html): pilot300.
+[Deterministic rollout](results/rollout/deterministic/viewer.html)에서 pilot 300·600·900의 token distribution과 branch search를 비교한다. 세 범위는 [pilot 900 응답](artifacts/runs/rollout/deterministic/pilot/900/rollouts/)을 공유한다. [Stochastic rollout](results/rollout/stochastic/viewer.html)은 별도 입력 조건으로 실행한 pilot 300이다.
 
-확장 실행 부분의 별도 집계·보고서·출처는 제거했다. 실제 원본 응답900개는 `artifacts/runs/rollout/deterministic/pilot/900/rollouts/`에 한 번만 저장한다. HTML은 각 실험 계열의 대표 viewer에서 평가 범위와 분석을 전환한다.
+[Reconsideration](results/rollout/deterministic/viewer.html?view=pilot/900/reconsideration/viewer.html)에서는 같은 응답 경로를 재검토하는 agent, verifier, model-based test-time scaling을 비교한다. pilot 300·600은 [pilot 900 원자료](artifacts/runs/rollout/deterministic/pilot/900/reconsideration/)의 고정 부분집합이다. [실험 설계](results/rollout/deterministic/pilot/900/reconsideration/SPEC.md)에서 각 방법의 선택 과정을 확인할 수 있다.
+
+[Branch feedback 후속 실험 설계](results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.md)는 재검토 후 실제 conditional rollout을 새로 수행하는 pilot600 계획이다.
+
+## Search
+
+[Probability budget](results/search/probability_budget/viewer.html)에서 LevinTS·native mass·numeric novelty의 후보를 비교한다. Query와 방법별로 decoder 입력 상한을 512·1,024·2,048로 두고 미탐색 질량이 1% 이하면 조기 종료한다. [End-to-end completion](results/search/probability_budget/viewer.html?view=pilot%2F900%2Fend_to_end%2Fdetail.html)에서 pilot 900까지 후보별 crop 검증, 두 모델의 query-free semantic 측정, 검증 전후의 최종 답변을 비교한다.
+
+[Temporal mode search · 누적 pilot300·600·900](results/search/temporal_mode_search/viewer.html)에서 확률적 분기 3개 방법·seed42/43·총 rollout32/64/128/256을 비교한다. 고정 pilot 900까지 완료했으며, pilot300·600은 같은 원자료의 고정 부분집합이다. [누적 보고서](results/search/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.md)에서 zero-shot 대비 성능과 independent trace work, main/tail/judge의 실제 CUDA·wall 시간 및 memory를 비교한다. [설계 원리와 기대 효과](results/search/temporal_mode_search/shared/design_principles/REPORT.md)에서 방법과 예외 처리를 쉽게 설명한다.
+
+[Event proposal and tree search · pilot900](results/search/event_tree_search/viewer.html)에서 넓은 모델 기반 사건 proposal, boundary refinement, contradiction backtracking을 15개 정책·두 search token 예산에서 비교한다. 설계·수식·문헌은 [SPEC.md](results/search/event_tree_search/pilot/900/SPEC.md), 실행 상태는 대응 artifacts의 metadata/status.json을 참조한다.
+
+## Attribution
+
+[Greedy attribution · 누적 pilot300→600→900](results/attribution/greedy_attribution/viewer.html)에서 원래 greedy 경로와 각 step의 고정 top-30 후보를 대상으로 전체 선행 입력 gradient, 입력 group별 민감도, 선택 분기의 signed message를 계측한다. pilot 900까지 완료했다. [실행 상태](artifacts/common/registry/greedy_attribution.live.json).
+
+## Intervention
+
+[Oracle switch](results/intervention/oracle_switch/viewer.html)와 [Oracle switch controls](results/intervention/oracle_switch_controls/viewer.html)에서 각각 개입 실험과 대조 실험의 조건과 결과를 확인한다.
 
 ## 운영·입력 검증 자료
 
@@ -86,11 +101,6 @@ GT를 활용한 프레임 배정은 정답 정보를 사용하는 진단이며 �
 - [선택 프레임 캐시 이관](results/operations/selected_frame_cache_migration/shared/REPORT.md)
 
 HTML은 통합 서버8780에서 제공한다. 입력 전처리와 Python 환경은 `../_shared/timelens/`를 공유한다. [Attention 실험](../attention/README.md)은 독립 프로젝트다.
-
-## Deterministic rollout → reconsideration · pilot600
-
-저장된 deterministic trajectory를 이용하는 하위 분석으로, 고정600 query에서 agent, verifier, model-based test-time scaling을 비교한다. [계열 통합 뷰](results/rollout/deterministic/viewer.html?view=pilot/600/reconsideration/viewer.html)의 Reconsideration 분석에서 deterministic 사례 유형·분기 경로와 검토·선택·final answer를 함께 탐색한다. [실험 설계](results/rollout/deterministic/pilot/600/reconsideration/SPEC.md).
-
 
 ## Semantic branch consistency · pilot30
 

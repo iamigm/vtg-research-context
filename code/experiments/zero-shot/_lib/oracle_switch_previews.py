@@ -15,7 +15,8 @@ import argparse
 import gc
 import math
 from pathlib import Path
-from oracle_switch_core import OUT,ROOT,MODEL,read,write,sha,stamp
+from intervention.oracle_switch_core import OUT,ROOT,MODEL,read,write,sha,stamp
+from attribution.greedy_attribution_core import stored_path
 
 
 def quantize(rgb):
@@ -70,9 +71,9 @@ def generate(base=OUT):
     import numpy as np
     import torch
     from PIL import Image
-    from probability_budget_runtime import prepare
+    from search.probability_budget_runtime import prepare
     from transformers import AutoProcessor
-    from oracle_switch_visual import apply,unpack_pixels
+    from intervention.oracle_switch_visual import apply,unpack_pixels
 
     base=Path(base);torch.set_num_threads(1)
     selection_path=base/'metadata/selection.json';selection=read(selection_path)
@@ -84,7 +85,7 @@ def generate(base=OUT):
         query=read(query_path)
         assert query['complete'],(key,'Incomplete experiment query')
         protected[str(query_path)]=sha(query_path)
-        sign_path=Path(query['gradient']['direction_file'])
+        sign_path=stored_path(query['gradient']['direction_file'])
         assert sha(sign_path)==query['gradient']['direction_sha256']
         protected[str(sign_path)]=sha(sign_path)
         print(f'CPU preview reconstruction: {key}',flush=True)
@@ -120,7 +121,7 @@ def generate(base=OUT):
             altered=(unpack_pixels(changed,grid)[slot:slot+1].float()*std_t+mean_t)[0].clamp(0,1)
             original_u8,altered_u8=quantize(original),quantize(altered)
             for label,expected in [('original',original_u8),('perturbed',altered_u8)]:
-                path=Path(media[label]);protected[str(path)]=sha(path)
+                path=stored_path(media[label]);protected[str(path)]=sha(path)
                 with Image.open(path) as image:actual=np.asarray(image.convert('RGB'))
                 assert np.array_equal(actual,expected),(key,ident,label,'Existing PNG differs from reconstructed float inputs')
             maximum=float((altered-original).abs().max())
@@ -129,9 +130,9 @@ def generate(base=OUT):
             output=base/'media'/key/f'{ident}_amplified.png'
             Image.fromarray(quantize(display)).save(output)
             same=bool(np.array_equal(original_u8,altered_u8));identical_count+=int(same);directions_count+=1
-            entry=dict(original=str(Path(media['original'])),perturbed=str(Path(media['perturbed'])),
+            entry=dict(original=str(stored_path(media['original'])),perturbed=str(stored_path(media['perturbed'])),
                 amplified=str(output),amplified_sha256=sha(output),
-                difference=media.get('difference'),difference_gain=media['difference_gain'],
+                difference=str(stored_path(media['difference'])) if media.get('difference') else None,difference_gain=media['difference_gain'],
                 slot=slot,timestamp=float(query['input']['timestamps'][slot]),
                 source_frame_id=int(query['input']['frame_ids'][slot]),input_hw=query['input']['hw'],
                 spatial_bounds=direction['support'].get('spatial_bounds'),
@@ -159,8 +160,8 @@ def generate(base=OUT):
         validation=dict(passed=True,cpu_only=True,model_inference=False,original_queries_arrays_and_actual_pngs_unchanged=True,
             png_identical_directions=identical_count,protected_files_sha256=protected,selftest=selftest()),
         provenance=dict(runner=str(Path(__file__).resolve()),runner_sha256=sha(__file__),
-            visual_helper_sha256=sha(ROOT/'_lib/oracle_switch_visual.py'),
-            input_adapter_sha256=sha(ROOT/'_lib/probability_budget_inputs.py'),
+            visual_helper_sha256=sha(ROOT/'_lib/intervention/oracle_switch_visual.py'),
+            input_adapter_sha256=sha(ROOT/'_lib/search/probability_budget_inputs.py'),
             video_processor_sha256=sha(MODEL/'video_preprocessor_config.json')))
     write(base/'analyses/preview_manifest.json',manifest)
     return manifest

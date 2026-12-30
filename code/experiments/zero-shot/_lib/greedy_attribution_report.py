@@ -6,7 +6,7 @@ import math
 import os
 from pathlib import Path
 
-from greedy_attribution_core import BASE, COHORT, CONFIG, GROUPS, RESULTS, ROOT, SOURCE, iou, read, sha, stamp, storage, write
+from attribution.greedy_attribution_core import BASE, COHORT, CONFIG, GROUPS, RESULTS, ROOT, SOURCE, iou, read, sha, stamp, storage, write
 
 
 def reading_guide():
@@ -265,7 +265,7 @@ def _video(row):
 
 
 def report(scope=None, allow_partial=False, canonical=None):
-    from greedy_attribution_interpretation import interpret_query
+    from attribution.greedy_attribution_interpretation import interpret_query
     canonical = Path(canonical) if canonical is not None else storage()
     config_path = canonical/'metadata/config.json'
     config = read(config_path) if config_path.exists() else CONFIG

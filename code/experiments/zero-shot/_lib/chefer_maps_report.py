@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 PROJECT = Path(__file__).resolve().parents[1]
-RELATIVE = Path('rollout/greedy_attribution/pilot/3/chefer_maps')
+RELATIVE = Path('attribution/greedy_attribution/pilot/3/chefer_maps')
 ARTIFACTS = PROJECT / 'artifacts/runs' / RELATIVE
 OUTPUT = PROJECT / 'results' / RELATIVE
 PAPER = 'https://openaccess.thecvf.com/content/CVPR2021/papers/Chefer_Transformer_Interpretability_Beyond_Attention_Visualization_CVPR_2021_paper.pdf'
@@ -446,7 +446,7 @@ def check_viewer():
     base = 'http://127.0.0.1:8780'
     detail = base+'/zero-shot/results/'+RELATIVE.as_posix()+'/detail.html'
     view = 'pilot/3/chefer_maps/detail.html'
-    family = base+'/zero-shot/results/rollout/greedy_attribution/viewer.html?view='+quote(view,safe='')
+    family = base+'/zero-shot/results/attribution/greedy_attribution/viewer.html?view='+quote(view,safe='')
     errors, media, measured = [], [], []
     try:
         with sync_playwright() as pw:

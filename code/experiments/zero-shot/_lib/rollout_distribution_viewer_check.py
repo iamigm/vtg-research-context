@@ -1,16 +1,18 @@
-"""Compare the compact path display and top-k/top-p against saved full-vocabulary probabilities."""
+"""Compare the compact path display and top-k/top-p against retained top-30 probabilities."""
 import gzip,math,json,sys
 import numpy as np
 from deterministic_rollout_viewer_check import BASE,OUT,REPORT,ROOT,sync_playwright
 sys.path.insert(0,str(ROOT.parent/"_lib"))
 from family_view_test_utils import select_view
-from deterministic_rollout300 import read,write
+from rollout.deterministic_rollout300 import read,write
 KEY='activitynet-timelens_01723'
 def run():
  root=OUT/'token_traces'/KEY;trace=read(root/'index.json');payload=read(OUT/'web/samples'/(KEY+'.json'))
  c=payload['candidates'][2];j=c['branch']['position'];path=trace['candidates']['3']['nodes'];node=trace['nodes'][path[j]]
- values=np.frombuffer(gzip.decompress((root/node['file']).read_bytes()),dtype='<f4');rank=np.lexsort((np.arange(len(values)),-values));cdf=np.cumsum(values[rank],dtype=np.float64)
- assert abs(float(values.sum(dtype=np.float64))-1)<3e-5
+ rank=np.array([t['id'] for t in node['top']])
+ values=np.array([t['probability'] for t in node['top']])
+ cdf=np.cumsum(values,dtype=np.float64)
+ assert len(rank)==30 and .999<=cdf[-1]<=1.00003
  errors=[];checks=[]
  with sync_playwright() as pw:
   b=pw.chromium.launch(headless=True,args=['--no-sandbox']);p=b.new_page(viewport={'width':1600,'height':1100});p.on('pageerror',lambda e:errors.append(str(e)))
@@ -122,32 +124,26 @@ def run():
   p.locator('#branchMap [data-branch-candidate="3"]').click()
   p.wait_for_function('ROLLOUT_DISTRIBUTIONS.state.candidate.index===3 && document.querySelectorAll(".distribution-child").length===2')
   checks.append('fixed_top_k_5_and_visible_step_navigation_preserve_pair_and_show_nested_ancestry')
-  # Exact top-k above the saved top30 requires the full FP32 vector.
+  # Excess k is clamped to the available top 30.
   p.fill('#distK','50');p.locator('#distK').dispatch_event('change')
-  p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("top-k 50 → 50개")',timeout=30000)
+  p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("top-k 30 → 30개")',timeout=30000)
   actual=p.locator('.distribution-root [data-root-token][data-context-only="false"]').evaluate_all('(rows)=>rows.map(e=>Number(e.dataset.rootToken))')
-  assert actual==rank[:50].tolist(),(actual,rank[:50].tolist())
+  assert actual==rank[:30].tolist(),(actual,rank[:30].tolist())
   p.select_option('#distMode','top_p');p.fill('#distP','0.95');p.locator('#distP').dispatch_event('change')
   p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("top-p 0.95")',timeout=30000)
   actual=p.locator('.distribution-root [data-root-token][data-context-only="false"]').evaluate_all('(rows)=>rows.map(e=>Number(e.dataset.rootToken))')
   count=min(len(values),int(np.searchsorted(cdf,.95))+1);assert actual==rank[:count].tolist()
-  # p=1 can need many tokens: keep exact membership/mass and page the rendered rows.
   p.fill('#distP','1');p.locator('#distP').dispatch_event('change')
-  p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("top-p 1 →")',timeout=30000)
-  meta=p.evaluate('async()=>{const s=ROLLOUT_DISTRIBUTIONS.state,n=s.trace.nodes[s.trace.candidates["3"].nodes[s.step]],r=await ROLLOUT_DISTRIBUTIONS.rowsFor(n);return {count:r.selectionCount,mass:r.selectionMass,visible:r.length,more:r.hasMore};}')
-  count=min(len(values),int(np.searchsorted(cdf,1.))+1);assert meta['count']==count and abs(meta['mass']-float(cdf[count-1]))<1e-10
-  assert meta['visible']<=80+len(node['observed'])
-  if meta['more']:
-   p.locator('.distribution-root [data-more-prob]').click()
-   p.wait_for_function('document.querySelectorAll(".distribution-root [data-root-token]").length>80')
-  checks.append('top_k_50_and_top_p_minimal_prefix_match_full_numpy_sort_and_large_sets_are_paged')
-  p.fill('#distSearch','6486');p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("검색 일치")',timeout=30000);p.wait_for_selector('.distribution-root [data-root-token="6486"]',timeout=30000)
-  assert '검색 일치' in p.locator('.distribution-root').inner_text()
+  p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("저장 범위 밖")')
+  checks.append('top_k_clamped_top_p_prefix_and_unknown_tail')
+  p.fill('#distSearch',str(rank[0]))
+  p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("검색 일치")')
+  assert p.locator(f'.distribution-root [data-root-token="{rank[0]}"]').count()==1
   p.fill('#distSearch','');p.select_option('#distMode','top_k');p.fill('#distK','1');p.locator('#distK').dispatch_event('change')
   p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("top-k 1 → 1개")')
   assert p.locator('.distribution-root [data-context-only="true"]').count()>0
   assert '기준 밖 경로 토큰' in p.locator('.distribution-root').inner_text()
-  checks.append('full_vocabulary_search_and_pinned_path_tokens_explicitly_distinguished_from_cutoff')
+  checks.append('retained_search_and_pinned_path_tokens_explicitly_distinguished_from_cutoff')
   p.locator('[data-position="branch"]').click();p.wait_for_function('document.querySelector(".distribution-root").textContent.includes("top-k 1 → 1개")')
   assert p.locator('#distK').input_value()=='1'
   p.locator('#branchMap [data-branch-candidate="4"]').click();p.wait_for_function('ROLLOUT_DISTRIBUTIONS.state.candidate.index===4 && document.querySelector(".distribution-root").textContent.includes("top-k 1 → 1개")')

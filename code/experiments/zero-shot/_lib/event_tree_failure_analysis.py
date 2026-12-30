@@ -1,5 +1,5 @@
 """CPU-only audit of proposal admissibility, visual scoring, selection and search failure."""
-from event_tree_core import *
+from search.event_tree_core import *
 import collections,itertools,statistics,sys
 
 def valid(span):return bool(span and len(span)==2 and all(math.isfinite(x) for x in span) and 0<=span[0]<span[1])

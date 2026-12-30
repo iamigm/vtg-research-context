@@ -311,9 +311,11 @@ def _temporal(text,n,kind,cap,shared):
 
 def revise(rel: str, text: str) -> str:
     p=PurePosixPath(rel)
-    if p.parts[:3]!=('zero-shot','results','rollout') or p.suffix!='.md':return text
+    if p.parts[:2]!=('zero-shot','results') or p.suffix!='.md':return text
+    if p.parts[2:4] not in {('attribution','greedy_attribution'), ('intervention','oracle_switch'),
+                            ('intervention','oracle_switch_controls'), ('search','probability_budget'),
+                            ('search','temporal_mode_search')}:return text
     fam=p.parts[3]
-    if fam not in ('greedy_attribution','oracle_switch','oracle_switch_controls','probability_budget','temporal_mode_search'):return text
     cap='capped_rollouts' in p.parts
     shared='shared' in p.parts
     n=next((int(x) for x in p.parts if x.isdigit()),0)
