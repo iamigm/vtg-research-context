@@ -21887,8 +21887,8 @@
   },
   "schema": 1,
   "studio": {
-    "commit": "fdf915db78468d626a878ae6405a5b8b0f93df67",
-    "manifest": "ccef789bca5fad2af84298ac499a9f5fe4153e3f",
+    "commit": "b8955d2090cdbbac8fa0968da78de13b80a19b8a",
+    "manifest": "e0527f7b55a9eaa016068323d00cb64031b3eab0",
     "moved": {
       "experiments/_lib/build_index.py": "14dfd15ca0e04fa184040920ba9287b088328af4",
       "experiments/_lib/check_bookmark_refresh.py": "a49c2bcf02a2eab4c856a8491867462049e300e3",
@@ -22410,6 +22410,7 @@
       "experiments/zero-shot/_lib/rollout_reconsideration_viewer.css": "2a5a67d261563ebc70961ccf382ddf412e8b470b",
       "experiments/zero-shot/_lib/rollout_reconsideration_viewer.js": "9a7880e3c689f36391e85428d88e2e9e425c0a83",
       "experiments/zero-shot/_lib/rollout_reconsideration_viewer_check.py": "f66b190a4e9980b31dd8e457de9d89afebddfbda",
+      "experiments/zero-shot/_lib/rollout_tree_precision_publish.py": "b59f5ae14c787f8a3adee45d852c4fd192da0d46",
       "experiments/zero-shot/_lib/saved_decoding_entropy_links.py": "303705dd58955c7e30464a29f0b52f9303268aba",
       "experiments/zero-shot/_lib/semantic_branch_detail_check.py": "c0b48fac63f82a53256fa306ccee1008e89bec5f",
       "experiments/zero-shot/_lib/semantic_branch_publish.py": "6d5ea7b2d63010cb3f10b760c58cf0fe1bd7719e",
