@@ -2,7 +2,7 @@
 
 This is strictly post-inference. IoU uses raw seconds without clipping, sorting,
 or rounding. Only readable pairs enter the three bins. Their masses sum to the
-resolved probability, including the effect of four-significant-digit storage.
+resolved probability at the precision recorded in the store.
 """
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from decimal import Decimal
 from functools import lru_cache
 from pathlib import Path
 
-from rollout_tree import DATASETS, STORE, csv_read, csv_write, iter_trees, pair_distribution
+from . import DATASETS, STORE, csv_read, csv_write, iter_trees, pair_distribution
 
 BINS = ("iou_ge_0.7", "iou_ge_0.3_lt_0.7", "iou_lt_0.3")
 TOTALS = ("resolved", "unresolved", "invalid", "rounding_excess")
@@ -104,7 +104,7 @@ def example(store, output):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(prog="python -m rollout_tree.example", description=__doc__)
     parser.add_argument("--store", type=Path, default=STORE)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()

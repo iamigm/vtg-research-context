@@ -14,12 +14,27 @@ from collections import Counter
 from functools import lru_cache
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-COHORT = ROOT / "artifacts/common/cohorts/nested_pilot_v1"
-RUNS = ROOT / "artifacts/runs/rollout"
-DET = RUNS / "deterministic/pilot/900"
-BUDGET = RUNS / "probability_budget/pilot/900"
-CAPPED = RUNS / "temporal_mode_search/pilot/900/capped_rollouts"
+from . import PROJECT
+
+COHORT = PROJECT / "artifacts/common/cohorts/nested_pilot_v1"
+RUNS = PROJECT / "artifacts/runs"
+# input.json uses stable, family-relative source identifiers. Only their
+# physical location depends on the topic layout.
+SOURCE_TOPICS = {"deterministic": "rollout", "probability_budget": "search",
+                 "temporal_mode_search": "search"}
+INPUT_SOURCES = ("deterministic/pilot/900/token_traces",
+                 "probability_budget/pilot/900/{search,token_distributions}",
+                 "temporal_mode_search/pilot/900/capped_rollouts/{main,tail}")
+
+
+def source_path(identifier):
+    family = identifier.partition("/")[0]
+    return RUNS / SOURCE_TOPICS[family] / identifier
+
+
+DET = source_path("deterministic/pilot/900")
+BUDGET = source_path("probability_budget/pilot/900")
+CAPPED = source_path("temporal_mode_search/pilot/900/capped_rollouts")
 MODEL = Path("/home/irteam/backbones/models/Qwen3-VL-8B-Instruct")
 PROMPT = ("Please find the visual event described by the sentence '{}', determining its starting and ending times. "
           "The format should be: 'The event happens in <start time> - <end time> seconds'.")

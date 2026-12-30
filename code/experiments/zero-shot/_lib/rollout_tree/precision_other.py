@@ -11,16 +11,16 @@ from concurrent.futures import ProcessPoolExecutor
 import gzip
 import json
 import os
-from pathlib import Path
 
 for var in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
     os.environ[var] = "1"
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-ART = ROOT / "artifacts"
-RUN = ART / "runs/rollout"
-OUTPUT = RUN / "rollout_tree/pilot/900/validation/precision_other.json"
+from . import PROJECT, RUN
+
+ART = PROJECT / "artifacts"
+RUNS = ART / "runs"
+OUTPUT = RUN / "validation/precision_other.json"
 
 
 class Check:
@@ -56,7 +56,7 @@ class Check:
 
 
 def stochastic():
-    root = RUN / "stochastic/pilot/300/samples/records"
+    root = RUNS / "rollout/stochastic/pilot/300/samples/records"
     rows = {}
     for model in ("qwen3", "qwen25"):
         for variant in ("top_k", "top_p"):
@@ -83,7 +83,7 @@ def stochastic():
                 raw.add([c["raw_probability"] for c in candidates])
                 sampled.add([c["probability"] for c in candidates])
             rows[model + "/" + variant] = dict(**counts, raw_json=raw.result(), sampled_json=sampled.result())
-    return dict(writer="_lib/timelens_rollout.py Capture, _lib/timelens_inputs.py write",
+    return dict(writer="_lib/rollout/timelens_rollout.py Capture, _lib/timelens_inputs.py write",
                 storage="Unrounded JSON floats or little-endian FP32 with gzip and base64. "
                         "Raw native probabilities and post-filter sampling probabilities are distinct.",
                 groups=rows)
@@ -91,7 +91,7 @@ def stochastic():
 
 def event():
     probs, logs, counts = Check("exp_fp32_logp"), Check(), Counter()
-    for file in sorted((RUN / "event_tree_search/pilot/900/responses").glob("*.json")):
+    for file in sorted((RUNS / "search/event_tree_search/pilot/900/responses").glob("*.json")):
         calls = json.loads(file.read_bytes())["model_calls"]
         counts.update(files=1, calls=len(calls))
         raw, logp = [], []
@@ -105,7 +105,7 @@ def event():
                 counts.update(tokens=1)
         probs.add(raw)
         logs.add(logp)
-    return dict(writer="_lib/event_tree_core.py operation and write",
+    return dict(writer="_lib/search/event_tree_core.py operation and write",
                 storage="Native top 8, selected, digit and raw option probabilities are exp(FP32 log_softmax) "
                         "in Python float JSON. Normalized option weights, critic and score summaries excluded.",
                 **counts, probabilities=probs.result(), token_logp=logs.result())
@@ -124,7 +124,7 @@ def collect(obj):
 
 
 def attribution():
-    root = RUN / "greedy_attribution/pilot/900"
+    root = RUNS / "attribution/greedy_attribution/pilot/900"
     replay, source, counts = Check(), Check(), Counter(npz_value_mismatches=0)
     for file in sorted((root / "queries").glob("*.json")):
         obj = json.loads(file.read_bytes())
@@ -137,17 +137,17 @@ def attribution():
                 assert saved.dtype == np.dtype("float32") and rows.shape == saved.shape
                 counts.update(npz_value_mismatches=int(np.count_nonzero(saved != rows)))
     result = dict(greedy_attribution=dict(
-        writer="_lib/greedy_attribution_runtime.py process, _lib/greedy_attribution_core.py write",
+        writer="_lib/attribution/greedy_attribution_runtime.py process, _lib/attribution/greedy_attribution_core.py write",
         storage="Per-step original candidate IDs, replay and original FP32 in NPZ and JSON",
         **counts, replay=replay.result(), source=source.result()))
     for family, n in (("oracle_switch", 3), ("oracle_switch_controls", 60)):
         values, counts = Check(), Counter()
-        for file in sorted((RUN / family / "pilot" / str(n) / "queries").glob("*.json")):
+        for file in sorted((RUNS / "intervention" / family / "pilot" / str(n) / "queries").glob("*.json")):
             vals = list(collect(json.loads(file.read_bytes())))
             assert len(vals) % 30 == 0
             values.add(vals)
             counts.update(files=1, positions=len(vals) // 30)
-        result[family] = dict(writer="_lib/oracle_switch_runtime.py, reused in oracle_switch_controls_runtime.py",
+        result[family] = dict(writer="_lib/intervention/oracle_switch_runtime.py, reused in _lib/intervention/oracle_switch_controls_runtime.py",
                               storage="FP32 softmax for original top-30 IDs at the intervention step, JSON",
                               **counts, raw=values.result())
     return result

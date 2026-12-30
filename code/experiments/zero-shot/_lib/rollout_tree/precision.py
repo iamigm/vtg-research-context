@@ -12,20 +12,50 @@ import json
 import os
 import time
 from collections import Counter
-from pathlib import Path
 
-from rollout_tree import (
+from . import (
     STORE, LIMIT, SIGNIFICANT_DIGITS, Codec, Scan, probability,
     count_nodes, rounded, csv_read, exclusive, iter_trees, now,
 )
-from rollout_tree_build import (
-    Progress, VALID, META, COST, dump_query, read,
+from .build import (
+    script_hashes, Progress, VALID, META, COST, dump_query, read,
     resume, save, setup, sha,
 )
-from rollout_tree_sources import samples, merge_query, input_hash
-from rollout_tree_expand import expand, verify_merge
+from .sources import samples, merge_query, input_hash
+from .expand import expand, verify_merge
 
 STAGE = "precision"
+
+# Original (flat script) and relocated source digests. These are the three
+# frozen decoder dependencies of the 4-digit predecessor. A legacy receipt
+# is valid only when BOTH its original hash and the new file hash match.
+_RELOCATION = {
+    "gpu.py": (
+        "e4a9c06ec83c4089b5e8ce23dacfee2cdd2c6185ed0930caab83afad1fa741da",
+        "47d1fa7905d672f813c5b1db129e7f5c5ad5e955e9e05f3e95cd596a11c78e23",
+    ),
+    "sources.py": (
+        "74f4c6a9e4e41a6728b555ee0ff0035e63716101c3077bffe42cd759bb6e6fe8",
+        "507832d264db9e4ed8d13ecee7cc60452204c8205d8981737c451ec2ffcaacf5",
+    ),
+    "time.py": (
+        "80eefd6de37f347a5ece4cafe578b75e54746fd9db53b5e9f3f771c48f62bb93",
+        "80eefd6de37f347a5ece4cafe578b75e54746fd9db53b5e9f3f771c48f62bb93",
+    ),
+}
+
+
+def verify_decoder_sources(previous, current):
+    for name, (old_hash, new_hash) in _RELOCATION.items():
+        key = "rollout_tree/" + name
+        actual = current[key]
+        if key in previous:
+            matches = actual == previous[key]
+        else:
+            matches = (previous.get("rollout_tree_" + name) == old_hash
+                       and actual == new_hash)
+        if not matches:
+            raise ValueError(f"Decoder source changed: {key}")
 
 
 def replace_node(node, native, codec, *, source, stats):
@@ -81,7 +111,7 @@ def restore(tree, sample, info, codec, expected):
 
 
 def compute(task, codec, engine, smoke, progress):
-    from rollout_tree_precision_gpu import replay, replay_historical
+    from .precision_gpu import replay, replay_historical
     key, info, restored, prepared, query = task
     t = time.monotonic()
     tree, todo, stats, original_tree, capacity = restored.result()
@@ -164,7 +194,7 @@ def compute(task, codec, engine, smoke, progress):
 
 
 def run_queries(records, progress):
-    from rollout_tree_precision_gpu import Engine
+    from .precision_gpu import Engine
     from collections import namedtuple
     Task = namedtuple("Task", ["key", "info", "restored", "prepared", "query"])
     rows = {s["sample_key"]: s for s in samples()}
@@ -219,7 +249,7 @@ def main():
         if digits == 9 and (VALID / "precision.json").exists():
             check = read(VALID / "precision.json")
             assert check["passed"] and all(sha(STORE / n) == h for n, h in check["sha256"].items())
-            from rollout_tree_precision_publish import cleanup
+            from .precision_publish import cleanup
             cleanup(check)
             progress.counts.update(Counter(r["dataset"] for r in csv_read(STORE / "queries.csv")))
             progress.nodes = check["nodes"]
@@ -232,18 +262,18 @@ def main():
             verify_merge(old)
             assert old["nodes"] == 9663180
             assert len(records) <= 900
-            for name in ("rollout_tree_gpu.py", "rollout_tree_sources.py", "rollout_tree_time.py"):
-                assert sha(Path(__file__).with_name(name)) == read(META / "environment.json")["scripts"][name]
+            current = script_hashes()
+            verify_decoder_sources(read(META / "environment.json")["scripts"], current)
             save(META / "precision_input.json", dict(timestamp=now(), original=old,
                 precision=9, previous=4, prefill="once per query needing inference",
                 source_priority="original merge", batch=int(os.environ.get("ROLLOUT_TREE_BATCH","128")),
                 strategy="replay retained token-ID paths, then top up both original coverage targets",
-                scripts={p.name:sha(p) for p in Path(__file__).parent.glob("rollout_tree*.py")}))
+                scripts=current))
             if len(records) < 900:
                 run_queries(records, progress)
         if len(records) != 900:
             raise ValueError("incomplete checkpoint set")
-        from rollout_tree_precision_publish import publish_precision
+        from .precision_publish import publish_precision
         publish_precision(records, progress, digits)
         progress.update("complete")
 

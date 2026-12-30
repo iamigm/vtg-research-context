@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-31T03:21:45.963739+09:00",
+  "observed_at": "2026-12-31T03:31:50.913434+09:00",
   "scope": "VTG experimental context only",
   "conversations": [
     {
@@ -812,10 +812,10 @@
       "sha256": "4da8a80c887e4c45665b461e9ebaca65e4442e88813f733ccbf41ed2cba2f065",
       "bytes": 20972,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-27-01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.jsonl",
-      "source_modified_at": "2026-12-30T18:49:45.025822+09:00",
+      "source_modified_at": "2026-12-31T03:32:07.201719+09:00",
       "messages": 8,
       "last_user_message": "2026-12-29T13:02:28.037Z",
-      "turn_running": false,
+      "turn_running": true,
       "retained_snapshot": false
     },
     {
@@ -829,10 +829,10 @@
       "sha256": "866db5932825a0bd84b8d1f9b460f3aff91e8ffb787b5dff9d7c917683d4a664",
       "bytes": 20249,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-32-01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.jsonl",
-      "source_modified_at": "2026-12-30T18:50:39.615596+09:00",
+      "source_modified_at": "2026-12-31T03:32:07.057720+09:00",
       "messages": 7,
       "last_user_message": "2026-12-29T13:02:32.460Z",
-      "turn_running": false,
+      "turn_running": true,
       "retained_snapshot": false
     },
     {
@@ -843,13 +843,13 @@
       "tracked": true,
       "source_available": true,
       "archive": "conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md",
-      "sha256": "8e8d5da600cbe9cd6306c31622eb98d768ca4f8c628038402a78e35612996aae",
-      "bytes": 20858,
+      "sha256": "b65e1e61fb81ad249e37193de021ab38be00345463d9196f047039bb41f53977",
+      "bytes": 21318,
       "source_path": "/home1/irteam/.codex/sessions/2026/12/29/rollout-2026-12-29T22-02-37-01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.jsonl",
-      "source_modified_at": "2026-12-30T18:49:12.495957+09:00",
-      "messages": 7,
+      "source_modified_at": "2026-12-31T03:32:06.024724+09:00",
+      "messages": 8,
       "last_user_message": "2026-12-29T13:02:37.694Z",
-      "turn_running": false,
+      "turn_running": true,
       "retained_snapshot": false
     }
   ]

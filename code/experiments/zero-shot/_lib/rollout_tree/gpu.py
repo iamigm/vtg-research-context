@@ -16,8 +16,9 @@ import time
 from functools import lru_cache
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-SHARED = ROOT.parent / "_shared/timelens"
+from . import PROJECT
+
+SHARED = PROJECT.parent / "_shared/timelens"
 sys.path[:0] = [str(SHARED / "runtime/timelens_deps"), str(SHARED / "vendor/TimeLens")]
 os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
@@ -28,7 +29,7 @@ from transformers import AutoModelForImageTextToText, AutoProcessor
 from transformers.modeling_utils import ALL_ATTENTION_FUNCTIONS
 
 from adaptive_temporal_sampling import tensorhash
-from probability_budget_inputs import processor_input, source_frames
+from search.probability_budget_inputs import processor_input, source_frames
 
 MODEL = Path("/home/irteam/backbones/models/Qwen3-VL-8B-Instruct")
 PAGE = 256  # flash_attn_with_kvcache page granularity in the installed build.

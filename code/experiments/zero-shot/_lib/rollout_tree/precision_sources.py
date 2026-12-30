@@ -1,6 +1,6 @@
 """Read-only source precision audit for the baseline rollout tree and related runs.
 
-Run with .venv/bin/python _lib/rollout_tree_precision_sources.py. No model import.
+Run with PYTHONPATH=_lib .venv/bin/python -m rollout_tree.precision_sources. No model import.
 Raw next-token probabilities, selected-token scores, conditional scores and
 accumulated path scores are different quantities. Count stored occurrences,
 not unique prefixes or independent estimates. Do not infer precision by counting
@@ -23,14 +23,12 @@ import time
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-RUNS = ROOT / "artifacts/runs/rollout"
-DET = RUNS / "deterministic/pilot/900"
+from . import RUN
+from .sources import RUNS, DET, BUDGET, CAPPED as CAP, source_path
+
 REVIEW = DET / "reconsideration"
-BUDGET = RUNS / "probability_budget/pilot/900"
-TEMP = RUNS / "temporal_mode_search/pilot/600"
-CAP = RUNS / "temporal_mode_search/pilot/900/capped_rollouts"
-DEST = RUNS / "rollout_tree/pilot/900/validation/precision_sources.json"
+TEMP = source_path("temporal_mode_search/pilot/600")
+DEST = RUN / "validation/precision_sources.json"
 VOCAB = 151936
 
 

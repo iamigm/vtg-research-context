@@ -9,9 +9,9 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 import rollout_tree as rt
-import rollout_tree_build as build
-import rollout_tree_precision_publish as pub
-from rollout_tree_precision import replace_node
+from rollout_tree import build
+from rollout_tree import precision_publish as pub
+from rollout_tree.precision import _RELOCATION, replace_node, verify_decoder_sources
 from collections import Counter
 
 
@@ -35,6 +35,24 @@ class PrecisionTests(unittest.TestCase):
                        {"a": [fp, {"b": 1.}]}):
             with self.assertRaises(ValueError):
                 pub.verify_edges(old, broken)
+
+    def test_source_hashes_for_flat_and_packaged_runs(self):
+        current = build.script_hashes()
+        self.assertIn("rollout_tree/__main__.py", current)
+        self.assertNotIn("rollout_tree/tests/test_precision.py", current)
+        legacy = {"rollout_tree_" + name: before for name, (before, _) in _RELOCATION.items()}
+        relocated = {"rollout_tree/" + name: after for name, (_, after) in _RELOCATION.items()}
+        verify_decoder_sources(legacy, relocated)
+        verify_decoder_sources(current, current)
+        for name in _RELOCATION:
+            with self.subTest(name=name):
+                altered = {**relocated, "rollout_tree/" + name: "modified"}
+                for previous in (legacy, relocated):
+                    with self.assertRaisesRegex(ValueError, "Decoder source changed"):
+                        verify_decoder_sources(previous, altered)
+                legacy_bad = {**legacy, "rollout_tree_" + name: "modified"}
+                with self.assertRaisesRegex(ValueError, "Decoder source changed"):
+                    verify_decoder_sources(legacy_bad, relocated)
 
     def test_source_identity(self):
         node = {"a": [.5, {}]}

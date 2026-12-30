@@ -1,4 +1,4 @@
-"""Detached supervisor. From zero-shot run .venv/bin/python _lib/rollout_tree_run.py."""
+"""Detached supervisor. From zero-shot run PYTHONPATH=_lib .venv/bin/python -m rollout_tree."""
 import argparse
 import fcntl
 import os
@@ -8,7 +8,7 @@ import sys
 import time
 from pathlib import Path
 
-from rollout_tree_build import (LOGS, META, MODEL_NAME, PROJECT, VALID, now, read, save, setup)
+from .build import (LOGS, META, MODEL_NAME, PROJECT, VALID, now, read, save, setup)
 
 
 def memory():
@@ -40,14 +40,18 @@ def stop(proc):
 
 def run(stage):
     started = time.monotonic()
-    script = {"merge": "rollout_tree_build.py", "expand": "rollout_tree_expand.py",
-              "precision": "rollout_tree_precision.py"}[stage]
+    module = {"merge": "rollout_tree.build", "expand": "rollout_tree.expand",
+              "precision": "rollout_tree.precision"}[stage]
     default = dict(stage=stage, phase="launching", model=MODEL_NAME, completed=0, total=900,
                    percent=0, by_dataset={}, by_model={MODEL_NAME: 0}, eta_seconds=None,
                    eta_scope="current stage queries only, excludes validation")
     state = default
     for retry in range(4):
-        env = dict(os.environ, OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1",
+        # A supervisor invoked outside the project may have a relative
+        # PYTHONPATH. Resolve the package independently of the child cwd.
+        pythonpath = os.pathsep.join(filter(None, (str(PROJECT / "_lib"), os.getenv("PYTHONPATH"))))
+        env = dict(os.environ, PYTHONPATH=pythonpath, OMP_NUM_THREADS="1", MKL_NUM_THREADS="1",
+                   OPENBLAS_NUM_THREADS="1",
                    TOKENIZERS_PARALLELISM="false", TREE_WORKERS=str(max(1, 8 >> retry)),
                    # Historical BF16 replay must preserve the original batch shapes.
                    ROLLOUT_TREE_BATCH=("128" if stage == "precision" else
@@ -56,7 +60,7 @@ def run(stage):
         worker_state = META / "worker.json"
         worker_state.unlink(missing_ok=True)
         with (LOGS / f"{stage}.log").open("ab", buffering=0) as f:
-            proc = subprocess.Popen([sys.executable, "-u", str(Path(__file__).with_name(script))],
+            proc = subprocess.Popen([sys.executable, "-u", "-m", module],
                                     cwd=PROJECT, start_new_session=True, stdin=subprocess.DEVNULL,
                                     stdout=f, stderr=subprocess.STDOUT, env=env)
         last, pressure = -1e6, None
@@ -99,8 +103,10 @@ def run(stage):
 
 
 def main():
-    args = argparse.ArgumentParser()
-    args.add_argument("stage", nargs="?", default="all", choices=["merge", "expand", "all", "precision"])
+    args = argparse.ArgumentParser(prog="python -m rollout_tree",
+                                   description="Supervise rollout tree construction and recovery.")
+    args.add_argument("stage", nargs="?", default="all", choices=["merge", "expand", "all", "precision"],
+                      help="Run merge and expand by default. Use precision for the original 4-digit store.")
     stage = args.parse_args().stage
     setup()
     with (META / "supervisor.lock").open("a") as lock:

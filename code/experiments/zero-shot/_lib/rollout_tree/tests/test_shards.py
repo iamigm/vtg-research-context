@@ -7,7 +7,7 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 import rollout_tree as rt
-import rollout_tree_build as build
+from rollout_tree import build
 
 
 def top(key):

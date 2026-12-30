@@ -22,9 +22,9 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from rollout_tree_time import ROOT, advance
+from .time import ROOT, advance
 
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(__file__).resolve().parents[2]
 STORE = PROJECT / "artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query"
 RUN = PROJECT / "artifacts/runs/rollout/rollout_tree/pilot/900"
 MODEL = Path("/home/irteam/backbones/models/Qwen3-VL-8B-Instruct")

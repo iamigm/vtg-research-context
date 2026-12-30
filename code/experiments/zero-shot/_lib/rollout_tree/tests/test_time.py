@@ -1,7 +1,7 @@
 """CPU-only checks for grounding answer parsing and branch boundaries."""
 import unittest
 
-from rollout_tree_time import ROOT, advance
+from rollout_tree.time import ROOT, advance
 
 
 def parse(*pieces):

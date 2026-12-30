@@ -1,7 +1,7 @@
 """Fixed-prefix, one-prefill FP32 probability recovery for the rollout tree.
 
 The original BF16 decoder, including its scalar-compatible reductions, is
-shared with rollout_tree_gpu. Only a batch of vocabulary logits is live.
+shared with rollout_tree.gpu. Only a batch of vocabulary logits is live.
 The session can be used for ordinary frontier expansion immediately after
 replay; ancestors cached here stay available to Session.predict.
 """
@@ -10,8 +10,8 @@ from __future__ import annotations
 import math
 from collections import defaultdict
 
-from rollout_tree_gpu import Engine, Session, PAGE, _elapsed, _event, torch
-from rollout_tree import MIN_P
+from .gpu import Engine, Session, PAGE, _elapsed, _event, torch
+from . import MIN_P
 
 __all__ = ["Engine", "replay", "replay_historical"]
 
@@ -121,8 +121,8 @@ def _historical_batches(tree, edges, codec, capacity):
     The historical four-digit probabilities drive the heap and stop tests.
     Neither the supplied tree nor its distributions are modified.
     """
-    from rollout_tree import LIMIT, Scan, count_nodes, probability
-    from rollout_tree_expand import choose
+    from . import LIMIT, Scan, count_nodes, probability
+    from .expand import choose
 
     if capacity < 1:
         raise ValueError("Original batch capacity must be positive")

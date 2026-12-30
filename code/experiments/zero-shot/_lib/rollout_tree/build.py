@@ -15,7 +15,7 @@ import time
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from rollout_tree import (
+from . import (
     PROJECT, MODEL, RUN, STORE, DATASETS, LIMIT, HISTORY_FIELDS, SIGNIFICANT_DIGITS, Codec, Scan,
     count_nodes, csv_read, csv_write, encode_record, exclusive, iter_trees, now, probability,
     _publish_files, write_shards, MAX_SHARD_BYTES,
@@ -55,7 +55,16 @@ def setup():
         path.mkdir(parents=True, exist_ok=True)
 
 
+def script_hashes():
+    """Hash runnable package files under their paths relative to _lib."""
+    package = Path(__file__).resolve().parent
+    return {str(path.relative_to(package.parent)): sha(path)
+            for path in sorted(package.glob("*.py"))}
+
+
 def config():
+    from .sources import INPUT_SOURCES
+
     timelens = PROJECT.parent / "_shared/timelens/vendor/TimeLens"
     source = timelens / "evaluation/utils.py"
     prompt = next(ast.literal_eval(s.value) for s in ast.parse(source.read_text()).body
@@ -98,9 +107,7 @@ def config():
                      "Unknown includes omitted mass and unexplored edges. No clipping to video or GT. "
                      "rounding_excess sums positive row overshoots after 9-digit FP32 round-trip serialization.",
                 stop=dict(resolved=.99, start_reach=.01, resolved_given_start=.95, total_nodes=LIMIT),
-                sources=["deterministic/pilot/900/token_traces",
-                         "probability_budget/pilot/900/{search,token_distributions}",
-                         "temporal_mode_search/pilot/900/capped_rollouts/{main,tail}"])
+                sources=list(INPUT_SOURCES))
 
 
 class Progress:
@@ -312,7 +319,7 @@ _codec = None
 
 
 def merge_one(sample):
-    from rollout_tree_sources import merge_query
+    from .sources import merge_query
     meta, nodes, labels, stats = merge_query(sample)
     assert meta["sample_key"] == sample["sample_key"]
     assert all(_codec.text[i] == s for i, s in labels.items()), sample["sample_key"]
@@ -322,7 +329,7 @@ def merge_one(sample):
 
 def merge():
     global _codec
-    from rollout_tree_sources import samples
+    from .sources import samples
     if (VALID / "merge.json").is_file():
         clean_checkpoints("merge")
         return
@@ -350,7 +357,7 @@ def merge():
             progress.add(record)
             progress.update("merging", sample_key=s["sample_key"])
     publish("merge", rows, records, progress, inputs)
-    from rollout_tree_example import example
+    from .example import example
     example(STORE, METRICS / "merge_iou.csv")
 
 

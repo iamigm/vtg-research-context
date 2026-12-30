@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import tempfile
 import unittest
 from contextlib import ExitStack
@@ -10,9 +11,10 @@ from pathlib import Path
 from unittest.mock import patch
 
 import rollout_tree as tree
-import rollout_tree_build as build
-import rollout_tree_expand as worker
-from rollout_tree_example import _query
+from rollout_tree import __main__ as supervisor
+from rollout_tree import build, sources
+from rollout_tree import expand as worker
+from rollout_tree.example import _query
 
 
 class FakeModel:
@@ -34,6 +36,34 @@ class FakeModel:
 
 
 class ExpansionTest(unittest.TestCase):
+    def test_source_identifiers_follow_current_topics(self):
+        base = tree.PROJECT / "artifacts/runs"
+        self.assertEqual(sources.DET, base / "rollout/deterministic/pilot/900")
+        self.assertEqual(sources.BUDGET, base / "search/probability_budget/pilot/900")
+        self.assertEqual(sources.CAPPED, base / "search/temporal_mode_search/pilot/900/capped_rollouts")
+        for identifier, physical in zip(sources.INPUT_SOURCES, (sources.DET, sources.BUDGET, sources.CAPPED)):
+            self.assertEqual(sources.source_path(identifier).parent, physical)
+
+    def test_supervisor_runs_packaged_workers(self):
+        with tempfile.TemporaryDirectory() as directory, ExitStack() as stack:
+            dest = Path(directory)
+            stack.enter_context(patch.multiple(supervisor, META=dest, VALID=dest, LOGS=dest))
+            stack.enter_context(patch.object(supervisor, "memory", return_value={}))
+            popen = stack.enter_context(patch.object(supervisor.subprocess, "Popen"))
+            popen.return_value.poll.return_value = 0
+            for stage, module, receipt in [("merge", "build", "merge"),
+                                           ("expand", "expand", "complete"),
+                                           ("precision", "precision", "precision")]:
+                with self.subTest(stage=stage):
+                    build.save(dest / (receipt + ".json"), dict(passed=True, queries=900))
+                    supervisor.run(stage)
+                    args, kwargs = popen.call_args
+                    self.assertEqual(args[0][-2:], ["-m", "rollout_tree." + module])
+                    self.assertEqual(kwargs["cwd"], tree.PROJECT)
+                    self.assertEqual(kwargs["env"]["PYTHONPATH"].split(os.pathsep)[0],
+                                     str(tree.PROJECT / "_lib"))
+                    self.assertTrue(kwargs["start_new_session"])
+
     def test_global_priority_before_batching_and_total_cap(self):
         root = {"1": [.1, {"2": .9}], "3": [.7, {"4": .2, "5": .16}], "6": .1, "7": .07}
         before = deepcopy(root)

@@ -7020,3 +7020,50 @@
 
 
 결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-31T03:31:50.913434+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1251개 코드·의존성 파일. 이전 commit: f51ef86fd5a6e7cdae98a192a3f3bf12c675fe86.
+
+추가 19 / 변경 1 / 현재 원본에서 사라짐 18. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/rollout_tree/__init__.py
+- code/experiments/zero-shot/_lib/rollout_tree/__main__.py
+- code/experiments/zero-shot/_lib/rollout_tree/build.py
+- code/experiments/zero-shot/_lib/rollout_tree/example.py
+- code/experiments/zero-shot/_lib/rollout_tree/expand.py
+- code/experiments/zero-shot/_lib/rollout_tree/gpu.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_gpu.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_other.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_publish.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_sources.py
+- code/experiments/zero-shot/_lib/rollout_tree/sources.py
+- code/experiments/zero-shot/_lib/rollout_tree/time.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/__init__.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_api.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_expand.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_precision.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_shards.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_time.py
+- conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_build.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_example.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_expand.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_gpu.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_gpu.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_other.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_publish.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_sources.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_run.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_sources.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_time.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_expand.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_precision.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_shards.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_time.py
+
+결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

@@ -10,14 +10,13 @@ import os
 import sys
 import time
 from collections import defaultdict
-from pathlib import Path
 
-from rollout_tree import (
+from . import (
     Codec, DATASETS, LIMIT, MODEL, PROJECT, RUN, STORE, Scan, count_nodes, csv_read,
     exclusive, iter_trees, now, probability,
 )
-from rollout_tree_build import (
-    COHORT, META, METRICS, VALID, Progress, checkpoint, clean_checkpoints,
+from .build import (
+    script_hashes, COHORT, META, METRICS, VALID, Progress, checkpoint, clean_checkpoints,
     dump_query, publish, read, resume, save, setup, sha,
 )
 
@@ -117,8 +116,8 @@ def verify_merge(stage1):
 def run_queries(samples, records, info, progress):
     """Prepare one CPU input ahead, with exactly one model and one GPU session."""
     progress.update("loading_model")
-    from rollout_tree_gpu import Engine
-    from rollout_tree_sources import input_hash
+    from .gpu import Engine
+    from .sources import input_hash
     engine = Engine()
     codec = Codec()
     assert engine.tokenizer.decode([151645], skip_special_tokens=False) == codec.key[151645]
@@ -202,7 +201,7 @@ def verify_extensions(records, progress):
 
 def finish(progress):
     from artifact_store import register
-    from rollout_tree_example import example
+    from .example import example
     progress.update("verifying_example_and_registry")
     report = read(METRICS / "expand.json")
     table = example(STORE, METRICS / "expand_iou.csv")
@@ -213,7 +212,7 @@ def finish(progress):
         assert sha(STORE / name) == h
     register("rollout_tree.qwen3vl8b-instruct_fps2_px100352_video-query", "token_traces",
              STORE, "Native next-token rollout trees, pilot 900, one tree per input, BF16",
-             "rollout_tree_run.py", "nested_pilot_v1.pilot_900", "complete",
+             "rollout_tree/__main__.py", "nested_pilot_v1.pilot_900", "complete",
              ["nested_pilot_v1.900.cohort", "probability_budget.pilot900.search",
               "temporal_mode_search.capped_rollouts.pilot900.responses"])
     save(VALID / "complete.json", dict(passed=True, timestamp=now(), queries=900,
@@ -238,7 +237,7 @@ def main():
                             ("torch", "transformers", "tokenizers", "flash-attn")}
                 save(META / "environment.json", dict(timestamp=now(), versions=versions,
                     python=sys.version, batch_ceiling=int(os.environ.get("ROLLOUT_TREE_BATCH", "128")),
-                    scripts={p.name: sha(p) for p in Path(__file__).parent.glob("rollout_tree*.py")}))
+                    scripts=script_hashes()))
                 run_queries(samples, records, info, progress)
             assert len(records) == 900
             progress.update("checking_original_distributions")

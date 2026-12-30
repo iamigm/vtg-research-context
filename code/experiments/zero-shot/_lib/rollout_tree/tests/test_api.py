@@ -1,4 +1,4 @@
-"""Run on CPU with python3 -m unittest discover -s _lib -p test_rollout_tree.py."""
+"""Run on CPU with PYTHONPATH=_lib python3 -m unittest discover -s _lib/rollout_tree/tests."""
 import heapq
 import math
 import tempfile

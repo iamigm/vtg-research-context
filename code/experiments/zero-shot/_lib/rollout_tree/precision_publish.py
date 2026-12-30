@@ -8,15 +8,15 @@ import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from rollout_tree import (
+from . import (
     STORE, DATASETS, HISTORY_FIELDS, FP32, LIMIT, MAX_SHARD_BYTES, SIGNIFICANT_DIGITS,
     csv_write, csv_read, exclusive, iter_trees, now, probability, write_shards,
 )
-from rollout_tree_build import (
+from .build import (
     VALID, COST, METRICS, checkpoint, clean_checkpoints, metrics, read, save, sha,
     summary, validate_query,
 )
-from rollout_tree_example import example
+from .example import example
 
 STAGE = "precision"
 EXPECTED_INVENTORY = (900, 2414509, 7248671, 50836660)
@@ -209,7 +209,7 @@ def finish(plan, progress):
     update_collection(report)
     register("rollout_tree." + STORE.name, "token_traces", STORE,
              "Qwen3-VL-8B BF16, pilot 900, T=1 native FP32 probabilities stored at 9 significant digits",
-             "rollout_tree_run.py", "nested_pilot_v1.pilot_900", "complete",
+             "rollout_tree/__main__.py", "nested_pilot_v1.pilot_900", "complete",
              ["nested_pilot_v1.900.cohort", "probability_budget.pilot900.search",
               "temporal_mode_search.capped_rollouts.pilot900.responses"])
     receipt = dict(plan, passed=True, timestamp=now(), iou_example=report["iou_example"])
