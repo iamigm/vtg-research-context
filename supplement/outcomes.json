@@ -21758,6 +21758,14 @@
       "sha256": "f26c9c53be77797fabd33f7180f626ac0e7c60fbec2a0177b3de2f2e62174052"
     },
     {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/precision_input.json.measurements",
+      "bytes": 1937,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/precision_input.json.measurements",
+      "sha256": "9f9773fd5c4ea13bc2771b264661f3f1ae8873a3cf539ebca2da205ae55e289a",
+      "source_sha256": "b646c1f52e8477b38a394ede48d933e54ad7fc9dcf1288fae29ae5dbd3df2899"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/complete.json.measurements",
       "bytes": 669,
       "kind": "extracted_result",
