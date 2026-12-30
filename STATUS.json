@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-30T18:00:00.002227+09:00",
+  "observed_at": "2026-12-30T20:24:12.784804+09:00",
   "scope": "experiment evidence only",
   "files": [
     {
@@ -139,8 +139,8 @@
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/status.json",
-      "source_modified_at": "2026-12-30T17:59:51.803067+09:00",
-      "sha256": "48d5137a69d5c0685efc4728b0ff8db6984b6a9dd7da704edcf352cc78a0e82c"
+      "source_modified_at": "2026-12-30T20:24:04.718592+09:00",
+      "sha256": "8019e802c82def0ec3d88012d4530c80b05a6fa3da8d0197f25936c78f3460d8"
     },
     {
       "path": "evidence/experiments/zero-shot/artifacts/runs/rollout/stochastic/pilot/300/metadata/status.json",
