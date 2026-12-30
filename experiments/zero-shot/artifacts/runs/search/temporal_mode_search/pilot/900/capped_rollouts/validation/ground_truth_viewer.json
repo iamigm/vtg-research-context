@@ -1,0 +1,1 @@
+{"passed": true, "ground_truth_from_cohort": true, "gt_zero_shot_final": true, "mode_gt_overlays": true, "path_iou_column": true, "budget_seed_method_switching": true, "pending_query_gt_visible": true, "gt_visible_without_video": true, "mobile_no_overflow": true, "page_errors": [], "timestamp": "2026-11-07T03:52:36.978014+09:00"}
