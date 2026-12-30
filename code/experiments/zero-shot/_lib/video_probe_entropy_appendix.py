@@ -12,8 +12,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 ROOT=Path(__file__).resolve().parents[1]
-ART=ROOT/'artifacts/runs/rollout/oracle_switch_controls/pilot/60'
-RESULT=ROOT/'results/rollout/oracle_switch_controls/pilot/60'
+ART=ROOT/'artifacts/runs/intervention/oracle_switch_controls/pilot/60'
+RESULT=ROOT/'results/intervention/oracle_switch_controls/pilot/60'
 METHODS=('targeted','opposite','random','repeat_gradient','rounded8_targeted')
 FIELDS=('gain','target_delta','target_q_delta','mass','mass_delta','h_decreased','target_top1','branch_reached','prefix_match','argmax_changed','outside_support','iou_delta','iou_improved','free_target_branch','free_earlier_divergence','baseline_iou','probe_iou','r03','r05','r07','r03_delta','r05_delta','r07_delta')
 

@@ -9,7 +9,7 @@ from pathlib import Path
 import statistics
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p/'_lib').is_dir() and (p/'artifacts').is_dir())
-PARENT = ROOT/'artifacts/runs/rollout/probability_budget/pilot/900'
+PARENT = ROOT/'artifacts/runs/search/probability_budget/pilot/900'
 COHORT = ROOT/'artifacts/common/cohorts/nested_pilot_v1/pilot_900/samples.json'
 METHODS = ('levin', 'native_mass', 'numeric_novelty')
 BUDGETS = (512, 1024, 2048)
@@ -53,8 +53,8 @@ def build():
         rows = cohort[:count]
         if not all(parent[r['sample_key']].get('complete') for r in rows): continue
         complete = all(r['sample_key'] in child for r in rows)
-        result = ROOT/f'results/rollout/probability_budget/pilot/{count}'
-        artifact = ROOT/f'artifacts/runs/rollout/probability_budget/pilot/{count}/compute_cost'
+        result = ROOT/f'results/search/probability_budget/pilot/{count}'
+        artifact = ROOT/f'artifacts/runs/search/probability_budget/pilot/{count}/compute_cost'
         raw_rows, summaries = [], []
         def record(group,method,budget,metric,unit,pairs):
             s = stats(pairs)

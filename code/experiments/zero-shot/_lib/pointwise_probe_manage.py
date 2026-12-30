@@ -13,7 +13,7 @@ from pointwise_probe_core import (ROOT, OUT, RESULTS, SOURCE, COHORT, COHORT_SHA
 PYTHON = str(ROOT / '.venv/bin/python')
 FROZEN = ['pointwise_probe_core.py', 'pointwise_probe_frames.py', 'pointwise_probe_runtime.py', 'pointwise_probe_smoke.py', 'pointwise_probe_manage.py']
 INFERENCE = ['pointwise_probe_core.py', 'pointwise_probe_frames.py', 'pointwise_probe_runtime.py']
-DEPENDENCIES = [ROOT.parent / 'fine-tuning/_lib/free_single_grid/vision.py', ROOT / '_lib/probability_budget_inputs.py',
+DEPENDENCIES = [ROOT.parent / 'fine-tuning/_lib/free_single_grid/vision.py', ROOT / '_lib/search/probability_budget_inputs.py',
                 ROOT / '_lib/fps_spatial_control.py', ROOT / '_lib/shared_selected_frames.py']
 PUBLIC_KEYS = ['sample_key', 'dataset', 'video_path', 'query', 'duration', 'annotation_duration', 'hw', 'greedy_input_tokens']
 ALLOWED_CORE_NAMES = {'OUT', 'PUBLIC', 'ROOT', 'MODEL', 'CONFIG', 'CONDITIONS', 'PROBES', 'ANSWER_FORMS', 'ANSWER_TOKEN_IDS',

@@ -5,15 +5,15 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = (
-    ('deterministic', '900', '다른 decoding 경로 · deterministic pilot 900'),
-    ('oracle_switch_controls', '60', '고정 prefix 영상 perturbation · pilot 60'),
+    ('rollout', 'deterministic', '900', '다른 decoding 경로 · deterministic pilot 900'),
+    ('intervention', 'oracle_switch_controls', '60', '고정 prefix 영상 perturbation · pilot 60'),
 )
 
 
 def links_from(directory):
     links = []
-    for family, count, label in SOURCES:
-        base = ROOT / 'results/rollout' / family
+    for topic, family, count, label in SOURCES:
+        base = ROOT / 'results' / topic / family
         entry = f'pilot/{count}/APPENDIX_ENTROPY.md'
         if (base / entry).exists():
             href = os.path.relpath(base / 'viewer.html', directory) + '?view=' + quote(entry, safe='')

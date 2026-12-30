@@ -16,8 +16,8 @@ def case_index(run):
     (run/'web/cases.json').write_text(json.dumps(index,ensure_ascii=False,separators=(',',':'))+'\n')
 
 def install(count):
-    result=ROOT/f'results/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
-    run=ROOT/f'artifacts/runs/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
+    result=ROOT/f'results/search/temporal_mode_search/pilot/{count}/capped_rollouts'
+    run=ROOT/f'artifacts/runs/search/temporal_mode_search/pilot/{count}/capped_rollouts'
     html=(result/'detail.html').read_text()
     finder=Path(__file__).with_name('temporal_mode_case_finder.html').read_text().strip()
     html=re.sub(r'<aside class="panel(?: case-finder)?".*?</aside>',finder,html,count=1,flags=re.S)
@@ -70,8 +70,8 @@ Mode 비교는 저장된 checkpoint의 소속을 그대로 보여준다. 새 int
 
 
 def report(count):
-    result=ROOT/f'results/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
-    run=ROOT/f'artifacts/runs/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
+    result=ROOT/f'results/search/temporal_mode_search/pilot/{count}/capped_rollouts'
+    run=ROOT/f'artifacts/runs/search/temporal_mode_search/pilot/{count}/capped_rollouts'
     rows=json.loads((run/'metrics/per_query.json').read_text())
     groups=[]
     fields=('iou','main_oracle','pool_oracle','diagnostic_oracle','baseline')

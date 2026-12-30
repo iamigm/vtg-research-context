@@ -25,11 +25,11 @@ def canonical_link(rel,url):
 def revised(rel,old):
     if rel.startswith('zero-shot/results/uncertainty/'):
         from reader_uncertainty import revise
-    elif rel.startswith('zero-shot/results/rollout/'):
-        if Path(rel).parts[3] in {'deterministic','event_tree_search','stochastic'}:
-            from reader_rollouts import revise
-        else:
-            from reader_search import revise
+    elif rel.startswith(('zero-shot/results/rollout/', 'zero-shot/results/search/event_tree_search/')):
+        from reader_rollouts import revise
+    elif rel.startswith(('zero-shot/results/search/', 'zero-shot/results/attribution/',
+                         'zero-shot/results/intervention/')):
+        from reader_search import revise
     else:
         from reader_studies import revise
     new=revise(rel,old)

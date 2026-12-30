@@ -1,7 +1,7 @@
 """Scope selection and GT/greedy presentation for shared cumulative responses."""
 import json
 from pathlib import Path
-import temporal_mode_cumulative_scope as scope
+from search import temporal_mode_cumulative_scope as scope
 
 
 def run():
@@ -15,7 +15,7 @@ def run():
         for count in (300,600,900):
             rows=core.read(scope.COHORT_ROOT/f'pilot_{count}/samples.json')
             key=rows[0]['sample_key']
-            url=f'http://127.0.0.1:8780/zero-shot/results/rollout/temporal_mode_search/pilot/{count}/capped_rollouts/detail.html?sample={key}'
+            url=f'http://127.0.0.1:8780/zero-shot/results/search/temporal_mode_search/pilot/{count}/capped_rollouts/detail.html?sample={key}'
             page.goto(url,wait_until='networkidle')
             page.wait_for_selector('#gt-comparison')
             assert page.locator('#samples button').count()==10
@@ -23,7 +23,7 @@ def run():
             assert page.locator('.mode.main').count()>0
             assert '/pilot/900/capped_rollouts/responses/' in page.locator('#raw').get_attribute('href')
             assert page.locator('#budget option').count()==4 and page.locator('#seed option').all_text_contents()==['42','43']
-            result=core.ROOT/f'results/rollout/temporal_mode_search/pilot/{count}/capped_rollouts'
+            result=core.ROOT/f'results/search/temporal_mode_search/pilot/{count}/capped_rollouts'
             page.screenshot(path=str(result/'preview_desktop.png'),full_page=True)
             page.set_viewport_size(dict(width=390,height=844))
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')

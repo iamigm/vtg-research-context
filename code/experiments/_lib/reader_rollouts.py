@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE=Path('zero-shot/results/rollout')
+BASE=Path('zero-shot/results')
 NAMES={'det':'시각의 숫자를 바꿔 만든 후보 비교','review':'완성한 답을 다시 검토한 효과',
        'overlap':'첫 답과 가장 정확한 후보의 위치 비교','tree':'여러 장면 후보를 탐색한 효과',
        'random':'무작위로 답을 다섯 번 생성한 효과'}
@@ -335,7 +335,9 @@ def revise(rel: str, text: str) -> str:
     path=Path(rel)
     if not path.is_relative_to(BASE):return text
     parts=path.relative_to(BASE).parts
-    if not parts or parts[0] not in ('deterministic','event_tree_search','stochastic'):return text
+    if parts[:2] not in {('rollout','deterministic'), ('rollout','stochastic'),
+                         ('search','event_tree_search')}:return text
+    parts=parts[1:]
     kind=('review' if 'reconsideration' in parts else 'overlap' if 'oracle_diversity' in parts
           else 'tree' if parts[0]=='event_tree_search' else 'random' if parts[0]=='stochastic' else 'det')
     name=path.name

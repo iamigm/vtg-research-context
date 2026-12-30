@@ -282,7 +282,7 @@ def tensorhash(x):
 
 def b_inputs(engine, row):
     """CPU side of one query: the greedy video input, the 64 prompts and their shared token prefix."""
-    from probability_budget_inputs import source_frames, processor_input
+    from search.probability_budget_inputs import source_frames, processor_input
     torch = engine.torch
     processor = engine.proc()
     tok = processor.tokenizer

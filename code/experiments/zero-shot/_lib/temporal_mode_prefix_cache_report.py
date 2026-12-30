@@ -1,6 +1,6 @@
 """Keep old and optimized execution timings separate; compare identical trace work."""
 import temporal_mode_capped_cost_report as original
-from temporal_mode_prefix_cache import *
+from search.temporal_mode_prefix_cache import *
 
 _work=original.standalone_work
 _summary=original.summarize

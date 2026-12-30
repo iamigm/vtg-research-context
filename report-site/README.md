@@ -117,6 +117,19 @@
 | 질문과 가장 닮은 화면부터 보면 정답 장면을 빨리 찾을까? | [MD](similarity/results/frame_query/cosine_2fps/pilot/300/REPORT.md) | [PDF](pdf/similarity/results/frame_query/cosine_2fps/pilot/300/REPORT.pdf) |
 | 장면과 질문의 유사도로 화면 찾기 · pilot | [MD](similarity/results/frame_query/cosine_2fps/pilot/overview/REPORT.md) | [PDF](pdf/similarity/results/frame_query/cosine_2fps/pilot/overview/REPORT.pdf) |
 
+## zero-shot/results/attribution/greedy_attribution
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Chefer decoder maps · pilot3 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/3/chefer_maps/REPORT.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/3/chefer_maps/REPORT.pdf) |
+| Greedy attribution · 상세 정의와 층화 결과 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/300/APPENDIX.pdf) |
+| Greedy attribution · pilot300 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/300/REPORT.pdf) |
+| Greedy attribution · 상세 정의와 층화 결과 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/600/APPENDIX.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/600/APPENDIX.pdf) |
+| Greedy attribution · pilot600 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/600/REPORT.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/600/REPORT.pdf) |
+| Greedy attribution · 상세 정의와 층화 결과 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/900/APPENDIX.pdf) |
+| Greedy attribution · pilot900 | [MD](zero-shot/results/attribution/greedy_attribution/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/900/REPORT.pdf) |
+| Pilot overview · attribution/greedy_attribution/pilot | [MD](zero-shot/results/attribution/greedy_attribution/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/attribution/greedy_attribution/pilot/overview/REPORT.pdf) |
+
 ## zero-shot/results/baseline/all_zeroshot
 
 | 문서 | 원본 | 인쇄본 |
@@ -137,6 +150,21 @@
 |---|---|---|
 | 생각을 길게 적는 모델이 더 정확할까? | [MD](zero-shot/results/baseline/thinking_vs_instruct/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/300/REPORT.pdf) |
 | 바로 답하기와 추론한 뒤 답하기 · pilot | [MD](zero-shot/results/baseline/thinking_vs_instruct/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/baseline/thinking_vs_instruct/pilot/overview/REPORT.pdf) |
+
+## zero-shot/results/intervention/oracle_switch
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Oracle switch · pilot3 | [MD](zero-shot/results/intervention/oracle_switch/pilot/3/REPORT.md) | [PDF](pdf/zero-shot/results/intervention/oracle_switch/pilot/3/REPORT.pdf) |
+| Pilot overview · intervention/oracle_switch/pilot | [MD](zero-shot/results/intervention/oracle_switch/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/intervention/oracle_switch/pilot/overview/REPORT.pdf) |
+
+## zero-shot/results/intervention/oracle_switch_controls
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| 영상 입력 개입과 entropy · pilot · 60 queries | [MD](zero-shot/results/intervention/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.md) | [PDF](pdf/zero-shot/results/intervention/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.pdf) |
+| Visual perturbation controls · pilot60 | [MD](zero-shot/results/intervention/oracle_switch_controls/pilot/60/REPORT.md) | [PDF](pdf/zero-shot/results/intervention/oracle_switch_controls/pilot/60/REPORT.pdf) |
+| Pilot overview · intervention/oracle_switch_controls/pilot | [MD](zero-shot/results/intervention/oracle_switch_controls/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/intervention/oracle_switch_controls/pilot/overview/REPORT.pdf) |
 
 ## zero-shot/results/operations/inference_performance
 
@@ -228,73 +256,6 @@
 | 완성한 답을 다시 검토한 효과 · pilot 300·600·900 query | [MD](zero-shot/results/rollout/deterministic/pilot/overview/reconsideration/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/deterministic/pilot/overview/reconsideration/REPORT.pdf) |
 | 시각을 쓰던 중간에 되돌아가는 후속 실험 설계 · pilot 600 query | [MD](zero-shot/results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.md) | [PDF](pdf/zero-shot/results/rollout/deterministic/shared/reconsideration/NEXT_EXPERIMENT.pdf) |
 
-## zero-shot/results/rollout/event_tree_search
-
-| 문서 | 원본 | 인쇄본 |
-|---|---|---|
-| Appendix · 여러 장면 후보를 탐색한 효과 · pilot 300 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/300/APPENDIX.pdf) |
-| 여러 장면 후보를 탐색한 효과 · pilot 300 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/300/REPORT.pdf) |
-| 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 300 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/300/STRATA.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/300/STRATA.pdf) |
-| Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/600/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/600/APPENDIX.pdf) |
-| 여러 장면 후보를 탐색한 효과 · pilot 600 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/600/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/600/REPORT.pdf) |
-| 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 600 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/600/STRATA.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/600/STRATA.pdf) |
-| Appendix · 여러 장면 후보를 탐색한 효과 · pilot 900 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/900/APPENDIX.pdf) |
-| 장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/900/FINDINGS.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/900/FINDINGS.pdf) |
-| 여러 장면 후보를 탐색한 효과 · pilot 900 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/900/REPORT.pdf) |
-| 여러 장면 후보를 탐색한 효과 · 실험 방법 · pilot 900 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/900/SPEC.pdf) |
-| 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 900 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/900/STRATA.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/900/STRATA.pdf) |
-| 여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query | [MD](zero-shot/results/rollout/event_tree_search/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/event_tree_search/pilot/overview/REPORT.pdf) |
-
-## zero-shot/results/rollout/greedy_attribution
-
-| 문서 | 원본 | 인쇄본 |
-|---|---|---|
-| Chefer decoder maps · pilot3 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/3/chefer_maps/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/3/chefer_maps/REPORT.pdf) |
-| Greedy attribution · 상세 정의와 층화 결과 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/300/APPENDIX.pdf) |
-| Greedy attribution · pilot300 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/300/REPORT.pdf) |
-| Greedy attribution · 상세 정의와 층화 결과 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/600/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/600/APPENDIX.pdf) |
-| Greedy attribution · pilot600 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/600/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/600/REPORT.pdf) |
-| Greedy attribution · 상세 정의와 층화 결과 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/900/APPENDIX.pdf) |
-| Greedy attribution · pilot900 | [MD](zero-shot/results/rollout/greedy_attribution/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/900/REPORT.pdf) |
-| Pilot overview · rollout/greedy_attribution/pilot | [MD](zero-shot/results/rollout/greedy_attribution/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/greedy_attribution/pilot/overview/REPORT.pdf) |
-
-## zero-shot/results/rollout/oracle_switch
-
-| 문서 | 원본 | 인쇄본 |
-|---|---|---|
-| Oracle switch · pilot3 | [MD](zero-shot/results/rollout/oracle_switch/pilot/3/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/oracle_switch/pilot/3/REPORT.pdf) |
-| Pilot overview · rollout/oracle_switch/pilot | [MD](zero-shot/results/rollout/oracle_switch/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/oracle_switch/pilot/overview/REPORT.pdf) |
-
-## zero-shot/results/rollout/oracle_switch_controls
-
-| 문서 | 원본 | 인쇄본 |
-|---|---|---|
-| 영상 입력 개입과 entropy · pilot · 60 queries | [MD](zero-shot/results/rollout/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.md) | [PDF](pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.pdf) |
-| Visual perturbation controls · pilot60 | [MD](zero-shot/results/rollout/oracle_switch_controls/pilot/60/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/60/REPORT.pdf) |
-| Pilot overview · rollout/oracle_switch_controls/pilot | [MD](zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.pdf) |
-
-## zero-shot/results/rollout/probability_budget
-
-| 문서 | 원본 | 인쇄본 |
-|---|---|---|
-| Appendix · Probability budget · pilot300 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX.pdf) |
-| Compute cost · pilot300 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_COMPUTE.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_COMPUTE.pdf) |
-| 후보 구간의 중복 · pilot300 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_OVERLAP.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_OVERLAP.pdf) |
-| Probability budget · pilot300 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/REPORT.pdf) |
-| Probability budget · pilot300 · 실행 명세 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/SPEC.pdf) |
-| Appendix · End-to-end completion · pilot300 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/APPENDIX.pdf) |
-| End-to-end completion · pilot300 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/REPORT.pdf) |
-| End-to-end completion · pilot300 · 실행 명세 | [MD](zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/SPEC.pdf) |
-| Appendix · Probability budget · pilot900 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX.pdf) |
-| Compute cost · pilot900 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_COMPUTE.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_COMPUTE.pdf) |
-| 후보 구간의 중복 · pilot900 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_OVERLAP.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_OVERLAP.pdf) |
-| Probability budget · pilot900 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/REPORT.pdf) |
-| Probability budget · pilot900 · 실행 명세 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/SPEC.pdf) |
-| Appendix · End-to-end completion · pilot900 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/APPENDIX.pdf) |
-| End-to-end completion · pilot900 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.pdf) |
-| End-to-end completion · pilot900 · 실행 명세 | [MD](zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/SPEC.pdf) |
-| Pilot overview · rollout/probability_budget/pilot | [MD](zero-shot/results/rollout/probability_budget/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/probability_budget/pilot/overview/REPORT.pdf) |
-
 ## zero-shot/results/rollout/stochastic
 
 | 문서 | 원본 | 인쇄본 |
@@ -302,27 +263,6 @@
 | Appendix · 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query | [MD](zero-shot/results/rollout/stochastic/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/stochastic/pilot/300/APPENDIX.pdf) |
 | 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query | [MD](zero-shot/results/rollout/stochastic/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/stochastic/pilot/300/REPORT.pdf) |
 | 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query | [MD](zero-shot/results/rollout/stochastic/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/stochastic/pilot/overview/REPORT.pdf) |
-
-## zero-shot/results/rollout/temporal_mode_search
-
-| 문서 | 원본 | 인쇄본 |
-|---|---|---|
-| Appendix · Temporal mode search · capped rollouts · pilot300 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.pdf) |
-| Temporal mode search · capped rollouts · pilot300 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/REPORT.pdf) |
-| Temporal mode search · capped rollouts · pilot300 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/SPEC.pdf) |
-| Appendix · Temporal mode search · pilot600 · 결과 보고서 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/600/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/APPENDIX.pdf) |
-| Temporal mode search · pilot600 · 결과 보고서 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/600/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/REPORT.pdf) |
-| Temporal mode search · pilot600 · 실행 명세 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/600/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/SPEC.pdf) |
-| Appendix · Temporal mode search · capped rollouts · pilot600 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.pdf) |
-| Temporal mode search · capped rollouts · pilot600 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/REPORT.pdf) |
-| Temporal mode search · capped rollouts · pilot600 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/SPEC.pdf) |
-| Appendix · Temporal mode search · capped rollouts · pilot900 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.pdf) |
-| Temporal mode search · capped rollouts · pilot900 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/REPORT.pdf) |
-| Temporal mode search · capped rollouts · pilot900 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/SPEC.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/SPEC.pdf) |
-| Pilot overview · rollout/temporal_mode_search/pilot | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/REPORT.pdf) |
-| Temporal mode search · 누적 pilot300·600·900 | [MD](zero-shot/results/rollout/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.pdf) |
-| Appendix · Temporal mode search: 설계 원리와 기대 효과 | [MD](zero-shot/results/rollout/temporal_mode_search/shared/design_principles/APPENDIX.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/APPENDIX.pdf) |
-| Temporal mode search: 설계 원리와 기대 효과 | [MD](zero-shot/results/rollout/temporal_mode_search/shared/design_principles/REPORT.md) | [PDF](pdf/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/REPORT.pdf) |
 
 ## zero-shot/results/sampling/fps_spatial_control
 
@@ -355,6 +295,66 @@
 | 실험 설계 · 같은 크기의 화면을 정답 장면에 집중해 뽑으면 얼마나 달라질까? | [MD](zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/900/SPEC.pdf) |
 | 전체 장면과 시작·끝 중 어디에 더 배정할까 · pilot | [MD](zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/sampling/spatial_allocation/allocation_sweep/pilot/overview/REPORT.pdf) |
 | 화면 크기를 맞춘 뒤 정답 위치에 집중하면 도움이 될까 · pilot | [MD](zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/sampling/spatial_allocation/budget_comparison/pilot/overview/REPORT.pdf) |
+
+## zero-shot/results/search/event_tree_search
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Appendix · 여러 장면 후보를 탐색한 효과 · pilot 300 query | [MD](zero-shot/results/search/event_tree_search/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/300/APPENDIX.pdf) |
+| 여러 장면 후보를 탐색한 효과 · pilot 300 query | [MD](zero-shot/results/search/event_tree_search/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/300/REPORT.pdf) |
+| 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 300 query | [MD](zero-shot/results/search/event_tree_search/pilot/300/STRATA.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/300/STRATA.pdf) |
+| Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query | [MD](zero-shot/results/search/event_tree_search/pilot/600/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/600/APPENDIX.pdf) |
+| 여러 장면 후보를 탐색한 효과 · pilot 600 query | [MD](zero-shot/results/search/event_tree_search/pilot/600/REPORT.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/600/REPORT.pdf) |
+| 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 600 query | [MD](zero-shot/results/search/event_tree_search/pilot/600/STRATA.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/600/STRATA.pdf) |
+| Appendix · 여러 장면 후보를 탐색한 효과 · pilot 900 query | [MD](zero-shot/results/search/event_tree_search/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/900/APPENDIX.pdf) |
+| 장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query | [MD](zero-shot/results/search/event_tree_search/pilot/900/FINDINGS.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/900/FINDINGS.pdf) |
+| 여러 장면 후보를 탐색한 효과 · pilot 900 query | [MD](zero-shot/results/search/event_tree_search/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/900/REPORT.pdf) |
+| 여러 장면 후보를 탐색한 효과 · 실험 방법 · pilot 900 query | [MD](zero-shot/results/search/event_tree_search/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/900/SPEC.pdf) |
+| 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 900 query | [MD](zero-shot/results/search/event_tree_search/pilot/900/STRATA.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/900/STRATA.pdf) |
+| 여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query | [MD](zero-shot/results/search/event_tree_search/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/search/event_tree_search/pilot/overview/REPORT.pdf) |
+
+## zero-shot/results/search/probability_budget
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Appendix · Probability budget · pilot300 | [MD](zero-shot/results/search/probability_budget/pilot/300/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/APPENDIX.pdf) |
+| Compute cost · pilot300 | [MD](zero-shot/results/search/probability_budget/pilot/300/APPENDIX_COMPUTE.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/APPENDIX_COMPUTE.pdf) |
+| 후보 구간의 중복 · pilot300 | [MD](zero-shot/results/search/probability_budget/pilot/300/APPENDIX_OVERLAP.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/APPENDIX_OVERLAP.pdf) |
+| Probability budget · pilot300 | [MD](zero-shot/results/search/probability_budget/pilot/300/REPORT.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/REPORT.pdf) |
+| Probability budget · pilot300 · 실행 명세 | [MD](zero-shot/results/search/probability_budget/pilot/300/SPEC.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/SPEC.pdf) |
+| Appendix · End-to-end completion · pilot300 | [MD](zero-shot/results/search/probability_budget/pilot/300/end_to_end/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/end_to_end/APPENDIX.pdf) |
+| End-to-end completion · pilot300 | [MD](zero-shot/results/search/probability_budget/pilot/300/end_to_end/REPORT.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/end_to_end/REPORT.pdf) |
+| End-to-end completion · pilot300 · 실행 명세 | [MD](zero-shot/results/search/probability_budget/pilot/300/end_to_end/SPEC.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/300/end_to_end/SPEC.pdf) |
+| Appendix · Probability budget · pilot900 | [MD](zero-shot/results/search/probability_budget/pilot/900/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/APPENDIX.pdf) |
+| Compute cost · pilot900 | [MD](zero-shot/results/search/probability_budget/pilot/900/APPENDIX_COMPUTE.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/APPENDIX_COMPUTE.pdf) |
+| 후보 구간의 중복 · pilot900 | [MD](zero-shot/results/search/probability_budget/pilot/900/APPENDIX_OVERLAP.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/APPENDIX_OVERLAP.pdf) |
+| Probability budget · pilot900 | [MD](zero-shot/results/search/probability_budget/pilot/900/REPORT.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/REPORT.pdf) |
+| Probability budget · pilot900 · 실행 명세 | [MD](zero-shot/results/search/probability_budget/pilot/900/SPEC.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/SPEC.pdf) |
+| Appendix · End-to-end completion · pilot900 | [MD](zero-shot/results/search/probability_budget/pilot/900/end_to_end/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/end_to_end/APPENDIX.pdf) |
+| End-to-end completion · pilot900 | [MD](zero-shot/results/search/probability_budget/pilot/900/end_to_end/REPORT.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/end_to_end/REPORT.pdf) |
+| End-to-end completion · pilot900 · 실행 명세 | [MD](zero-shot/results/search/probability_budget/pilot/900/end_to_end/SPEC.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/900/end_to_end/SPEC.pdf) |
+| Pilot overview · search/probability_budget/pilot | [MD](zero-shot/results/search/probability_budget/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/search/probability_budget/pilot/overview/REPORT.pdf) |
+
+## zero-shot/results/search/temporal_mode_search
+
+| 문서 | 원본 | 인쇄본 |
+|---|---|---|
+| Appendix · Temporal mode search · capped rollouts · pilot300 | [MD](zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.pdf) |
+| Temporal mode search · capped rollouts · pilot300 | [MD](zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/REPORT.pdf) |
+| Temporal mode search · capped rollouts · pilot300 | [MD](zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/SPEC.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/SPEC.pdf) |
+| Appendix · Temporal mode search · pilot600 · 결과 보고서 | [MD](zero-shot/results/search/temporal_mode_search/pilot/600/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/600/APPENDIX.pdf) |
+| Temporal mode search · pilot600 · 결과 보고서 | [MD](zero-shot/results/search/temporal_mode_search/pilot/600/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/600/REPORT.pdf) |
+| Temporal mode search · pilot600 · 실행 명세 | [MD](zero-shot/results/search/temporal_mode_search/pilot/600/SPEC.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/600/SPEC.pdf) |
+| Appendix · Temporal mode search · capped rollouts · pilot600 | [MD](zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.pdf) |
+| Temporal mode search · capped rollouts · pilot600 | [MD](zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/REPORT.pdf) |
+| Temporal mode search · capped rollouts · pilot600 | [MD](zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/SPEC.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/SPEC.pdf) |
+| Appendix · Temporal mode search · capped rollouts · pilot900 | [MD](zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.pdf) |
+| Temporal mode search · capped rollouts · pilot900 | [MD](zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/REPORT.pdf) |
+| Temporal mode search · capped rollouts · pilot900 | [MD](zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/SPEC.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/SPEC.pdf) |
+| Pilot overview · search/temporal_mode_search/pilot | [MD](zero-shot/results/search/temporal_mode_search/pilot/overview/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/overview/REPORT.pdf) |
+| Temporal mode search · 누적 pilot300·600·900 | [MD](zero-shot/results/search/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.pdf) |
+| Appendix · Temporal mode search: 설계 원리와 기대 효과 | [MD](zero-shot/results/search/temporal_mode_search/shared/design_principles/APPENDIX.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/shared/design_principles/APPENDIX.pdf) |
+| Temporal mode search: 설계 원리와 기대 효과 | [MD](zero-shot/results/search/temporal_mode_search/shared/design_principles/REPORT.md) | [PDF](pdf/zero-shot/results/search/temporal_mode_search/shared/design_principles/REPORT.pdf) |
 
 ## zero-shot/results/uncertainty/span_head
 

@@ -7020,3 +7020,897 @@
 
 
 결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-31T03:31:50.913434+09:00
+
+원본 파일 직접 관찰: 21개 실행, 1251개 코드·의존성 파일. 이전 commit: f51ef86fd5a6e7cdae98a192a3f3bf12c675fe86.
+
+추가 19 / 변경 1 / 현재 원본에서 사라짐 18. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/rollout_tree/__init__.py
+- code/experiments/zero-shot/_lib/rollout_tree/__main__.py
+- code/experiments/zero-shot/_lib/rollout_tree/build.py
+- code/experiments/zero-shot/_lib/rollout_tree/example.py
+- code/experiments/zero-shot/_lib/rollout_tree/expand.py
+- code/experiments/zero-shot/_lib/rollout_tree/gpu.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_gpu.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_other.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_publish.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_sources.py
+- code/experiments/zero-shot/_lib/rollout_tree/sources.py
+- code/experiments/zero-shot/_lib/rollout_tree/time.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/__init__.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_api.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_expand.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_precision.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_shards.py
+- code/experiments/zero-shot/_lib/rollout_tree/tests/test_time.py
+- conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_build.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_example.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_expand.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_gpu.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_gpu.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_other.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_publish.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_precision_sources.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_run.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_sources.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_tree_time.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_expand.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_precision.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_shards.py
+- 원본 부재: code/experiments/zero-shot/_lib/test_rollout_tree_time.py
+
+결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)
+
+## 2026-12-31T04:14:52.374549+09:00
+
+원본 파일 직접 관찰: 24개 실행, 1260개 코드·의존성 파일. 이전 commit: 4ce344b3dd819ef124c2e7b08fd4d0f19b92d841.
+
+추가 385 / 변경 77 / 현재 원본에서 사라짐 376. 원본 보고서의 실험 시각과 이번 수집 시각은 구분한다.
+
+- code/experiments/zero-shot/_lib/audit_compact_rollouts.py
+- code/experiments/zero-shot/_lib/compact_rollouts.py
+- code/experiments/zero-shot/_lib/experiment_paths.py
+- code/experiments/zero-shot/_lib/publish_compact_rollouts.py
+- code/experiments/zero-shot/_lib/rollout_storage.py
+- code/experiments/zero-shot/_lib/attribution/__init__.py
+- code/experiments/zero-shot/_lib/attribution/chefer_lrp_engine.py
+- code/experiments/zero-shot/_lib/attribution/chefer_lrp_rules.py
+- code/experiments/zero-shot/_lib/attribution/chefer_maps_core.py
+- code/experiments/zero-shot/_lib/attribution/chefer_maps_runtime.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_cache.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_check.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_core.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_hooks.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_interpretation.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_manage.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_messages.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_pixel_audit.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_resume.py
+- code/experiments/zero-shot/_lib/attribution/greedy_attribution_runtime.py
+- code/experiments/zero-shot/_lib/intervention/__init__.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_check.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_controls_check.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_controls_core.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_controls_runtime.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_controls_select.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_core.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_precision.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_runtime.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_select.py
+- code/experiments/zero-shot/_lib/intervention/oracle_switch_visual.py
+- code/experiments/zero-shot/_lib/rollout/__init__.py
+- code/experiments/zero-shot/_lib/rollout/deterministic_rollout300.py
+- code/experiments/zero-shot/_lib/rollout/deterministic_rollout900.py
+- code/experiments/zero-shot/_lib/rollout/deterministic_rollout_diagnostics.py
+- code/experiments/zero-shot/_lib/rollout/rollout_boundary_clipping.py
+- code/experiments/zero-shot/_lib/rollout/rollout_cache.py
+- code/experiments/zero-shot/_lib/rollout/rollout_distribution_integrate.py
+- code/experiments/zero-shot/_lib/rollout/rollout_distribution_parallel.py
+- code/experiments/zero-shot/_lib/rollout/rollout_method_docs.py
+- code/experiments/zero-shot/_lib/rollout/rollout_pilot_html_watch.py
+- code/experiments/zero-shot/_lib/rollout/rollout_reconsideration.py
+- code/experiments/zero-shot/_lib/rollout/rollout_reconsideration_check.py
+- code/experiments/zero-shot/_lib/rollout/rollout_reconsideration_runtime.py
+- code/experiments/zero-shot/_lib/rollout/rollout_token_distributions.py
+- code/experiments/zero-shot/_lib/rollout/timelens_rollout.py
+- code/experiments/zero-shot/_lib/rollout/timelens_rollout_browser.py
+- code/experiments/zero-shot/_lib/rollout/timelens_rollout_manage.py
+- code/experiments/zero-shot/_lib/rollout/timelens_rollout_serve.py
+- code/experiments/zero-shot/_lib/search/__init__.py
+- code/experiments/zero-shot/_lib/search/event_tree_check.py
+- code/experiments/zero-shot/_lib/search/event_tree_core.py
+- code/experiments/zero-shot/_lib/search/event_tree_runtime.py
+- code/experiments/zero-shot/_lib/search/probability_budget_backend.py
+- code/experiments/zero-shot/_lib/search/probability_budget_capture.py
+- code/experiments/zero-shot/_lib/search/probability_budget_checks.py
+- code/experiments/zero-shot/_lib/search/probability_budget_core.py
+- code/experiments/zero-shot/_lib/search/probability_budget_inputs.py
+- code/experiments/zero-shot/_lib/search/probability_budget_manage.py
+- code/experiments/zero-shot/_lib/search/probability_budget_recording_handoff.py
+- code/experiments/zero-shot/_lib/search/probability_budget_runtime.py
+- code/experiments/zero-shot/_lib/search/probability_budget_search.py
+- code/experiments/zero-shot/_lib/search/probability_completion_core.py
+- code/experiments/zero-shot/_lib/search/probability_completion_manage.py
+- code/experiments/zero-shot/_lib/search/probability_completion_models.py
+- code/experiments/zero-shot/_lib/search/probability_completion_runtime.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_core.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_cost.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_cost_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_cost_runtime.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_cost_smoke.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_runtime.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_capped_smoke.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_continue_pilot.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_core.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_cumulative_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_cumulative_runtime.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_cumulative_scope.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_ground_truth_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_mps_benchmark.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_mps_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_parallel.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_parallel_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_prefix_cache.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_prefix_cache_check.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_prefix_cache_runtime.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_runtime.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_scope.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_smoke.py
+- code/experiments/zero-shot/_lib/search/temporal_mode_switch.py
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/overview/web/view_manifest.json
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/chefer_lrp_engine.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/chefer_lrp_rules.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/chefer_maps_core.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/chefer_maps_report.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/chefer_maps_runtime.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/greedy_attribution_cache.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/greedy_attribution_core.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/greedy_attribution_runtime.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/probability_budget_inputs.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/code/probability_budget_runtime.py
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/metadata/provenance.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/metadata/selection.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/metadata/status.json
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/300/web/viewer.css
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/300/web/viewer.js
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/600/web/viewer.css
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/600/web/viewer.js
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_cache.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_check.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_core.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_hooks.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_interpretation.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_manage.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_messages.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_pixel_audit.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_report.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_resume.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_runtime.py
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_viewer.css
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/code/greedy_attribution_viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/metadata/cohort.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/metadata/provenance.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/validation/cohort.json
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/web/viewer.css
+- code/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/web/viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/overview/web/view_manifest.json
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/greedy_attribution_cache.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/greedy_attribution_core.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/greedy_attribution_runtime.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_check.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_core.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_previews.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_report.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_runtime.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_select.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/oracle_switch_visual.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/probability_budget_inputs.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/code/probability_budget_runtime.py
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/metadata/provenance.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/metadata/selection.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/overview/web/view_manifest.json
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/greedy_attribution_cache.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/greedy_attribution_core.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/greedy_attribution_runtime.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_check.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_controls_check.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_controls_core.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_controls_report.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_controls_runtime.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_controls_select.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_core.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_precision.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_previews.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_report.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_runtime.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_select.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/oracle_switch_visual.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/probability_budget_inputs.py
+- code/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/code/probability_budget_runtime.py
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/figures/entropy_gain_iou.svg
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/provenance.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/selection.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_summary.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/overview/web/view_manifest.json
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/300/code/reporting/event_tree_report.py
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/300/metrics/analytic_audit.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/300/metrics/paired_video_bootstrap.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/300/metrics/proposals.json
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/600/code/reporting/event_tree_report.py
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/600/metrics/analytic_audit.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/600/metrics/paired_video_bootstrap.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/600/metrics/proposals.json
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/code/event_tree_check.py
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/code/event_tree_core.py
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/code/event_tree_report.py
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/code/event_tree_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/code/reporting/event_tree_failure_analysis.py
+- code/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/code/reporting/event_tree_report.py
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/analytic_audit.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/failure_analysis.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/failure_analysis_per_query.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/paired_video_bootstrap.json
+- evidence/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/proposals.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/overview/web/view_manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/300/compute_cost/statistics/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/300/metadata/status.json
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_backend.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_capture.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_checks.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_core.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_inputs.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_manage.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_recording_handoff.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_report.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_search.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_view_check.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/code/probability_budget_viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/compute_cost/statistics/summary.json
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_core.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_manage.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_models.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_report.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_view_check.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_completion_viewer.js
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/code/probability_compute_appendix.py
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/metadata/status.json
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/web/viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/end_to_end/web/viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/cohort.json
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/search_before_recording.py
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/web/viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/web/viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/overview/web/view_manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/costs.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/zero_shot_comparison.json
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/web/case_viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/web/ground_truth.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/web/viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/costs.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/zero_shot_comparison.json
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/web/case_viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/web/ground_truth.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/web/viewer.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_core.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_parallel.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_parallel_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_report.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_scope.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_scope_report.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_smoke.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_view_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/code/temporal_mode_viewer.js
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metrics/execution_scope.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metrics/per_query.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/metrics/summary.json
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/web/viewer.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_core.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_report.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_smoke.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_report.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_smoke.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_view_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_presentation.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_view_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_viewer.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_continue_pilot.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_report.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_runtime.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_scope.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_view_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_ground_truth.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_ground_truth_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_mps_benchmark.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_mps_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache_check.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache_report.py
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache_runtime.py
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metadata/config.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metadata/manifest.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metadata/status.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/costs.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/summary.json
+- evidence/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/zero_shot_comparison.json
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/web/case_viewer.css
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/web/ground_truth.js
+- code/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/web/viewer.js
+- code/experiments/zero-shot/results/attribution/greedy_attribution/viewer.html
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/3/chefer_maps/REPORT.md
+- code/experiments/zero-shot/results/attribution/greedy_attribution/pilot/3/chefer_maps/detail.html
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/300/APPENDIX.md
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/300/REPORT.md
+- code/experiments/zero-shot/results/attribution/greedy_attribution/pilot/300/detail.html
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/600/APPENDIX.md
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/600/REPORT.md
+- code/experiments/zero-shot/results/attribution/greedy_attribution/pilot/600/detail.html
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/900/REPORT.md
+- code/experiments/zero-shot/results/attribution/greedy_attribution/pilot/900/detail.html
+- reports/experiments/zero-shot/results/attribution/greedy_attribution/pilot/overview/REPORT.md
+- code/experiments/zero-shot/results/intervention/oracle_switch/viewer.html
+- reports/experiments/zero-shot/results/intervention/oracle_switch/pilot/3/REPORT.md
+- code/experiments/zero-shot/results/intervention/oracle_switch/pilot/3/detail.html
+- reports/experiments/zero-shot/results/intervention/oracle_switch/pilot/overview/REPORT.md
+- code/experiments/zero-shot/results/intervention/oracle_switch_controls/viewer.html
+- reports/experiments/zero-shot/results/intervention/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.md
+- reports/experiments/zero-shot/results/intervention/oracle_switch_controls/pilot/60/REPORT.md
+- code/experiments/zero-shot/results/intervention/oracle_switch_controls/pilot/60/detail.html
+- reports/experiments/zero-shot/results/intervention/oracle_switch_controls/pilot/overview/REPORT.md
+- code/experiments/zero-shot/results/search/event_tree_search/viewer.html
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/300/APPENDIX.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/300/REPORT.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/300/STRATA.md
+- code/experiments/zero-shot/results/search/event_tree_search/pilot/300/viewer.html
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/600/APPENDIX.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/600/REPORT.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/600/STRATA.md
+- code/experiments/zero-shot/results/search/event_tree_search/pilot/600/viewer.html
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/900/FINDINGS.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/900/REPORT.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/900/SPEC.md
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/900/STRATA.md
+- code/experiments/zero-shot/results/search/event_tree_search/pilot/900/viewer.html
+- reports/experiments/zero-shot/results/search/event_tree_search/pilot/overview/REPORT.md
+- code/experiments/zero-shot/results/search/probability_budget/viewer.html
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/APPENDIX.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/APPENDIX_COMPUTE.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/APPENDIX_OVERLAP.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/REPORT.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/SPEC.md
+- code/experiments/zero-shot/results/search/probability_budget/pilot/300/detail.html
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/end_to_end/APPENDIX.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/end_to_end/REPORT.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/300/end_to_end/SPEC.md
+- code/experiments/zero-shot/results/search/probability_budget/pilot/300/end_to_end/detail.html
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/APPENDIX.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/APPENDIX_COMPUTE.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/APPENDIX_OVERLAP.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/REPORT.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/SPEC.md
+- code/experiments/zero-shot/results/search/probability_budget/pilot/900/detail.html
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/end_to_end/APPENDIX.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/end_to_end/REPORT.md
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/900/end_to_end/SPEC.md
+- code/experiments/zero-shot/results/search/probability_budget/pilot/900/end_to_end/detail.html
+- reports/experiments/zero-shot/results/search/probability_budget/pilot/overview/REPORT.md
+- code/experiments/zero-shot/results/search/temporal_mode_search/viewer.html
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/REPORT.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/SPEC.md
+- code/experiments/zero-shot/results/search/temporal_mode_search/pilot/300/capped_rollouts/detail.html
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/APPENDIX.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/REPORT.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/SPEC.md
+- code/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/detail.html
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/REPORT.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/SPEC.md
+- code/experiments/zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/detail.html
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/REPORT.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/SPEC.md
+- code/experiments/zero-shot/results/search/temporal_mode_search/pilot/900/capped_rollouts/detail.html
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/overview/REPORT.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/shared/design_principles/APPENDIX.md
+- reports/experiments/zero-shot/results/search/temporal_mode_search/shared/design_principles/REPORT.md
+- code/experiments/_lib/build_index.py
+- code/experiments/_lib/check_result_rows.py
+- code/experiments/_lib/family_catalog.py
+- code/experiments/_lib/reader_rollouts.py
+- code/experiments/_lib/reader_search.py
+- code/experiments/_lib/report_appendices.py
+- code/experiments/_lib/result_rows.js
+- code/experiments/_lib/reviewed_reports.py
+- code/experiments/_lib/serve_index.py
+- reports/experiments/zero-shot/README.md
+- code/experiments/zero-shot/_lib/chefer_maps_report.py
+- code/experiments/zero-shot/_lib/deterministic_oracle_diversity.py
+- code/experiments/zero-shot/_lib/deterministic_rollout300_report.py
+- code/experiments/zero-shot/_lib/deterministic_rollout_viewer.py
+- code/experiments/zero-shot/_lib/deterministic_rollout_viewer_check.py
+- code/experiments/zero-shot/_lib/event_tree_failure_analysis.py
+- code/experiments/zero-shot/_lib/event_tree_report.py
+- code/experiments/zero-shot/_lib/greedy_attribution_report.py
+- code/experiments/zero-shot/_lib/oracle_switch_controls_report.py
+- code/experiments/zero-shot/_lib/oracle_switch_previews.py
+- code/experiments/zero-shot/_lib/oracle_switch_report.py
+- code/experiments/zero-shot/_lib/pointwise_probe_manage.py
+- code/experiments/zero-shot/_lib/pointwise_probe_runtime.py
+- code/experiments/zero-shot/_lib/pointwise_probe_smoke.py
+- code/experiments/zero-shot/_lib/probability_budget_overlap.py
+- code/experiments/zero-shot/_lib/probability_budget_report.py
+- code/experiments/zero-shot/_lib/probability_budget_view_check.py
+- code/experiments/zero-shot/_lib/probability_completion_report.py
+- code/experiments/zero-shot/_lib/probability_completion_view_check.py
+- code/experiments/zero-shot/_lib/probability_compute_appendix.py
+- code/experiments/zero-shot/_lib/rollout_distribution_viewer.js
+- code/experiments/zero-shot/_lib/rollout_distribution_viewer_check.py
+- code/experiments/zero-shot/_lib/rollout_reconsideration_report.py
+- code/experiments/zero-shot/_lib/rollout_reconsideration_viewer.js
+- code/experiments/zero-shot/_lib/rollout_reconsideration_viewer_check.py
+- code/experiments/zero-shot/_lib/saved_decoding_entropy_links.py
+- code/experiments/zero-shot/_lib/semantic_branch_runtime.py
+- code/experiments/zero-shot/_lib/temporal_mode_capped_cost_report.py
+- code/experiments/zero-shot/_lib/temporal_mode_capped_report.py
+- code/experiments/zero-shot/_lib/temporal_mode_capped_view_check.py
+- code/experiments/zero-shot/_lib/temporal_mode_case_presentation.py
+- code/experiments/zero-shot/_lib/temporal_mode_case_view_check.py
+- code/experiments/zero-shot/_lib/temporal_mode_cumulative_report.py
+- code/experiments/zero-shot/_lib/temporal_mode_cumulative_view_check.py
+- code/experiments/zero-shot/_lib/temporal_mode_prefix_cache_report.py
+- code/experiments/zero-shot/_lib/temporal_mode_report.py
+- code/experiments/zero-shot/_lib/temporal_mode_scope_report.py
+- code/experiments/zero-shot/_lib/temporal_mode_view_check.py
+- code/experiments/zero-shot/_lib/timelens_rollout_report.py
+- code/experiments/zero-shot/_lib/verify_entropy_error_appendix.py
+- code/experiments/zero-shot/_lib/video_probe_entropy_appendix.py
+- code/experiments/zero-shot/_lib/rollout_tree/__init__.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_other.py
+- code/experiments/zero-shot/_lib/rollout_tree/precision_sources.py
+- reports/experiments/zero-shot/artifacts/README.md
+- code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/web/reconsideration.js
+- code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/web/distributions.js
+- code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/web/reconsideration.js
+- code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/web/distributions.js
+- code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/web/reconsideration.js
+- code/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/web/distributions.js
+- code/experiments/zero-shot/artifacts/runs/rollout/stochastic/pilot/300/web/viewer.js
+- code/experiments/zero-shot/results/rollout/deterministic/pilot/300/viewer.html
+- code/experiments/zero-shot/results/rollout/deterministic/pilot/600/viewer.html
+- code/experiments/zero-shot/results/rollout/deterministic/pilot/900/viewer.html
+- code/experiments/zero-shot/results/rollout/stochastic/pilot/300/report.html
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/full/9404/APPENDIX.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/full/9404/REPORT.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/full/9404/entropy_error/REPORT.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/300/APPENDIX.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/300/REPORT.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/300/entropy_error/REPORT.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/600/APPENDIX.md
+- reports/experiments/zero-shot/results/uncertainty/token_analysis/pilot/900/APPENDIX.md
+- conversations/01a2c1e5-1e93-7ce0-9d3e-64867c4c2cdb.md
+- conversations/01a2c1e5-2fd7-7b73-8e15-bda9bb2e18d6.md
+- conversations/01a2c1e5-4448-7da1-9d8e-ae77a2911d8a.md
+- 원본 부재: code/experiments/zero-shot/_lib/chefer_lrp_engine.py
+- 원본 부재: code/experiments/zero-shot/_lib/chefer_lrp_rules.py
+- 원본 부재: code/experiments/zero-shot/_lib/chefer_maps_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/chefer_maps_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/deterministic_rollout300.py
+- 원본 부재: code/experiments/zero-shot/_lib/deterministic_rollout900.py
+- 원본 부재: code/experiments/zero-shot/_lib/deterministic_rollout_diagnostics.py
+- 원본 부재: code/experiments/zero-shot/_lib/event_tree_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/event_tree_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/event_tree_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_cache.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_hooks.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_interpretation.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_manage.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_messages.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_pixel_audit.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_resume.py
+- 원본 부재: code/experiments/zero-shot/_lib/greedy_attribution_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_controls_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_controls_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_controls_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_controls_select.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_precision.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_select.py
+- 원본 부재: code/experiments/zero-shot/_lib/oracle_switch_visual.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_backend.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_capture.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_checks.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_inputs.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_manage.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_recording_handoff.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_budget_search.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_completion_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_completion_manage.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_completion_models.py
+- 원본 부재: code/experiments/zero-shot/_lib/probability_completion_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_boundary_clipping.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_cache.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_distribution_integrate.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_distribution_parallel.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_method_docs.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_pilot_html_watch.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_reconsideration.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_reconsideration_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_reconsideration_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/rollout_token_distributions.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_cost.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_cost_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_cost_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_cost_smoke.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_capped_smoke.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_continue_pilot.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_core.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_cumulative_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_cumulative_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_cumulative_scope.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_ground_truth_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_mps_benchmark.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_mps_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_parallel.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_parallel_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_prefix_cache.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_prefix_cache_check.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_prefix_cache_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_runtime.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_scope.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_smoke.py
+- 원본 부재: code/experiments/zero-shot/_lib/temporal_mode_switch.py
+- 원본 부재: code/experiments/zero-shot/_lib/timelens_rollout.py
+- 원본 부재: code/experiments/zero-shot/_lib/timelens_rollout_browser.py
+- 원본 부재: code/experiments/zero-shot/_lib/timelens_rollout_manage.py
+- 원본 부재: code/experiments/zero-shot/_lib/timelens_rollout_serve.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/overview/web/view_manifest.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/code/reporting/event_tree_report.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/analytic_audit.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/paired_video_bootstrap.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/300/metrics/proposals.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/code/reporting/event_tree_report.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/analytic_audit.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/paired_video_bootstrap.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/600/metrics/proposals.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/code/event_tree_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/code/event_tree_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/code/event_tree_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/code/event_tree_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/code/reporting/event_tree_failure_analysis.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/code/reporting/event_tree_report.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/analytic_audit.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/failure_analysis.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/failure_analysis_per_query.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/paired_video_bootstrap.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/event_tree_search/pilot/900/metrics/proposals.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/overview/web/view_manifest.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/chefer_lrp_engine.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/chefer_lrp_rules.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/chefer_maps_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/chefer_maps_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/chefer_maps_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/greedy_attribution_cache.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/greedy_attribution_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/greedy_attribution_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/probability_budget_inputs.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/code/probability_budget_runtime.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/metadata/provenance.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/metadata/selection.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/3/chefer_maps/metadata/status.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/300/web/viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/300/web/viewer.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/600/web/viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/600/web/viewer.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_cache.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_hooks.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_interpretation.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_manage.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_messages.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_pixel_audit.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_resume.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/code/greedy_attribution_viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/cohort.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/provenance.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/validation/cohort.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/web/viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/web/viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/overview/web/view_manifest.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/greedy_attribution_cache.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/greedy_attribution_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/greedy_attribution_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_previews.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_select.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/oracle_switch_visual.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/probability_budget_inputs.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/code/probability_budget_runtime.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/metadata/provenance.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/metadata/selection.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/overview/web/view_manifest.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/greedy_attribution_cache.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/greedy_attribution_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/greedy_attribution_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_controls_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_controls_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_controls_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_controls_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_controls_select.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_precision.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_previews.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_select.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/oracle_switch_visual.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/probability_budget_inputs.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/code/probability_budget_runtime.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/figures/entropy_gain_iou.svg
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/provenance.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/selection.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metrics/entropy_summary.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/overview/web/view_manifest.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/compute_cost/statistics/summary.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/300/metadata/status.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_backend.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_capture.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_checks.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_inputs.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_manage.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_recording_handoff.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_search.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_view_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/code/probability_budget_viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/compute_cost/statistics/summary.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_manage.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_models.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_view_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_completion_viewer.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/code/probability_compute_appendix.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/metadata/manifest.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/metadata/status.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/web/viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/end_to_end/web/viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/manifest.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/validation/cohort.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/validation/search_before_recording.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/web/viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/web/viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/overview/web/view_manifest.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/metrics/costs.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/metrics/summary.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/metrics/zero_shot_comparison.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/web/case_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/web/ground_truth.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/300/capped_rollouts/web/viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/metrics/costs.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/metrics/summary.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/metrics/zero_shot_comparison.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/web/case_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/web/ground_truth.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/capped_rollouts/web/viewer.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_parallel.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_parallel_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_scope.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_scope_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_smoke.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_view_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/code/temporal_mode_viewer.js
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metadata/manifest.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metrics/execution_scope.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metrics/per_query.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/metrics/summary.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/600/web/viewer.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_core.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_cost_smoke.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_smoke.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_capped_view_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_presentation.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_view_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_case_viewer.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_continue_pilot.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_runtime.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_scope.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_cumulative_view_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_ground_truth.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_ground_truth_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_mps_benchmark.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_mps_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache_check.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache_report.py
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/code/temporal_mode_prefix_cache_runtime.py
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metadata/config.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metadata/manifest.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metadata/status.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metrics/costs.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metrics/summary.json
+- 원본 부재: evidence/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/metrics/zero_shot_comparison.json
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/web/case_viewer.css
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/web/ground_truth.js
+- 원본 부재: code/experiments/zero-shot/artifacts/runs/rollout/temporal_mode_search/pilot/900/capped_rollouts/web/viewer.js
+- 원본 부재: code/experiments/zero-shot/results/rollout/event_tree_search/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/300/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/300/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/300/STRATA.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/event_tree_search/pilot/300/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/600/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/600/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/600/STRATA.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/event_tree_search/pilot/600/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/900/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/900/FINDINGS.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/900/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/900/SPEC.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/900/STRATA.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/event_tree_search/pilot/900/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/event_tree_search/pilot/overview/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/greedy_attribution/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/3/chefer_maps/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/greedy_attribution/pilot/3/chefer_maps/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/300/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/300/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/greedy_attribution/pilot/300/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/600/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/600/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/greedy_attribution/pilot/600/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/900/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/900/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/greedy_attribution/pilot/900/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/greedy_attribution/pilot/overview/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/oracle_switch/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/oracle_switch/pilot/3/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/oracle_switch/pilot/3/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/oracle_switch/pilot/overview/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/oracle_switch_controls/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/oracle_switch_controls/pilot/60/APPENDIX_ENTROPY.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/oracle_switch_controls/pilot/60/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/oracle_switch_controls/pilot/60/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/oracle_switch_controls/pilot/overview/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/probability_budget/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_COMPUTE.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/APPENDIX_OVERLAP.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/probability_budget/pilot/300/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/probability_budget/pilot/300/end_to_end/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_COMPUTE.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/APPENDIX_OVERLAP.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/probability_budget/pilot/900/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/probability_budget/pilot/900/end_to_end/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/probability_budget/pilot/overview/REPORT.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/temporal_mode_search/viewer.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/300/capped_rollouts/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/SPEC.md
+- 원본 부재: code/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/900/capped_rollouts/detail.html
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/overview/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/pilot/overview/capped_rollouts/REPORT.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/APPENDIX.md
+- 원본 부재: reports/experiments/zero-shot/results/rollout/temporal_mode_search/shared/design_principles/REPORT.md
+
+결과표 1417개 · 압축 CSV 41개 · 미확보 표 0개. [결과표 목록](supplement/TABLES.md)

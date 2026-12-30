@@ -13,10 +13,11 @@ import math
 import os
 from pathlib import Path
 from urllib.parse import quote
+from result_layout import relocate_path
 
 PROJECT = Path(__file__).resolve().parents[1]
-ARTIFACTS = PROJECT / 'artifacts/runs/rollout/oracle_switch/pilot/3'
-OUTPUT = PROJECT / 'results/rollout/oracle_switch/pilot/3'
+ARTIFACTS = PROJECT / 'artifacts/runs/intervention/oracle_switch/pilot/3'
+OUTPUT = PROJECT / 'results/intervention/oracle_switch/pilot/3'
 DIRECTIONS = ('all_video', 'top_frame_pair', 'top_spatial_cell')
 LABELS = {
     'all_video': '전체 영상', 'top_frame_pair': '선택한 frame pair',
@@ -75,7 +76,7 @@ def url(path, output, base=ARTIFACTS):
     if str(path).startswith(('http://', 'https://')):
         return str(path)
     path = Path(path)
-    path = path if path.is_absolute() else base / path
+    path = relocate_path(path if path.is_absolute() else base / path)
     return quote(os.path.relpath(path.resolve(), Path(output).resolve()), safe='/')
 
 
@@ -88,7 +89,7 @@ def existing_url(path, output, base=ARTIFACTS):
     if str(candidate).startswith(('https://', 'http://')):
         return str(candidate)
     candidate = Path(candidate)
-    candidate = candidate if candidate.is_absolute() else base / candidate
+    candidate = relocate_path(candidate if candidate.is_absolute() else base / candidate)
     return url(candidate, output) if candidate.exists() else None
 
 

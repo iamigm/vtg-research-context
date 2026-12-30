@@ -2,13 +2,13 @@
 import copy
 import json
 from urllib.request import Request,urlopen
-from temporal_mode_capped_core import *
+from search.temporal_mode_capped_core import *
 from temporal_mode_view_check import sync_playwright
 
 
 def run():
     origin='http://127.0.0.1:8780/'
-    page_url=origin+'zero-shot/results/rollout/temporal_mode_search/pilot/600/capped_rollouts/detail.html'
+    page_url=origin+'zero-shot/results/search/temporal_mode_search/pilot/600/capped_rollouts/detail.html'
     sample=read(OUT/'web/samples.json')[0]
     main=dict(id='main',ids=[1,9],text='The event happens in 1 - 3 seconds.',raw=[1.,3.],span=[1.,3.],
         raw_logp=-1.,valid=True,clipped=False)
@@ -58,7 +58,7 @@ def run():
         page.screenshot(path=str(RESULT/'preview_mobile.png'),full_page=True)
         page.set_viewport_size(dict(width=1600,height=1100))
         page.screenshot(path=str(RESULT/'preview_desktop.png'),full_page=True)
-        page.goto(origin+'zero-shot/results/rollout/temporal_mode_search/viewer.html',wait_until='networkidle')
+        page.goto(origin+'zero-shot/results/search/temporal_mode_search/viewer.html',wait_until='networkidle')
         page.wait_for_selector('#analysis-tabs button')
         assert '결과' in page.locator('#analysis-tabs').inner_text() and '보고서' in page.locator('#analysis-tabs').inner_text()
         manifest=read(LEGACY.parent.parent/'overview/web/view_manifest.json')

@@ -10,7 +10,7 @@ Qwen2.5가 초의 정수 자리를 쓸 때를 예로 보자. 바로 앞 토큰�
 
 실제 query 수는 9,404, 고유 영상 수는 4,279다. 지원 표기의 18,591개 model×query 응답에서 37,182개 model×query×endpoint 경로와 182,440개 endpoint step을 읽었다. 두 모델의 반복 응답 수를 query 수로 세지 않으며, pilot과 full을 합산하지 않는다.
 
-다른 저장 자료의 추가 확인: [다른 decoding 경로 · deterministic pilot 900](../../../../../rollout/deterministic/viewer.html?view=pilot%2F900%2FAPPENDIX_ENTROPY.md) · [고정 prefix 영상 perturbation · pilot 60](../../../../../rollout/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)
+다른 저장 자료의 추가 확인: [다른 decoding 경로 · deterministic pilot 900](../../../../../rollout/deterministic/viewer.html?view=pilot%2F900%2FAPPENDIX_ENTROPY.md) · [고정 prefix 영상 perturbation · pilot 60](../../../../../intervention/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)
 
 ## 오류를 찾은 비율과 잘못 울린 경보의 비율
 
@@ -254,7 +254,7 @@ entropy 상승과 오류의 연관성을 판단하려면 ① error-only 필터�
 별도 실험에 저장된 분기 경로와 영상 perturbation probe도 재집계했다. 아래 appendix는 원래 실험 계열과 실제 query 수 아래 보존하며 이 보고서의 표본과 합산하지 않는다.
 
 - [다른 decoding 경로 · deterministic pilot 900](../../../../../rollout/deterministic/viewer.html?view=pilot%2F900%2FAPPENDIX_ENTROPY.md)
-- [고정 prefix 영상 perturbation · pilot 60](../../../../../rollout/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)
+- [고정 prefix 영상 perturbation · pilot 60](../../../../../intervention/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)
 
 deterministic 분기에서는 강제로 선택한 token과 이후 자유 생성 step을 구분한다. 영상 probe는 동일 prefix의 비교지만 GT 후보를 겨냥한 입력 perturbation이므로 자연스러운 증거 추가·제거와 구분한다. probe의 entropy는 원본에서 고정한 30개 후보를 사용하므로 각 조건의 native top-30 entropy와 같은 값으로 섞지 않는다.
 

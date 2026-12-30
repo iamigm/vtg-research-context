@@ -72,23 +72,6 @@
       "topic_title": "Token attention"
     },
     {
-      "default": "shared/20260930/report.html",
-      "entry_count": 1,
-      "family": "audio_caption",
-      "href": "audio_caption_resources_20260930/results/resources/audio_caption/viewer.html",
-      "html_count": 1,
-      "manifest": "audio_caption_resources_20260930/artifacts/runs/resources/audio_caption/overview/web/view_manifest.json",
-      "project": "audio_caption_resources_20260930",
-      "project_label": "Audio caption resources",
-      "scopes": [
-        "shared resources"
-      ],
-      "search": "세 데이터셋의 음성 캡션 공개 자료 조사 shared/20260930/report.html shared resources",
-      "title": "Audio caption resources",
-      "topic": "resources",
-      "topic_title": "Research resources"
-    },
-    {
       "default": "full/all_sources/20261101/REPORT.md",
       "entry_count": 3,
       "family": "source_statistics",
@@ -287,6 +270,27 @@
       "topic_title": "Frame–query similarity"
     },
     {
+      "default": "pilot/300/REPORT.md",
+      "entry_count": 12,
+      "family": "greedy_attribution",
+      "href": "zero-shot/results/attribution/greedy_attribution/viewer.html",
+      "html_count": 4,
+      "manifest": "zero-shot/artifacts/runs/attribution/greedy_attribution/overview/web/view_manifest.json",
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 3 queries",
+        "pilot · 300 queries",
+        "pilot · 600 queries",
+        "pilot · 900 queries",
+        "pilot overview"
+      ],
+      "search": "Chefer decoder maps · pilot3 pilot/3/chefer_maps/detail.html pilot · 3 queries Chefer decoder maps · pilot3 pilot/3/chefer_maps/REPORT.md pilot · 3 queries Greedy attribution · pilot300 pilot/300/detail.html pilot · 300 queries Greedy attribution · 상세 정의와 층화 결과 pilot/300/APPENDIX.md pilot · 300 queries Greedy attribution · pilot300 pilot/300/REPORT.md pilot · 300 queries Greedy attribution · pilot600 pilot/600/detail.html pilot · 600 queries Greedy attribution · 상세 정의와 층화 결과 pilot/600/APPENDIX.md pilot · 600 queries Greedy attribution · pilot600 pilot/600/REPORT.md pilot · 600 queries Greedy attribution · pilot900 pilot/900/detail.html pilot · 900 queries Greedy attribution · 상세 정의와 층화 결과 pilot/900/APPENDIX.md pilot · 900 queries Greedy attribution · pilot900 pilot/900/REPORT.md pilot · 900 queries Pilot overview · attribution/greedy_attribution/pilot pilot/overview/REPORT.md pilot overview",
+      "title": "greedy attribution",
+      "topic": "attribution",
+      "topic_title": "Attribution"
+    },
+    {
       "default": "overview/REPORT.md",
       "entry_count": 2,
       "family": "all_zeroshot",
@@ -337,6 +341,42 @@
       "title": "Thinking vs Instruct",
       "topic": "baseline",
       "topic_title": "Baselines"
+    },
+    {
+      "default": "pilot/3/REPORT.md",
+      "entry_count": 3,
+      "family": "oracle_switch",
+      "href": "zero-shot/results/intervention/oracle_switch/viewer.html",
+      "html_count": 1,
+      "manifest": "zero-shot/artifacts/runs/intervention/oracle_switch/overview/web/view_manifest.json",
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 3 queries",
+        "pilot overview"
+      ],
+      "search": "Oracle switch · pilot3 pilot/3/detail.html pilot · 3 queries Oracle switch · pilot3 pilot/3/REPORT.md pilot · 3 queries Pilot overview · intervention/oracle_switch/pilot pilot/overview/REPORT.md pilot overview",
+      "title": "oracle switch",
+      "topic": "intervention",
+      "topic_title": "Intervention"
+    },
+    {
+      "default": "pilot/60/REPORT.md",
+      "entry_count": 4,
+      "family": "oracle_switch_controls",
+      "href": "zero-shot/results/intervention/oracle_switch_controls/viewer.html",
+      "html_count": 1,
+      "manifest": "zero-shot/artifacts/runs/intervention/oracle_switch_controls/overview/web/view_manifest.json",
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 60 queries",
+        "pilot overview"
+      ],
+      "search": "Visual perturbation controls · pilot60 pilot/60/detail.html pilot · 60 queries 영상 입력 개입과 entropy · pilot · 60 queries pilot/60/APPENDIX_ENTROPY.md pilot · 60 queries Visual perturbation controls · pilot60 pilot/60/REPORT.md pilot · 60 queries Pilot overview · intervention/oracle_switch_controls/pilot pilot/overview/REPORT.md pilot overview",
+      "title": "oracle switch controls",
+      "topic": "intervention",
+      "topic_title": "Intervention"
     },
     {
       "default": "full/9404/REPORT.md",
@@ -467,102 +507,6 @@
       "topic_title": "Rollout"
     },
     {
-      "default": "pilot/900/REPORT.md",
-      "entry_count": 15,
-      "family": "event_tree_search",
-      "href": "zero-shot/results/rollout/event_tree_search/viewer.html",
-      "html_count": 3,
-      "manifest": "zero-shot/artifacts/runs/rollout/event_tree_search/overview/web/view_manifest.json",
-      "project": "zero-shot",
-      "project_label": "Zero-shot",
-      "scopes": [
-        "pilot · 300 queries",
-        "pilot · 600 queries",
-        "pilot · 900 queries",
-        "pilot overview"
-      ],
-      "search": "Event proposal and tree search pilot/300/viewer.html pilot · 300 queries Appendix · 여러 장면 후보를 탐색한 효과 · pilot 300 query pilot/300/APPENDIX.md pilot · 300 queries 여러 장면 후보를 탐색한 효과 · pilot 300 query pilot/300/REPORT.md pilot · 300 queries 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 300 query pilot/300/STRATA.md pilot · 300 queries Event proposal and tree search pilot/600/viewer.html pilot · 600 queries Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query pilot/600/APPENDIX.md pilot · 600 queries 여러 장면 후보를 탐색한 효과 · pilot 600 query pilot/600/REPORT.md pilot · 600 queries 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 600 query pilot/600/STRATA.md pilot · 600 queries Event proposal and tree search pilot/900/viewer.html pilot · 900 queries Appendix · 여러 장면 후보를 탐색한 효과 · pilot 900 query pilot/900/APPENDIX.md pilot · 900 queries 장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query pilot/900/FINDINGS.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · pilot 900 query pilot/900/REPORT.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · 실험 방법 · pilot 900 query pilot/900/SPEC.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 900 query pilot/900/STRATA.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query pilot/overview/REPORT.md pilot overview",
-      "title": "Event proposal and tree search",
-      "topic": "rollout",
-      "topic_title": "Rollout"
-    },
-    {
-      "default": "pilot/300/REPORT.md",
-      "entry_count": 12,
-      "family": "greedy_attribution",
-      "href": "zero-shot/results/rollout/greedy_attribution/viewer.html",
-      "html_count": 4,
-      "manifest": "zero-shot/artifacts/runs/rollout/greedy_attribution/overview/web/view_manifest.json",
-      "project": "zero-shot",
-      "project_label": "Zero-shot",
-      "scopes": [
-        "pilot · 3 queries",
-        "pilot · 300 queries",
-        "pilot · 600 queries",
-        "pilot · 900 queries",
-        "pilot overview"
-      ],
-      "search": "Chefer decoder maps · pilot3 pilot/3/chefer_maps/detail.html pilot · 3 queries Chefer decoder maps · pilot3 pilot/3/chefer_maps/REPORT.md pilot · 3 queries Greedy attribution · pilot300 pilot/300/detail.html pilot · 300 queries Greedy attribution · 상세 정의와 층화 결과 pilot/300/APPENDIX.md pilot · 300 queries Greedy attribution · pilot300 pilot/300/REPORT.md pilot · 300 queries Greedy attribution · pilot600 pilot/600/detail.html pilot · 600 queries Greedy attribution · 상세 정의와 층화 결과 pilot/600/APPENDIX.md pilot · 600 queries Greedy attribution · pilot600 pilot/600/REPORT.md pilot · 600 queries Greedy attribution · pilot900 pilot/900/detail.html pilot · 900 queries Greedy attribution · 상세 정의와 층화 결과 pilot/900/APPENDIX.md pilot · 900 queries Greedy attribution · pilot900 pilot/900/REPORT.md pilot · 900 queries Pilot overview · rollout/greedy_attribution/pilot pilot/overview/REPORT.md pilot overview",
-      "title": "greedy attribution",
-      "topic": "rollout",
-      "topic_title": "Rollout"
-    },
-    {
-      "default": "pilot/3/REPORT.md",
-      "entry_count": 3,
-      "family": "oracle_switch",
-      "href": "zero-shot/results/rollout/oracle_switch/viewer.html",
-      "html_count": 1,
-      "manifest": "zero-shot/artifacts/runs/rollout/oracle_switch/overview/web/view_manifest.json",
-      "project": "zero-shot",
-      "project_label": "Zero-shot",
-      "scopes": [
-        "pilot · 3 queries",
-        "pilot overview"
-      ],
-      "search": "Oracle switch · pilot3 pilot/3/detail.html pilot · 3 queries Oracle switch · pilot3 pilot/3/REPORT.md pilot · 3 queries Pilot overview · rollout/oracle_switch/pilot pilot/overview/REPORT.md pilot overview",
-      "title": "oracle switch",
-      "topic": "rollout",
-      "topic_title": "Rollout"
-    },
-    {
-      "default": "pilot/60/REPORT.md",
-      "entry_count": 4,
-      "family": "oracle_switch_controls",
-      "href": "zero-shot/results/rollout/oracle_switch_controls/viewer.html",
-      "html_count": 1,
-      "manifest": "zero-shot/artifacts/runs/rollout/oracle_switch_controls/overview/web/view_manifest.json",
-      "project": "zero-shot",
-      "project_label": "Zero-shot",
-      "scopes": [
-        "pilot · 60 queries",
-        "pilot overview"
-      ],
-      "search": "Visual perturbation controls · pilot60 pilot/60/detail.html pilot · 60 queries 영상 입력 개입과 entropy · pilot · 60 queries pilot/60/APPENDIX_ENTROPY.md pilot · 60 queries Visual perturbation controls · pilot60 pilot/60/REPORT.md pilot · 60 queries Pilot overview · rollout/oracle_switch_controls/pilot pilot/overview/REPORT.md pilot overview",
-      "title": "oracle switch controls",
-      "topic": "rollout",
-      "topic_title": "Rollout"
-    },
-    {
-      "default": "pilot/300/REPORT.md",
-      "entry_count": 21,
-      "family": "probability_budget",
-      "href": "zero-shot/results/rollout/probability_budget/viewer.html",
-      "html_count": 4,
-      "manifest": "zero-shot/artifacts/runs/rollout/probability_budget/overview/web/view_manifest.json",
-      "project": "zero-shot",
-      "project_label": "Zero-shot",
-      "scopes": [
-        "pilot · 300 queries",
-        "pilot · 900 queries",
-        "pilot overview"
-      ],
-      "search": "Probability budget · pilot300 pilot/300/detail.html pilot · 300 queries Appendix · Probability budget · pilot300 pilot/300/APPENDIX.md pilot · 300 queries Compute cost · pilot300 pilot/300/APPENDIX_COMPUTE.md pilot · 300 queries 후보 구간의 중복 · pilot300 pilot/300/APPENDIX_OVERLAP.md pilot · 300 queries Probability budget · pilot300 pilot/300/REPORT.md pilot · 300 queries Probability budget · pilot300 · 실행 명세 pilot/300/SPEC.md pilot · 300 queries End-to-end completion · pilot300 pilot/300/end_to_end/detail.html pilot · 300 queries Appendix · End-to-end completion · pilot300 pilot/300/end_to_end/APPENDIX.md pilot · 300 queries End-to-end completion · pilot300 pilot/300/end_to_end/REPORT.md pilot · 300 queries End-to-end completion · pilot300 · 실행 명세 pilot/300/end_to_end/SPEC.md pilot · 300 queries Probability budget · pilot900 pilot/900/detail.html pilot · 900 queries Appendix · Probability budget · pilot900 pilot/900/APPENDIX.md pilot · 900 queries Compute cost · pilot900 pilot/900/APPENDIX_COMPUTE.md pilot · 900 queries 후보 구간의 중복 · pilot900 pilot/900/APPENDIX_OVERLAP.md pilot · 900 queries Probability budget · pilot900 pilot/900/REPORT.md pilot · 900 queries Probability budget · pilot900 · 실행 명세 pilot/900/SPEC.md pilot · 900 queries End-to-end completion · pilot900 pilot/900/end_to_end/detail.html pilot · 900 queries Appendix · End-to-end completion · pilot900 pilot/900/end_to_end/APPENDIX.md pilot · 900 queries End-to-end completion · pilot900 pilot/900/end_to_end/REPORT.md pilot · 900 queries End-to-end completion · pilot900 · 실행 명세 pilot/900/end_to_end/SPEC.md pilot · 900 queries Pilot overview · rollout/probability_budget/pilot pilot/overview/REPORT.md pilot overview",
-      "title": "probability budget",
-      "topic": "rollout",
-      "topic_title": "Rollout"
-    },
-    {
       "default": "pilot/300/REPORT.md",
       "entry_count": 4,
       "family": "stochastic",
@@ -577,27 +521,6 @@
       ],
       "search": "TimeLens · Stochastic rollout pilot/300/report.html pilot · 300 queries Appendix · 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query pilot/300/APPENDIX.md pilot · 300 queries 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query pilot/300/REPORT.md pilot · 300 queries 무작위로 답을 다섯 번 생성한 효과 · pilot 300 query pilot/overview/REPORT.md pilot overview",
       "title": "Stochastic rollout",
-      "topic": "rollout",
-      "topic_title": "Rollout"
-    },
-    {
-      "default": "pilot/900/capped_rollouts/REPORT.md",
-      "entry_count": 20,
-      "family": "temporal_mode_search",
-      "href": "zero-shot/results/rollout/temporal_mode_search/viewer.html",
-      "html_count": 4,
-      "manifest": "zero-shot/artifacts/runs/rollout/temporal_mode_search/overview/web/view_manifest.json",
-      "project": "zero-shot",
-      "project_label": "Zero-shot",
-      "scopes": [
-        "pilot · 300 queries",
-        "pilot · 600 queries",
-        "pilot · 900 queries",
-        "pilot overview",
-        "shared resources"
-      ],
-      "search": "Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/detail.html pilot · 300 queries Appendix · Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/APPENDIX.md pilot · 300 queries Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/REPORT.md pilot · 300 queries Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/SPEC.md pilot · 300 queries Temporal mode search · pilot600 pilot/600/detail.html pilot · 600 queries Appendix · Temporal mode search · pilot600 · 결과 보고서 pilot/600/APPENDIX.md pilot · 600 queries Temporal mode search · pilot600 · 결과 보고서 pilot/600/REPORT.md pilot · 600 queries Temporal mode search · pilot600 · 실행 명세 pilot/600/SPEC.md pilot · 600 queries Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/detail.html pilot · 600 queries Appendix · Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/APPENDIX.md pilot · 600 queries Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/REPORT.md pilot · 600 queries Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/SPEC.md pilot · 600 queries Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/detail.html pilot · 900 queries Appendix · Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/APPENDIX.md pilot · 900 queries Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/REPORT.md pilot · 900 queries Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/SPEC.md pilot · 900 queries Pilot overview · rollout/temporal_mode_search/pilot pilot/overview/REPORT.md pilot overview Temporal mode search · 누적 pilot300·600·900 pilot/overview/capped_rollouts/REPORT.md pilot overview Appendix · Temporal mode search: 설계 원리와 기대 효과 shared/design_principles/APPENDIX.md shared resources Temporal mode search: 설계 원리와 기대 효과 shared/design_principles/REPORT.md shared resources",
-      "title": "temporal mode search",
       "topic": "rollout",
       "topic_title": "Rollout"
     },
@@ -638,6 +561,66 @@
       "title": "Spatial–temporal allocation",
       "topic": "sampling",
       "topic_title": "Video sampling"
+    },
+    {
+      "default": "pilot/900/REPORT.md",
+      "entry_count": 15,
+      "family": "event_tree_search",
+      "href": "zero-shot/results/search/event_tree_search/viewer.html",
+      "html_count": 3,
+      "manifest": "zero-shot/artifacts/runs/search/event_tree_search/overview/web/view_manifest.json",
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 300 queries",
+        "pilot · 600 queries",
+        "pilot · 900 queries",
+        "pilot overview"
+      ],
+      "search": "Event proposal and tree search pilot/300/viewer.html pilot · 300 queries Appendix · 여러 장면 후보를 탐색한 효과 · pilot 300 query pilot/300/APPENDIX.md pilot · 300 queries 여러 장면 후보를 탐색한 효과 · pilot 300 query pilot/300/REPORT.md pilot · 300 queries 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 300 query pilot/300/STRATA.md pilot · 300 queries Event proposal and tree search pilot/600/viewer.html pilot · 600 queries Appendix · 여러 장면 후보를 탐색한 효과 · pilot 600 query pilot/600/APPENDIX.md pilot · 600 queries 여러 장면 후보를 탐색한 효과 · pilot 600 query pilot/600/REPORT.md pilot · 600 queries 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 600 query pilot/600/STRATA.md pilot · 600 queries Event proposal and tree search pilot/900/viewer.html pilot · 900 queries Appendix · 여러 장면 후보를 탐색한 효과 · pilot 900 query pilot/900/APPENDIX.md pilot · 900 queries 장면 탐색에서 좋은 답을 놓친 과정 · pilot 900 query pilot/900/FINDINGS.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · pilot 900 query pilot/900/REPORT.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · 실험 방법 · pilot 900 query pilot/900/SPEC.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · 조건별 결과 · pilot 900 query pilot/900/STRATA.md pilot · 900 queries 여러 장면 후보를 탐색한 효과 · pilot 300·600·900 query pilot/overview/REPORT.md pilot overview",
+      "title": "Event proposal and tree search",
+      "topic": "search",
+      "topic_title": "Search"
+    },
+    {
+      "default": "pilot/300/REPORT.md",
+      "entry_count": 21,
+      "family": "probability_budget",
+      "href": "zero-shot/results/search/probability_budget/viewer.html",
+      "html_count": 4,
+      "manifest": "zero-shot/artifacts/runs/search/probability_budget/overview/web/view_manifest.json",
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 300 queries",
+        "pilot · 900 queries",
+        "pilot overview"
+      ],
+      "search": "Probability budget · pilot300 pilot/300/detail.html pilot · 300 queries Appendix · Probability budget · pilot300 pilot/300/APPENDIX.md pilot · 300 queries Compute cost · pilot300 pilot/300/APPENDIX_COMPUTE.md pilot · 300 queries 후보 구간의 중복 · pilot300 pilot/300/APPENDIX_OVERLAP.md pilot · 300 queries Probability budget · pilot300 pilot/300/REPORT.md pilot · 300 queries Probability budget · pilot300 · 실행 명세 pilot/300/SPEC.md pilot · 300 queries End-to-end completion · pilot300 pilot/300/end_to_end/detail.html pilot · 300 queries Appendix · End-to-end completion · pilot300 pilot/300/end_to_end/APPENDIX.md pilot · 300 queries End-to-end completion · pilot300 pilot/300/end_to_end/REPORT.md pilot · 300 queries End-to-end completion · pilot300 · 실행 명세 pilot/300/end_to_end/SPEC.md pilot · 300 queries Probability budget · pilot900 pilot/900/detail.html pilot · 900 queries Appendix · Probability budget · pilot900 pilot/900/APPENDIX.md pilot · 900 queries Compute cost · pilot900 pilot/900/APPENDIX_COMPUTE.md pilot · 900 queries 후보 구간의 중복 · pilot900 pilot/900/APPENDIX_OVERLAP.md pilot · 900 queries Probability budget · pilot900 pilot/900/REPORT.md pilot · 900 queries Probability budget · pilot900 · 실행 명세 pilot/900/SPEC.md pilot · 900 queries End-to-end completion · pilot900 pilot/900/end_to_end/detail.html pilot · 900 queries Appendix · End-to-end completion · pilot900 pilot/900/end_to_end/APPENDIX.md pilot · 900 queries End-to-end completion · pilot900 pilot/900/end_to_end/REPORT.md pilot · 900 queries End-to-end completion · pilot900 · 실행 명세 pilot/900/end_to_end/SPEC.md pilot · 900 queries Pilot overview · search/probability_budget/pilot pilot/overview/REPORT.md pilot overview",
+      "title": "probability budget",
+      "topic": "search",
+      "topic_title": "Search"
+    },
+    {
+      "default": "pilot/900/capped_rollouts/REPORT.md",
+      "entry_count": 20,
+      "family": "temporal_mode_search",
+      "href": "zero-shot/results/search/temporal_mode_search/viewer.html",
+      "html_count": 4,
+      "manifest": "zero-shot/artifacts/runs/search/temporal_mode_search/overview/web/view_manifest.json",
+      "project": "zero-shot",
+      "project_label": "Zero-shot",
+      "scopes": [
+        "pilot · 300 queries",
+        "pilot · 600 queries",
+        "pilot · 900 queries",
+        "pilot overview",
+        "shared resources"
+      ],
+      "search": "Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/detail.html pilot · 300 queries Appendix · Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/APPENDIX.md pilot · 300 queries Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/REPORT.md pilot · 300 queries Temporal mode search · capped rollouts · pilot300 pilot/300/capped_rollouts/SPEC.md pilot · 300 queries Temporal mode search · pilot600 pilot/600/detail.html pilot · 600 queries Appendix · Temporal mode search · pilot600 · 결과 보고서 pilot/600/APPENDIX.md pilot · 600 queries Temporal mode search · pilot600 · 결과 보고서 pilot/600/REPORT.md pilot · 600 queries Temporal mode search · pilot600 · 실행 명세 pilot/600/SPEC.md pilot · 600 queries Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/detail.html pilot · 600 queries Appendix · Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/APPENDIX.md pilot · 600 queries Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/REPORT.md pilot · 600 queries Temporal mode search · capped rollouts · pilot600 pilot/600/capped_rollouts/SPEC.md pilot · 600 queries Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/detail.html pilot · 900 queries Appendix · Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/APPENDIX.md pilot · 900 queries Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/REPORT.md pilot · 900 queries Temporal mode search · capped rollouts · pilot900 pilot/900/capped_rollouts/SPEC.md pilot · 900 queries Pilot overview · search/temporal_mode_search/pilot pilot/overview/REPORT.md pilot overview Temporal mode search · 누적 pilot300·600·900 pilot/overview/capped_rollouts/REPORT.md pilot overview Appendix · Temporal mode search: 설계 원리와 기대 효과 shared/design_principles/APPENDIX.md shared resources Temporal mode search: 설계 원리와 기대 효과 shared/design_principles/REPORT.md shared resources",
+      "title": "temporal mode search",
+      "topic": "search",
+      "topic_title": "Search"
     },
     {
       "default": "pilot/300/REPORT.md",
@@ -685,7 +668,6 @@
     "zero-shot",
     "similarity",
     "analysis/failure_mode_timestamp/failure_cases",
-    "audio_caption_resources_20260930",
     "fine-tuning"
   ],
   "schema_version": 1

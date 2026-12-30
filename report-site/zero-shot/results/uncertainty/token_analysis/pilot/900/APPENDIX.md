@@ -14,4 +14,4 @@ Qwen3에 질문 900개를 제시하고, 시각을 쓰는 도중 다른 후보를
 ## 다른 실험의 저장된 자료
 
 - [다른 decoding 경로 · deterministic pilot 900](../../../../rollout/deterministic/viewer.html?view=pilot%2F900%2FAPPENDIX_ENTROPY.md)
-- [고정 prefix 영상 perturbation · pilot 60](../../../../rollout/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)
+- [고정 prefix 영상 perturbation · pilot 60](../../../../intervention/oracle_switch_controls/viewer.html?view=pilot%2F60%2FAPPENDIX_ENTROPY.md)

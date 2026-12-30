@@ -1,6 +1,6 @@
 """Cumulative reports; MD owns numeric definitions, HTML owns interaction."""
 import collections,html,math,os
-from probability_budget_core import *
+from search.probability_budget_core import *
 def metrics(vals):return [sum(vals)/len(vals)]+[sum(v>=t for v in vals)/len(vals) for t in (.3,.5,.7)] if vals else [None]*4
 def f(v,n=3):return '—' if v is None else f'{v:.{n}f}'
 def mean(vals):return sum(vals)/len(vals) if vals else None
@@ -75,7 +75,7 @@ def report():
  from result_layout import relocate_path
  state=read(OUT/'metadata/status.json');active=state.get('active_queries',300);rows=read(COHORT);scope_summaries=[];new_scope=False
  for count in [300]+([900] if active>=900 else []):
-  result=ROOT/f'results/rollout/probability_budget/pilot/{count}';artifact=ROOT/f'artifacts/runs/rollout/probability_budget/pilot/{count}';new_scope=new_scope or not result.exists();result.mkdir(parents=True,exist_ok=True);catalog=[];records=[]
+  result=ROOT/f'results/search/probability_budget/pilot/{count}';artifact=ROOT/f'artifacts/runs/search/probability_budget/pilot/{count}';new_scope=new_scope or not result.exists();result.mkdir(parents=True,exist_ok=True);catalog=[];records=[]
   for row in rows[:count]:
    key=row['sample_key'];p=OUT/'queries'/f'{key}.json';q=read(p) if p.exists() else None;original=read(SOURCE/'web/samples'/f'{key}.json');video=relocate_path((ROOT/'results/rollout/deterministic/pilot/900'/original['video']).resolve());catalog.append(dict(key=key,query=row['query'],dataset=row['dataset'],gt=row['span'][0],duration=row['duration'],video=os.path.relpath(video,ROOT.parent),complete=bool(q and q['complete']),methods=[] if q is None else list(q['methods'])))
    if q and q['complete']:records.append((row,q))
@@ -137,11 +137,11 @@ def report():
   target=result/'detail.html';tmp=target.with_name(target.name+f'.{os.getpid()}.tmp');tmp.write_text(template);tmp.replace(target)
 
  if active>=900:
-  overview=ROOT/'results/rollout/probability_budget/pilot/overview';overview.mkdir(parents=True,exist_ok=True);lines=['# Probability budget · pilot300 / pilot900 누적 비교','','같은 원자료의 중첩 cohort이며 두 범위를 독립 표본처럼 합산하지 않는다. 기본 예산1,024에서 최대 native-mass 후보를 평가한다. mIoU와R은 높을수록 좋고 괄호는 같은 범위의 greedy 대비Δpp다. 진행 중인 pilot900은 완료된 n만의 값이다.','', '| 범위 | 완료 n | 방법 | mIoU (Δpp) | R@.3 (Δpp) | R@.5 (Δpp) | R@.7 (Δpp) |','|---|---:|---|---:|---:|---:|---:|']
+  overview=ROOT/'results/search/probability_budget/pilot/overview';overview.mkdir(parents=True,exist_ok=True);lines=['# Probability budget · pilot300 / pilot900 누적 비교','','같은 원자료의 중첩 cohort이며 두 범위를 독립 표본처럼 합산하지 않는다. 기본 예산1,024에서 최대 native-mass 후보를 평가한다. mIoU와R은 높을수록 좋고 괄호는 같은 범위의 greedy 대비Δpp다. 진행 중인 pilot900은 완료된 n만의 값이다.','', '| 범위 | 완료 n | 방법 | mIoU (Δpp) | R@.3 (Δpp) | R@.5 (Δpp) | R@.7 (Δpp) |','|---|---:|---|---:|---:|---:|---:|']
   for item in scope_summaries:
    base=item['metrics']['greedy']
    for method,m in item['metrics'].items():lines.append(f'| pilot{item["scope"]} | {item["n"]} | {method} | '+' | '.join(f'{v:.4f} ({100*(v-b):+.2f})' if v is not None else '—' for v,b in zip(m,base))+' |')
-  lines+=['','[pilot300 상세](../300/REPORT.md) · [pilot900 상세](../900/REPORT.md)'];(overview/'REPORT.md').write_text('\n'.join(lines)+'\n');write(ROOT/'artifacts/runs/rollout/probability_budget/pilot/overview/metadata/source_records.json',dict(canonical=str(OUT),cohorts=[300,900],overlapping=True,default_budget=1024))
+  lines+=['','[pilot300 상세](../300/REPORT.md) · [pilot900 상세](../900/REPORT.md)'];(overview/'REPORT.md').write_text('\n'.join(lines)+'\n');write(ROOT/'artifacts/runs/search/probability_budget/pilot/overview/metadata/source_records.json',dict(canonical=str(OUT),cohorts=[300,900],overlapping=True,default_budget=1024))
  if active>=900 and len(records)==900:
   import subprocess
   subprocess.run([str(ROOT/'.venv/bin/python'),str(ROOT/'_lib/probability_budget_overlap.py')],check=True)

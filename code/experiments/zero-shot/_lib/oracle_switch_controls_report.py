@@ -12,10 +12,11 @@ from pathlib import Path
 import random
 import statistics
 from urllib.parse import quote
+from result_layout import relocate_path
 
 PROJECT = Path(__file__).resolve().parents[1]
-ARTIFACTS = PROJECT / 'artifacts/runs/rollout/oracle_switch_controls/pilot/60'
-OUTPUT = PROJECT / 'results/rollout/oracle_switch_controls/pilot/60'
+ARTIFACTS = PROJECT / 'artifacts/runs/intervention/oracle_switch_controls/pilot/60'
+OUTPUT = PROJECT / 'results/intervention/oracle_switch_controls/pilot/60'
 DATASETS = ('charades-timelens', 'activitynet-timelens', 'qvhighlights-timelens')
 DATASET_LABELS = dict(zip(DATASETS, ('Charades', 'ActivityNet', 'QVHighlights')))
 POPULATION = dict(zip(DATASETS, (277, 266, 262)))
@@ -82,7 +83,7 @@ def relative(path, output, base=ARTIFACTS):
     if str(path).startswith(('https://', 'http://')):
         return str(path)
     path = Path(path)
-    path = path if path.is_absolute() else base / path
+    path = relocate_path(path if path.is_absolute() else base / path)
     return quote(os.path.relpath(path.resolve(), Path(output).resolve()), safe='/')
 
 
@@ -437,7 +438,7 @@ def markdown(selection, status, cases, summaries, paired, artifacts, output):
         path = artifacts/'metadata'/name
         if path.exists():
             lines.append(f'- [{label}]({relative(path, output)})')
-    lines += [f'- [기존 3사례와 PNG 비교]({relative(PROJECT/"results/rollout/oracle_switch/viewer.html", output)})', '',
+    lines += [f'- [기존 3사례와 PNG 비교]({relative(PROJECT/"results/intervention/oracle_switch/viewer.html", output)})', '',
               'Query별 원본 참조·control 기록·정밀도 원자료는 결과 화면에서 선택해 연다. 기존 3개 query를 복제하거나 60개와 독립 합산하지 않는다.', '']
     return '\n'.join(lines)
 
@@ -546,7 +547,7 @@ def html_document(selection, status, cases, summaries, paired, artifacts, output
                 iou_interval = ' … '.join(fmt(x) for x in value['iou_interval']) if value['iou_interval'] else '—'
                 contrast_rows.append(['Targeted − '+LABELS[other], f'{value["n"]}/{value["selected"]}', fmt(value['rate_difference']), rate_interval,fmt(value['iou_difference']),value['iou_n'],iou_interval])
             slices.append(f'<div class="summary-slice" data-dataset="{dataset}" data-budget="{budget:g}" hidden><h3>{esc(title)} · ε₂₅₅={budget:g}</h3>{table(HEADERS, metric_rows(summaries,budget,dataset))}<details><summary>같은 query의 paired 차이</summary>{table(["비교","확정/선정 pair","전환률 차이","95% 구간","관측 IoU 차이","IoU pair n","95% 구간"],contrast_rows)}</details></div>')
-    old_view = relative(PROJECT/'results/rollout/oracle_switch/viewer.html', output)
+    old_view = relative(PROJECT/'results/intervention/oracle_switch/viewer.html', output)
     state = status.get('state', 'queued')
     precision = precision_rows(cases)
     precision_section = table(PRECISION_HEADERS, precision, classes='precision-table') if precision else '<p class="empty">사전 지정 6 query의 정밀도 진단은 아직 없습니다.</p>'

@@ -1,9 +1,10 @@
 """Automatic quantitative reports and interactive inspection for reconsideration."""
+import gzip
 import collections,csv,hashlib,json,math,os,re,shutil,statistics,subprocess,sys
 from html import escape
 from pathlib import Path
-from rollout_method_docs import formalize, refresh_spec
-from rollout_reconsideration import ROOT,OUT,REPORT,SOURCE,COHORT,CONFIG,VARIANTS,FAMILY,ANALYSIS,read,write,sha,stamp,interval,iou,clusters
+from rollout.rollout_method_docs import formalize, refresh_spec
+from rollout.rollout_reconsideration import ROOT,OUT,REPORT,SOURCE,COHORT,CONFIG,VARIANTS,FAMILY,ANALYSIS,read,write,sha,stamp,interval,iou,clusters
 LITERATURE=[
  ('Snell et al., Scaling LLM Test-Time Compute Optimally','https://arxiv.org/abs/2408.03314','proposal revision과 verifier-guided search를 구분하고, 평가·수정 연산을 포함한 예산을 비교한다. 이 pilot은 학습된 PRM을 재현하지 않으며 frozen VLM judge로 두 축을 시험한다.'),
  ('Qin et al., Pairwise Ranking Prompting','https://arxiv.org/abs/2306.17563','pairwise selection을 이용하고 두 후보의 presentation order를 뒤집어 평가한다. 문서 ranking에서 video interval selection으로 적용한 실험 설계이며 원 논문 성능의 재현이 아니다.'),
@@ -11,7 +12,7 @@ LITERATURE=[
  ('Liu et al., VideoMind','https://arxiv.org/abs/2503.13444','planner·grounder·verifier 역할의 분리를 참고한다. 해당 논문의 LoRA나 학습 가중치를 사용하지 않으므로 zero-shot workflow 비교로 한정한다.')]
 
 def init():
- from rollout_reconsideration import setup
+ from rollout.rollout_reconsideration import setup
  cohort=setup()
  (REPORT/'SPEC.md').write_text(formalize('', 'reconsideration',len(cohort),spec=True))
  if not (REPORT/'REPORT.md').exists():
@@ -58,6 +59,8 @@ def bootstrap(rows,n_boot=400,reference="greedy"):
 def report(n=900,refresh=True):
  cohort=read(COHORT)[:n];out=ROOT/'artifacts/runs'/FAMILY/'pilot'/str(n)/ANALYSIS;dest=ROOT/'results'/FAMILY/'pilot'/str(n)/ANALYSIS;dest.mkdir(parents=True,exist_ok=True);rows=[];details=[];validated=[]
  for sample in cohort:
+  summary_path=OUT/'token_traces'/sample['sample_key']/'summary.json.gz'
+  compact=json.loads(gzip.decompress(summary_path.read_bytes())) if summary_path.exists() else None
   key=sample['sample_key'];rec=read(SOURCE/'rollouts'/f'{key}.json');data=read(OUT/'responses'/f'{key}.json');assert set(data['variants'])=={v[0] for v in VARIANTS};assert data['input_hashes']==rec['input_hashes'];assert sha(data['baseline_reference'])==data['baseline_sha256']
   cs=rec['result']['candidates'];gt=sample['span'][0];greedy=interval(cs[0]);base_iou=iou(greedy,gt);groups,assignment=clusters(cs);old_cluster=assigned_cluster(greedy,groups);sensitivity={t:clusters(cs,t)[0] for t in (.3,.7)};sample_detail=dict(sample=sample,greedy=greedy,variants={},response=str(OUT/'responses'/f'{key}.json'))
   variants={'greedy':dict(answer=cs[0],cost_decision=dict(model_evaluations=0,decoder_input_tokens=cs[0]['decoder_tokens'],model_seconds=0),pool=1)}
@@ -77,7 +80,15 @@ def report(n=900,refresh=True):
     sample_detail['variants'][name]=dict(pair=pair,iou=score,delta=score-base_iou,switch=switch,same_cluster=same,method=v['method'],pool=v['pool'],model_seconds=cost['model_seconds'],model_evaluations=cost['model_evaluations'],probes=v['probes'])
     for probe in v['probes']:
      for node in probe['nodes']:
-      path=OUT/node['file'];assert path.is_file() and sha(path)==node['sha256'] and abs(node['total_probability']-1)<3e-5
+      path=OUT/node['file']
+      assert abs(node['total_probability']-1)<3e-5
+      if compact is None:
+       assert path.is_file() and sha(path)==node['sha256']
+      else:
+       entry=compact[path.name]
+       assert entry['source_sha256']==node['sha256']
+       assert entry['top30'][:10]==[[x['id'],x['after']] for x in node['top']]
+       assert abs(sum(p for i,p in entry['top30'])+entry['omitted_mass']-1)<3e-5
    validated.append(name)
   details.append(sample_detail)
  for category in ('metrics','validation','web','metadata'):(out/category).mkdir(parents=True,exist_ok=True)
@@ -125,7 +136,7 @@ def report(n=900,refresh=True):
    paths=[(p['paths']['alternative']['after_log_probability']-p['paths']['parent']['after_log_probability'])-(p['paths']['alternative']['before_log_probability']-p['paths']['parent']['before_log_probability']) for p in probes]
    text.append(f"| {name} | {axis} | {len(probes)} | {statistics.mean(x['js_divergence'] for x in roots):.6f} | {statistics.mean(x['alternative_probability_after']-x['alternative_probability_before'] for x in roots):+.6f} | {statistics.mean(logodds):+.4f} | {statistics.mean(paths):+.4f} |")
  text+=['','## 추가 분석','', '[dataset·video duration·GT ratio·교차표](STRATA.md). [video별 paired bootstrap 원자료]('+os.path.relpath(out/'metrics/paired_video_bootstrap.json',dest)+'). 동일 video query를 묶어400회 재표집했다.','', '선택만의 이득과 regeneration의 이득은 interactive detail에서 verifier/TTS selected candidate와 final answer를 비교한다. agent의 마지막 inspection 대상은 최종 선택 후보라고 간주하지 않는다. '+('qvhighlights-timelens_00507은 이 고정 cohort에 포함되어 정상 평가했다.' if any(s['sample_key']=='qvhighlights-timelens_00507' for s in cohort) else 'qvhighlights-timelens_00507은 이 고정 cohort 밖이므로 통계에서 제외했다.'),'']
- from rollout_boundary_clipping import integrate_text
+ from rollout.rollout_boundary_clipping import integrate_text
  (dest/'REPORT.md').write_text(integrate_text(formalize('\n'.join(text),'reconsideration',n),n,'reconsideration'));refresh_spec(dest,'reconsideration',n);strata=['# Stratified results · pilot'+str(n),'','mIoU와 R@0.3/0.5/0.7은 각 칸 query를 분모로 한다. n<10은 small cell, n=0은 empty다. Δ는 동일 칸의 greedy 대비다.','']
  axes=[('dataset',sorted({r['dataset'] for r in rows})),('duration',[(0,30),(30,60),(60,120),(120,180),(180,float('inf'))]),('ratio',[(0,.05),(.05,.1),(.1,.2),(.2,.4),(.4,1.000001)])]
  for axis,bins in axes:

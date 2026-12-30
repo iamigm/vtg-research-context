@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.collections import LineCollection
-from probability_budget_core import ROOT, OUT, COHORT, METHODS, BUDGETS, read, write, sha, stamp
+from search.probability_budget_core import ROOT, OUT, COHORT, METHODS, BUDGETS, read, write, sha, stamp
 
 SAMPLE='charades-timelens_00810'
 COLORS=['#2368b5','#da7900','#7954a1']
@@ -102,8 +102,8 @@ def number(x):return '—' if x is None else f'{x:.3f}'
 
 def appendix(count,rows,all_stats,examples,render_figures=True):
     stats=[x for x in all_stats if x['cohort_index']<count]
-    result=ROOT/f'results/rollout/probability_budget/pilot/{count}'
-    artifact=ROOT/f'artifacts/runs/rollout/probability_budget/pilot/{count}'
+    result=ROOT/f'results/search/probability_budget/pilot/{count}'
+    artifact=ROOT/f'artifacts/runs/search/probability_budget/pilot/{count}'
     example=dict(next(r for r in rows if r['sample_key']==SAMPLE))
     example['duration']=read(OUT/'queries'/f'{SAMPLE}.json')['input']['duration']
     example_in_scope=any(r['sample_key']==SAMPLE for r in rows[:count])
@@ -257,7 +257,7 @@ def check_viewer():
         browser=pw.chromium.launch(headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
         page=browser.new_page(viewport=dict(width=1500,height=1100));page.on('pageerror',lambda e:errors.append(str(e)))
         for count in (300,900):
-            url=base+f'/zero-shot/results/rollout/probability_budget/viewer.html?view=pilot%2F{count}%2FAPPENDIX_OVERLAP.md'
+            url=base+f'/zero-shot/results/search/probability_budget/viewer.html?view=pilot%2F{count}%2FAPPENDIX_OVERLAP.md'
             response=page.goto(url,wait_until='networkidle');assert response.status==200
             page.wait_for_selector('#report h1');assert f'pilot{count}' in page.locator('#report h1').inner_text()
             assert page.locator('#report img').count()==3
@@ -266,7 +266,7 @@ def check_viewer():
             for image in page.locator('#report img').all():assert page.request.get(image.get_attribute('src')).status==200
             assert page.locator('#reference-list a').filter(has_text='후보 구간').count()==1
             checks.append(dict(scope=count,images=3,tables=5,appendix_navigation=True))
-        folder=ROOT/'results/rollout/probability_budget/pilot/900'
+        folder=ROOT/'results/search/probability_budget/pilot/900'
         page.screenshot(path=str(folder/'preview_overlap_desktop.png'),full_page=True)
         page.set_viewport_size(dict(width=390,height=844));page.screenshot(path=str(folder/'preview_overlap_mobile.png'),full_page=True)
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2')

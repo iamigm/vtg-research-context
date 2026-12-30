@@ -9,6 +9,10 @@
   const path = decodeURIComponent(location.pathname).split('/results/').pop();
   const route = path.replace(/\/(pilot|full)\/\d+\//, '/$1/');
   const scope = location.pathname.split('/results/')[0].split('/').pop() + '/' + route;
+  // Carry forward per-view row preferences when the zero-shot topic changes.
+  const previousScope = scope.replace(
+    /^zero-shot\/(?:search|attribution|intervention)\/(?=(?:event_tree_search|temporal_mode_search|probability_budget|greedy_attribution|oracle_switch(?:_controls)?)\/)/,
+    'zero-shot/rollout/');
   const states = new Map();
   const memory = new Map();
   const text = node => node?.textContent.trim().replace(/\s+/g, ' ') || '';
@@ -28,7 +32,9 @@
   function read(key) {
     if (memory.has(key)) return memory.get(key);
     try {
-      const value = JSON.parse(localStorage.getItem(key));
+      const raw = localStorage.getItem(key);
+      const value = JSON.parse(raw === null && previousScope !== scope
+        ? localStorage.getItem(key.replace(scope, previousScope)) : raw);
       if (Array.isArray(value) && value.every(k => typeof k === 'string')) return value;
     } catch {}
     return [];
@@ -53,6 +59,7 @@
     try {
       if (reset) localStorage.removeItem(key);
       else localStorage.setItem(key, JSON.stringify(ids));
+      if (previousScope !== scope) localStorage.removeItem(key.replace(scope, previousScope));
     } catch {}
     for (const s of states.values()) if (s.key === key) apply(s);
   }

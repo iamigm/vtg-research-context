@@ -3,7 +3,7 @@ import json
 import re
 import sys
 from pathlib import Path
-from temporal_mode_scope import *
+from search.temporal_mode_scope import *
 import temporal_mode_report as original
 
 ORIGINAL_ROWS=original.per_query

@@ -1,13 +1,14 @@
 """Validate rollout candidates, compare paired baselines, and build video viewer."""
 from result_layout import relocate_path, write_result_text
-from rollout_method_docs import formalize
+from rollout.rollout_method_docs import formalize
 from pathlib import Path
 import json,statistics,hashlib,os,gzip,base64
 import numpy as np
 from timelens_paths import PILOT_SAMPLES
 from timelens_top30_report import HTML,JS
 ROOT=relocate_path(Path(__file__)).resolve().parents[1];OUT=relocate_path(ROOT/'results/timelens_rollout')
-def read(p):return json.loads(p.read_text())
+from rollout_storage import read_bytes as archive_read
+def read(p):return json.loads(archive_read(p))
 def avg(x):return statistics.mean(x)
 def build():
     config=read(relocate_path(OUT/'config.json'));samples=read(PILOT_SAMPLES);media=read(relocate_path(ROOT/'results/uncertainty/token_analysis/pilot/300/media_manifest.json'));manifest=[];records=[];steps_total=0
@@ -24,7 +25,12 @@ def build():
                     assert hashlib.sha256(relocate_path(Path(r['baseline_path'])).read_bytes()).hexdigest()==r['baseline_sha256']
                     assert r['generated_ids']==[t['token_id'] for t in r['steps']]
                     for t in r['steps']:
-                        if 'dense' in t:
+                        if 'top30' in t:
+                            assert model=='qwen25' and variant=='top_p' and r['storage']=='top30_and_selected_v1'
+                            candidates=dict(t['top30'])
+                            assert len(candidates)==30 and candidates[t['token_id']]==t['selected_probability']>0
+                            assert abs(sum(candidates.values())+t['omitted_mass']-1)<3e-5 and t['entropy_nats']>=0
+                        elif 'dense' in t:
                             d=t['dense'];arrays={k:np.frombuffer(gzip.decompress(base64.b64decode(v)),dtype='<f4') for k,v in d['arrays'].items()}
                             for k,v in d['aliases'].items():arrays[k]=arrays[v]
                             probs=arrays['probability'];assert len(probs)==d['vocab_size']
@@ -67,10 +73,10 @@ def build():
             gs=[g for g in groups if g['model']==model and g['variant']==var]
             lines.append(f"- {model} {var}: 세 벤치마크 평균 mIoU 차이 {avg([g['miou']-g['baseline_miou'] for g in gs]):+.2f} pp, 평균 고유 응답 {avg([g['mean_unique_answers'] for g in gs]):.2f}/5. Sampling 설정 변경의 관측 결과이며 후보 집합 크기만의 인과 효과는 아니다.")
     lines+=['','기존 decoder와 프레임 전처리를 유지했다. 앞선 MMCO 진단에서 sparse Decord와 순차 Decord 사이에 9개 영상의 표본 픽셀 차이가 있었으므로 입력 디코딩 품질에 관한 기존 한계도 유지된다.','',
-        '[영상·생성 단계별 전체 후보 집합 HTML](report.html) · [정량 JSON](summary.json) · [진행 로그](logs/progress.log)']
+        '[영상·생성 단계별 저장 후보 HTML](report.html) · [정량 JSON](summary.json) · [진행 로그](logs/progress.log)']
     write_result_text((relocate_path(OUT/'REPORT.md')), formalize('\n'.join(lines)+'\n','stochastic',300))
     write_result_text((relocate_path(OUT/'manifest.js')), 'window.MANIFEST='+json.dumps(manifest,ensure_ascii=False)+';\n')
-    html=HTML.replace('Full-head autoregressive top-30','Stochastic rollout · top-k / top-p').replace('Full-head top-30','Stochastic rollout').replace('전체 어휘 softmax · top-30 재정규화 없음','단계별 실제 후보 전체 · sampling 확률 / 필터 전 확률 / raw 확률')
+    html=HTML.replace('Full-head autoregressive top-30','Stochastic rollout · top-k / top-p').replace('Full-head top-30','Stochastic rollout').replace('전체 어휘 softmax · top-30 재정규화 없음','단계별 저장 후보 (Qwen2.5 top-p는 상위 30개) · sampling 확률 / 필터 전 확률 / raw 확률')
     a=html.index('<select id="mode">');b=html.index('</select>',a)+len('</select>')
     html=html[:a]+'<select id="variant"><option value="top_k">Top-k only</option><option value="top_p">Top-p only</option></select><select id="rollout">'+''.join(f'<option value="{r}">Rollout {r+1}</option>' for r in range(config['rollouts_per_variant']))+'</select>'+html[b:]
     html=html.replace('<table>', '<p><input id="candidateSearch" placeholder="후보 토큰 / ID 검색"><button id="candidatePrev">이전 후보 페이지</button><button id="candidateNext">다음 후보 페이지</button><span id="candidatePage"></span></p><table>').replace('<script src="viewer.js">','<script src="vocab/qwen25.js"></script><script src="vocab/qwen3.js"></script><script src="viewer.js">')
@@ -89,7 +95,7 @@ RENDER=r'''
 let candidateRows=[],candidatePage=0,renderSerial=0;
 async function unpack(d){if(d.decoded)return d.decoded;let arrays={};for(const [k,v] of Object.entries(d.arrays)){let bytes=Uint8Array.from(atob(v),c=>c.charCodeAt(0));let stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));arrays[k]=new Float32Array(await new Response(stream).arrayBuffer())}for(const [k,v] of Object.entries(d.aliases))arrays[k]=arrays[v];d.decoded=arrays;return arrays}
 function renderCandidates(){let term=$('candidateSearch').value.toLowerCase();let rows=term?candidateRows.filter(x=>x.token.toLowerCase().includes(term)||String(x.id)===term):candidateRows;let pages=Math.max(1,Math.ceil(rows.length/100));candidatePage=Math.min(Math.max(0,candidatePage),pages-1);$('candidatePage').textContent=(candidatePage+1)+' / '+pages+' · '+rows.length+' candidates (100/page)';$('top').replaceChildren();rows.slice(candidatePage*100,(candidatePage+1)*100).forEach((x,i)=>{let tr=document.createElement('tr');if(trace&&x.id===trace.steps[step].token_id)tr.className='selected';[candidatePage*100+i+1,x.id,visible(x.token),pct(x.probability),pct(x.prefilter_probability),pct(x.raw_probability)].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.appendChild(td)});$('top').appendChild(tr)})}
-async function render(){if(!trace)return;let serial=++renderSerial;step=Math.max(0,Math.min(trace.steps.length-1,step));let t=trace.steps[step],model=trace.model_key;$('step').value=step;[...$('tokens').children].forEach((b,i)=>b.className=i===step?'selected':'');$('stats').textContent='Step '+(step+1)+' / '+trace.steps.length+' · 선택 '+visible(t.token)+' (ID '+t.token_id+') · P '+pct(t.selected_probability)+' · 후보 전체 '+t.candidate_count+'개 / 양의 확률 '+t.positive_probability_count+'개 · 필터 전 보존 질량 '+pct(t.retained_prefilter_mass);$('top').replaceChildren();candidatePage=0;if(t.dense){let a=await unpack(t.dense);if(serial!==renderSerial)return;let ids=t.dense.ids==='all'?Array.from({length:t.dense.vocab_size},(_,i)=>i):t.dense.ids;ids.sort((x,y)=>a.probability[y]-a.probability[x]||x-y);candidateRows=ids.map(id=>({id,token:window.VOCABS[model][id]||'<unused:'+id+'>',probability:a.probability[id],prefilter_probability:a.prefilter_probability[id],raw_probability:a.raw_probability[id]}))}else candidateRows=t.candidates;renderCandidates()}
+async function render(){if(!trace)return;let serial=++renderSerial;step=Math.max(0,Math.min(trace.steps.length-1,step));let t=trace.steps[step],model=trace.model_key;$('step').value=step;[...$('tokens').children].forEach((b,i)=>b.className=i===step?'selected':'');$('stats').textContent='Step '+(step+1)+' / '+trace.steps.length+' · 선택 '+visible(t.token)+' (ID '+t.token_id+') · P '+pct(t.selected_probability)+' · 후보 전체 '+t.candidate_count+'개 / 양의 확률 '+t.positive_probability_count+'개 · 필터 전 보존 질량 '+pct(t.retained_prefilter_mass);$('top').replaceChildren();candidatePage=0;if(t.dense){let a=await unpack(t.dense);if(serial!==renderSerial)return;let ids=t.dense.ids==='all'?Array.from({length:t.dense.vocab_size},(_,i)=>i):t.dense.ids;ids.sort((x,y)=>a.probability[y]-a.probability[x]||x-y);candidateRows=ids.map(id=>({id,token:window.VOCABS[model][id]||'<unused:'+id+'>',probability:a.probability[id],prefilter_probability:a.prefilter_probability[id],raw_probability:a.raw_probability[id]}))}else if(t.top30){$('stats').textContent+=' · 저장된 상위 30개만 검색 가능 · 미표시 확률 '+pct(t.omitted_mass)+' · 전체 entropy '+t.entropy_nats.toFixed(5)+' nat';candidateRows=t.top30.map(([id,p])=>({id,token:window.VOCABS[model][id]??('<unused:'+id+'>'),probability:p,prefilter_probability:p,raw_probability:p}))}else candidateRows=t.candidates;renderCandidates()}
 $('candidateSearch').oninput=()=>{candidatePage=0;renderCandidates()};$('candidatePrev').onclick=()=>{candidatePage--;renderCandidates()};$('candidateNext').onclick=()=>{candidatePage++;renderCandidates()};
 '''
 if __name__=='__main__':build()

@@ -97,7 +97,7 @@ def main():
                     w, m = compare('B single_reuse_vs_full', full, single)
                     worst['single_reuse_vs_full'] = max(worst.get('single_reuse_vs_full', 0.), w)
                     # the composed token rows equal what the processor builds for other probe times
-                    from probability_budget_inputs import source_frames, processor_input
+                    from search.probability_budget_inputs import source_frames, processor_input
                     prior, cache, video = source_frames(dict(sample_key=row['sample_key']))
                     plan = cache['plans']['2']
                     for r in (0, 31, 63):

@@ -459,6 +459,34 @@
       "state": "public_review"
     },
     {
+      "bytes": 79752,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/300/metadata/source_records.json",
+      "source_modified_at": "2026-12-30T18:36:03.119659+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 159152,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/600/metadata/source_records.json",
+      "source_modified_at": "2026-12-30T18:36:03.116659+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 238552,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/metadata/source_records.json",
+      "source_modified_at": "2026-12-30T18:36:03.116659+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 7721,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/validation/pixel_sum_audit.json",
+      "source_modified_at": "2026-11-12T05:25:03.907677+00:00",
+      "state": "public_review"
+    },
+    {
       "bytes": 10711713,
       "links": 1,
       "source": "zero-shot/artifacts/runs/baseline/all_zeroshot/overview/metadata/sources.json",
@@ -488,6 +516,52 @@
       "sha256": "42ae32168750b9c7a34a3781c6c357807271babc211e1ffb91b3a26058a70eff",
       "source": "zero-shot/artifacts/runs/baseline/input_order/overview/consistency/validation/viewer_source_audit.json",
       "source_modified_at": "2026-10-23T12:49:02.390537+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 28470,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/analyses/preview_manifest.json",
+      "source_modified_at": "2026-11-13T09:39:24.486280+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 140226,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json",
+      "source_modified_at": "2026-11-13T09:08:35.696959+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 145504,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/charades-timelens_00810.json",
+      "source_modified_at": "2026-11-13T09:09:00.286840+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 166252,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/qvhighlights-timelens_00229.json",
+      "source_modified_at": "2026-11-13T09:07:56.385148+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 22025,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/entropy_sources.json",
+      "sha256": "770f99d57e7ac479eaf4a1cef6174ee8ffcc18d9a1164da8fad98bab4e65c46d",
+      "source": "zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metadata/entropy_sources.json",
+      "source_modified_at": "2026-12-30T18:36:03.112659+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 266,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/validation/entropy_checks.json",
+      "sha256": "72747d9b4a9ed1388ec15f0ac2bdff53379daf1ebf903c6982c80ce3c9f45b53",
+      "source": "zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/validation/entropy_checks.json",
+      "source_modified_at": "2026-11-16T15:51:16.313262+00:00",
       "state": "stored"
     },
     {
@@ -963,96 +1037,6 @@
       "state": "stored"
     },
     {
-      "bytes": 78548,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/300/metadata/source_records.json",
-      "source_modified_at": "2026-11-12T23:47:04.047782+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 156748,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/600/metadata/source_records.json",
-      "source_modified_at": "2026-11-12T23:47:18.203725+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 234948,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/metadata/source_records.json",
-      "source_modified_at": "2026-11-12T23:47:39.176641+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 7721,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/greedy_attribution/pilot/900/validation/pixel_sum_audit.json",
-      "source_modified_at": "2026-11-12T05:25:03.907677+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 28470,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/analyses/preview_manifest.json",
-      "source_modified_at": "2026-11-13T09:39:24.486280+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 140226,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json",
-      "source_modified_at": "2026-11-13T09:08:35.696959+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 145504,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/queries/charades-timelens_00810.json",
-      "source_modified_at": "2026-11-13T09:09:00.286840+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 166252,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/oracle_switch/pilot/3/queries/qvhighlights-timelens_00229.json",
-      "source_modified_at": "2026-11-13T09:07:56.385148+00:00",
-      "state": "public_review"
-    },
-    {
-      "bytes": 21415,
-      "links": 1,
-      "path": "archive/linked/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/entropy_sources.json",
-      "sha256": "3eb68c1216b5b85c3a8f8d3feee825fc0dfa1668fcba1f60f0497f3ff8e1e2f1",
-      "source": "zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/metadata/entropy_sources.json",
-      "source_modified_at": "2026-11-16T15:52:14.221998+00:00",
-      "state": "stored"
-    },
-    {
-      "bytes": 266,
-      "links": 1,
-      "path": "archive/linked/zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/validation/entropy_checks.json",
-      "sha256": "72747d9b4a9ed1388ec15f0ac2bdff53379daf1ebf903c6982c80ce3c9f45b53",
-      "source": "zero-shot/artifacts/runs/rollout/oracle_switch_controls/pilot/60/validation/entropy_checks.json",
-      "source_modified_at": "2026-11-16T15:51:16.313262+00:00",
-      "state": "stored"
-    },
-    {
-      "bytes": 3102110,
-      "links": 1,
-      "path": "archive/linked/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/interval_overlap.json",
-      "sha256": "0592042853f65cb61a11cdad461cb90ffa550aeca9a57e6469f7c2f73651e5aa",
-      "source": "zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/interval_overlap.json",
-      "source_modified_at": "2026-11-16T11:22:39.581237+00:00",
-      "state": "stored"
-    },
-    {
-      "bytes": 800438,
-      "links": 1,
-      "source": "zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/validation/interval_overlap.json",
-      "source_modified_at": "2026-11-16T11:22:39.587236+00:00",
-      "state": "public_review"
-    },
-    {
       "bytes": 539381,
       "links": 1,
       "source": "zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/diagnostics/discarded_2fps_8fps_spatial_audit.json",
@@ -1073,6 +1057,22 @@
       "links": 1,
       "source": "zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/validation/recovery_20261103.json",
       "source_modified_at": "2026-11-03T06:04:39.129711+00:00",
+      "state": "public_review"
+    },
+    {
+      "bytes": 3102110,
+      "links": 1,
+      "path": "archive/linked/zero-shot/artifacts/runs/search/probability_budget/pilot/900/analyses/interval_overlap.json",
+      "sha256": "0592042853f65cb61a11cdad461cb90ffa550aeca9a57e6469f7c2f73651e5aa",
+      "source": "zero-shot/artifacts/runs/search/probability_budget/pilot/900/analyses/interval_overlap.json",
+      "source_modified_at": "2026-11-16T11:22:39.581237+00:00",
+      "state": "stored"
+    },
+    {
+      "bytes": 800438,
+      "links": 1,
+      "source": "zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/interval_overlap.json",
+      "source_modified_at": "2026-11-16T11:22:39.587236+00:00",
       "state": "public_review"
     },
     {
