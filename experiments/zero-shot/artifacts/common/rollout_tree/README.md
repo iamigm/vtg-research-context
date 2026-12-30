@@ -22,7 +22,7 @@ def probabilities(tree, token_path):
         yield p
 ```
 
-[생성기](../../../_lib/rollout_tree_build.py)와 [리더](../../../_lib/rollout_tree.py)를 참조한다. 후보 참조표의 token_path는 JSON 배열이다. sample_key로 찾은 루트에서 배열 순서대로 따라간다. 방법별 ordinal과 판정, 구간은 실험 폴더에 남긴다. 후보 경로는 종료 토큰까지 검증한다.
+[생성기](../../../_lib/rollout_tree/build.py)와 [리더](../../../_lib/rollout_tree/__init__.py)를 참조한다. 후보 참조표의 token_path는 JSON 배열이다. sample_key로 찾은 루트에서 배열 순서대로 따라간다. 방법별 ordinal과 판정, 구간은 실험 폴더에 남긴다. 후보 경로는 종료 토큰까지 검증한다.
 
 새 가지는 동일 입력과 기존 접두사를 대조한 뒤 서버 트리에만 붙인다. 90,000,000바이트를 넘는 데이터셋은 서버에서 질의 경계로 나눈다. 파일명은 dataset.001.jsonl.xz부터 시작한다. 모든 질의와 해시 검사를 통과하고 history.csv를 확정한 작업만 한 번 게시한다. 뷰어와 보고서가 직접 읽는 자료는 유지한다.
 
@@ -32,7 +32,7 @@ def probabilities(tree, token_path):
 
 #### [qwen3vl8b-instruct_fps2_px100352_video-query](qwen3vl8b-instruct_fps2_px100352_video-query/)
 
-deterministic/pilot/900 · probability_budget/pilot/900 · temporal_mode_search/pilot/900/capped_rollouts · rollout_tree/pilot/900 · baseline_precision_9
+rollout/deterministic/pilot/900 · search/probability_budget/pilot/900 · search/temporal_mode_search/pilot/900/capped_rollouts · rollout/rollout_tree/pilot/900 · baseline_precision_9
 
 | 데이터셋 | 질의 | 가지 | 노드 | 말단 | XZ 바이트 |
 |---|---:|---:|---:|---:|---:|
@@ -46,5 +46,5 @@ Probability Budget 900 · 후보 320,917행 · 질의별 토큰 ID 경로 합계
 
 | 원래 경로 | 대신하는 트리 | 날짜 (KST) | 후보 참조 |
 |---|---|---|---|
-| experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz | [experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/](qwen3vl8b-instruct_fps2_px100352_video-query/) | 2026-12-30 | [후보 순서와 토큰 경로](../../runs/rollout/probability_budget/pilot/900/analyses/candidate_paths.csv.gz) |
+| experiments/zero-shot/artifacts/runs/rollout/probability_budget/pilot/900/analyses/measured_candidates.csv.gz | [experiments/zero-shot/artifacts/common/rollout_tree/qwen3vl8b-instruct_fps2_px100352_video-query/](qwen3vl8b-instruct_fps2_px100352_video-query/) | 2026-12-30 | [후보 순서와 토큰 경로](../../runs/search/probability_budget/pilot/900/analyses/candidate_paths.csv.gz) |
 <!-- /rollout collection -->
