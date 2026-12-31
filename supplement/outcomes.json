@@ -25831,7 +25831,7 @@
   },
   "schema": 1,
   "studio": {
-    "commit": "873f1a31cc49f168dd008ec0d0a6d79de96f1732",
+    "commit": "b1c2e2f02994e42fd34524677b314dda211aee7d",
     "manifest": "1fef68c72c963e716c35e57bbc8a92764cccea62",
     "moved": {
       "experiments/_lib/build_index.py": "a8818c513ce533e7d3359cf6980d9683afd07fbe",
