@@ -1,6 +1,2163 @@
 {
   "files": [
     {
+      "blob": "supplement/measurements/experiments/README.md",
+      "bytes": 4129,
+      "kind": "result_file",
+      "path": "experiments/README.md",
+      "provenance": {
+        "role": "documentation",
+        "sanitized": true
+      },
+      "sha256": "e9ae041d44811cc73df965f98bc73507c7f1db757b552cfab9fd5310cdc38c4b",
+      "source_sha256": "85ec5d70886a0948336d15109e4f6e9934115c7195ba36224bc18cb525c5b0ac"
+    },
+    {
+      "blob": "supplement/measurements/experiments/_shared/timelens/vendor/TimeLens/training/data/__init__.py",
+      "bytes": 297,
+      "kind": "result_file",
+      "path": "experiments/_shared/timelens/vendor/TimeLens/training/data/__init__.py",
+      "provenance": {
+        "license": "experiments/_shared/timelens/vendor/TimeLens/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "1c19d901bd3c4a8336c2d1e92ef54176931efeb55532201607c5cd57413ae97b",
+      "source_sha256": "1c19d901bd3c4a8336c2d1e92ef54176931efeb55532201607c5cd57413ae97b"
+    },
+    {
+      "blob": "supplement/measurements/experiments/_shared/timelens/vendor/TimeLens/training/data/collator.py",
+      "bytes": 1648,
+      "kind": "result_file",
+      "path": "experiments/_shared/timelens/vendor/TimeLens/training/data/collator.py",
+      "provenance": {
+        "license": "experiments/_shared/timelens/vendor/TimeLens/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "712f9b765ebcdac0f1f6e83f24791b8a93f1bdfb951d51b5ebcbf54b832cae19",
+      "source_sha256": "712f9b765ebcdac0f1f6e83f24791b8a93f1bdfb951d51b5ebcbf54b832cae19"
+    },
+    {
+      "blob": "supplement/measurements/experiments/_shared/timelens/vendor/TimeLens/training/data/grounding.py",
+      "bytes": 12284,
+      "kind": "result_file",
+      "path": "experiments/_shared/timelens/vendor/TimeLens/training/data/grounding.py",
+      "provenance": {
+        "license": "experiments/_shared/timelens/vendor/TimeLens/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "356d6466f407554f2539d39c2b90d3a63544a20ea26aa8849bb919137fd86285",
+      "source_sha256": "356d6466f407554f2539d39c2b90d3a63544a20ea26aa8849bb919137fd86285"
+    },
+    {
+      "blob": "supplement/measurements/experiments/_shared/timelens/vendor/TimeLens/training/data/hybrid.py",
+      "bytes": 2450,
+      "kind": "result_file",
+      "path": "experiments/_shared/timelens/vendor/TimeLens/training/data/hybrid.py",
+      "provenance": {
+        "license": "experiments/_shared/timelens/vendor/TimeLens/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "433a49d9d556e2df577d026b54456e935317d4452432694c558468075e5518ff",
+      "source_sha256": "433a49d9d556e2df577d026b54456e935317d4452432694c558468075e5518ff"
+    },
+    {
+      "blob": "supplement/measurements/experiments/_shared/timelens/vendor/TimeLens/training/data/inference_collator.py",
+      "bytes": 2313,
+      "kind": "result_file",
+      "path": "experiments/_shared/timelens/vendor/TimeLens/training/data/inference_collator.py",
+      "provenance": {
+        "license": "experiments/_shared/timelens/vendor/TimeLens/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "b3aa2ea8c144f0871e460749643a4286b460da4642bbd4b717abd392f7da9456",
+      "source_sha256": "b3aa2ea8c144f0871e460749643a4286b460da4642bbd4b717abd392f7da9456"
+    },
+    {
+      "blob": "supplement/measurements/experiments/_shared/timelens/vendor/TimeLens/training/data/preprocess.py",
+      "bytes": 4322,
+      "kind": "result_file",
+      "path": "experiments/_shared/timelens/vendor/TimeLens/training/data/preprocess.py",
+      "provenance": {
+        "license": "experiments/_shared/timelens/vendor/TimeLens/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "812db16d8820f0e74a1063c2f79734387c80859d08c422b19c4463f06b660646",
+      "source_sha256": "812db16d8820f0e74a1063c2f79734387c80859d08c422b19c4463f06b660646"
+    },
+    {
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/common/configs/environment.freeze.txt",
+      "bytes": 1444,
+      "kind": "result_file",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/common/configs/environment.freeze.txt",
+      "provenance": {
+        "role": "dependencies",
+        "sanitized": true
+      },
+      "sha256": "c3e5ca32722fcdcd2ff7740ab6e8ae99186f5a7f57a6376750007ed12c745d6c",
+      "source_sha256": "b74797a04cc106bbf2a3bcc50a74957429b342db1a9c491c9b16a63def7b7242"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "c5ffc1e4fc309d741901ed5da6e0be9f018996524269d278ee7b510ec8b2dbc7",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__81VSN__0.json",
+        "source_bytes": 2101,
+        "source_files": 1,
+        "uncompressed_bytes": 1231
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__81VSN__0.json.measurements.gz",
+      "bytes": 642,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__81VSN__0.json.measurements.gz",
+      "sha256": "8ebd0825d1b460eee7ec16dc701eccdc5e66933e165afa56da1769de84e5d0ab",
+      "source_sha256": "5c2775bd3c2dd4803f2a2598655b4cedb22988aa42fb2162b218b06b324e7137"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "5b4e56d481f9d6d01a8895972b3e7b3a36ae9cd9de246b1cddd6b3e6f7e1e114",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PRTAJ__3.json",
+        "source_bytes": 2092,
+        "source_files": 1,
+        "uncompressed_bytes": 1237
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PRTAJ__3.json.measurements.gz",
+      "bytes": 642,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PRTAJ__3.json.measurements.gz",
+      "sha256": "61d442b0d5b193f7abe675d767cf15e339aa945b6bc1f76f9a657fe07c417633",
+      "source_sha256": "38aacb12c911324531aca4aa0c5c99becb42764bbc0208c99e661cbba8b834a2"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "6d915f78bc621b188fb7aa9a140917ced5a46ab4ef84e9029e8cd4f6b852ee4f",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PZ0ND__0.json",
+        "source_bytes": 1963,
+        "source_files": 1,
+        "uncompressed_bytes": 1114
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PZ0ND__0.json.measurements.gz",
+      "bytes": 460,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__PZ0ND__0.json.measurements.gz",
+      "sha256": "434bcf9bb780a6b6eb19975a184586a9ae1ed08dfab2581fa775006c326ad997",
+      "source_sha256": "3d3838987e4e370997a36ed15fc18a8af31cd813dc9167ea4f81a309465a8c35"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "92c3f7c90b4a9ece13ec42542172f472f293dd91361e3d6c833503ebcc7258b5",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TCJWE__0.json",
+        "source_bytes": 1983,
+        "source_files": 1,
+        "uncompressed_bytes": 1117
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TCJWE__0.json.measurements.gz",
+      "bytes": 483,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TCJWE__0.json.measurements.gz",
+      "sha256": "1e332e7ae1f28cd147f2e99aacc927f3ff5c7241462d4971302629854a6d9ee2",
+      "source_sha256": "07d02042cb4642412be12ae60e0c19e20d752ba0a2b5558c70f07882e844f75d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "b3aa1ba90393b9f9e70d19b968a5c56b7b84e41fc87f4a60a3f3f50c4f62ef41",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TIWRY__0.json",
+        "source_bytes": 1940,
+        "source_files": 1,
+        "uncompressed_bytes": 1083
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TIWRY__0.json.measurements.gz",
+      "bytes": 483,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/charades-timelens__TIWRY__0.json.measurements.gz",
+      "sha256": "2e44dacb733f254036ca42851fdf7cff1543ccaa27b6281b66b3cac84cb5e2ec",
+      "source_sha256": "9e77e369a4a343484d9d5659390eaa55e6ead09e9d130b3639c97610c9ab5116"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "3143d2b44d78763860282d9bbf6a0e5f4947fbe6db07fb9c1bb51d3dcb960d7d",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__71Fa81Wr-dE_360.0_510.0__0.json",
+        "source_bytes": 2101,
+        "source_files": 1,
+        "uncompressed_bytes": 1181
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__71Fa81Wr-dE_360.0_510.0__0.json.measurements.gz",
+      "bytes": 549,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__71Fa81Wr-dE_360.0_510.0__0.json.measurements.gz",
+      "sha256": "8f9f33b01665b8e2d001adbd66bb1072d6dc463d821c32274100c873a236eb27",
+      "source_sha256": "ef545fcd7476f652683ac2f429492b9ee90c5faf404345f9478079a1bf226882"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "8a02ecc0124ee07abfe3ff33761d524246be183eea50ba84b8cad55b155b2f7e",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__A_MFAuOwK5k_360.0_510.0__0.json",
+        "source_bytes": 2046,
+        "source_files": 1,
+        "uncompressed_bytes": 1143
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__A_MFAuOwK5k_360.0_510.0__0.json.measurements.gz",
+      "bytes": 519,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__A_MFAuOwK5k_360.0_510.0__0.json.measurements.gz",
+      "sha256": "3709da02cd631149a7ea79c87b9a607e8c6092c2c240fd9ee3bd812c30b1b006",
+      "source_sha256": "23e93077bfee4ed3936f6c9d355c48377035c1aab6c9867227f0f8804f00dc31"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "025ef58e752cac7cc57fdc2e88be933a70773ffaae11fb6889d6a1e6b6824c66",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__hm4l6e_V-hQ_360.0_510.0__0.json",
+        "source_bytes": 2159,
+        "source_files": 1,
+        "uncompressed_bytes": 1235
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__hm4l6e_V-hQ_360.0_510.0__0.json.measurements.gz",
+      "bytes": 593,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__hm4l6e_V-hQ_360.0_510.0__0.json.measurements.gz",
+      "sha256": "9dd9f0a5c2e0ec41cd6a2725ac2e7438c71feb1958014cfc35ac81d32f19027a",
+      "source_sha256": "335d568b1d719ff5e3d6055752e4ab57b01718da9a0065c7c726a70cd92fe9e7"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "d0ce62e766ecd1af43e2f2272cc79b5ba692a0490c2cd8edbd4cc2b02daf968b",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3
+        },
+        "records": 1,
+        "source": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__trcIoufeEgM_210.0_360.0__0.json",
+        "source_bytes": 2036,
+        "source_files": 1,
+        "uncompressed_bytes": 1140
+      },
+      "blob": "supplement/measurements/experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__trcIoufeEgM_210.0_360.0__0.json.measurements.gz",
+      "bytes": 516,
+      "kind": "extracted_result",
+      "path": "experiments/analysis/failure_mode_timestamp/failure_cases/artifacts/runs/failure_modes/input_settings/pilot/200/data/cases/qvhighlights-timelens__trcIoufeEgM_210.0_360.0__0.json.measurements.gz",
+      "sha256": "108aed1a44bcec24bd63be51c232e5d9efef6cba3537b9d0f96d52caaae00e86",
+      "source_sha256": "beb0b2a3b4259971fe45ca8641eae8e62cfc2c474297302b72970131fac50b00"
+    },
+    {
+      "blob": "supplement/measurements/experiments/artifacts/README.md",
+      "bytes": 1315,
+      "kind": "result_file",
+      "path": "experiments/artifacts/README.md",
+      "provenance": {
+        "role": "documentation",
+        "sanitized": false
+      },
+      "sha256": "d094c2651ebd919c7f219b3e2d3e2d92d6c25c7fb0cb09e43f680505f6f68416",
+      "source_sha256": "d094c2651ebd919c7f219b3e2d3e2d92d6c25c7fb0cb09e43f680505f6f68416"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/data/__init__.py",
+      "bytes": 498,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/data/__init__.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "25a6c50259e6720f5ce3a519a3982e0dd1ebef5a0eb9d912050f930c8a86073b",
+      "source_sha256": "25a6c50259e6720f5ce3a519a3982e0dd1ebef5a0eb9d912050f930c8a86073b"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/data/base.py",
+      "bytes": 10136,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/data/base.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "cc8b4e1424cbebf66ac4a231fc2858a1e6b13248fb8d97827c2c53ed240466ce",
+      "source_sha256": "cc8b4e1424cbebf66ac4a231fc2858a1e6b13248fb8d97827c2c53ed240466ce"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/data/charades.py",
+      "bytes": 5453,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/data/charades.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "f066071df6189a3b87de3071f79df3795b82d171923fc180bd91b0a7e3f1690d",
+      "source_sha256": "f066071df6189a3b87de3071f79df3795b82d171923fc180bd91b0a7e3f1690d"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/data/coco.py",
+      "bytes": 6262,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/data/coco.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "bf97f1376221061bc5658057cf763712b18b7591da1213440847ef0b0c25117b",
+      "source_sha256": "bf97f1376221061bc5658057cf763712b18b7591da1213440847ef0b0c25117b"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/data/qvhighlights.py",
+      "bytes": 4951,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/data/qvhighlights.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "d44b830a65897f2e4963a29ce833565a8f684a03cf8aaffccc5531adcc37aaa6",
+      "source_sha256": "d44b830a65897f2e4963a29ce833565a8f684a03cf8aaffccc5531adcc37aaa6"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/models/__init__.py",
+      "bytes": 503,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/models/__init__.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "c20287f3b28768f003099ecd453546110e3c3c63b8b41566086bc04f6744feb5",
+      "source_sha256": "c20287f3b28768f003099ecd453546110e3c3c63b8b41566086bc04f6744feb5"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/models/base.py",
+      "bytes": 22040,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/models/base.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "c69930698604f0aca0482f7ac65e4e7a3cdae7d7f9fe3020bdca9a893fc165d0",
+      "source_sha256": "c69930698604f0aca0482f7ac65e4e7a3cdae7d7f9fe3020bdca9a893fc165d0"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/models/internvl.py",
+      "bytes": 16070,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/models/internvl.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "0f5d49a72adde33b2656888cda2628dc411b9426e38b9ba2c3ea13ecdcfc7073",
+      "source_sha256": "0f5d49a72adde33b2656888cda2628dc411b9426e38b9ba2c3ea13ecdcfc7073"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/_lib/vendor/MTLA/mtla/models/qwen3vl.py",
+      "bytes": 28520,
+      "kind": "result_file",
+      "path": "experiments/attention/_lib/vendor/MTLA/mtla/models/qwen3vl.py",
+      "provenance": {
+        "license": "experiments/attention/_lib/vendor/MTLA/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "789f1d509c41afe23c9e52055e289968af232f93a9a77c3d8d3f3fa3dc49431d",
+      "source_sha256": "789f1d509c41afe23c9e52055e289968af232f93a9a77c3d8d3f3fa3dc49431d"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/artifacts/common/provenance/environment.freeze.txt",
+      "bytes": 1444,
+      "kind": "result_file",
+      "path": "experiments/attention/artifacts/common/provenance/environment.freeze.txt",
+      "provenance": {
+        "role": "dependencies",
+        "sanitized": true
+      },
+      "sha256": "c3e5ca32722fcdcd2ff7740ab6e8ae99186f5a7f57a6376750007ed12c745d6c",
+      "source_sha256": "b74797a04cc106bbf2a3bcc50a74957429b342db1a9c491c9b16a63def7b7242"
+    },
+    {
+      "blob": "supplement/measurements/experiments/attention/artifacts/runs/input_order/timelens_thinking/pilot/300/data/migration_to_live/source_replay.py",
+      "bytes": 25267,
+      "kind": "result_file",
+      "path": "experiments/attention/artifacts/runs/input_order/timelens_thinking/pilot/300/data/migration_to_live/source_replay.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": true
+      },
+      "sha256": "8e493a90fc27cf1c7c968a0a56009e7ce1496c3b6d12dcfcc7fa957366d525cd",
+      "source_sha256": "eb38fbaea413908daeaf36b0c7608294c248b665cb8265637f7b6286bc52e1b2"
+    },
+    {
+      "blob": "supplement/measurements/experiments/dataset_metadata/README.md",
+      "bytes": 642,
+      "kind": "result_file",
+      "path": "experiments/dataset_metadata/README.md",
+      "provenance": {
+        "role": "documentation",
+        "sanitized": true
+      },
+      "sha256": "5faccf2cc46da2231fb0e826b627905c778b62caa7d6642944d9897cc868c92b",
+      "source_sha256": "29be3875d116f5882d9bcf33989ad5a4ff278228128d1f26b3de34ae4f272607"
+    },
+    {
+      "blob": "supplement/measurements/experiments/dataset_metadata/artifacts/README.md",
+      "bytes": 1380,
+      "kind": "result_file",
+      "path": "experiments/dataset_metadata/artifacts/README.md",
+      "provenance": {
+        "role": "documentation",
+        "sanitized": false
+      },
+      "sha256": "11e6ddf20013d86997d199b1299a6773c8d65156ea8411a60080acded434efca",
+      "source_sha256": "11e6ddf20013d86997d199b1299a6773c8d65156ea8411a60080acded434efca"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/README.md",
+      "bytes": 18794,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/README.md",
+      "provenance": {
+        "role": "documentation",
+        "sanitized": false
+      },
+      "sha256": "4cad8c4838d2c2f3baf9ccd4dceb34683f2fa444378580a492dbd2037d31fb52",
+      "source_sha256": "4cad8c4838d2c2f3baf9ccd4dceb34683f2fa444378580a492dbd2037d31fb52"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/common/split_sources/prior-timelens/source/cohort.py",
+      "bytes": 12113,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/common/split_sources/prior-timelens/source/cohort.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "982975e26ca492e0233177d7d47b3be226aa06c7bf34ba22c01b5b98325f19a7",
+      "source_sha256": "982975e26ca492e0233177d7d47b3be226aa06c7bf34ba22c01b5b98325f19a7"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/common/split_sources/prior-timelens/source/runtime.py",
+      "bytes": 8655,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/common/split_sources/prior-timelens/source/runtime.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "b082e193ccd828cea33e2d70c0098d8b2cb04186fda26a5fc3c81359e6d88736",
+      "source_sha256": "b082e193ccd828cea33e2d70c0098d8b2cb04186fda26a5fc3c81359e6d88736"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "0b8ac0cb9dfb58437efa0a3370af0001aa9c3694b7780a1420156755f7adaec4",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_1.jsonl",
+        "source_bytes": 410108,
+        "source_files": 1,
+        "uncompressed_bytes": 319360
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_1.jsonl.measurements.gz",
+      "bytes": 82438,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_1.jsonl.measurements.gz",
+      "sha256": "372b9e96be896f06da0bdfbfe05c6ef19cad0487dbb6b0ac8a8e710f8a1557a9",
+      "source_sha256": "efb1f35771ab7486666c6784e72844c08db7de39bec6783cb431fc34eeb80f61"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "f9fd605fe5788727ce5a5f0c5ebba30a97a7302b115d486ebd8597e4bb4f26ab",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_2.jsonl",
+        "source_bytes": 410152,
+        "source_files": 1,
+        "uncompressed_bytes": 319390
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_2.jsonl.measurements.gz",
+      "bytes": 82675,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_2.jsonl.measurements.gz",
+      "sha256": "143969e55e965ea0430658576796a9a87386542eb54bd3e99c8fd6a07d8710d0",
+      "source_sha256": "cdac9851e2157afb38fb7791e2148c16cdaca2b984a23c1ec51bb135e4d21ac8"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "aef1902e65e8f941ec2cb93fcfc967d16e4aa453581b33b1696bb3f573079003",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_3.jsonl",
+        "source_bytes": 410194,
+        "source_files": 1,
+        "uncompressed_bytes": 319406
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_3.jsonl.measurements.gz",
+      "bytes": 82775,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_3.jsonl.measurements.gz",
+      "sha256": "89469abd64be6df327ea0246a9d39e9b13ee2eced3728beab95ec6bc253878b5",
+      "source_sha256": "b5d3186781b17c43b105d72d93d08200264031490eb72bbd184253aa632efc4c"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "7f967e178ef07358174960a6b17e9cb5f3afb1cf9413e9b731a505fd5a6de159",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_4.jsonl",
+        "source_bytes": 410133,
+        "source_files": 1,
+        "uncompressed_bytes": 319391
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_4.jsonl.measurements.gz",
+      "bytes": 82345,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_4.jsonl.measurements.gz",
+      "sha256": "b17393cf7a9793be425e30f9a04d0e3efc63448d97f0faaf1f7248546efedb78",
+      "source_sha256": "e34361f6423a51f9e7ebe24e606187caf18839d4823508055597c329fc7725c6"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "b39df0ccb6d03a94fe289b8aae002043b4d7f9cc360ca57e4e92467c4f7aa34e",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_5.jsonl",
+        "source_bytes": 410124,
+        "source_files": 1,
+        "uncompressed_bytes": 319399
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_5.jsonl.measurements.gz",
+      "bytes": 82015,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/A/epoch_5.jsonl.measurements.gz",
+      "sha256": "9cf7716c9b8f50f171121e40813df24d8f58a658a84fcf1e325c64cc6c64cfc2",
+      "source_sha256": "37b60578e59d694240c432748ed126f5805bb3a64867d3bb5e48fa5644b6b75d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "dacc52964ed46992280d4b4fa55a26679642d2943a67782e88cd3c361c13fd35",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_1.jsonl",
+        "source_bytes": 410148,
+        "source_files": 1,
+        "uncompressed_bytes": 319386
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_1.jsonl.measurements.gz",
+      "bytes": 82684,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_1.jsonl.measurements.gz",
+      "sha256": "c85fba26b53705cfb8d13e04f872d41ad2108e09a04c82ecc97ad38f39de1376",
+      "source_sha256": "f029758e1cd067d20c37aa8358b8f96097d16b54f0f4450cb57b2bbbb2636ff8"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "808d235f2def980a60294040fa013a7af2870f88f7ca6265f274f64bcb6d02ee",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_2.jsonl",
+        "source_bytes": 410158,
+        "source_files": 1,
+        "uncompressed_bytes": 319380
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_2.jsonl.measurements.gz",
+      "bytes": 82715,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_2.jsonl.measurements.gz",
+      "sha256": "9e3a03eb40ae0292a3fb95239bf234fec830758ba9a8c625fbd8eb8a72482a0b",
+      "source_sha256": "69696c3e7d3f679279e9b4251f09e47e7cbd8deb122fba097d61a5bd0eb7f36f"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "8e07fb9f3a43d53f3c131c9251532c01e561872cd4f5f29f9148907913b536e9",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_3.jsonl",
+        "source_bytes": 410203,
+        "source_files": 1,
+        "uncompressed_bytes": 319415
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_3.jsonl.measurements.gz",
+      "bytes": 82785,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_3.jsonl.measurements.gz",
+      "sha256": "a6884fefdc0fb998ce05324d8f9e9e636c713582e49f06c534e5033a16582145",
+      "source_sha256": "f4b49aedbcdb2e2145565a86a59face07e6a957902a687adaaa021935e2267e6"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "1b0f50099565b786b5c2d724c76a7db277d95da9ef432148c632c96db06de5ea",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_4.jsonl",
+        "source_bytes": 410203,
+        "source_files": 1,
+        "uncompressed_bytes": 319415
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_4.jsonl.measurements.gz",
+      "bytes": 82747,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_4.jsonl.measurements.gz",
+      "sha256": "fd25137bb67313a137bb14f270dbfc1f1aee693c584f3ac1153a99c47996ffab",
+      "source_sha256": "e12aaedbe8b2c1dbe684e900f7fa5ede76c037932341dcdd1c58759aee5e46db"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "97d99bd62b2de5da7b4b879656effc3ab817ba9906e92ea2d92aba4078639455",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 288,
+          "omitted_text": 4191
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_5.jsonl",
+        "source_bytes": 410236,
+        "source_files": 1,
+        "uncompressed_bytes": 319416
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_5.jsonl.measurements.gz",
+      "bytes": 83011,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/entropy-rl-tiou-rl/pilot/256/evaluation/val/B/epoch_5.jsonl.measurements.gz",
+      "sha256": "0c965a2d7788418c4348c96d4d574931b2d1852c90c4a5a5d27075a7f19bfbd7",
+      "source_sha256": "fef668573af3cce6e55aa8d51fbdde7273c45a020bb299ce684438a073c814b6"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "4b46827f194cf97d575f90d76534f7e2d8de1bd924ed1448f3b81442ab9ad290",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 4614,
+          "omitted_text": 23952
+        },
+        "receipt_sha256": "24dbc33c95353daa32f1d6de7120a50c08479e89a804023e32940cd4fdd7d286",
+        "records": 256,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/test/groups/",
+        "source_files": 256,
+        "uncompressed_bytes": 1836065
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/test/groups/measurements.jsonl.gz",
+      "bytes": 307746,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/test/groups/measurements.jsonl.gz",
+      "sha256": "b0933894473a382a6f149261e34eb91ce1ff78b33aadcd67cbcc0c196ba2d897",
+      "source_sha256": "169df1501b36401a7315ee8490f85ede14dd05a0634f628012076080dc330162"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "b1594c27ae5c076cd26d3a37bb880d899b7967e603c1fea46ecb3203a983aa02",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 1728,
+          "omitted_text": 9201
+        },
+        "receipt_sha256": "837cd2190cbeaa3f19e5ef0f9662c5444f41c75676b30990e51b1f50e886366c",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 692918
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 111749,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "2536987cd99a2d99d0babbbb3ebbbf004d51ea3e4fe49209de5835dba89984b5",
+      "source_sha256": "c6ba9fbf11475edaa8af061072ef61e9875c4ac9fc9e160496c34ebc6a32ec20"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "67019589558df8f82af313ecb7a14cf26f35c6d00172cf44206cd0650d4b3f3e",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 1728,
+          "omitted_text": 9201
+        },
+        "receipt_sha256": "db971cbd4844d3164027baf4a3a19951db9d092895957e206441b6ee81d9a80a",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 691746
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 111226,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "5d56454c313ac1f721ff2a041c6247b98c3df174106752b1d34248e68d5c4372",
+      "source_sha256": "ef184a6e55888a2ab6e307f3beeb08c849e3a71544b45c79740ae142d4113d33"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "b6d1388daf12e2200600567f205b3f562e73b570d90448ea758fbb41fdc60707",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 1728,
+          "omitted_text": 9201
+        },
+        "receipt_sha256": "96cbdb37615334c0529bef4fbc04e16298c40712abffa511cb6d25cfe64c7e78",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 691584
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 110887,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "dc654643d9d4a037af485145679f3b0fe7718cb44a7613d5ba4f00ecb6a1c794",
+      "source_sha256": "d9e96c0200f201185a462f56dcfd69d28230ff861aecc17c6f20243bf9a9c30b"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "38e404f176e98b3e87e8d20d714ab27c8d0d5418bea19c7ee1b83a098e0ff85d",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 1728,
+          "omitted_text": 9201
+        },
+        "receipt_sha256": "08fadfb090796316f006afcecbc8d7f6ee61da7ad5f7066ab7c0a67e33fc83d9",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_3/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 692164
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_3/groups/measurements.jsonl.gz",
+      "bytes": 110776,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/finetuning-cha-timelens-256-beliefupdate/pilot/256/evaluation/val/epoch_3/groups/measurements.jsonl.gz",
+      "sha256": "285ded2b87c497645af812884c3187313a73c5981adbd1948db1cb85f2b02288",
+      "source_sha256": "1b1f479f84e69917c8f19f4a4d04ab3472f218148abd4d67f9a0fc9d4c2d2bcb"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "41a1d164ad6d727488dd06dbd99ad78253d47aa96db91287fb79004ac8df5dd9",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 7340,
+          "omitted_text": 23198
+        },
+        "receipt_sha256": "bffd94395f3199c77fe6897af8c9265e1b77fee949e923e07870ab7a2ae5513c",
+        "records": 256,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/test/Grid/groups/",
+        "source_files": 256,
+        "uncompressed_bytes": 2494564
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/test/Grid/groups/measurements.jsonl.gz",
+      "bytes": 416372,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/test/Grid/groups/measurements.jsonl.gz",
+      "sha256": "78919f566b4b8cb59e26a9c923d4911a620ea6fd09fe684ecac057d6cd9f1df8",
+      "source_sha256": "e32436e6e69d3502ab29374df2c238c4a1fd964e560a8da14ddb3c68f6e5ea31"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "05eee6f7db45f6092fc4a461914185402e80537ea588d954b3f29063d40a5c79",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 6912,
+          "omitted_text": 23185
+        },
+        "receipt_sha256": "c5aa47b5c060ea61355e35b6b26cf2af45b8de09f53519a02aec79dc6c9061e4",
+        "records": 256,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/test/Single/groups/",
+        "source_files": 256,
+        "uncompressed_bytes": 1584928
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/test/Single/groups/measurements.jsonl.gz",
+      "bytes": 323243,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/test/Single/groups/measurements.jsonl.gz",
+      "sha256": "31c230f3b17caafb79dab85684be1337f7cdaa8734a97b692582152475e7dce7",
+      "source_sha256": "62b714ecc724229d8c9d57d1ddf6ae4003530d0b865efbaf956dc5c7c867efc8"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "d12785442fc68507caeb4d115cbbe889fe7281f5275835d44bfe08b5bffd5d69",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2681,
+          "omitted_text": 8916
+        },
+        "receipt_sha256": "138caecc3805216c58a5802cd0965272ec8625eacead165754c2de25797ddc6d",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 942550
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 159580,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "5ceb3469d260f68aea7ed34e0b7122a549b6f83a1e81d34d43539d47bdba46c1",
+      "source_sha256": "d357fa5985c7f2db942c7188ab781dc8d5b943ddc60b761de5a3c76b737217fa"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "d4b016fd1fb374da2cddc23447fcf63d9debc390ad6b135a9ca4df202f5d4918",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2699,
+          "omitted_text": 8916
+        },
+        "receipt_sha256": "cff993885dc5ecb6b68f5a13ecd385a7f2294d637f476f212431e922aafba950",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 941531
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 158447,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "729077bfc2f00560eff38cd393f4c6868d753763d90cec9fa03dd1c7913b89c1",
+      "source_sha256": "ad7a16aa6a3b80b9333b18608d99e2c9006e1d24a071ac40a7c55c1a47021a4f"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "f3aecbf86d326496f06c85d51cba38592cf491381983cdc30dde648f0cc1f38b",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2710,
+          "omitted_text": 8916
+        },
+        "receipt_sha256": "a4fbfbe9b3eb1555e4374462d647f2aa905f4bcfe4bbb9658bd04404c69d8132",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 941369
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 157529,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "90d6eb8145c29d1c63cf071269a5f54e605ab8c58d5f9ff1ffe3623ee20c70d7",
+      "source_sha256": "41312913e2e4dad1e44e81cfb068e8cb469f869cad21daa57a7790f192d4592a"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "ef675a146156b18d1a431f185c7ad9cb4989c00512c31b7d28009bd8dc6d7f95",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2759,
+          "omitted_text": 8914
+        },
+        "receipt_sha256": "710dca22b5e3746eedab929f0f50087144dccfd33b4064556cad82c928ad3b78",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_3/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 939569
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_3/groups/measurements.jsonl.gz",
+      "bytes": 151397,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Grid/epoch_3/groups/measurements.jsonl.gz",
+      "sha256": "a0d619b3a207f15b3f82fe054646f5ba11922793f8529b321104bb77a508ad16",
+      "source_sha256": "44d6430c14895e4914efa96e39f9fca05c91109f7d25f7656b5fb1f6623a7bc1"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "bdfb72808ae1e6b0c1f21dec890e4fb7be25ee5648daffce372a729189781bc1",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2592,
+          "omitted_text": 8914
+        },
+        "receipt_sha256": "fb0faffcc4b7af1ff3831d97b3d4cbfe1e6fe9690fa018acd280c1d1ba688be3",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 597920
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 118719,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "ad439b8146d202e8a9e8f6667de6f21f921bc64c2e3a1050dd3a65b6999d3782",
+      "source_sha256": "09359a00e71fb6e5fea45670295911a36383ddf50b33cf41bf484d193c4da218"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "5810d376f0f6693fb755436aa42410666d1552c91c1b3fde08d44363f846aff1",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2592,
+          "omitted_text": 8914
+        },
+        "receipt_sha256": "756a5ad75c89a3ff9e559ee35b188ed620c5202335c5a8e0ea8fed380f86183a",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 598234
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 118833,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "00cc88c20b7ea7d95b59b8db2310621d6f6d56282b557933231786360b376989",
+      "source_sha256": "641f2bcede79d9428ba74c4e052dae18100807380b6a581e6daef3b714d2b5fe"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "119081ea290dc88bf360f0f5906f162305ed08fe0a2060aeca691bcb19fd6ce2",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2592,
+          "omitted_text": 8914
+        },
+        "receipt_sha256": "5f493dc884820bbf52b4d15e4c169850c041df3c317a4765d337d6458140e2fe",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 597485
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 118502,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "cfb19a517b0b537b856521ec698d8d7c8ae3f1a1a7733d9fb81ba9092181b62b",
+      "source_sha256": "bc9997b0ab79cf0edc77fadbc86c610f765dabcbdaea7d67acb772e4d79c8be4"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "bd8a60fa902329b84d8768a8028f1b2b7bedf8f90742bbd45e40efa771cb698c",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2592,
+          "omitted_text": 8916
+        },
+        "receipt_sha256": "152b82214bac856d080f2fd6f9698a91d3e771f90d2035db2d43306af5ea02b0",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_3/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 596687
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_3/groups/measurements.jsonl.gz",
+      "bytes": 117080,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/evaluation/val/Single/epoch_3/groups/measurements.jsonl.gz",
+      "sha256": "0833595686afbba06aa88dfb78607b53e2e3e0f9d54ea2ba5535f5fc55aa1ecc",
+      "source_sha256": "7bd0efa67a978bffb231c625d7aa76b9a7cd9e1864b899e9d10273bda782fc03"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "77e43459ea72f67688812436ccaa1ff6353a88cc9750087b5084b7ef885e579a",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2560,
+          "omitted_text": 1,
+          "unreviewed_arrays": 1916
+        },
+        "records": 1,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/latest.json",
+        "source_bytes": 1450960,
+        "source_files": 1,
+        "uncompressed_bytes": 1051932
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/latest.json.measurements.gz",
+      "bytes": 122564,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/free-single-grid/pilot/256/metrics/latest.json.measurements.gz",
+      "sha256": "9f799a41587263058b375ff0fc474f9e0aec2a87e6e5d3e59cc06240c371606a",
+      "source_sha256": "3b1b0f73b441f30c0afcb3212d3ff540fead4e0f84f22ab0eb5b88d5d979e1ce"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "interrupted",
+        "content_sha256": "e844a798bd64ae638fc98390f3f7c2d807d76077e7a12e01615b15025643eea9",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25181
+        },
+        "receipt_sha256": "f9d230b58efafe380ecab687584301cafd3492d49ea1d5cfbc15ddd9590d2fc3",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 996893
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 176075,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "edcb318b9b89420daae088161a0441f50dc4e0a9143d00998336012ebf345cec",
+      "source_sha256": "004e7fb9b9239426a6674ee5b4decd8c1cdae8791b6934d16035137cf263f3a2"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "interrupted",
+        "content_sha256": "2b71e6d6c28099d10527341cce10c8943f7c411f61fa50ba025589c6844c7811",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25178
+        },
+        "receipt_sha256": "a177fff3aaf2e1dd0c0d1ad3e20e8897c11358f86739fc2338672962c9242d5d",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 997275
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 176473,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "8110f0d083ee1026f81830db0a2eaab620fa4dcbd0b4db18718c9bc12a86e4bc",
+      "source_sha256": "d36a4cc9ec141ab172435badb046ee752bd359e61d229bdae006dac397753873"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "interrupted",
+        "content_sha256": "6e6b0c784daf1f810ce6d655a493a949b5e16d7bd4a2a95b3311c934c1f74e62",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 945,
+          "omitted_text": 6997
+        },
+        "receipt_sha256": null,
+        "records": 27,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_2/groups/",
+        "source_files": 27,
+        "uncompressed_bytes": 276523
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 50306,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning-frozen/pilot/256/evaluation/val/B/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "31ec3e8f5db7ade6ba6d67202f08ffaee25cd074d3ee02a6b2f20a2f5c59f1d3",
+      "source_sha256": "6215cf890ba5d5dff9a0849af821a7b7806e460b81cdeb3b724d56378b2cfa44"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "382114bd8081837a9f1140fe33dd8212262b4201aac2b398109fc0de0b2ca550",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 37719,
+          "unreviewed_arrays": 217
+        },
+        "receipt_sha256": "ab825c46e58c2e5366b1c077ba2e9bc88df8b78995d0a0bdc856941f1c066448",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1858637
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 395059,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "f67163a6fa3c1ad4d4b6d3fbb289977ac940a2d108734136117b157c7db4813c",
+      "source_sha256": "f00610938910666761098ee4ddc2acf905a8cf51bbd7cd7962089f9d51cd2b61"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "93ee3a34673620fe2e7b24737e1a1d8ddbaacc2ad4330258929f1dca1364604d",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 37719,
+          "unreviewed_arrays": 217
+        },
+        "receipt_sha256": "0a2790114b9cf650ac32e0bbdb68479b70551176455021e3174c2de520a54935",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1857533
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 393643,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "33f0ea32f595a5f816f63b8b99d5736ceb37f8284e2700772670f2920e16d761",
+      "source_sha256": "ffc46670d50457b89b6dbff14c9500ddc26f3cc71f4fb5d92d5f9bd6b25494c1"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "88a130c43cc3416d7ceb03d077e3cc3beaab882a897e14adcec90f267bb85413",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 37719,
+          "unreviewed_arrays": 217
+        },
+        "receipt_sha256": "fcdccfc649bd1756d57002c3c5da23e884cb6e02210bebac8fa83a420498737a",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1857883
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 393043,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "1b93d03f7678d3956a52d062c73d42c72c9c65f9d443b531bc596131e98f8c75",
+      "source_sha256": "a8c45f1f94e217daad545f6609d4f669757a4ac040639653528b4385a30576b3"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "512b1eaa9585a30225ceb2ed848d09b36c2c323c5c2e6c310677df323e7831a0",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 37719,
+          "unreviewed_arrays": 217
+        },
+        "receipt_sha256": "2d0a9ee7886befc4d30912f1e341eb1337588419d7a549e85b168c5c68c2ea23",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_3/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1857890
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_3/groups/measurements.jsonl.gz",
+      "bytes": 392887,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/image-reasoning/pilot/256/evaluation/val/C/epoch_3/groups/measurements.jsonl.gz",
+      "sha256": "5ac81797ffb66fd6b2daeea4799484ee282fb06086cfc1635711de4e931a4e16",
+      "source_sha256": "5f017e0259d033cc474dce8531f3c201b5e24491531fab4f9c974ecd2ff1c1b1"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/_candidates.py",
+      "bytes": 277,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/_candidates.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "7b5226fb604430dd7a63f76da70db8016da7b76454da5710cffaa45593cc619e",
+      "source_sha256": "7b5226fb604430dd7a63f76da70db8016da7b76454da5710cffaa45593cc619e"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/_pack.py",
+      "bytes": 742,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/_pack.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "9c007d19622ac074635a8f5431afb7008a0e4a80a3461e4de9b642ca0ab147ad",
+      "source_sha256": "9c007d19622ac074635a8f5431afb7008a0e4a80a3461e4de9b642ca0ab147ad"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/mapped.py",
+      "bytes": 590,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/mapped.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "ec9333a0a702b5d168a91a169bc46ef2239f0fc5becf64c8d1c329ca86363779",
+      "source_sha256": "ec9333a0a702b5d168a91a169bc46ef2239f0fc5becf64c8d1c329ca86363779"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/parse.py",
+      "bytes": 270,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/parse.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "3d09ff86f2115e91b68f4f27bf8cb5747d73ac9d6d8086930b06cb9eb25f1e20",
+      "source_sha256": "3d09ff86f2115e91b68f4f27bf8cb5747d73ac9d6d8086930b06cb9eb25f1e20"
+    },
+    {
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/policy_method.py",
+      "bytes": 1138,
+      "kind": "result_file",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/observation-bias/pilot/96/metadata/source/policy_method.py",
+      "provenance": {
+        "role": "research_code",
+        "sanitized": false
+      },
+      "sha256": "26d9d6033bfe1c2898a4db182f87e0ea52bdea198209df7c402b72553de8cf78",
+      "source_sha256": "26d9d6033bfe1c2898a4db182f87e0ea52bdea198209df7c402b72553de8cf78"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "a712b71549a0a28470b0eafb941ef5e5b2bcf9a5463b191ed6232cc4faa1bc13",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 8960,
+          "omitted_text": 65448
+        },
+        "receipt_sha256": "a6c3e9acd72831a483ed5b06e99d8b49fb9cfa2a2450bb5e6914c7f6d860cbc1",
+        "records": 256,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/test/A/groups/",
+        "source_files": 256,
+        "uncompressed_bytes": 2633784
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/test/A/groups/measurements.jsonl.gz",
+      "bytes": 457246,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/test/A/groups/measurements.jsonl.gz",
+      "sha256": "4a23a213ee9cbc9e5c07fd3086fac26079c3c5caaec19aed8ba44695ea85d120",
+      "source_sha256": "fc8c0be8def2eec5b21dcd6fbbe340defae57ee6d9e2e62b0f8ded2510411755"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "44c70118485605d114e5a46d4998c5d9632cea11364f7bf023bbb2082fbbe8ea",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 8960,
+          "omitted_text": 65439
+        },
+        "receipt_sha256": "d70d4f527c9d889de627c04292c811461c5cd7908d3db4eeda01ee4a8e536705",
+        "records": 256,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/test/B/groups/",
+        "source_files": 256,
+        "uncompressed_bytes": 2639483
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/test/B/groups/measurements.jsonl.gz",
+      "bytes": 460999,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/test/B/groups/measurements.jsonl.gz",
+      "sha256": "7f9a6dd835fb92f355288c2ea1296c9a63a00ad64fa04cf33c2a482afdb2e66f",
+      "source_sha256": "9bbb4d9c6973257d07e3d0fab2661f35f9c07faf8f08d6c5513d0bb41abc02b1"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "33b30c62a5734bc5574592b5987f18c08591dfb1db623f547fd10ac87bb80636",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25195
+        },
+        "receipt_sha256": "678a2e89ccfdde1dad97b9705003317f14e8fd6a0e69603f8d1562b53ffccb6b",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 999117
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 170080,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "96fff140e73a4818ff1db82c2e60226ebc54cb4867f582c1ff8b9dd98aebe11f",
+      "source_sha256": "bb44eb8c1afeb12d3cdc65a7638c485783e69640d8af37fa522b08bcb21c1384"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "218a846d80f4bac250c49641f61222a6533d0c1b1d97b95df018cf16448b3800",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25191
+        },
+        "receipt_sha256": "d653568db62b48b2407804cccfad6f459a67806137278a6ce4dc72bd36113a34",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 999652
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 169566,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "771688599db3b7d6fc0aaace016d5aebf5e8a8a266f95836a4e9cc620b3d58e3",
+      "source_sha256": "63df705d41530f7e125dd0f5eb311f01d1e7c5f4f6c9b7b8a6760dcb1fbf006d"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "570fc3b86677e341e26ccbbab47e67af9a7e20b39950366f46fd1412895f0742",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25196
+        },
+        "receipt_sha256": "a3303f68cb36be81b66f43decd232b0a608b3ecaac6e9cfa261868e1ad6e137b",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 999043
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 169482,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "27d6cf03b8a5d5c0076f777381b90baa1d11b71fe926232448b8fc5ed458f386",
+      "source_sha256": "9b014b6781cb295e6b9c0408689d5570a669aa828c039db064a697c12670ba9a"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "6f335025a792337bd3e449195627e313538db1660ec471d62efa375699242264",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25192
+        },
+        "receipt_sha256": "8c699e13cc7db984d065d8ad73b9c00837e262a2834a996be21a365d1ef38ae5",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_3/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 999946
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_3/groups/measurements.jsonl.gz",
+      "bytes": 170139,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/A/epoch_3/groups/measurements.jsonl.gz",
+      "sha256": "70ca249aa8ceab43ef6ef4b1325eb4f5aa19590956d16ffbe56d17b7127ee8e9",
+      "source_sha256": "cb956bb5af31779e20ba5d739120ae124cc8a33119772a4c041a1afe2bdfe8a6"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "2e9295dc99905633cffd72b3f76b21da68b1dc603e757da19e6959f3016e5831",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25192
+        },
+        "receipt_sha256": "f13f8cc0313af7f457e7d69b454a9dc1d27b3bc010ccf4c936ac5b72ee62b673",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_0/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1000473
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_0/groups/measurements.jsonl.gz",
+      "bytes": 170592,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_0/groups/measurements.jsonl.gz",
+      "sha256": "a234b6433fc62d9d3bc705cc8e87aa777e28f0817a1d9aab12a3a44b49b9e2ee",
+      "source_sha256": "24b933089c4fd8440766b7c8047a8d62439e755a2d45ed0f0205fbee30b666a7"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "a77e2e367c18cb799c44940d3fb6240c25767d0e15e5e2127d5b90bb7f3f74a8",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25196
+        },
+        "receipt_sha256": "1e04b869195aebdf2a843e62af70005598e0f1500379de7053d939bc207cc253",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 999163
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/groups/measurements.jsonl.gz",
+      "bytes": 170346,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/groups/measurements.jsonl.gz",
+      "sha256": "816cad83af33d00a87f822d10bcd794e4519c48b2d436f4623ddf7545c106c05",
+      "source_sha256": "58b08ec0e51d5f41f568dcf33230d44a48a8caf5f61f1a30cb5b50591318744e"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "f84a23b086665b62d6cdeecce1c4979f6f452cd1ac169b9879e8a516314fc5a8",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25195
+        },
+        "receipt_sha256": "fb991e6623064b8a2c743e0d59669d11a0400d45a5e295d8a873f165b36a83ec",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k16-m2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1000070
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k16-m2/groups/measurements.jsonl.gz",
+      "bytes": 170443,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k16-m2/groups/measurements.jsonl.gz",
+      "sha256": "3d588141e94353b6f9a7c7673b96468dba7f8d35b5238861390c86ad67b394b4",
+      "source_sha256": "f1424199ef4c03e082b616b968be43be3c797592dd5ebc293a136febd6e336be"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "aa162cb072686629946ab61ba705877d8e2b8e8a2deb9413914f3e5535843a71",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25191
+        },
+        "receipt_sha256": "70d409c605a80e903bab2f2036c732aeb8ac956882410be3796bfc09a4e89b3b",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k4-m1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1000542
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k4-m1/groups/measurements.jsonl.gz",
+      "bytes": 170459,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k4-m1/groups/measurements.jsonl.gz",
+      "sha256": "69e0ec0d7aa4042b3fccdf87c4154b03ec89d5236a556c35be7b6acee07a2bff",
+      "source_sha256": "20a205f366d47b42ee8062d8c4794cb1ecca440f1ffae130851b58fd29afeecf"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "b0d95df7799a14fd3018b17fd8d4d23f35fe9c5da9fe31bdba6beaee288d1f9a",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25196
+        },
+        "receipt_sha256": "95000e16d7a5638102e58a6388022ea31c8ea829cd1beaa25c2945f9e42e22d5",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k4-m2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1000319
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k4-m2/groups/measurements.jsonl.gz",
+      "bytes": 170571,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k4-m2/groups/measurements.jsonl.gz",
+      "sha256": "33c7000532989c146bb25817991a3818aa505eec8fc2fa5c311b16f5268aa297",
+      "source_sha256": "090c12d717236c72bbca7008e75d67bc75c3e657de9ec742f6aab2c25b4795b1"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "7f54addd7c4263de427de29ca9882ae40ca064c1e558cd92c7abb4cd30ddd60a",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25189
+        },
+        "receipt_sha256": "308631336e00714a6a1541b2a9097fb8338c37296c5730e78635c9c4a519cfe2",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k8-m1/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1000961
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k8-m1/groups/measurements.jsonl.gz",
+      "bytes": 170617,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_1/k8-m1/groups/measurements.jsonl.gz",
+      "sha256": "4c2119628fbceb8515f31d10b6cd4c7ae88b8b7603c0f60594c8a57caf904782",
+      "source_sha256": "14fd735a6ac27d107918df507673ef1e82354a8685b73189c141e8e3ee19d50d"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "166cecf31870663506c7c13336dc70a9d83c70c2380e35505d74ac7ccfffc2bc",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25192
+        },
+        "receipt_sha256": "40e8a40be04a26fff47c269ebfb068ed56e2d648c5a806bf69642d7bdd52fb98",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_2/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 999878
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_2/groups/measurements.jsonl.gz",
+      "bytes": 170523,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_2/groups/measurements.jsonl.gz",
+      "sha256": "024874b73e1fcb99da972c24d9ac7d4089a5f1232f28752454a318c3b29d157f",
+      "source_sha256": "59657e611411fc1f3ce1597aa5ec5b243d3d13db1de6fa68e38e5e05c4342247"
+    },
+    {
+      "audit": {
+        "category": "evaluation",
+        "completion": "verified",
+        "content_sha256": "2919194acf6e99f477fc9d10a4c433e647a65aadb12a1600de95317499c920e8",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 3360,
+          "omitted_text": 25185
+        },
+        "receipt_sha256": "b2d7ce8d7b82a6aa38d840d1617e4e5a2f597fe8876e7a6340eac0ead70cbd14",
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_3/groups/",
+        "source_files": 96,
+        "uncompressed_bytes": 1000863
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_3/groups/measurements.jsonl.gz",
+      "bytes": 170804,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/proposal-guided-image-reasoning/pilot/256/evaluation/val/B/epoch_3/groups/measurements.jsonl.gz",
+      "sha256": "c6708d72086264454565c9fa9dda78f272e45e6573e4c129d0cf014946142499",
+      "source_sha256": "2b56b2a08acf7e2028edaf3f246b537ebb31f9e1d567da5aed2a9608e1d673e2"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "381d3337f789323b83f043ff87d3b5aa8130398b398f317a7d4e7fb9dee4a4f0",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 256,
+          "omitted_text": 256
+        },
+        "records": 256,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/test/decisions.jsonl",
+        "source_bytes": 528161,
+        "source_files": 1,
+        "uncompressed_bytes": 512112
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/test/decisions.jsonl.measurements.gz",
+      "bytes": 117858,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/test/decisions.jsonl.measurements.gz",
+      "sha256": "d2aab0c6b0512c77bc542256b9c09455044d484f06a4b5403fdefaed88390ddd",
+      "source_sha256": "57ccb395f6407c6f8a81bb7aec75ee85aece6659545aded1a5116796c403a0c6"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "f827cced1d1d4f9255f9a2c65a3869287881ffbcf6cce0d03060790415f8b19c",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 13824,
+          "omitted_text": 256
+        },
+        "records": 2304,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/test/responses.jsonl",
+        "source_bytes": 3749611,
+        "source_files": 1,
+        "uncompressed_bytes": 2476897
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/test/responses.jsonl.measurements.gz",
+      "bytes": 482290,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/test/responses.jsonl.measurements.gz",
+      "sha256": "d5e016498aae7a8bbdec69a70ababec167f7017643b6ff34458e8fc82fa8aab2",
+      "source_sha256": "6543a54e4779fa9354e3993ab64a20094c01305e042d12a486726ba09595a156"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "e8f9714745bdb7776db9a89ad3a892fb264739a4a0597270fcaf0b421f2c3ede",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 9216,
+          "omitted_text": 256
+        },
+        "records": 1536,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/train/responses.jsonl",
+        "source_bytes": 2541741,
+        "source_files": 1,
+        "uncompressed_bytes": 1661292
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/train/responses.jsonl.measurements.gz",
+      "bytes": 360301,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/train/responses.jsonl.measurements.gz",
+      "sha256": "d85195b7478e43077b9312d97aad38c8426fd4e3f469859bb5324a4f9d89c2f2",
+      "source_sha256": "aab3a95923fe8d052ce16fdbd5d7620df7ddedb1a7918397452c1e016458e308"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "f149b55552a8ac838b623c8e5b2a8411edcbdbd21b6a9d5d83b17e40d88f08b7",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 96,
+          "omitted_text": 149
+        },
+        "records": 96,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/val/decisions.jsonl",
+        "source_bytes": 182679,
+        "source_files": 1,
+        "uncompressed_bytes": 174786
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/val/decisions.jsonl.measurements.gz",
+      "bytes": 39754,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/val/decisions.jsonl.measurements.gz",
+      "sha256": "c095bc78704c244d9450bf3c0558fbb55cc5755c4471cfab6412ae63ad0246c2",
+      "source_sha256": "70db4623a993c5264deca9988098cc984940ace3e6182eb12948667a1a33024c"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "31215ba2342471f73d28674a8ed3a94573c626e2ca435823fb9591fe0657504a",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 7488,
+          "omitted_text": 96
+        },
+        "records": 1248,
+        "source": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/val/responses.jsonl",
+        "source_bytes": 1996301,
+        "source_files": 1,
+        "uncompressed_bytes": 1335596
+      },
+      "blob": "supplement/measurements/experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/val/responses.jsonl.measurements.gz",
+      "bytes": 226154,
+      "kind": "extracted_result",
+      "path": "experiments/fine-tuning/artifacts/runs/charades-timelens/zero-shot-gt-sft/pilot/256/evaluation/val/responses.jsonl.measurements.gz",
+      "sha256": "583a6ce48ab45467a9fc2ed531622846d6c3c4ee59ad6a2be7fcda9ba2fda29f",
+      "source_sha256": "4133f6c350573f43bf0189fb64ec088fffb17d2d44d7a7f25ae3d0a015b761ea"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/__init__.py",
+      "bytes": 23,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/__init__.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "fdbb39fb8a7b33c6c1b7062afdceed4e52f79078ee2578810c1a26334f54798c",
+      "source_sha256": "fdbb39fb8a7b33c6c1b7062afdceed4e52f79078ee2578810c1a26334f54798c"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/collator.py",
+      "bytes": 607,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/collator.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "3326132501908674d7cec8bbac48311f379e13c38f884fa688b4d919c19d2add",
+      "source_sha256": "3326132501908674d7cec8bbac48311f379e13c38f884fa688b4d919c19d2add"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/__init__.py",
+      "bytes": 1257,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/__init__.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "0f865e72f493c85df0e5925312d550d5da0eef19c31ded7423042c1063487cd1",
+      "source_sha256": "0f865e72f493c85df0e5925312d550d5da0eef19c31ded7423042c1063487cd1"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/activitynetqa_dataset.py",
+      "bytes": 3794,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/activitynetqa_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "6368d758e14ee261677711e2a8c5dd47069a64cf7be57ee77499e87a6fd7e799",
+      "source_sha256": "6368d758e14ee261677711e2a8c5dd47069a64cf7be57ee77499e87a6fd7e799"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/base_eval_dataset.py",
+      "bytes": 3661,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/base_eval_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "b02912b39bd2495e5c63289683a24f829a459ef3bc3ffc27d85a1279106cdbfc",
+      "source_sha256": "b02912b39bd2495e5c63289683a24f829a459ef3bc3ffc27d85a1279106cdbfc"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/didemo_dataset.py",
+      "bytes": 2360,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/didemo_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "0c322d34f6734af75d0a595170ddd4d8028b3ded0c9f4aaccde3b16187d5ce70",
+      "source_sha256": "0c322d34f6734af75d0a595170ddd4d8028b3ded0c9f4aaccde3b16187d5ce70"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/egoschema_dataset.py",
+      "bytes": 3939,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/egoschema_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "4f5fd3c7760dabb4c021d33d45775cb3fcecf2de9b4100ac4bc24ad3edf9028a",
+      "source_sha256": "4f5fd3c7760dabb4c021d33d45775cb3fcecf2de9b4100ac4bc24ad3edf9028a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_cls_dataset.py",
+      "bytes": 2266,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_cls_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "7a3bed38772a0420e9b209a9f90996638bb4c49150c9d4bd951b9218ae76cbab",
+      "source_sha256": "7a3bed38772a0420e9b209a9f90996638bb4c49150c9d4bd951b9218ae76cbab"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_i2i_vg_dataset.py",
+      "bytes": 3172,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_i2i_vg_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "7dda1e8ccc4fc55add3ec57e59c3d6c71ca3043ffc44d5d03404bda731857ad6",
+      "source_sha256": "7dda1e8ccc4fc55add3ec57e59c3d6c71ca3043ffc44d5d03404bda731857ad6"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_i2t_eval.py",
+      "bytes": 2219,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_i2t_eval.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "4e157cddbc349ec7ac5f35d963ed71db5999469e6ae95d2591657c329b1e4655",
+      "source_sha256": "4e157cddbc349ec7ac5f35d963ed71db5999469e6ae95d2591657c329b1e4655"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_qa_dataset.py",
+      "bytes": 2202,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_qa_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "bc9ab86292561cd87948bd3bb979cfc1df15a825a8b5de340862b1d87413e9d9",
+      "source_sha256": "bc9ab86292561cd87948bd3bb979cfc1df15a825a8b5de340862b1d87413e9d9"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_t2i_eval.py",
+      "bytes": 2803,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/image_t2i_eval.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "5d46f461b4e9f8c7681899c92f13540e9268baf7276daf1f10a5e71d90775099",
+      "source_sha256": "5d46f461b4e9f8c7681899c92f13540e9268baf7276daf1f10a5e71d90775099"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/moment_retrieval_datasets.py",
+      "bytes": 4513,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/moment_retrieval_datasets.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "74ddb483b4f2538975a899712920827cf6c034f0029c976d1d26513b9c1a7b7e",
+      "source_sha256": "74ddb483b4f2538975a899712920827cf6c034f0029c976d1d26513b9c1a7b7e"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/momentseeker_dataset.py",
+      "bytes": 5431,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/momentseeker_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "64133ec58bad8d2f701aea2b115b0827e3f87c6cb0054b39b97a8c8d7338792e",
+      "source_sha256": "64133ec58bad8d2f701aea2b115b0827e3f87c6cb0054b39b97a8c8d7338792e"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/msrvtt_dataset.py",
+      "bytes": 10367,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/msrvtt_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "5c6b2c4c1070d31fe03c3dae36b12d6a875f13482f7aa2a6c199b90c7b801946",
+      "source_sha256": "5c6b2c4c1070d31fe03c3dae36b12d6a875f13482f7aa2a6c199b90c7b801946"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/msvd_dataset.py",
+      "bytes": 2500,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/msvd_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "93dcab19b7b367b7aa8ea91a5afa7b934d31a3364e591b6e9a65bda49fc009ff",
+      "source_sha256": "93dcab19b7b367b7aa8ea91a5afa7b934d31a3364e591b6e9a65bda49fc009ff"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/mvbench_dataset.py",
+      "bytes": 5851,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/mvbench_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "a95f8dd6bd1aa3e1e3b245c34d3899e95faeac565288cc850daa21c5e88b9291",
+      "source_sha256": "a95f8dd6bd1aa3e1e3b245c34d3899e95faeac565288cc850daa21c5e88b9291"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/nextqa_dataset.py",
+      "bytes": 12074,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/nextqa_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "08640e08a34afd96b794816a083e11aaece6353119ec677552d1d83c2829cc14",
+      "source_sha256": "08640e08a34afd96b794816a083e11aaece6353119ec677552d1d83c2829cc14"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/ssv2_dataset.py",
+      "bytes": 2996,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/ssv2_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "1489fcb9983a99e38ca71b7d961441f2452d9f0078968f8a15e403575ef9ae9c",
+      "source_sha256": "1489fcb9983a99e38ca71b7d961441f2452d9f0078968f8a15e403575ef9ae9c"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/vatex_dataset.py",
+      "bytes": 2465,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/vatex_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "e16ee2cd938fe36b5a528f872c9588370eba75efc1a242f47b21f4fa7e339b36",
+      "source_sha256": "e16ee2cd938fe36b5a528f872c9588370eba75efc1a242f47b21f4fa7e339b36"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/video_classification_datasets.py",
+      "bytes": 11577,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/video_classification_datasets.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "86988b7ea5fe6fe6caf5586516e017f94687998cea9af4728a0771576075a17a",
+      "source_sha256": "86988b7ea5fe6fe6caf5586516e017f94687998cea9af4728a0771576075a17a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/video_classification_utils.py",
+      "bytes": 23900,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/video_classification_utils.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "b84f97a4f729e1b3b72e2af9fa4a5e836245f1b2a71fba21c9b89d98616bce21",
+      "source_sha256": "b84f97a4f729e1b3b72e2af9fa4a5e836245f1b2a71fba21c9b89d98616bce21"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/videomme_dataset.py",
+      "bytes": 4138,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/videomme_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "d29fe5a131e1d52d6895ac5b25f5168a5bc3d1a75cf9400b1f8a2b10a3245c01",
+      "source_sha256": "d29fe5a131e1d52d6895ac5b25f5168a5bc3d1a75cf9400b1f8a2b10a3245c01"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/videommmu_dataset.py",
+      "bytes": 4417,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/videommmu_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "f314212f46540ba1cb85793c337474ee0e6ed102a98067b0ce66af83e2d9391a",
+      "source_sha256": "f314212f46540ba1cb85793c337474ee0e6ed102a98067b0ce66af83e2d9391a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/vidore_dataset.py",
+      "bytes": 13792,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/vidore_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "6cb2b901d78e40a9bd1560a3958bacfd3b4608b7c48ad1cd56964d04eac05d99",
+      "source_sha256": "6cb2b901d78e40a9bd1560a3958bacfd3b4608b7c48ad1cd56964d04eac05d99"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/visrag_dataset.py",
+      "bytes": 4428,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/visrag_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "3494cfcbcb2ab3db6d8c8262e9f6ed827d0086f695d0b28734c657f38531ef9a",
+      "source_sha256": "3494cfcbcb2ab3db6d8c8262e9f6ed827d0086f695d0b28734c657f38531ef9a"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/youcook2_dataset.py",
+      "bytes": 2437,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/evaluation/mmeb_v2/data/datasets/youcook2_dataset.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "ff336ae23974d2ee12b830e98559bb58f5bd6e8ff70e6c810150b7c433075aac",
+      "source_sha256": "ff336ae23974d2ee12b830e98559bb58f5bd6e8ff70e6c810150b7c433075aac"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/models/qwen3_vl_embedding.py",
+      "bytes": 14682,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/models/qwen3_vl_embedding.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "0e447b6a80e05527f3fd437ab4f1617a6e7d0df102b8164348bbce787a41b267",
+      "source_sha256": "0e447b6a80e05527f3fd437ab4f1617a6e7d0df102b8164348bbce787a41b267"
+    },
+    {
+      "blob": "supplement/measurements/experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/models/qwen3_vl_reranker.py",
+      "bytes": 14155,
+      "kind": "result_file",
+      "path": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/src/models/qwen3_vl_reranker.py",
+      "provenance": {
+        "license": "experiments/similarity/_lib/vendor/Qwen3-VL-Embedding/LICENSE",
+        "role": "vendor",
+        "sanitized": false
+      },
+      "sha256": "7f55d5598d0e93585dcd9de7cad522756bb9eed7b1e783a66f8d53a1f7f47e6c",
+      "source_sha256": "7f55d5598d0e93585dcd9de7cad522756bb9eed7b1e783a66f8d53a1f7f47e6c"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "be5888a5c8474afd32ef85e0d796a30c346f67359cf3fe790b1fff08e5e0f546",
+        "format": 2,
+        "omitted": {},
+        "records": 18808,
+        "source": "experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.json",
+        "source_bytes": 27668443,
+        "source_files": 1,
+        "uncompressed_bytes": 20107625
+      },
+      "blob": "supplement/measurements/experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.json.measurements.gz",
+      "bytes": 3874895,
+      "kind": "extracted_result",
+      "path": "experiments/similarity/artifacts/runs/frame_query/cosine_2fps/full/9404/sample_metrics.json.measurements.gz",
+      "sha256": "4c5a2f97ececb33d0f3d1051c963bb928ecf52d1e913c7fb9fad21b8d7cc41ad",
+      "source_sha256": "3ec0f66777af1b92d2e9ae04ae70c3997f91e306c70088ba7e1e4ff899fa4140"
+    },
+    {
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/common/predictions/legacy/README.md",
+      "bytes": 1655,
+      "kind": "result_file",
+      "path": "experiments/zero-shot/artifacts/common/predictions/legacy/README.md",
+      "provenance": {
+        "role": "documentation",
+        "sanitized": true
+      },
+      "sha256": "e9cf9b845b7ac4078eb99ee58af7be52ba7bd0e7910e7691a3be2d4388023fb9",
+      "source_sha256": "67ae8e9f9be046319af4dd6a9710eb27c25bdafc7ff66dbc06d3381d1f5f4a69"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/3/chefer_maps/validation/activitynet-timelens_00812.json.measurements",
       "bytes": 47644,
       "kind": "extracted_result",
@@ -41,12 +2198,103 @@
       "source_sha256": "2ebdc0495734faad79aa785f86ab75e40426bf731b363f17f3fb4a54809ee809"
     },
     {
+      "audit": {
+        "category": "result",
+        "content_sha256": "dc013939774084d71081e1fdb7cf98de45172ffb1743698fe32c72f60b0a009d",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 7,
+          "omitted_text": 16
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/validation/pixel_sum_audit.json",
+        "source_bytes": 7721,
+        "source_files": 1,
+        "uncompressed_bytes": 4800
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/validation/pixel_sum_audit.json.measurements.gz",
+      "bytes": 1882,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/validation/pixel_sum_audit.json.measurements.gz",
+      "sha256": "19dea313e19c83dc3067404af56b6621b3c87e72c452f56670d213d660969588",
+      "source_sha256": "697b1cc6dec62d8a63a29269cc66f157660d820dac1bf643b3ca9748263d74d1"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/web/interpretations/activitynet-timelens_00261.json.measurements",
       "bytes": 19756,
       "kind": "extracted_result",
       "path": "experiments/zero-shot/artifacts/runs/attribution/greedy_attribution/pilot/900/web/interpretations/activitynet-timelens_00261.json.measurements",
       "sha256": "bfebf106a9f0aed70c7dd880f133c6f862790de858535a12a4249f5a86f894a4",
       "source_sha256": "ce849a51f9244de469203020aacc57a801fb069c0adcbfcf7afbbcffc5e54d1d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "64bf78114823b3d6a9e2594d71023d02d82eb17d9abc9bb359cdfbad5145eb72",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 940,
+          "omitted_text": 9,
+          "unreviewed_arrays": 5
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json",
+        "source_bytes": 140226,
+        "source_files": 1,
+        "uncompressed_bytes": 90525
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json.measurements.gz",
+      "bytes": 14628,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/activitynet-timelens_00812.json.measurements.gz",
+      "sha256": "de5a5406b9b2537d98e86f45a6896b9957ac87d72677ae9b234ef0924aa12218",
+      "source_sha256": "c847abb8963758ff46b7d62fd3db11016f3c267e6c61afcf7f68cc0d5acd792c"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "e63d2cd0091e91394af56ae2c00fffe896973bbacf70c92dede40e6c80809242",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 1091,
+          "omitted_text": 9,
+          "unreviewed_arrays": 5
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/charades-timelens_00810.json",
+        "source_bytes": 145504,
+        "source_files": 1,
+        "uncompressed_bytes": 106028
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/charades-timelens_00810.json.measurements.gz",
+      "bytes": 16756,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/charades-timelens_00810.json.measurements.gz",
+      "sha256": "bf0dd9c50e7e8408bf8d73279ee4445139228bc44d5718d64dcab137fdfb7269",
+      "source_sha256": "7a07d748e3f7a8d61b2fb3c57fdfc2e287b01e1513969e07987caccea5abce06"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "b0fe536f6ba8bdcc9a64626da6c63770a9c64f24e8988b7993bfd4686c6fa8ff",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 940,
+          "omitted_text": 9,
+          "unreviewed_arrays": 5
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/qvhighlights-timelens_00229.json",
+        "source_bytes": 166252,
+        "source_files": 1,
+        "uncompressed_bytes": 94124
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/qvhighlights-timelens_00229.json.measurements.gz",
+      "bytes": 15645,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch/pilot/3/queries/qvhighlights-timelens_00229.json.measurements.gz",
+      "sha256": "6a658e6860e3f020c641ccdc62c367e95383bbd69b7b5ed5fadee3cd29f59458",
+      "source_sha256": "00b99778a9c028424ef463453764f1cf3cb4f7849bc1f1fa681b7460124c538e"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/activitynet-timelens_00197.json.measurements",
@@ -527,6 +2775,27 @@
       "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/analyses/controls/qvhighlights-timelens_01489.json.measurements",
       "sha256": "a3fe9c05f78aa1a7e9eef06c6d329b14d356d13288d2540a73d5818a0a99bfa2",
       "source_sha256": "52293b49d23b542ba62451ed6c3f2c30be64939614acbe3ff96c8c67eeb9543d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "166ec7a9f4430c762e4858d069604fa65d7a49d5e91691dfe4fdaf82f66b6989",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 1542
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_per_probe.json",
+        "source_bytes": 1167079,
+        "source_files": 1,
+        "uncompressed_bytes": 778966
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_per_probe.json.measurements.gz",
+      "bytes": 87066,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_per_probe.json.measurements.gz",
+      "sha256": "6e6ffa6bcedc32931ba892a500a60b961221951c441151f5d6a7942920ae11ef",
+      "source_sha256": "ff8adb1cadfedcbdba79c9ae71d457349c515242acf38afd85d2445ad78ff08d"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/intervention/oracle_switch_controls/pilot/60/metrics/entropy_summary.json.measurements",
@@ -22273,6 +24542,774 @@
       "source_sha256": "5149145f1aa9a4b70c6ef0fbb6713cf8a1e0ab3f677456a0250ffc96e173837b"
     },
     {
+      "audit": {
+        "category": "result",
+        "content_sha256": "94fc7033dd588e134cdaeaf4f3a03b0f77d6470b28ec401618c4b0a35c9b3bc0",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 75,
+          "omitted_text": 11
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00054.json",
+        "source_bytes": 827714,
+        "source_files": 1,
+        "uncompressed_bytes": 6228
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00054.json.measurements.gz",
+      "bytes": 1052,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00054.json.measurements.gz",
+      "sha256": "c0d3e801549b6c4a225300358a55ae732cd4704af51bc0746c083e83dfe49fed",
+      "source_sha256": "6ea59a172bc8626de468adb0097bcf3ef2fa270b7135f7bc8dcc191d00024575"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "78417779e05f9cbdf10a237008ac9f0be5433e419de4be8fb65694055f3db8b8",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 84,
+          "omitted_text": 14
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00205.json",
+        "source_bytes": 1020661,
+        "source_files": 1,
+        "uncompressed_bytes": 7009
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00205.json.measurements.gz",
+      "bytes": 1056,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00205.json.measurements.gz",
+      "sha256": "0f85805b4394e0ae60564f675fc2703451a3ed18bbcf2d6f3a365eec3d6fbccb",
+      "source_sha256": "db52e8fb79814520eb4ef40c9ad5b2480f32fa60bc5162aab5668609a0a434c1"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "54fd8d8a27c3b2b2b94af816344a807e135240a1cea8e6f537ca17de97d3f539",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00218.json",
+        "source_bytes": 607216,
+        "source_files": 1,
+        "uncompressed_bytes": 5491
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00218.json.measurements.gz",
+      "bytes": 1024,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00218.json.measurements.gz",
+      "sha256": "86d0b31ea7c8ce0c361e802df7bfa94a9fab1be6c2eb609e236e53efbe3ba5a3",
+      "source_sha256": "6094fd897593359f4589e20e56a5b79f061526d620aa52fb9bbbb1ccf07dd9c7"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "4c5c4262a48369f1748e6e96d2d2f0ae0ac85d939a3a490ee63eac03ae870f9b",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 84,
+          "omitted_text": 14
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00245.json",
+        "source_bytes": 955114,
+        "source_files": 1,
+        "uncompressed_bytes": 7020
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00245.json.measurements.gz",
+      "bytes": 1025,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00245.json.measurements.gz",
+      "sha256": "1ebb7b968bb0c9130abe7f52a36d193437d5999f6f2e78673a57c69726289df4",
+      "source_sha256": "b87660778dfb0a79d15486db51cb15b4a356f6dbd2434c81b055cc08d72179df"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "12ff30c8e210b551575f601ea8ff9c5f3290cc9c5d96e297f2fea0032c75c989",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 84,
+          "omitted_text": 14
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00261.json",
+        "source_bytes": 988697,
+        "source_files": 1,
+        "uncompressed_bytes": 7020
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00261.json.measurements.gz",
+      "bytes": 1073,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00261.json.measurements.gz",
+      "sha256": "4311f27694ee05ee5fce6666302148e044778f71d16fe59127cd3553dc844ef0",
+      "source_sha256": "3e4ee59a55ae8cde00b030a31c30a9aa1c88dd1aec46dad745ee02fe745a1d9b"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "882e70d3ab8d19174a32798f46b2835d3501cb14754b80b82cb75ddd456e89e5",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00263.json",
+        "source_bytes": 663746,
+        "source_files": 1,
+        "uncompressed_bytes": 5492
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00263.json.measurements.gz",
+      "bytes": 952,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00263.json.measurements.gz",
+      "sha256": "f2f5145f252fd0ae7f0f84a1a88edf61b4763727a10cb97c6de6aba673b39692",
+      "source_sha256": "406c3e04150e0d6a4a818f4b810fb09b80d5d16e7efbb7196e6b96bb959016e7"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "773ffd5726a858628599b295fa6e8bb542e5147575d2e4774a83f2c008f8653a",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 65,
+          "omitted_text": 9
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00356.json",
+        "source_bytes": 513999,
+        "source_files": 1,
+        "uncompressed_bytes": 5509
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00356.json.measurements.gz",
+      "bytes": 1000,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00356.json.measurements.gz",
+      "sha256": "6672be347a81befc56dfb0cbb67644c5a5a518fa329cabc95e3b1a8059c1e40b",
+      "source_sha256": "591705f322d4fe90bc080a26fb29519623184840407313f33cdaf8b81d2ffe55"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "99258904f2d333413ca5aca386c3853db3b2b88e59e2cc3da6bbd7dd7bb94178",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 74,
+          "omitted_text": 12
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00376.json",
+        "source_bytes": 669927,
+        "source_files": 1,
+        "uncompressed_bytes": 6250
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00376.json.measurements.gz",
+      "bytes": 1045,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00376.json.measurements.gz",
+      "sha256": "bee24aec8a9f95f57b73b4506ff632cb1d43999c7e736767378f215e294f9053",
+      "source_sha256": "dd82b0c083a3468d0cba836bb2e0929ab1a9f5493f67127d9316ca7070daed06"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "d76afa494549a1a413e7ee161d852834056ac9bd6fe0f3e007c192480a840297",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00386.json",
+        "source_bytes": 827314,
+        "source_files": 1,
+        "uncompressed_bytes": 5603
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00386.json.measurements.gz",
+      "bytes": 1010,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00386.json.measurements.gz",
+      "sha256": "b3af5ae90d7a465bc7ddd1c07414250ba62e5af534f5018ab0a7bc839399fdef",
+      "source_sha256": "01059fceba9f33fa9a6164036753dbdfd4c3dd9be787fb741c0074ce9a4e54bd"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "b6b962a4cf88f28dd04f7c82e2d3070269f71310a7e4e8d28fd935c7241d3bf6",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00459.json",
+        "source_bytes": 678937,
+        "source_files": 1,
+        "uncompressed_bytes": 5520
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00459.json.measurements.gz",
+      "bytes": 1051,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/activitynet-timelens_00459.json.measurements.gz",
+      "sha256": "372344fa8d8d43fcec91f88d22d32fecfc8c17defa4e396eed135b206958e47f",
+      "source_sha256": "0477f32e159e53700e461d08191bd9bf06fb151484162d71622c7bab0a5a3881"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "a8e4410374f6ca3a2f83dcc3d765035fd575fbdab2b637cc559cabb9cb400b91",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 86,
+          "omitted_text": 12
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00027.json",
+        "source_bytes": 638544,
+        "source_files": 1,
+        "uncompressed_bytes": 6973
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00027.json.measurements.gz",
+      "bytes": 1122,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00027.json.measurements.gz",
+      "sha256": "2705ebd796c74a7308f6d52323f8c61aeb5b52f7ac5e82d48a5a7012dc7b6fb0",
+      "source_sha256": "b0fcb00a93c2e3e4819774f8b1130e4be9882839c26832003edae9b79a1d7945"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "396f3289587ebbf05fa8d0139c2f3acff57a14255d8f115f799bc4150799232c",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00103.json",
+        "source_bytes": 578072,
+        "source_files": 1,
+        "uncompressed_bytes": 5466
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00103.json.measurements.gz",
+      "bytes": 1005,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00103.json.measurements.gz",
+      "sha256": "4175ea801159078ef44010f1d2ffa61ac3b26e980fd0787a3a49fe8dc881a49d",
+      "source_sha256": "d3dda8b840fc4fdb26b41bd30aef558a688082f24dea54bbc6a1484180a8ab72"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "4d1e99a56e8746a2a71840d49064ef1fe9eb343ceaf43e4b99abbab2150ddd37",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 65,
+          "omitted_text": 9
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00109.json",
+        "source_bytes": 426181,
+        "source_files": 1,
+        "uncompressed_bytes": 5500
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00109.json.measurements.gz",
+      "bytes": 994,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00109.json.measurements.gz",
+      "sha256": "1128a1f1300075ca574de4075fd2a5beed039ca2c9069454f6c1ae22969f5070",
+      "source_sha256": "9136061c4afedaf42f9ec06080380c858e92a9ad79092afdf2dcf3281944bd72"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "86069856ee223cb37565ff0f601e0d4eb7b6c108d67b3ee8c0070bdaebb7ea55",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00123.json",
+        "source_bytes": 349532,
+        "source_files": 1,
+        "uncompressed_bytes": 5435
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00123.json.measurements.gz",
+      "bytes": 985,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00123.json.measurements.gz",
+      "sha256": "5cfc3e166e7ed90376de25414c9c3b05effce496dd2650f71e59df5c59a96033",
+      "source_sha256": "df231793c07e00815fd49acd1928d3824458bb2090f3354abcac10607571f17e"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "4863d969f0826d0a86ec469b27cac04d3b7e11c3003199d2d5af43d8502ca414",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 86,
+          "omitted_text": 12
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00131.json",
+        "source_bytes": 554387,
+        "source_files": 1,
+        "uncompressed_bytes": 6923
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00131.json.measurements.gz",
+      "bytes": 1062,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00131.json.measurements.gz",
+      "sha256": "135694ae1d3901c79fe5327425fdfdcb2c1c4b7a0a2885f3bd56a37a8ef35869",
+      "source_sha256": "93cce68bf6d0a9e4e3deec14d4f51548c3b5dffa421ba2fd72a9cf2322711d2d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "2ef10240b3792cc439a33c2d0d345685b5fb78ecfbc8cef2fb0ac477eb315516",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 65,
+          "omitted_text": 11
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00178.json",
+        "source_bytes": 388804,
+        "source_files": 1,
+        "uncompressed_bytes": 5561
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00178.json.measurements.gz",
+      "bytes": 1007,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00178.json.measurements.gz",
+      "sha256": "19cf53f5b323c4b72f6c86f12944d67a2ca44accabb4dce9601323593a52e0cb",
+      "source_sha256": "bc4e642aa1a5686b94b1989414ffa10069af64bd2fb485fbfa5fc6db97f7d619"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "7a7ab57f303e6b6274e4d0d4ab53370471032734637f9c27e5a2035e8b424b38",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00188.json",
+        "source_bytes": 445018,
+        "source_files": 1,
+        "uncompressed_bytes": 5474
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00188.json.measurements.gz",
+      "bytes": 940,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00188.json.measurements.gz",
+      "sha256": "60203914a154cc442b991d5fa0ddcafc2c0c9cad9424cbd80c7daa3be5210c2d",
+      "source_sha256": "df009b2b2227b18d173445e600d672260256bb8ba3225ea03187be4053866731"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "65d3d2db8754b0b0e79be9badd89b2931991f793d556b1052ec534bfd81ff3a7",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00285.json",
+        "source_bytes": 425358,
+        "source_files": 1,
+        "uncompressed_bytes": 5463
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00285.json.measurements.gz",
+      "bytes": 1033,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00285.json.measurements.gz",
+      "sha256": "04cadb1a1a2663e91c04269563c8ee9e22163e682ddeaa0a02468e835782ff36",
+      "source_sha256": "0db620959c6946ba7fccd0d0b04926cfaf7ae40b85e0e14fb14de79b6191dddc"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "49bc4fc853578d8f30bfac998ca2d15f0abbe28ec4666b1d80ac0d6e49aad14e",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 85,
+          "omitted_text": 13
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00293.json",
+        "source_bytes": 404427,
+        "source_files": 1,
+        "uncompressed_bytes": 6979
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00293.json.measurements.gz",
+      "bytes": 1093,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00293.json.measurements.gz",
+      "sha256": "fa309b8c3073126a86cc33634ece9e0570056007bb643bd430a12d3b1c249762",
+      "source_sha256": "04f74d22a81eb7a56c9a3cdf6d2e9f19fec92c82f39dec8e0fdcfc84dccbae6b"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "acba7370c65825054ea7a437ae14e58baad5dde956041e00e0b739dd19f0afdb",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 85,
+          "omitted_text": 13
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00323.json",
+        "source_bytes": 338249,
+        "source_files": 1,
+        "uncompressed_bytes": 6987
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00323.json.measurements.gz",
+      "bytes": 1067,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/charades-timelens_00323.json.measurements.gz",
+      "sha256": "055721f21182a219bed415585f6a3cfa7acd35c468fb8fbfe9559801dee43beb",
+      "source_sha256": "b9f690aecba29ab67eae9c7a3f85a0da6c0add3c111e329b2baa11233ffe393d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "cbfc441d916a71a05837ab39b91898bcd11c23fb91fe1d1ee1c930bc3ce85be9",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 84,
+          "omitted_text": 14
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00014.json",
+        "source_bytes": 2559368,
+        "source_files": 1,
+        "uncompressed_bytes": 7032
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00014.json.measurements.gz",
+      "bytes": 1093,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00014.json.measurements.gz",
+      "sha256": "d45d50adc0c40697a9df7e9505b8670ab49834eb15e631ed80b677e2954e95dc",
+      "source_sha256": "cdacb0df6ba6e2273098a8b3996e670233e327b39af3ecccf3e618287fa04bb9"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "c48e887631f3cfdf6efa117bab578951db4c0e8801db0100665908dc635cd452",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00052.json",
+        "source_bytes": 1954124,
+        "source_files": 1,
+        "uncompressed_bytes": 5505
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00052.json.measurements.gz",
+      "bytes": 971,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00052.json.measurements.gz",
+      "sha256": "266c6544282a99134532c60dbbadde46815d0d7f5f08a033c7509089a972402e",
+      "source_sha256": "fb06fea1c381c20fc7566a2209a82fd0ee660ca3885614bda7f1f6e0ff4219ff"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "a3fd49e2fbc8ea7aca68e21c82971f320fdcb9d44d28facadc3bc3e277ace265",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 66,
+          "omitted_text": 8
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00055.json",
+        "source_bytes": 1955455,
+        "source_files": 1,
+        "uncompressed_bytes": 5625
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00055.json.measurements.gz",
+      "bytes": 1067,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00055.json.measurements.gz",
+      "sha256": "7d9270101ba5bdf899d86d20c6fda84aeffd58116416443b9a9d55fc61b14092",
+      "source_sha256": "595144b0f409d72aaae511067d99beb10e64f1ddcfd0975771e5673323bf43d6"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "269494bd9ce684eb4b79f367482a915041042f1c7402b6b35cc051455245d1da",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00062.json",
+        "source_bytes": 1953977,
+        "source_files": 1,
+        "uncompressed_bytes": 5517
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00062.json.measurements.gz",
+      "bytes": 947,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00062.json.measurements.gz",
+      "sha256": "615b2d145e6f223c483e90ddc1477552c5ef729ef67f572528b3b56dbf170113",
+      "source_sha256": "48aad5f10442b91cd9e9637b99f76fda7082b68684ca066fa3fc50cdaaed3b16"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "819afe3769f1476300de0dc856f2b6f6804e4cf476627ccab3cdf9950066e0b0",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00066.json",
+        "source_bytes": 1954389,
+        "source_files": 1,
+        "uncompressed_bytes": 5512
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00066.json.measurements.gz",
+      "bytes": 999,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00066.json.measurements.gz",
+      "sha256": "8b335d03b860f6f09a35599934081dc1bf5a92996b2e43188a51f3b5a020a5ec",
+      "source_sha256": "1b78808b8871c7a9d04f88b483b6cca974bdf5dd130cfe24d660f889bd0431ec"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "7066ca91ca065756fd54f80edee7bc7f3cca483645411e27789802576f285b83",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 84,
+          "omitted_text": 14
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00089.json",
+        "source_bytes": 2558155,
+        "source_files": 1,
+        "uncompressed_bytes": 7044
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00089.json.measurements.gz",
+      "bytes": 1096,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00089.json.measurements.gz",
+      "sha256": "4ac809006cdaa38b459a664d6b9ea4f661c131074f235e0ff8c851519fa4a0af",
+      "source_sha256": "55c03ea622fab15148cd23f847ebfabdca0ba5a09ad56662b2d4cc0f55d4ba24"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "4072ac29f744e43d2ede0ae56ceb958463a5d6b4b9b20e4ac609fbb8a5110385",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 84,
+          "omitted_text": 14
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00094.json",
+        "source_bytes": 2171057,
+        "source_files": 1,
+        "uncompressed_bytes": 7032
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00094.json.measurements.gz",
+      "bytes": 1068,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00094.json.measurements.gz",
+      "sha256": "3d5e637e03cc179b7252e6a1a16f3c28ea3d310fb923fbf4160c202d7efbcd0a",
+      "source_sha256": "f856e2f17b0ebac3e5eaa90d35c9e594eb3fbdca949919be88c109ee8aec35da"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "676a4f172cd0976aab14a44b65638bb532ba08927cf9510e94a1d5f4b0e643cf",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00115.json",
+        "source_bytes": 1939590,
+        "source_files": 1,
+        "uncompressed_bytes": 5528
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00115.json.measurements.gz",
+      "bytes": 967,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00115.json.measurements.gz",
+      "sha256": "760987401687f5e6e939c38d824c496806ded3239552ed3517521b4d51f9a454",
+      "source_sha256": "71f6bf3eb833138dd4d66111a1890329238aa16a0e21b9434cbe1e2d1ff4f98d"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "500ce30eac612b84b1982abac6ca7191115b040e564bf8c3393071b435ddb9a7",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00143.json",
+        "source_bytes": 1954301,
+        "source_files": 1,
+        "uncompressed_bytes": 5529
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00143.json.measurements.gz",
+      "bytes": 957,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00143.json.measurements.gz",
+      "sha256": "0112fef5653fa762462aa0debb917475d2d776c941ca260eaa655b6217b5055e",
+      "source_sha256": "7920a6760df0b8dcd207b50f30f3944611c49fe8f0f878e75f7828e9ec8bdcf1"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "ac0db0ed2a13fd746a55b07081469a031de62bfea128ae92a41486630965c9ca",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 64,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00147.json",
+        "source_bytes": 1953624,
+        "source_files": 1,
+        "uncompressed_bytes": 5533
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00147.json.measurements.gz",
+      "bytes": 980,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/responses/qvhighlights-timelens_00147.json.measurements.gz",
+      "sha256": "f6d25e27386803eed4a1515a7cf008907fed13d06cf6018ecdc4d1559705ce65",
+      "source_sha256": "c78c728b06eb7f8a1e180569f492b4925d849d02b1421bb166508e3a59a03f7a"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "423abb967391f3117a2f44c964e5668ae71999e353cab1c3cc15d3da759a2d85",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 33
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/validation/report.json",
+        "source_bytes": 7469,
+        "source_files": 1,
+        "uncompressed_bytes": 548
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/validation/report.json.measurements.gz",
+      "bytes": 378,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/query/semantic_branch_consistency/pilot/30/validation/report.json.measurements.gz",
+      "sha256": "1e57097269d208753d9ac9b02907c43da70e4f84405a819ffe801d2b1dc7380b",
+      "source_sha256": "08d324ba9f7e5569999cbb636baea7eb5247e09284a3b08abf9d5213ae5683fb"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "7ac91f57d9cb2ae247264d2f0a8fba6d68f6dc20ba21a4292a8e70ee925ef559",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 141700,
+          "omitted_text": 33500
+        },
+        "records": 300,
+        "source": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/viewer_details.json",
+        "source_bytes": 45271654,
+        "source_files": 1,
+        "uncompressed_bytes": 14813194
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/viewer_details.json.measurements.gz",
+      "bytes": 2704636,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/300/reconsideration/metrics/viewer_details.json.measurements.gz",
+      "sha256": "58fc9b459aa22881f3f2b2d1564872273fb946efe955350e472d64a66317b823",
+      "source_sha256": "8a9919addf8e5dd9282309bf48ca57013f8f22debb2e742b3d05b5e522d09cd0"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "f476baf0127c9a39c72c36b62882b971a6541908b27d3f0beaec1d054ede741b",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 284080,
+          "omitted_text": 67160
+        },
+        "records": 600,
+        "source": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/viewer_details.json",
+        "source_bytes": 90843516,
+        "source_files": 1,
+        "uncompressed_bytes": 29683498
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/viewer_details.json.measurements.gz",
+      "bytes": 5407613,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/600/reconsideration/metrics/viewer_details.json.measurements.gz",
+      "sha256": "1cdb0f6224a87652c7795b0699141fb554f10afc23014dc8208ace9258ac088a",
+      "source_sha256": "67964149cdea0645c776c1d219c89e4fd573524baa5f16cc01bd8ae4f7ae3230"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "a9ffb0040395b914647823289ee930ea6ef3830577b5e8921312d587cfdb4ed6",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 32400
+        },
+        "records": 32400,
+        "source": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/boundary_clipping/per_query.json",
+        "source_bytes": 20121865,
+        "source_files": 1,
+        "uncompressed_bytes": 13645175
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/boundary_clipping/per_query.json.measurements.gz",
+      "bytes": 289983,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/metrics/boundary_clipping/per_query.json.measurements.gz",
+      "sha256": "6378c4a5a6e1da49ae443ed60077f056a0cf5425938842496c103acf1d192a6e",
+      "source_sha256": "c89cdf60303c62f41ed01aea042ec13b967ae3c56ee8a9e847e193c7f7197c4a"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "bc4b46433706b294bbf85178c1d3bae65d38feec5cf48f3861810e51fa130aff",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 424420,
+          "omitted_text": 100340
+        },
+        "records": 900,
+        "source": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/viewer_details.json",
+        "source_bytes": 135710827,
+        "source_files": 1,
+        "uncompressed_bytes": 44354383
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/viewer_details.json.measurements.gz",
+      "bytes": 8050885,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/rollout/deterministic/pilot/900/reconsideration/metrics/viewer_details.json.measurements.gz",
+      "sha256": "a52c95b21b31e003fda12deb7d46b222e7c6504d28054cdbe433fcf01f51c219",
+      "source_sha256": "479d9a8be078d8260eda16f64271c364270f5c1d15f5a10d4d90f8fa4a4fc99c"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/metadata/precision_input.json.measurements",
       "bytes": 2041,
       "kind": "extracted_result",
@@ -22319,6 +25356,70 @@
       "path": "experiments/zero-shot/artifacts/runs/rollout/rollout_tree/pilot/900/validation/precision_impact_418.json.measurements",
       "sha256": "9db68d68ef89d95cb575eb63eefcd53abcc57900451833f49b89246945f48a7b",
       "source_sha256": "cde37726970a36018d6fad0111689b40d32529e7845ce9fc1129f89a58785625"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "3a72a4942c47388653d0044e070ec99aaef139ceaae470bb28d66dbed7485a3d",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 581,
+          "omitted_text": 10
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/validation/recovery_20261103.json",
+        "source_bytes": 152562,
+        "source_files": 1,
+        "uncompressed_bytes": 46757
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/validation/recovery_20261103.json.measurements.gz",
+      "bytes": 23390,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/sampling/fps_spatial_control/pilot/300/validation/recovery_20261103.json.measurements.gz",
+      "sha256": "0883018e9dd03b0d932d01769f9e27e2f7771eacb6eed25cdbd5564c609151df",
+      "source_sha256": "4f39f049c93625cb2e6ed65edcbfac4a38adc429a3e7fa1a15b9f37bc0e2dc9c"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "72310082c0fbc05127fc96877848341bc30ea8d1c67779a2f25c3869d32f08e3",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 46800
+        },
+        "records": 46800,
+        "source": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/evaluation_records.json",
+        "source_bytes": 30572817,
+        "source_files": 1,
+        "uncompressed_bytes": 23178415
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/evaluation_records.json.measurements.gz",
+      "bytes": 568399,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/allocation_sweep/pilot/900/metrics/evaluation_records.json.measurements.gz",
+      "sha256": "32f57a7316dd226ed4e7e89808cdb969b06eaf857b74947bd7778fb7f09525d7",
+      "source_sha256": "b4deaf5582ac377f0c414ed2ced33eafee863551ca492a930b3ddc93e23a0751"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "8b56734d5804171e66fe952b50c6d73cf67bbf5cb0ee0b9ed49ed166429b534a",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 7200
+        },
+        "records": 7200,
+        "source": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/evaluation_records.json",
+        "source_bytes": 5210170,
+        "source_files": 1,
+        "uncompressed_bytes": 3547704
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/evaluation_records.json.measurements.gz",
+      "bytes": 174504,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/sampling/spatial_allocation/budget_comparison/pilot/900/metrics/evaluation_records.json.measurements.gz",
+      "sha256": "2f3623d31b5d7856bd4d2a57daba8984e06f82b6b50a642bd195835dbcbbaede",
+      "source_sha256": "f32dc4bc7249cdb84187d446e8270ef5485b558f788a7ade4145919ed988bb0f"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/event_tree_search/pilot/900/metrics/failure_analysis.json.measurements",
@@ -22374,6 +25475,27 @@
       "source_sha256": "818f2692ecb71fd856700cfecc0c9fb33f30ec27b85cf760990a96a956c7ceb1"
     },
     {
+      "audit": {
+        "category": "result",
+        "content_sha256": "105b699a14537ce6f7b713d362d5baed9ce20b27dbe51bace2b37b7127620998",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 2700
+        },
+        "records": 1,
+        "source": "experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/interval_overlap.json",
+        "source_bytes": 800438,
+        "source_files": 1,
+        "uncompressed_bytes": 382817
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/interval_overlap.json.measurements.gz",
+      "bytes": 120791,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/interval_overlap.json.measurements.gz",
+      "sha256": "9b5df8883901adb00ea37f9bf65798ab8dac7a9e6bb17bb55e69c18d85e03883",
+      "source_sha256": "1a478e29d2b224e05ad9ab9b05f388dfca45d8939e40195e7f83705c1c4762f4"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/probability_budget/pilot/900/validation/smoke_tree.json.measurements",
       "bytes": 167425,
       "kind": "extracted_result",
@@ -22422,12 +25544,55 @@
       "source_sha256": "78250e8361a55398ad2b5ce5cf144a1c0278e1deee0249ceadc94486abc26b1b"
     },
     {
+      "audit": {
+        "category": "result",
+        "content_sha256": "54acf8ce1fef86646caf6352aacf77e48869d9c884f47db01df21653edb197d1",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 7200
+        },
+        "records": 7200,
+        "source": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/per_query.json",
+        "source_bytes": 5647085,
+        "source_files": 1,
+        "uncompressed_bytes": 4582277
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/per_query.json.measurements.gz",
+      "bytes": 212872,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/per_query.json.measurements.gz",
+      "sha256": "da956500cc1e5ae903ec23f9487d952cd19fff247aaa2221c12643050fd302c4",
+      "source_sha256": "ca43fab8d8f16258ab2edf45d639e3ca3d63afe6308b6d8b44774c07411e46d1"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/zero_shot_comparison.json.measurements",
       "bytes": 9232,
       "kind": "extracted_result",
       "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/300/capped_rollouts/metrics/zero_shot_comparison.json.measurements",
       "sha256": "d3b9072fbc3033084ff6298efcbfe0638e9b412cfc917c3934bc5cfb05785262",
       "source_sha256": "b88d1adbe7006c6d78ee5ff5a77c545f86b54ca9e45a7cc4e348da33d72827ab"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "13fdeeb6dc770321de8611f769f6bb4b90e7a9a84b7e6dd9af96d7b80f220b6c",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 68933,
+          "omitted_text": 22808
+        },
+        "records": 14400,
+        "source": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/cost_per_query.json",
+        "source_bytes": 129632752,
+        "source_files": 1,
+        "uncompressed_bytes": 88570003
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/cost_per_query.json.measurements.gz",
+      "bytes": 6071286,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/cost_per_query.json.measurements.gz",
+      "sha256": "eeb0280230f218da9e19138a69f6ca74180e788cd62895f6cebea9fc3e7062cc",
+      "source_sha256": "c772e6b08bab84ab59089ca0a9884df2487bed2afae5eb5d5ac623ffd76cddcb"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/costs.json.measurements",
@@ -22438,6 +25603,27 @@
       "source_sha256": "5893bf13ab9aaf9fff65a11b76e83a53e8dcdb2790b119f0207b7a7de492a1c9"
     },
     {
+      "audit": {
+        "category": "result",
+        "content_sha256": "3ed12f414a9231ff0cdb52ccf6f3787b8af0e316c2ac97d6bb393120d8757808",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 14400
+        },
+        "records": 14400,
+        "source": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/per_query.json",
+        "source_bytes": 11323907,
+        "source_files": 1,
+        "uncompressed_bytes": 9194171
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/per_query.json.measurements.gz",
+      "bytes": 427266,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/per_query.json.measurements.gz",
+      "sha256": "15d4ae6ff2c19330e730eea7a0b7a293d9e79774cdba8ff40a08a62a1208295b",
+      "source_sha256": "4388e5f4e0b4374af9326163345b49648f5b7a2a61e6898e171250cae58fe0fd"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/600/capped_rollouts/metrics/zero_shot_comparison.json.measurements",
       "bytes": 9472,
       "kind": "extracted_result",
@@ -22446,12 +25632,55 @@
       "source_sha256": "26fee7c75d85b8fc675169d8e47beaa6f1bdcf66cdf9063d84230a3185e92e7e"
     },
     {
+      "audit": {
+        "category": "result",
+        "content_sha256": "d378d3f28af97fbaf4dc286a46c67a4bce41a26e2297d48530dfcf4d0898faa0",
+        "format": 2,
+        "omitted": {
+          "excluded_fields": 110595,
+          "omitted_text": 37208
+        },
+        "records": 21600,
+        "source": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/cost_per_query.json",
+        "source_bytes": 197582681,
+        "source_files": 1,
+        "uncompressed_bytes": 134325275
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/cost_per_query.json.measurements.gz",
+      "bytes": 9265592,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/cost_per_query.json.measurements.gz",
+      "sha256": "14d29f39aae2738475a5fa98ae4b4f4c33a47a1405239a4cebb7b47a3149e7e1",
+      "source_sha256": "f270ec2ec8da1ffeb85fa366e78a5daf33da93313c1933f3350bf9d1afca9f8c"
+    },
+    {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/costs.json.measurements",
       "bytes": 120616,
       "kind": "extracted_result",
       "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/costs.json.measurements",
       "sha256": "2c04d492920ef6e92daafa85272bdec5a4b0c124b4c073a6e7042446e960dd8d",
       "source_sha256": "d0904b1a6689eed97e6f492016b2331cc8871822c6cdbd68d99aa5f30ef1e419"
+    },
+    {
+      "audit": {
+        "category": "result",
+        "content_sha256": "e2f2c6f6b21f3391661663e4f8e2e75424bddf090fd8c71f57a7d45ca975ef53",
+        "format": 2,
+        "omitted": {
+          "omitted_text": 21600
+        },
+        "records": 21600,
+        "source": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/per_query.json",
+        "source_bytes": 16977197,
+        "source_files": 1,
+        "uncompressed_bytes": 13782605
+      },
+      "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/per_query.json.measurements.gz",
+      "bytes": 640220,
+      "kind": "extracted_result",
+      "path": "experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/per_query.json.measurements.gz",
+      "sha256": "874f9baa45d83652e9214561c9e7a77a7230d006d7c62f53804933c74a3f91a2",
+      "source_sha256": "76391790991a8d63107b29bd6d70e80cf8b89eef1266a4ea91d633e9de4f93fe"
     },
     {
       "blob": "supplement/measurements/experiments/zero-shot/artifacts/runs/search/temporal_mode_search/pilot/900/capped_rollouts/metrics/zero_shot_comparison.json.measurements",
@@ -22602,8 +25831,8 @@
   },
   "schema": 1,
   "studio": {
-    "commit": "d1b34136a9ff8faac52d8c0b0b80068190c28c18",
-    "manifest": "22fa3232807bdd6eb01d905796ad66c20aa1297f",
+    "commit": "a140e523fba2fd34d00f5a0384683928b06756e1",
+    "manifest": "1fef68c72c963e716c35e57bbc8a92764cccea62",
     "moved": {
       "experiments/_lib/build_index.py": "a8818c513ce533e7d3359cf6980d9683afd07fbe",
       "experiments/_lib/check_bookmark_refresh.py": "a49c2bcf02a2eab4c856a8491867462049e300e3",
